@@ -44,6 +44,7 @@ html, body {
 #stage {
   position: relative;
   width: 1920px; height: 1080px;
+  flex-shrink: 0; /* keep the native 1920x1080 canvas; fitStage() scales it to the window */
   transform-origin: center center;
   background: radial-gradient(ellipse at 50% 0%, #101B30 0%, #0B1220 70%);
   box-shadow: 0 24px 80px rgba(0,0,0,0.75);
