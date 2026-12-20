@@ -1,0 +1,300 @@
+{
+  "schema": "wwyd-reference-stats-v1",
+  "risk_reference": {
+    "pill": "QUICK RISK REFERENCE",
+    "title": "Riichi Push Danger by Tile Rank & Open Ryanmen Directions",
+    "right_pill": "Press [R] Anytime · Houou 2024",
+    "notes": "Quick Risk Reference (Tenhou/Houou 2024 replay-census.json): Tile Rank x Open Ryanmen Directions (late-wall 1-16 draws left legal-Ron rates), All-Turns 0-open benchmark (3.08%-4.79%, 4.36% overall, n=4.32M), 3-Step Tabletop Rule, and 3-Band Calibration across 24.75M pushes. Press R on any slide to pull this table up as an overlay.",
+    "kicker": "TILE RANK × OPEN RYANMEN DIRECTIONS",
+    "subtitle": "Late-wall (1–16 draws left) first-draw non-dora / non-aka pushes · Legal-Ron rate",
+    "source_pill": "Tenhou / Houou 2024",
+    "band_legend": [
+      {
+        "range": "<8%",
+        "label": "Low / Pushable",
+        "band": "low"
+      },
+      {
+        "range": "8–<16%",
+        "label": "Mid / Caution",
+        "band": "mid"
+      },
+      {
+        "range": "≥16%",
+        "label": "High / Double-Suji Danger",
+        "band": "high"
+      }
+    ],
+    "rank_rows": [
+      {
+        "rank": "1 or 9",
+        "sub": "Terminals",
+        "c0": {
+          "pct": "4.07%",
+          "n": "664",
+          "band": "low"
+        },
+        "c1": {
+          "pct": "12.57%",
+          "n": "374",
+          "band": "mid"
+        },
+        "c2": null
+      },
+      {
+        "rank": "2 or 8",
+        "sub": "Outer 2 / 8",
+        "c0": {
+          "pct": "7.18%",
+          "n": "641",
+          "band": "low"
+        },
+        "c1": {
+          "pct": "14.82%",
+          "n": "587",
+          "band": "mid"
+        },
+        "c2": null
+      },
+      {
+        "rank": "3 or 7",
+        "sub": "Inner 3 / 7",
+        "c0": {
+          "pct": "8.79%",
+          "n": "603",
+          "band": "mid"
+        },
+        "c1": {
+          "pct": "14.71%",
+          "n": "680",
+          "band": "mid"
+        },
+        "c2": null
+      },
+      {
+        "rank": "4 or 6",
+        "sub": "Central 4 / 6",
+        "c0": {
+          "pct": "6.52%",
+          "n": "491",
+          "band": "low"
+        },
+        "c1": {
+          "pct": "13.95%",
+          "n": "645",
+          "band": "mid"
+        },
+        "c2": {
+          "pct": "26.40%",
+          "n": "125",
+          "band": "high"
+        }
+      },
+      {
+        "rank": "5",
+        "sub": "Center 5",
+        "c0": {
+          "pct": "6.67%",
+          "n": "210",
+          "band": "low"
+        },
+        "c1": {
+          "pct": "14.58%",
+          "n": "240",
+          "band": "mid"
+        },
+        "c2": {
+          "pct": "22.78%",
+          "n": "79",
+          "band": "high"
+        }
+      }
+    ],
+    "all_turns_benchmark": {
+      "title": "ALL-TURNS FIRST-DRAW 0-OPEN BENCHMARK (NON-DORA / NON-AKA · n = 4.32M)",
+      "body_html": "Across all turns combined, 0-open pushes run <strong>3.08%–4.79%</strong> (<strong>4.36%</strong> overall: <code>1/9</code> <strong>3.08%</strong> · <code>2–3/7–8</code> <strong>4.79%</strong> · <code>4–6</code> <strong>4.37%</strong>). Late-wall 1–16 draws left runs ~2–4 pp hotter as suji thin out."
+    },
+    "tabletop_rule": {
+      "kicker": "3-STEP TABLETOP RULE",
+      "steps": [
+        {
+          "num": 1,
+          "title_html": "Inspect each <em>ryanmen</em> direction",
+          "desc_html": "For a candidate tile (e.g. <code>5p</code>), check both sides: <code>2p</code> via <code>34p</code> and <code>8p</code> via <code>67p</code>."
+        },
+        {
+          "num": 2,
+          "title_html": "Mark limited (0-open) directions",
+          "desc_html": "A direction is limited when the opposite <em>suji</em> end is <em>genbutsu</em> <strong>OR</strong> either connector has <code>≤ 1</code> unseen copy (<em>kabe</em> / 1-chance)."
+        },
+        {
+          "num": 3,
+          "title_html": "Count open directions &amp; adjust upward",
+          "desc_html": "<strong>0 open → &lt;8%</strong> · <strong>1 open → 8–&lt;16%</strong> · <strong>2 open (4/5/6) → ≥16%</strong>. Shift up for <strong>dora / aka 5 (0m/0p/0s)</strong> or late-round suji depletion."
+        }
+      ]
+    },
+    "calibration": {
+      "kicker": "3-BAND CALIBRATION (ALL-TURNS)",
+      "subtitle": "Tenhou / Houou 2024 · n = 24,749,717 first-draw pushes",
+      "rows": [
+        {
+          "band": "< 8%",
+          "cls": "low",
+          "n": "11.86M",
+          "forecast": "5.58%",
+          "legal": "5.60%",
+          "paid": "4.00%"
+        },
+        {
+          "band": "8–<16%",
+          "cls": "mid",
+          "n": "12.30M",
+          "forecast": "10.77%",
+          "legal": "10.72%",
+          "paid": "10.15%"
+        },
+        {
+          "band": "≥ 16%",
+          "cls": "high",
+          "n": "590.6k",
+          "forecast": "17.97%",
+          "legal": "18.54%",
+          "paid": "17.37%"
+        }
+      ],
+      "note_html": "Forecast matches Actual Legal Ron within <strong>±0.6 pp</strong> across 24.75M pushes. Press <kbd>R</kbd> on any slide to toggle this card instantly."
+    }
+  },
+  "baselines_reference": {
+    "defense_ladder": {
+      "kicker": "BASELINE RIICHI DEFENSE LADDER",
+      "subtitle": "Tenhou / Houou reference anchors (safe → lethal)",
+      "source_pill": "Houou",
+      "rows": [
+        {
+          "label": "Genbutsu (Riichi discards)",
+          "rate": "0.00%",
+          "note": "100% safe vs. that Riichi",
+          "band": "low"
+        },
+        {
+          "label": "Honor with 3 Out (1 in hand + 2 on table)",
+          "rate": "0.13%",
+          "note": "2 in hand + 1 on table: 0.48% · 3 in hand: 0.43%",
+          "band": "low"
+        },
+        {
+          "label": "Suji 1 / 9 (terminal)",
+          "rate": "2.32%",
+          "note": "Houou paired baseline (n=55,298)",
+          "band": "low"
+        },
+        {
+          "label": "Full Nakasuji 4 / 5 / 6",
+          "rate": "3.04%",
+          "note": "Both suji passed · Houou paired",
+          "band": "low"
+        },
+        {
+          "label": "Shonpai Honor (0-gire)",
+          "rate": "3.22%",
+          "note": "Paid deal-in (4.32% wait · n=293.8k)",
+          "band": "low"
+        },
+        {
+          "label": "Suji 3 / 7",
+          "rate": "4.07%",
+          "note": "Houou paired baseline (n=55,298)",
+          "band": "low"
+        },
+        {
+          "label": "Raw Musuji 1 / 9 (1 open)",
+          "rate": "12.57%",
+          "note": "Houou 2024 late-wall 1–16 left (n=374)",
+          "band": "mid"
+        },
+        {
+          "label": "Raw Musuji 4 / 5 / 6 (2 open)",
+          "rate": "22.78%–26.40%",
+          "note": "5: 22.78% · 4/6: 26.40% (Houou late)",
+          "band": "high"
+        }
+      ]
+    },
+    "wait_anchors": {
+      "kicker": "WAIT WIN-RATES & OPEN-HAND ANCHORS",
+      "subtitle": "2024–2026 Focused Wait Efficiency ([C1]–[C4]) & Houou T6–15",
+      "rows": [
+        {
+          "wait": "Both-Honor Shanpon",
+          "ctx": "Mid T7–11 · 4-live",
+          "rate": "58.5%",
+          "ev": "+4,172"
+        },
+        {
+          "wait": "Kanchan 2 / 8",
+          "ctx": "Early T1–6 · 4-live",
+          "rate": "57.8%",
+          "ev": "+2,829"
+        },
+        {
+          "wait": "Penchan 3 / 7",
+          "ctx": "Early T1–6 · 4-live",
+          "rate": "52.7%",
+          "ev": "+2,415"
+        },
+        {
+          "wait": "Outer Ryanmen 1–4 / 6–9",
+          "ctx": "Mid T7–11 · 4–5 live",
+          "rate": "50.8%",
+          "ev": "+2,467"
+        },
+        {
+          "wait": "Central Ryanmen 3–6 / 4–7",
+          "ctx": "Mid T7–11 · 6-live",
+          "rate": "48.9%",
+          "ev": "+2,716"
+        },
+        {
+          "wait": "Kanchan 5",
+          "ctx": "Early T1–6 · 4-live",
+          "rate": "44.5%",
+          "ev": "+2,181"
+        }
+      ],
+      "highlights": [
+        {
+          "kicker": "LATE HONOR TANKI (T12+ YAKUHAI · [C3])",
+          "body_html": "<strong>1-gire (2 live):</strong> <span class=\"mono bold\" style=\"color:#6EE7B7;\">40.9% (+2,579 EV)</span> &nbsp;vs.&nbsp; <strong>shonpai (3 live):</strong> <span class=\"mono bold\" style=\"color:#FDA4AF;\">21.3% (+648 EV)</span>"
+        },
+        {
+          "kicker": "2-CALL OPEN TENPAI (HOUOU T6–15)",
+          "body_html": "After <em>tedashi</em> <span class=\"mono bold\">43.33%</span> → after <em>tsumogiri</em> <span class=\"mono bold\" style=\"color:#FDE68A;\">60.93%</span> · 2+ vis dora avg <span class=\"mono bold\" style=\"color:#6EE7B7;\">9,857 pts</span> vs. avg <em>tedashi</em> Riichi <span class=\"mono bold\">9,039 pts</span>."
+        }
+      ]
+    },
+    "statistical_key": {
+      "kicker": "HOW TO READ THE % & CHARTS",
+      "subtitle": "4-line statistical key for every WWYD chart",
+      "items": [
+        {
+          "title_html": "<code>pp</code> (Percentage Points)",
+          "desc_html": "Raw subtraction between two rates: <code>9.3% − 2.4% = +6.9 pp</code> (not a <code>+6.9%</code> relative change)."
+        },
+        {
+          "title_html": "<code>Legal Ron %</code> vs. <code>Paid Ron %</code>",
+          "desc_html": "<strong>Legal Ron</strong> checks the opponent's hidden wait against <em>every</em> held tile (no folding skew); <strong>Paid Ron</strong> counts only actual discards that dealt in."
+        },
+        {
+          "title_html": "Per-Copy vs. Per-Tile",
+          "desc_html": "Used in <em>genbutsu</em>-wait <em>dama</em> studies: measures the ron rate per individual unseen winning copy remaining."
+        },
+        {
+          "title_html": "3 Rooms Strictly Separate",
+          "desc_html": "Never pooled across rooms (<code>4,643,201</code> standard 4P games):<br><span style=\"color:#5EEAD4;font-weight:800;\">Houou</span> <code>821,016</code> · <span style=\"color:#A5B4FC;font-weight:800;\">Throne</span> <code>713,787</code> · <span style=\"color:#FCD34D;font-weight:800;\">Jade</span> <code>3,108,398</code>."
+        }
+      ]
+    }
+  }
+}

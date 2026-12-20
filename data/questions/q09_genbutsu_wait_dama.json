@@ -1,0 +1,686 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-09",
+  "meta": {
+    "title": "Genbutsu on the Wait (Dama vs. Chase)",
+    "category": "DAMA VS. CHASE RIICHI",
+    "section": "Riichi vs Dama",
+    "finding_ref": "Finding 9",
+    "stat_family": "genbutsu_ryanmen_dama",
+    "difficulty": "medium",
+    "difficulty_score": 50,
+    "difficulty_reason": "Tactical Dama vs Chase tradeoff: Dealer's *5p Riichi tile gives Dama 2.8x more Rons on 5p from folding players."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024010118gm-00a9-0000-cbabda28",
+    "date": "2024-01-01",
+    "round_index": 3,
+    "event_index": 64,
+    "log_url": "https://tenhou.net/0/?log=2024010118gm-00a9-0000-cbabda28"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 1,
+      "player_seat": 0,
+      "turn": 8,
+      "live_wall_remaining": 38,
+      "dora_indicators": [
+        "8p"
+      ],
+      "dora_tiles": [
+        "9p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 38500,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6p",
+          "7p",
+          "7p",
+          "8p",
+          "9p",
+          "0s",
+          "6s",
+          "7s",
+          "7s",
+          "8s",
+          "8s",
+          "P",
+          "P",
+          "P"
+        ],
+        "drawn_tile": "P",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "10d",
+        "score": 13700,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 7,
+          "declaration_tile": "5p",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "8m",
+          "2p",
+          "2p",
+          "2p",
+          "3p",
+          "4p",
+          "0p",
+          "9p",
+          "9p",
+          "5s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "4m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "6m",
+          "9m"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 27300,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "2m",
+          "6m",
+          "6m",
+          "6m",
+          "1p",
+          "1p",
+          "2p",
+          "8s",
+          "9s",
+          "S",
+          "S"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "5m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 19500,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3p",
+          "4p",
+          "4p",
+          "5p",
+          "7p",
+          "7p",
+          "8p",
+          "1s",
+          "3s",
+          "4s",
+          "4s",
+          "4s",
+          "W"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "0m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 2 (Turn 8, 38 left). Leading 1st (38,500), Player draws 3rd Haku; cutting genbutsu 7s gives closed ryanmen tenpai on 5p–8p for 5,200 pts.",
+      "Shimocha 4th-place Dealer (13,700) declared Riichi on sideways *5p, making 5p 100% genbutsu to Dealer (3 live copies left).",
+      "Do you declare Chase Riichi, stay Dama (5,200), or break tenpai to fold?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "DEALER RIICHI TILE IS *5p"
+    },
+    "guided_hint": "Look at Dealer's sideways *5p: it is one end of your 5p–8p ryanmen. What will the other two folding players do with 5p if you stay Dama vs. declare Chase Riichi?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "7s",
+        "title": "Cut genbutsu 7s & Declare Chase Riichi",
+        "subtitle": "5p–8p",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "7s",
+        "title": "Cut genbutsu 7s & Stay Dama",
+        "subtitle": "5,200 pts on 5p–8p",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "0s",
+        "title": "Fold genbutsu 0s",
+        "subtitle": "Break tenpai to stay safe",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Cut 7s & Stay Dama",
+    "verdict_sub": "Dama wins 7.54%/copy on Dealer's genbutsu 5p vs. 2.67% on Chase Riichi",
+    "trap_label": "A (Chase Riichi): lowers 5p Ron rate nearly 3× · C (Fold 0s): breaks 5,200 tenpai",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "title": "Dealer's *5p Makes 5p a Likely Discard",
+        "body": "Because 5p is genbutsu to Dealer's Riichi, the other two players readily discard 5p when folding, giving Player a 7.54% Ron rate per live copy in Dama (3.35× higher than 8p's 2.25%).",
+        "pond_index": 6
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "title": "Chasing Scares Both Defenders Off 5p",
+        "body": "Declaring Chase Riichi instantly turns 5p into a live musuji against Player, lowering the Ron rate from 7.54% to 2.67% per copy (nearly a 3× drop).",
+        "player_tile": "7s"
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "title": "Free 5,200 + Fold Flexibility Beats C (0s Fold)",
+        "body": "At 38,500 in 1st place against a 4th-place Dealer, B (Dama cutting genbutsu 7s) secures 5,200 (+1,000 stick) while keeping full freedom to fold later, far better than C (folding genbutsu 0s immediately and giving up a live 5,200 tenpai while cutting a 100% safe tile anyway).",
+        "player_tile": "6p"
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "SHIMOCHA · EAST DEALER · RIICHI #1",
+        "wait_label": "DEALER MANGAN",
+        "value_badge": "6m–9m Wait (Dora 2 99p + 0p = 12,000+)"
+      },
+      {
+        "seat": 3,
+        "role_tag": "KAMICHA · WEST · FOLDING WITH 5p",
+        "wait_label": "NOTEN · 2-SHANTEN",
+        "value_badge": "2-shanten, holding Dealer's genbutsu 5p: deals into Player's Dama"
+      }
+    ],
+    "outcome_text": "Player cut 7s and stayed Dama. Three turns later, West folded against Dealer by discarding Dealer's genbutsu 5p into Player's 5,200-pt Dama wait (+6,200, securing 1st at 44,700).",
+    "stat_preview": {
+      "headline": "Houou Genbutsu End: 7.54%/copy (Dama) vs. 2.67% (Chase)",
+      "sub": "3.35× boost over non-genbutsu end · consistent across all 3 rooms"
+    }
+  },
+  "chart": {
+    "slide_title": "Dama Gains 2.8× More Rons From the Other Two Seats When One Wait End Is Genbutsu",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "7.54% vs 2.67%",
+        "delta": "2.82× more Rons in Dama",
+        "delta_good": true,
+        "sub": "Dama n = 8,686 · Chase n = 4,660"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "7.47% vs 2.61%",
+        "delta": "2.86× more Rons in Dama",
+        "delta_good": true,
+        "sub": "Dama n = 7,663 · Chase n = 4,213"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "7.61% vs 3.14%",
+        "delta": "2.42× more Rons in Dama",
+        "delta_good": true,
+        "sub": "Dama n = 29,388 · Chase n = 21,844"
+      }
+    ],
+    "svg": {
+      "title": "Ron Rate Per Live Copy From Other 2 Players (%): Dama vs. Chase Riichi",
+      "x_max": 9.2,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Dama: Genbutsu End (5p)",
+          "color": "#34D399"
+        },
+        {
+          "label": "Chase Riichi: Genbutsu End",
+          "color": "#F87171"
+        },
+        {
+          "label": "Non-Genbutsu End (8p)",
+          "color": "#64748B"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "Dama n=8,686 · Chase n=4,660",
+          "rows": [
+            {
+              "label": "Dama · Genbutsu End (5p)",
+              "value": 7.54,
+              "display": "7.54%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.35× vs 8p",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Chase · Genbutsu End (5p)",
+              "value": 2.67,
+              "display": "2.67%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "−4.87 pp drop",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Dama · Other End (8p)",
+              "value": 2.25,
+              "display": "2.25%",
+              "color": "#64748B"
+            },
+            {
+              "label": "Chase · Other End (8p)",
+              "value": 1.34,
+              "display": "1.34%",
+              "color": "#475569"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "Dama n=7,663 · Chase n=4,213",
+          "rows": [
+            {
+              "label": "Dama · Genbutsu End (5p)",
+              "value": 7.47,
+              "display": "7.47%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.44× vs 8p",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Chase · Genbutsu End (5p)",
+              "value": 2.61,
+              "display": "2.61%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "−4.86 pp drop",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Dama · Other End (8p)",
+              "value": 2.17,
+              "display": "2.17%",
+              "color": "#64748B"
+            },
+            {
+              "label": "Chase · Other End (8p)",
+              "value": 1.38,
+              "display": "1.38%",
+              "color": "#475569"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "Dama n=29,388 · Chase n=21,844",
+          "rows": [
+            {
+              "label": "Dama · Genbutsu End (5p)",
+              "value": 7.61,
+              "display": "7.61%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.28× vs 8p",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Chase · Genbutsu End (5p)",
+              "value": 3.14,
+              "display": "3.14%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "−4.47 pp drop",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Dama · Other End (8p)",
+              "value": 2.32,
+              "display": "2.32%",
+              "color": "#64748B"
+            },
+            {
+              "label": "Chase · Other End (8p)",
+              "value": 1.56,
+              "display": "1.56%",
+              "color": "#475569"
+            }
+          ]
+        }
+      ],
+      "footnote": "Every room shows an identical ~3.3× Dama Ron-rate gain on Dealer's genbutsu end, and a ~2.8× drop with Chase Riichi."
+    },
+    "controls": "Closed non-furiten ryanmen tenpai with Ron yaku on both ends facing 1 Riichi (1 end genbutsu to Riichi, equal live copies). Ron rate per live copy from the other 2 players.",
+    "table_rule": "With a 5,200+ closed tenpai whose wait overlaps the 1st Riichi's genbutsu (and 2–3 live copies left), stay Dama to let folding opponents deal into the wait.",
+    "caveat": "When the hand has no yaku (must Riichi) or only 1,300 pts while trailing badly in 4th, chasing for Ippatsu/Ura upside can still outweigh the Ron-rate drop.",
+    "provenance": "Source: replay-census.json (waitStudy) · 2022–2026 · Dama n=8,686/7,663/29,388; Chase n=4,660/4,213/21,844."
+  },
+  "cheatsheet": {
+    "rule": "5,200+ ryanmen with 1 end genbutsu to Riichi: stay Dama (2.8× Ron rate).",
+    "metric": "7.54% vs 2.67% / copy"
+  }
+}

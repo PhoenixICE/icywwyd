@@ -1,0 +1,759 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-346",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "Betaori: Break Concealed 1p Triplet for 3 Safe Turns",
+    "category": "DEFENSE · BETAORI ANKOU ORDER",
+    "finding_ref": "standard-theories.json (Betaori With Ankou) · 2022–2025 · Rooms reported strictly separately.",
+    "stat_family": "def_betaori_ankou_order",
+    "difficulty": "hard",
+    "difficulty_score": 74,
+    "difficulty_reason": "Breaking concealed 1p (3 copies in hand) cuts full-hand deal-ins by −9.3 to −12.4 pp (8.47% vs 20.86% in Houou), even when it is 4–6."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010615gm-00a9-0000-202832f9",
+    "date": "2022-01-06",
+    "round_index": 5,
+    "event_index": 44,
+    "log_url": "https://tenhou.net/0/?log=2022010615gm-00a9-0000-202832f9"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 4,
+      "round_label": "East 4",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 3,
+      "player_seat": 0,
+      "turn": 6,
+      "live_wall_remaining": 48,
+      "dora_indicators": [
+        "8s"
+      ],
+      "dora_tiles": [
+        "9s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 21900,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "6m",
+          "6m",
+          "7m",
+          "8m",
+          "1p",
+          "1p",
+          "1p",
+          "4p",
+          "2s",
+          "0s",
+          "7s",
+          "9s"
+        ],
+        "drawn_tile": "7m",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 15500,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 3,
+          "declaration_tile": "3s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "3m",
+          "3m",
+          "4m",
+          "5p",
+          "6p",
+          "7p",
+          "6s",
+          "7s",
+          "8s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "7s"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 25300,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "9m",
+          "9m",
+          "9m",
+          "2p",
+          "2p",
+          "4p",
+          "0p",
+          "6p",
+          "8p",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 36300,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "7m",
+          "9m",
+          "4p",
+          "5p",
+          "6p",
+          "8p",
+          "8p",
+          "2s",
+          "4s",
+          "5s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 4, 0 Honba (Turn 6, 48 left). Player (South, rank 3, 21,900) is 2-shanten with dora 9s.",
+      "Shimocha (West) declared Riichi (Turn 3, *3s), and Player holds no genbutsu.",
+      "Comparing 2m, 1p, 3m, which discard gives the lowest deal-in risk here?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "FOLDING SHAPE & TURN COUNT"
+    },
+    "guided_hint": "You are 2-shanten folding with no genbutsu: compare safe turn counts against single tiles.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "2m",
+        "title": "Discard 2m",
+        "subtitle": "musuji (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "1p",
+        "title": "Discard 1p",
+        "subtitle": "3 in hand",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "3m",
+        "title": "Discard 3m",
+        "subtitle": "musuji (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Discard 1p",
+    "verdict_sub": "Breaking concealed 1p (3 copies in hand) cuts full-hand deal-ins by −9.3 to −12.4 pp (8.47% vs 20.86% in Houou), even when it is 4–6.",
+    "trap_label": "A (2m): higher-risk choice compared with B (1p).",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "pond_index": 2,
+        "title": "Shimocha's Riichi Board & Pond Clues",
+        "body": "Breaking concealed 1p (3 copies in hand) cuts full-hand deal-ins by −9.3 to −12.4 pp (8.47% vs 20.86% in Houou), even when it is 4–6."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "1p",
+        "title": "B (1p) Is the Lowest-Risk Cut",
+        "body": "B (1p) is the recommended cut here, beating Option A (2m: musuji (3 live)), Option C (3m: musuji (3 live))."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "2m",
+        "title": "Why A (2m) Loses to B",
+        "body": "Cutting A (2m) carries higher risk (musuji (3 live)) compared with B (1p)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "SHIMOCHA · WEST · RIICHI #1",
+        "wait_label": "SINGLE WAIT",
+        "value_badge": "7s wait"
+      }
+    ],
+    "outcome_text": "In the actual replay, Player cut 1p. The hand ended in an Exhaustive Draw.",
+    "stat_preview": {
+      "headline": "Houou Ankou vs. Single Tile: 8.47% vs. 20.86% (−12.39 pp)",
+      "sub": "n = 1,961 (equal) · Even 4–6 ankou vs 1–3 single: 12.79% vs 22.09%"
+    }
+  },
+  "chart": {
+    "slide_title": "Betaori Ankou (Triplet) Cuts Full-Hand Deal-Ins by −9.3 to −15.5 pp",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "8.47% vs 20.86%",
+        "delta": "−12.39 pp (Ankou)",
+        "delta_good": true,
+        "sub": "n = 1,961 · 4–6 ankou vs 1–3 single: −9.30 pp"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "9.85% vs 18.95%",
+        "delta": "−9.10 pp (Ankou)",
+        "delta_good": true,
+        "sub": "n = 1,989 · 4–6 ankou vs 1–3 single: −18.82 pp"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "9.85% vs 20.22%",
+        "delta": "−10.36 pp (Ankou)",
+        "delta_good": true,
+        "sub": "n = 11,105 · 4–6 ankou vs 1–3 single: −1.68 pp"
+      }
+    ],
+    "svg": {
+      "title": "Full-Hand Deal-In Rate (%): Concealed Ankou vs. Single Tile",
+      "x_max": 28,
+      "x_ticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Break Concealed Ankou (3 Safe Turns)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Cut Single Tile",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 1,961 (equal) · n = 86 (4–6 ankou vs 1–3 single)",
+          "rows": [
+            {
+              "label": "Equal Rank · Cut Ankou",
+              "value": 8.47,
+              "display": "8.47%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−12.39 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Equal Rank · Cut Single",
+              "value": 20.86,
+              "display": "20.86%",
+              "color": "#F87171"
+            },
+            {
+              "label": "4–6 Ankou vs 1–3 Single · Ankou",
+              "value": 12.79,
+              "display": "12.79%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−9.30 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "4–6 Ankou vs 1–3 Single · Single",
+              "value": 22.09,
+              "display": "22.09%",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 1,989 (equal) · n = 85 (4–6 ankou vs 1–3 single)",
+          "rows": [
+            {
+              "label": "Equal Rank · Cut Ankou",
+              "value": 9.85,
+              "display": "9.85%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−9.10 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Equal Rank · Cut Single",
+              "value": 18.95,
+              "display": "18.95%",
+              "color": "#F87171"
+            },
+            {
+              "label": "4–6 Ankou vs 1–3 Single · Ankou",
+              "value": 16.47,
+              "display": "16.47%",
+              "color": "#818CF8",
+              "bold": true
+            },
+            {
+              "label": "4–6 Ankou vs 1–3 Single · Single",
+              "value": 35.29,
+              "display": "35.29%",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 11,105 (equal) · n = 536 (4–6 ankou vs 1–3 single)",
+          "rows": [
+            {
+              "label": "Equal Rank · Cut Ankou",
+              "value": 9.85,
+              "display": "9.85%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−10.36 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Equal Rank · Cut Single",
+              "value": 20.22,
+              "display": "20.22%",
+              "color": "#F87171"
+            },
+            {
+              "label": "4–6 Ankou vs 1–3 Single · Ankou",
+              "value": 20.15,
+              "display": "20.15%",
+              "color": "#F59E0B",
+              "bold": true
+            },
+            {
+              "label": "4–6 Ankou vs 1–3 Single · Single",
+              "value": 21.83,
+              "display": "21.83%",
+              "color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Holding 3 copies in hand removes pair/shanpon risk on the first discard and gives 2 more genbutsu turns if it passes."
+    },
+    "controls": "Different suits, matched table copies, turn bands, open or closed status, and prior or post-cut shanten.",
+    "table_rule": "Unlike pairs, a concealed ankou gives 3 full turns of genbutsu and cuts end-of-hand deal-ins by 9–12 pp, even on 4–6 vs 1–3 single tiles.",
+    "caveat": "Only break an ankou when folding (betaori): if pushing tenpai, keep the ankou intact.",
+    "provenance": "Source: standard-theories.json (Betaori With Ankou) · 2022–2025 · Rooms reported strictly separately."
+  },
+  "cheatsheet": {
+    "rule": "In betaori, break a concealed ankou (8.47% vs 20.86%) for 3 guaranteed safe turns, even on 4–6 vs outer single tiles.",
+    "metric": "8.47% vs 20.86% Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "1p",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "shimocha"
+        ]
+      },
+      {
+        "tile": "9s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "1p",
+        "tsumogiri": false
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        -1500,
+        1500,
+        1500,
+        -1500
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "D(S0:1p)",
+        "T(S1:1s)",
+        "D(S1:1s_)",
+        "T(S2:1m)",
+        "D(S2:1m_)",
+        "T(S3:5s)",
+        "D(S3:6p)",
+        "T(S0:9p)",
+        "D(S0:1p)",
+        "T(S1:8m)",
+        "D(S1:8m_)",
+        "T(S2:E)"
+      ]
+    }
+  }
+}

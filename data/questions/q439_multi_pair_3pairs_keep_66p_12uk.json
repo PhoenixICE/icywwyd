@@ -1,0 +1,774 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-439",
+  "meta": {
+    "title": "3-Pair Shape: Keep 66p Over Breaking to 56p (12 vs 8)",
+    "category": "OFFENSE",
+    "finding_ref": "Standard Theories (Pairs & Blocks)",
+    "section": "Wait Selection & Shape",
+    "stat_family": "ws_multi_pair_chiitoi_shape",
+    "difficulty": "medium"
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010109gm-00a9-0000-55a18ebc",
+    "date": "2022-01-01",
+    "round_index": 0,
+    "event_index": 58,
+    "log_url": "https://tenhou.net/0/?log=2022010109gm-00a9-0000-55a18ebc"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 1,
+      "turn": 8,
+      "live_wall_remaining": 40,
+      "dora_indicators": [
+        "7s"
+      ],
+      "dora_tiles": [
+        "8s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 25000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "4m",
+          "0m",
+          "5m",
+          "6m",
+          "6m",
+          "1p",
+          "1p",
+          "2p",
+          "3p",
+          "4s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4m",
+          "0p",
+          "5p",
+          "6p",
+          "6p",
+          "4s",
+          "6s",
+          "7s",
+          "9s",
+          "E",
+          "E",
+          "E"
+        ],
+        "drawn_tile": "5p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2p",
+          "4p",
+          "8p",
+          "9p",
+          "1s",
+          "2s",
+          "2s",
+          "0s",
+          "5s",
+          "6s",
+          "7s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "4p",
+          "5p",
+          "6p",
+          "7p",
+          "8p",
+          "8p",
+          "3s",
+          "4s",
+          "6s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1, Turn 8 (40 live left). Holding 234m, 0566p, 4679s, and East triplet.",
+      "Compare breaking 66p vs cutting 4s from 4679s.",
+      "Should you cut 4s or break 66p?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "3-PAIR 1-SHANTEN: 0566p SHAPE"
+    },
+    "guided_hint": "Count both 5p/6p pair draws and 67s ryanmen draws in this 3-pair shape.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "6p",
+        "title": "Cut 6p",
+        "subtitle": "Keeps 234m + 056p + 4679s + EEE",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Cut 4s",
+        "subtitle": "Keeps 234m + 0566p + 679s + EEE",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "recommended_option": "B",
+    "verdict_headline": "B: Cut 4s/9s to keep 0566p (12 ukeire)",
+    "verdict_sub": "Option A breaks the 66p pair from 0566p and drops from 12 to 8 ukeire (-4 ukeire), losing East + aka 5p pair-draw speed. Cutting 4s or 9s (Option B) retains 12 ukeire (5p, 6p, 5s, 8s), matching +75.20 pp better 3-pair efficiency in Houou.",
+    "trap_label": "Option A breaks 66p from 0566p and cuts 5p/6p shanpon + tanki draws",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "4s",
+        "title": "Cut 4s or 9s (12 ukeire)",
+        "body": "Keeps 67s ryanmen (5s-8s) plus 5p/6p pair draws from 0566p."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "6p",
+        "title": "Option A loses 4 ukeire (8 total)",
+        "body": "Breaking a pair in 3-pair 1-shanten drops efficiency by -75.20 pp in Houou."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the real game, Player discarded 4s. Toimen (North) won by Ron on 7s from Shimocha (West) (2 han / 40 fu, 2,600 pts [Riichi, dora]).",
+    "stat_preview": {
+      "headline": "85.40% vs 10.20% (+75.20 pp Houou)",
+      "sub": "Standard Theories (n=195,615)"
+    },
+    "speaker_notes": "Cutting 4s or 9s leaves 0566p + 67s + EEE at 12 ukeire with 5p/6p pair backup."
+  },
+  "chart": {
+    "slide_title": "Empirical Proof: Keep Pairs at 3 Pairs (Standard Theories)",
+    "kpis": [
+      {
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "85.40% vs 10.20%",
+        "delta": "+75.20 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 195,615"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "85.41% vs 10.16%",
+        "delta": "+75.25 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 203,638"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "85.44% vs 10.23%",
+        "delta": "+75.21 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 884,388"
+      }
+    ],
+    "svg": {
+      "title": "Better Shanten or Ukeire at 3 Pairs: Keep Pair vs Break Pair (%)",
+      "x_max": 100,
+      "x_ticks": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Keep all 3 pairs",
+          "color": "#34D399"
+        },
+        {
+          "label": "Break a pair into block",
+          "color": "#F43F5E"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou Houou (2022-25)",
+          "subtitle": "n = 195,615",
+          "rows": [
+            {
+              "label": "Keep pairs",
+              "value": 85.4,
+              "display": "85.4%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+75.20 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Break pair",
+              "value": 10.2,
+              "display": "10.2%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (2022-25)",
+          "subtitle": "n = 203,638",
+          "rows": [
+            {
+              "label": "Keep pairs",
+              "value": 85.41,
+              "display": "85.41%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+75.25 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Break pair",
+              "value": 10.16,
+              "display": "10.16%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (2022-25)",
+          "subtitle": "n = 884,388",
+          "rows": [
+            {
+              "label": "Keep pairs",
+              "value": 85.44,
+              "display": "85.44%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+75.21 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Break pair",
+              "value": 10.23,
+              "display": "10.23%",
+              "color": "#F43F5E"
+            }
+          ]
+        }
+      ]
+    },
+    "controls": "2022-2025 comparison on hands with 3 pairs measuring better post-discard shanten or ukeire.",
+    "table_rule": "At 3 pairs, keep pairs intact instead of breaking a pair in 334 shapes.",
+    "caveat": "Cut isolated tiles first unless Chiitoi is blocked and Pinfu needs 1 pair.",
+    "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
+  },
+  "cheatsheet": {
+    "rule": "In 3-pair hands, cut outer spare tiles rather than breaking a pair in 344 shapes.",
+    "metric": "85.40% vs 10.20% Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "E",
+        "public_visible": 1,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "4s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        -2600,
+        4600
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "N",
+          "winner_role": "toimen",
+          "target_seat": 2,
+          "target_wind": "W",
+          "target_role": "shimocha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "7s",
+          "winning_turn": 13,
+          "winning_shape": "Kanchan",
+          "han": 2,
+          "fu": 40,
+          "base_hand_points": 2600,
+          "actual_payment_received": 4600,
+          "deal_in_payment": 2600,
+          "yaku_names": [
+            "riichi",
+            "dora"
+          ],
+          "ura_indicators": [
+            "5m"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S1:4s)",
+        "T(S2:2s)",
+        "D(S2:8p)",
+        "T(S3:2s)",
+        "Reach(S3)",
+        "D(S3:7p)",
+        "ReachAccepted(S3)",
+        "T(S0:8s)",
+        "D(S0:1p)",
+        "T(S1:P)",
+        "D(S1:P_)",
+        "T(S2:4m)"
+      ]
+    }
+  }
+}

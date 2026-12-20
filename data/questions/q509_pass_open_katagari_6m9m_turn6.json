@@ -1,0 +1,633 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-509",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "Already Open: Pass 4s Katagari (Wait 6m-9m) for Full-Yaku Route",
+    "category": "CALLING · KATAGARI PASS",
+    "finding_ref": "Offers Full-Yaku Check (+5.8-8.8 pp)",
+    "stat_family": "ck_call_katagari_pass",
+    "difficulty": "hard",
+    "difficulty_score": 72,
+    "difficulty_reason": "Even when already open (Chi 067p), calling Chi 4s makes 6m-9m katagari where 9m cannot win, whereas passing waits for 7s (full wait) or 6m/9m (4s-7s full wait)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022121207gm-00a9-0000-02f4ff1a",
+    "date": "2022-12-12",
+    "round_index": 3,
+    "event_index": 39,
+    "log_url": "https://tenhou.net/0/?log=2022121207gm-00a9-0000-02f4ff1a"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 4,
+      "round_label": "East 4",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 3,
+      "player_seat": 0,
+      "turn": 6,
+      "live_wall_remaining": 52,
+      "dora_indicators": [
+        "6s"
+      ],
+      "dora_tiles": [
+        "7s"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "4s",
+      "offered_by_seat": 3
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "9d",
+        "score": 19000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "8m",
+          "5p",
+          "6p",
+          "7p",
+          "3s",
+          "3s",
+          "5s",
+          "6s",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Chi",
+            "tiles": [
+              "0p",
+              "6p",
+              "7p"
+            ],
+            "called_tile": "6p",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 22000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "1p",
+          "3p",
+          "4p",
+          "6p",
+          "7p",
+          "8p",
+          "4s",
+          "4s",
+          "6s",
+          "8s",
+          "8s",
+          "W"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 27000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "4m",
+          "4p",
+          "4p",
+          "6p",
+          "8p",
+          "9p",
+          "9p",
+          "1s",
+          "1s",
+          "1s",
+          "4s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 32000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4m",
+          "7m",
+          "8m",
+          "9m",
+          "3p",
+          "3p",
+          "7s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "E",
+              "E",
+              "E"
+            ],
+            "called_tile": "E",
+            "from_seat": 1
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 6,
+            "tile": "4s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "8s"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 4, Turn 6 (52 live tiles left). Player (South, 4th, 19,000) is open with Chi 067p (1 dora, Tanyao route) and holds 78m 567p 3356s North.",
+      "Kamicha (East Dealer, 1st, 32,000, Pon East) discarded 4s. Calling Chi 4s (5s6s) and cutting North enters 6m-9m tenpai, EXCEPT 9m has no Tanyao (only 6m wins for 2,000).",
+      "Passing keeps 7s so Player can draw or chi 6m first for full-yaku 4s-7s Tanyao, or improve with 3s, 5s, 7m, or 8m. Call Chi 4s or Pass?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "ALREADY OPEN · PASS 9m KATAGARI"
+    },
+    "guided_hint": "Even for already-open hands at Turn 6, all-score waits outperform half-score katagari by +5.79 to +8.81 pp win lift (full-yaku study).",
+    "options": [
+      {
+        "id": "A",
+        "action": "Pass",
+        "tile": "4s",
+        "title": "Pass 4s (avoid 9m katagari at Turn 6)",
+        "subtitle": "Calling 6m/9m first or drawing 3s/7s makes full-yaku 4s-7s / shanpon",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Chi",
+        "tile": "4s",
+        "title": "Chi 4s (5s6s, cut North)",
+        "subtitle": "6m-9m katagari: 9m is no-yaku dead wait",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Chi",
+        "tile": "4s",
+        "title": "Chi 4s (3s5s, cut North)",
+        "subtitle": "Leaves 6s + 78m at 1-shanten (no tenpai)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Pass 4s (All-Score Wait Over Katagari)",
+    "verdict_sub": "Even in already-open hands, full-yaku offers beat one-side yaku katagari by +5.79 to +8.81 pp win lift (full-yaku study) and +200 to +432 EV.",
+    "trap_label": "Options B/C: Option B locks Player onto 6m-9m where 9m cannot win by Ron or Tsumo; Option C (3s5s) stays 1-shanten.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 5,
+        "title": "4s Makes 6m-9m Katagari",
+        "body": "Kamicha discarded 4s at Turn 6, but calling 5s6s leaves 78m 33s where 9m folds Tanyao."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "7m",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "8m"
+          }
+        ],
+        "title": "9m Half of 78m Cannot Score",
+        "body": "Calling Chi 6m first (leaving 4s-7s) or keeping 7m/8m avoids being trapped on a dead 9m."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "N",
+        "title": "Turn 6 Safe North + Flexibility",
+        "body": "Passing at Turn 6 (52 tiles left) keeps North (Toimen genbutsu) and avoids freezing a half-dead 2,000-pt hand."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "KAMICHA · EAST DEALER (1ST) · DOUBLE-EAST",
+        "wait_label": "8s KANCHAN",
+        "value_badge": "Open 5,800 hand: wins off Player's 8s on Turn 12"
+      }
+    ],
+    "outcome_text": "Player passed 4s cleanly at Turn 6; on Turn 12 Kamicha Dealer hit Player's 8s for 5,800.",
+    "stat_preview": {
+      "headline": "Full-Yaku vs Katagari: +5.79 to +8.81 pp Win Lift",
+      "sub": "full-yaku study (2024) + katagari study (+200 to +432 Pass EV)"
+    }
+  },
+  "chart": {
+    "slide_title": "Katagari Chi Calls Lose -200 to -432 pts EV vs Passing",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+1,035 vs +603 pts",
+        "delta": "Pass +432 EV",
+        "delta_good": true,
+        "sub": "Katagari (2022-25): Call n = 30,635 vs Pass n = 86,263"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+1,103 vs +708 pts",
+        "delta": "Pass +395 EV",
+        "delta_good": true,
+        "sub": "Katagari (2022-25): Call n = 27,814 vs Pass n = 101,473 (42.78% vs 33.69%)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+1,111 vs +911 pts",
+        "delta": "Pass +200 EV",
+        "delta_good": true,
+        "sub": "Katagari (2022-25): Call n = 106,070 vs Pass n = 467,468 (43.35% vs 32.99%)"
+      }
+    ],
+    "svg": {
+      "title": "Matched Net EV (pts): Katagari Chi Tenpai vs Pass (2022-25)",
+      "x_max": 1400,
+      "x_ticks": [
+        0,
+        350,
+        700,
+        1050,
+        1400
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "Pass (Keep Closed / Full-Yaku Route)",
+          "color": "#34D399"
+        },
+        {
+          "label": "Call Katagari Chi (One-Side Yaku)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n = 30,635 call / 86,263 pass)",
+          "subtitle": "Win rate rises +8.58 pp, yet net EV drops -432 pts due to dead-side ron traps & lost Riichi value",
+          "rows": [
+            {
+              "label": "Pass (keep full-yaku / Riichi)",
+              "value": 1035,
+              "display": "+1,035 pts",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "+432 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Call katagari chi",
+              "value": 603,
+              "display": "+603 pts",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "Win rate 42.78% vs 33.69%, yet Pass beats Call by +395 pts EV",
+          "rows": [
+            {
+              "label": "Pass (keep full-yaku / Riichi)",
+              "value": 1103,
+              "display": "+1,103 pts",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "+395 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Call katagari chi",
+              "value": 708,
+              "display": "+708 pts",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "Win rate 43.35% vs 32.99%, yet Pass beats Call by +200 pts EV (full-yaku +7.88 pp)",
+          "rows": [
+            {
+              "label": "Pass (keep full-yaku / Riichi)",
+              "value": 1111,
+              "display": "+1,111 pts",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "+200 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Call katagari chi",
+              "value": 911,
+              "display": "+911 pts",
+              "color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Half the wait (such as 1m or 9s on open Tanyao) cannot win by Ron or Tsumo, cutting real scoring outs and giving up closed Riichi."
+    },
+    "controls": "Matched within room and year on turns 1-6, 7-12, 13+, East or South, dealer status, and value class.",
+    "table_rule": "Pass katagari chi (such as 1-4 or 6-9 open Tanyao waits where the terminal side has no yaku) in early-to-mid turns to keep full-yaku and Riichi upside.",
+    "caveat": "In late turns (Turn 14+) or All-Last Keiten where tenpai payments matter more than hand value, calling katagari for Keiten can become strong.",
+    "provenance": "Source: standard-theories.json (2022-25) & replay-census.json (2024). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Early-to-mid turns (Turn 6): even when already open, pass one-side yaku katagari (with 9m dead) to keep full-yaku 4s-7s.",
+    "metric": "+5.8 to +8.8 pp"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Pass",
+        "tile": "4s",
+        "tsumogiri": null
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -5800,
+        0,
+        0,
+        5800
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "E",
+          "winner_role": "kamicha",
+          "target_seat": 0,
+          "target_wind": "S",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "8s",
+          "winning_turn": 12,
+          "winning_shape": "Kanchan",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 5800,
+          "actual_payment_received": 5800,
+          "deal_in_payment": 5800,
+          "yaku_names": [
+            "yakuhai_round_e",
+            "yakuhai_seat_e",
+            "dora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "Pon(S1<-S3:4s)",
+        "D(S1:1p)",
+        "T(S2:6m)",
+        "D(S2:4p)",
+        "T(S3:S)",
+        "D(S3:S_)",
+        "T(S0:2p)",
+        "D(S0:2p_)",
+        "Chi(S1<-S0:2p)",
+        "D(S1:W)",
+        "T(S2:9m)",
+        "D(S2:9p)"
+      ]
+    }
+  }
+}

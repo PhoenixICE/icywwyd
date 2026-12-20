@@ -1,0 +1,659 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-877",
+  "meta": {
+    "section": "Riichi vs Dama",
+    "title": "South 3 +16,600 Cushion vs. 4th Riichi: Stay Dama on 1,000 Pinfu",
+    "category": "RIICHI VS DAMA · SOUTH 3/4 CUSHION",
+    "finding_ref": "Standard Theories (South >=8,000 Lead Cuts Riichi 57.1% -> 30.3%)",
+    "stat_family": "rd_south3_leading_cushion_dama",
+    "difficulty": "easy",
+    "difficulty_score": 28,
+    "difficulty_reason": "South 3 1k Turn 8 1st (42,900, +16,600 ahead of 2nd) vs 4th Kamicha Riichi (8,600, R@T8): cutting 2s in Dama keeps 7-live 2m/5m (1,000 + 1k stick) and 3m/8p genbutsu exits.",
+    "placement_context": true
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010321gm-00a9-0000-3f65ce43",
+    "date": "2022-01-03",
+    "round_index": 6,
+    "event_index": 64,
+    "log_url": "https://tenhou.net/0/?log=2022010321gm-00a9-0000-3f65ce43"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 3,
+      "round_label": "South 3",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 2,
+      "player_seat": 1,
+      "turn": 8,
+      "live_wall_remaining": 38,
+      "dora_indicators": [
+        "6s"
+      ],
+      "dora_tiles": [
+        "7s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 8600,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 8,
+          "declaration_tile": "8s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "1p",
+          "2p",
+          "3p",
+          "9p",
+          "9p",
+          "9p",
+          "2s",
+          "3s",
+          "4s",
+          "6s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4m",
+          "7m"
+        ]
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "9d",
+        "score": 42900,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "2p",
+          "3p",
+          "4p",
+          "6p",
+          "7p",
+          "8p",
+          "1s",
+          "2s",
+          "2s",
+          "3s",
+          "4s",
+          "4s"
+        ],
+        "drawn_tile": "1s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 21200,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "7m",
+          "8m",
+          "8m",
+          "9m",
+          "1p",
+          "2p",
+          "3p",
+          "4p",
+          "4p",
+          "6p",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 26300,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "4m",
+          "4p",
+          "0p",
+          "6p",
+          "1s",
+          "2s",
+          "3s",
+          "5s",
+          "5s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4m",
+          "5s"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 3, 1 Riichi stick (Turn 8, 38 left). Player leads 1st at 42,900 (+16,600 ahead of 2nd Toimen at 26,300; Dealer Shimocha 3rd 21,200; 4th Kamicha at 8,600 in Riichi on Turn 8) and draws 1s with Dora 7s.",
+      "Cutting 2s leaves a 7-live 2m/5m ryanmen worth 1,000 Pinfu (+1,000 stick = 44,900) in Dama while keeping genbutsu 3m and 8p against 4th Kamicha Riichi.",
+      "Holding a +16,600 South 3 lead against 4th-place Riichi, should you stay Dama cutting 2s or declare Chase Riichi?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "SOUTH 3 +16,600 LEAD · vs 4TH RIICHI · KEEP 3m/8p EXITS IN DAMA"
+    },
+    "guided_hint": "Do not pay 1,000 and lock into 4th-place Kamicha Riichi when 1,000 Dama + 1k stick keeps a +17k cushion into South 4 and leaves 3m/8p safe.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "2s",
+        "title": "Cut 2s & Stay Dama",
+        "subtitle": "2m/5m (7 live) · 2,000 total + keeps 3m/8p exits",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "2s",
+        "title": "Cut 2s & Declare Chase Riichi",
+        "subtitle": "Locks +16,600 lead into 4th Kamicha Riichi for 1,000 extra",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 2s & Stay Dama",
+    "verdict_sub": "Leading South 3 by +16,600, staying Dama on 7-live 2m/5m collects 1,000 + 1k stick (44,900) to enter South 4 out of Mangan Tsumo range while keeping genbutsu 3m and 8p against Kamicha Riichi instead of Option B lock-in.",
+    "trap_label": "B (Chase Riichi): locks a +16,600 South 3 lead into 4th-place Kamicha Riichi just to boost 1,000 Pinfu",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 7,
+        "title": "Kamicha Declared Riichi (Keep Genbutsu 3m & 8p Safe)",
+        "body": "Kamicha declared Riichi on 8s and discarded 3m and 8p. Staying Dama on 2m/5m lets you fold 3m or 8p safely if you draw dangerous tiles."
+      },
+      {
+        "pin": 2,
+        "seat": "center",
+        "title": "South 3 +16,600 Cushion Preserves South 4 Lock",
+        "body": "In Standard Theories, South leads >= 8,000 cut Riichi to 30.3% (-26.9 pp). Entering South 4 +16,600+ ahead of 2nd places 1st out of any normal Mangan Tsumo range."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player stayed Dama cutting 2s on Turn 8 and immediately won 2,000 total (1,000 Pinfu + 1k stick) off 2nd-place Toimen on 2m, entering South 4 at 44,900.",
+    "stat_preview": {
+      "headline": "Houou South 3/4 Big-Lead Cushion: Dama Cuts 4th Risk 9.9% vs 17.8% & Halves Riichi Rate",
+      "sub": "South Riichi rate drops 57.1% -> 30.3% once lead passes +8,000; >=10,000/12,000 locks South 4 cushion"
+    }
+  },
+  "chart": {
+    "slide_title": "South 3/4 Leading Cushion (+10,000-12,000+): Dama Locks In 1st Without Giving a Riichi Target",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "30.3% vs 57.1% Riichi",
+        "delta": "High GoodWait 4th: 9.9% Dama vs 17.8% Riichi",
+        "delta_good": true,
+        "sub": "Lead >=8k n=67,696 · HE_2 n=155,994"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "29.8% vs 55.3% Riichi",
+        "delta": "High GoodWait 4th: 10.2% Dama vs 17.7% Riichi",
+        "delta_good": true,
+        "sub": "Lead >=8k n=69,801 · HE_2 n=149,104"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "35.3% vs 55.7% Riichi",
+        "delta": "Dama +6,332 vs Riichi +6,040 non-final EV",
+        "delta_good": true,
+        "sub": "Lead >=8k n=307,056 · HE_2 n=572,496"
+      }
+    ],
+    "svg": {
+      "title": "South 1-3 First Riichi Rate (%) by Lead Size: <= 3,000 Lead vs >= 8,000 Lead",
+      "x_max": 70,
+      "x_ticks": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Stay Dama Zone (>= 8,000 Lead)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Standard Riichi Rate (<= 3,000 Lead)",
+          "color": "#64748B"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n=26,261 / 67,696)",
+          "subtitle": "South 1st-place hands with >=8,000 cushion cut Riichi by -26.9 pp to preserve fold exits",
+          "rows": [
+            {
+              "label": "Lead >= 8,000 (Riichi %)",
+              "value": 30.25,
+              "display": "30.3%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "-26.9 pp Riichi",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Lead <= 3,000 (Riichi %)",
+              "value": 57.11,
+              "display": "57.1%",
+              "color": "#64748B"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (n=27,522 / 69,801)",
+          "subtitle": "South 1st-place hands with >=8,000 cushion cut Riichi by -25.5 pp",
+          "rows": [
+            {
+              "label": "Lead >= 8,000 (Riichi %)",
+              "value": 29.82,
+              "display": "29.8%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "-25.5 pp Riichi",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Lead <= 3,000 (Riichi %)",
+              "value": 55.3,
+              "display": "55.3%",
+              "color": "#64748B"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (n=117,641 / 307,056)",
+          "subtitle": "South 1st-place hands with >=8,000 cushion cut Riichi by -20.3 pp",
+          "rows": [
+            {
+              "label": "Lead >= 8,000 (Riichi %)",
+              "value": 35.34,
+              "display": "35.3%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "-20.3 pp Riichi",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Lead <= 3,000 (Riichi %)",
+              "value": 55.67,
+              "display": "55.7%",
+              "color": "#64748B"
+            }
+          ]
+        }
+      ],
+      "footnote": "Leading into South 4 by >=10,000 (child) or >=12,000 (Dealer) puts you out of Mangan Tsumo range; Dama secures the round without handing rivals a 1,000-pt stick or free fold immunity."
+    },
+    "controls": "standard-theories.json (2022-2025) & South 3/4 cushion thresholds (>=10,000 child / >=12,000 Dealer).",
+    "table_rule": "With a >= 10,000-12,000 cushion in South 3 (or >= 4,000 Dealer cushion in South 4), stay Dama on any yaku tenpai to end the round safely without locking in.",
+    "caveat": "If your hand has zero yaku without Riichi against an aggressive South 3 table, check fold safety before locking in.",
+    "provenance": "Source: standard-theories.json & docs/new_discovery_2022_2026.json (HE_2) · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "South 3/4 +10,000-12,000+ cushion (or +4,000 Dealer S4): stay Dama on yaku tenpai to lock 1st safely.",
+    "metric": "30.3% vs 57.1% Riichi rate"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "2s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        2000,
+        0,
+        -1000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "N",
+          "winner_role": "player",
+          "target_seat": 3,
+          "target_wind": "S",
+          "target_role": "toimen",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "2m",
+          "winning_turn": 9,
+          "winning_shape": "Ryanmen",
+          "han": 1,
+          "fu": 30,
+          "base_hand_points": 1000,
+          "actual_payment_received": 2000,
+          "deal_in_payment": 1000,
+          "yaku_names": [
+            "pinfu"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S1:2s)",
+        "T(S2:F)",
+        "D(S2:F_)",
+        "T(S3:2m)",
+        "D(S3:2m_)",
+        "Hora(S1<-S3:2m)"
+      ]
+    }
+  }
+}

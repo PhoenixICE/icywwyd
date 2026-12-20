@@ -1,0 +1,899 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-05",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "Open Hands: The \"Third Suit\" Trap",
+    "category": "OPEN DEFENSE · 3RD SUIT",
+    "finding_ref": "Finding 11",
+    "stat_family": "open_uncalled_3rd_suit",
+    "difficulty": "medium",
+    "difficulty_score": 52,
+    "difficulty_reason": "Counter-intuitive open-hand defense: two called suits push 47.5% of waits into the uncalled 3rd suit (1.42x risk), making called-suit 5s much safer than 4m/2m."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024042820gm-00a9-0000-ef7ab355",
+    "date": "2024-04-28",
+    "round_index": 9,
+    "event_index": 106,
+    "log_url": "https://tenhou.net/0/?log=2024042820gm-00a9-0000-ef7ab355"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 3,
+      "turn": 12,
+      "live_wall_remaining": 21,
+      "dora_indicators": [
+        "3s"
+      ],
+      "dora_tiles": [
+        "4s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 21700,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "0m",
+          "3p",
+          "3p",
+          "5p",
+          "6p",
+          "7p"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "2p",
+              "2p",
+              "2p"
+            ],
+            "called_tile": "2p",
+            "from_seat": 1
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "4s",
+              "4s",
+              "4s"
+            ],
+            "called_tile": "4s",
+            "from_seat": 1
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 11,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "7p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 13,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 14,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4m"
+        ]
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 39200,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "W",
+          "W",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "8p",
+              "8p",
+              "8p"
+            ],
+            "called_tile": "8p",
+            "from_seat": 2
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "E",
+              "E",
+              "E"
+            ],
+            "called_tile": "E",
+            "from_seat": 0
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "5p",
+              "6p",
+              "7p"
+            ],
+            "called_tile": "7p",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 6,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "7s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "5m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 12,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 13,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 14,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 15,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "W",
+          "C"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 33900,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "3m",
+          "4m",
+          "5m",
+          "6m",
+          "1p",
+          "3p",
+          "3p",
+          "0p",
+          "5s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 6,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "6s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 13,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 5200,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "6m",
+          "6m",
+          "7m",
+          "7m",
+          "7m",
+          "4p",
+          "5p",
+          "6p",
+          "6p",
+          "0s",
+          "5s",
+          "6s"
+        ],
+        "drawn_tile": "0s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1 (Turn 12, 21 left). Player (North, 4th, 5,200) is 1-shanten with zero genbutsu and zero honors.",
+      "Shimocha Dealer (East, 21,700) has 2 open melds, Pon 222p (Pinzu) & Pon 444s (Souzu, 3 dora on table), followed by two straight tsumogiri.",
+      "Toimen (South, 39,200) also has 3 open melds. Do you cut uncalled 3rd-suit Manzu (4m/2m) or called-suit 5s/4p?"
+    ],
+    "guided_focus": {
+      "target": "shimocha_with_melds",
+      "tag": "2 CALLED SUITS + 2× TSUMOGIRI"
+    },
+    "guided_hint": "Shimocha called Pinzu (222p) and Souzu (444s), leaving Manzu completely untouched, then made two straight tsumogiri. Where do remaining concealed blocks concentrate?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "4m",
+        "title": "Discard 4m",
+        "subtitle": "Uncalled 3rd suit Manzu, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "2m",
+        "title": "Discard 2m",
+        "subtitle": "Uncalled 3rd suit Manzu, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "4p",
+        "title": "Discard 4p",
+        "subtitle": "Called suit Pinzu, matched rank 4, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "5s",
+        "title": "Discard 5s",
+        "subtitle": "Called suit Souzu, 3 out (1 live), keeps 1-shanten",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "D: Discard 5s",
+    "verdict_sub": "Called-suit 5s (3 out, 1 live; keeps 1-shanten) avoids the 47.5% 3rd-suit wait zone",
+    "trap_label": "A (4m) & B (2m) (uncalled 3rd-suit Manzu): A deals into 12,000 Mangan / C (4p): breaks 1-shanten",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "title": "Two Called Suits Push Waits to the 3rd Suit",
+        "body": "Calling Pinzu (222p) and Souzu (444s) consumes tiles from those two suits: concentrating 47.5%–48.6% of tenpai waits in the uncalled 3rd suit (Manzu) vs. ~29.7% per called suit.",
+        "meld_index": 1,
+        "extra_targets": [
+          {
+            "seat": "shimocha",
+            "meld_index": 0
+          }
+        ]
+      },
+      {
+        "pin": 2,
+        "seat": "shimocha",
+        "title": "Post-Call Tsumogiri + 3 Dora on Table = Mangan Alert",
+        "body": "After post-call tsumogiri, 2-call open hands are tenpai ~60% of the time (60.9% Houou), and with 2+ dora on table average 9,857 pts: higher than Riichi (9,039).",
+        "pond_index": 13,
+        "extra_targets": [
+          {
+            "seat": "shimocha",
+            "pond_index": 12
+          }
+        ]
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "title": "Called-Suit 5s Beats A (4m), B (2m), and C (4p)",
+        "body": "Uncalled 3rd-suit A (4m) and B (2m) both hit the 47.5% Manzu wait zone (4.10% vs 2.89% matched rank) while dropping Player to 2-shanten, and A (4m) deals directly into 12,000. C (4p, with 2p kabe and 6p one-chance) also breaks 456p to 2-shanten, whereas D (5s, 3 out, 1 live) avoids Manzu and keeps 1-shanten.",
+        "player_tile": "5s"
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 0,
+        "role_tag": "SHIMOCHA · EAST DEALER · OPEN ×2",
+        "wait_label": "3RD-SUIT WAIT",
+        "value_badge": "Tanyao · Dora 3 · 0m = 12,000 Dealer Mangan"
+      },
+      {
+        "seat": 1,
+        "role_tag": "TOIMEN · SOUTH · OPEN ×3",
+        "wait_label": "HONOR SHANPON",
+        "value_badge": "Open Tenpai on W / Rd (5s & 4p safe)"
+      }
+    ],
+    "outcome_text": "Player trusted the called-suit read and discarded 5s (even keeping a drawn 4m on the next turn), avoiding Dealer's 12,000-pt 4m Mangan and reaching Exhaustive Draw (−1,500).",
+    "stat_preview": {
+      "headline": "Uncalled 3rd Suit: 47.5% Wait Share · 1.42× Tile Risk",
+      "sub": "2-Call Tsumogiri Tenpai: 60.9% · 2+ Dora on Table Avg: 9,857 pts"
+    }
+  },
+  "chart": {
+    "slide_title": "After 2 Calls in 2 Suits, Waits Concentrate in the Uncalled 3rd Suit & Tsumogiri Signals 60% Tenpai",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "47.47% vs 29.57%",
+        "delta": "1.42× tile risk (+1.21 pp)",
+        "delta_good": false,
+        "sub": "Matched n = 58,930 · 2-call Tsumogiri Tenpai: 60.93%"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "47.99% vs 29.67%",
+        "delta": "1.29× tile risk (+0.86 pp)",
+        "delta_good": false,
+        "sub": "Matched n = 51,253 · 2-call Tsumogiri Tenpai: 59.49%"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "48.58% vs 29.92%",
+        "delta": "1.39× tile risk (+1.13 pp)",
+        "delta_good": false,
+        "sub": "Matched n = 200,660 · 2-call Tsumogiri Tenpai: 58.59%"
+      }
+    ],
+    "svg": {
+      "title": "After 2 Calls in 2 Suits: Tenpai Wait Concentration (%) & 2-Call Tsumogiri Tenpai (%)",
+      "x_max": 68,
+      "x_ticks": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Uncalled 3rd Suit / Tsumogiri Tenpai",
+          "color": "#F87171"
+        },
+        {
+          "label": "Called Suit Avg / Tedashi Tenpai",
+          "color": "#14B8A6"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenpai Wait Share (%): Uncalled 3rd Suit vs. Called Suit Average",
+          "subtitle": "Matched tile risk: Houou 4.10% vs 2.89% · Throne 3.85% vs 2.99% · Jade 4.04% vs 2.91%",
+          "rows": [
+            {
+              "label": "Houou · Uncalled 3rd Suit",
+              "value": 47.47,
+              "display": "47.47%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "Risk 4.10%",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Houou · Called Suit Avg",
+              "value": 29.57,
+              "display": "29.57%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "Risk 2.89%",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Throne · Uncalled 3rd Suit",
+              "value": 47.99,
+              "display": "47.99%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "Risk 3.85%",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Throne · Called Suit Avg",
+              "value": 29.67,
+              "display": "29.67%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "Risk 2.99%",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Jade · Uncalled 3rd Suit",
+              "value": 48.58,
+              "display": "48.58%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "Risk 4.04%",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Jade · Called Suit Avg",
+              "value": 29.92,
+              "display": "29.92%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "Risk 2.91%",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "2-Call Open Hand Tenpai Probability (%): Post-Call Tsumogiri vs. Tedashi",
+          "subtitle": "2024–2026 Avg Win Value: 0 dora on table 4,823 → 1 dora 5,701 → 2+ dora on table 9,857 pts",
+          "rows": [
+            {
+              "label": "Houou · Post-Call Tsumogiri",
+              "value": 60.93,
+              "display": "60.93%",
+              "color": "#FBBF24",
+              "bold": true,
+              "tag": "+17.6 pp",
+              "tag_color": "#FBBF24"
+            },
+            {
+              "label": "Houou · Post-Call Tedashi",
+              "value": 43.33,
+              "display": "43.33%",
+              "color": "#64748B"
+            },
+            {
+              "label": "Throne · Post-Call Tsumogiri",
+              "value": 59.49,
+              "display": "59.49%",
+              "color": "#FBBF24",
+              "bold": true,
+              "tag": "+17.0 pp",
+              "tag_color": "#FBBF24"
+            },
+            {
+              "label": "Throne · Post-Call Tedashi",
+              "value": 42.48,
+              "display": "42.48%",
+              "color": "#64748B"
+            },
+            {
+              "label": "Jade · Post-Call Tsumogiri",
+              "value": 58.59,
+              "display": "58.59%",
+              "color": "#FBBF24",
+              "bold": true,
+              "tag": "+16.7 pp",
+              "tag_color": "#FBBF24"
+            },
+            {
+              "label": "Jade · Post-Call Tedashi",
+              "value": 41.93,
+              "display": "41.93%",
+              "color": "#64748B"
+            }
+          ]
+        }
+      ],
+      "footnote": "Wait share sample: Houou n=651,658 · Throne n=569,390 · Jade n=2,284,994 tenpai hands after 2 calls in 2 numbered suits."
+    },
+    "controls": "2022–2026 open hands with calls in 2 numbered suits. Wait share (n = 651k Houou / 569k Throne / 2.28M Jade) & matched-rank non-dora defender tile risk (n = 58.9k / 51.3k / 200.7k).",
+    "table_rule": "Against 2 open melds in 2 suits, fear the uncalled 3rd suit most (not the called suits), and treat 2+ dora on table + post-call tsumogiri like a live Mangan Riichi.",
+    "caveat": "Does not apply to Honitsu/Chinitsu flush hands (where calls are concentrated in one suit + honors, making the called suit the danger zone).",
+    "provenance": "Source: replay-census.json (openWaits) & discovery_full_2024_2026.txt [12] · 2022–2026 · Rooms reported strictly separately."
+  },
+  "cheatsheet": {
+    "rule": "Against 2 calls in 2 suits, fear the uncalled 3rd suit (48% waits) & tsumogiri.",
+    "metric": "4.10% vs 2.89% (61% tenpai)"
+  }
+}

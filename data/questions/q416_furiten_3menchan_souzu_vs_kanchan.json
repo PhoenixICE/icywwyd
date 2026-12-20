@@ -1,0 +1,797 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-416",
+  "meta": {
+    "title": "Furiten Three-Way Wait on 258s Beats Non-Furiten Kanchan 2s",
+    "category": "OFFENSE",
+    "finding_ref": "Textbook Data (Furiten Three-Way)",
+    "section": "Wait Selection & Shape",
+    "stat_family": "ws_furiten_3menchan",
+    "difficulty": "medium"
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010115gm-00a9-0000-e7f50b97",
+    "date": "2022-01-01",
+    "round_index": 5,
+    "event_index": 60,
+    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-e7f50b97"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 2,
+      "turn": 8,
+      "live_wall_remaining": 39,
+      "dora_indicators": [
+        "3s"
+      ],
+      "dora_tiles": [
+        "4s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 32800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "7m",
+          "8m",
+          "6p",
+          "6p",
+          "8p",
+          "3s",
+          "4s",
+          "5s",
+          "5s",
+          "7s",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 31800,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "4m",
+          "6m",
+          "6m",
+          "7m",
+          "4p",
+          "0p",
+          "5p",
+          "5p",
+          "6p",
+          "0s",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 18200,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "5m",
+          "2p",
+          "3p",
+          "4p",
+          "6p",
+          "7p",
+          "8p",
+          "1s",
+          "3s",
+          "4s",
+          "5s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": "7s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 17200,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "6m",
+          "6m",
+          "7p",
+          "8p",
+          "9p",
+          "2s",
+          "4s",
+          "6s",
+          "7s",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, Turn 8 (39 live left). Holding 55m, 234678p, 134567s with 1s and 8s in pond.",
+      "Cutting 4s gives non-furiten Kanchan 2s, while cutting 1s leaves a closed furiten three-way wait on 2s-5s-8s.",
+      "Should you Riichi on furiten 2s-5s-8s or non-furiten 2s?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "FURITEN THREE-WAY VS BAD WAIT"
+    },
+    "guided_hint": "Compare closed Tsumo + Pinfu upside and total outs on furiten three-way vs kanchan.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "4s",
+        "title": "Cut 4s on Kanchan 2s",
+        "subtitle": "Non-furiten Kanchan 2s wait",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "1s",
+        "title": "Cut 1s on furiten 2s-5s-8s",
+        "subtitle": "Furiten three-way wait + Pinfu",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "recommended_option": "B",
+    "verdict_headline": "B: Cut 1s for furiten three-way wait on 2s-5s-8s",
+    "verdict_sub": "Players fear furiten and pick Option A (3-live Kanchan 2s without Pinfu). Yet closed furiten three-way waits score via closed Tsumo + Pinfu (+2 han on top of Riichi). At Turn 8, closed furiten three-way waits win 46% vs 43% for normal bad waits - and here 2s-5s-8s also holds 7 live outs vs 3.",
+    "trap_label": "Option A cuts 7 live outs and Pinfu for a 3-live kanchan out of furiten fear",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "1s",
+        "title": "Cut 1s for furiten 2s-5s-8s",
+        "body": "7 live tsumo outs with closed Riichi + Tsumo + Pinfu (46% win at T8)."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "4s",
+        "title": "Option A non-furiten 2s kanchan",
+        "body": "Cuts outs to 3, drops Pinfu, and trails furiten three-way waits in win rate."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the real game, Player declared Riichi discarding 1s. Shimocha (North) won by Ron on 8s from Kamicha (South) (4 han / 30 fu, 7,700 pts [Riichi, Pinfu, dora, ura-dora]).",
+    "stat_preview": {
+      "headline": "46% vs 43% T8 (57% T5)",
+      "sub": "Textbook Data (Furiten Three-Way)"
+    },
+    "speaker_notes": "Closed furiten three-way waits are strong enough to Riichi over a non-furiten bad wait."
+  },
+  "chart": {
+    "slide_title": "Empirical Proof: Closed Furiten Three-Way Wait vs Bad Wait",
+    "kpis": [
+      {
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "72.78% vs 30.52%",
+        "delta": "+42.27 pp",
+        "delta_good": true,
+        "sub": "2022-25 Furiten Riichi: n = 389 vs 1,462"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "65.38% vs 33.97%",
+        "delta": "+31.41 pp",
+        "delta_good": true,
+        "sub": "2022-25 Furiten Riichi: n = 426 vs 1,102"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "58.72% vs 37.37%",
+        "delta": "+21.35 pp",
+        "delta_good": true,
+        "sub": "2022-25 Furiten Riichi: n = 1,515 vs 4,014"
+      }
+    ],
+    "svg": {
+      "title": "Riichi Win Rate: Closed Furiten Three-Way Wait vs Bad Waits (Textbook %)",
+      "x_max": 65,
+      "x_ticks": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Closed furiten three-way wait",
+          "color": "#34D399"
+        },
+        {
+          "label": "Normal bad wait / furiten ryanmen",
+          "color": "#F43F5E"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Turn 8 Riichi (Textbook Data)",
+          "subtitle": "Closed Tsumo + Pinfu value",
+          "rows": [
+            {
+              "label": "Furiten 3-way",
+              "value": 46,
+              "display": "46%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+3 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Normal bad wait",
+              "value": 43,
+              "display": "43%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "Furiten ryanmen",
+              "value": 34,
+              "display": "34%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "Turn 5 vs Turn 11 (Textbook Data)",
+          "subtitle": "Early three-way vs late furiten ryanmen",
+          "rows": [
+            {
+              "label": "T5 furiten 3-way",
+              "value": 57,
+              "display": "57%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true
+            },
+            {
+              "label": "T11 furiten ryanmen",
+              "value": 25,
+              "display": "25%",
+              "color": "#F43F5E"
+            }
+          ]
+        }
+      ]
+    },
+    "controls": "2022-2025 Standard Theories Furiten Riichi comparison by room plus textbook Riichi win-rate comparison.",
+    "table_rule": "Declare Riichi on a closed furiten three-way wait rather than dropping into a non-furiten kanchan or tanki.",
+    "caveat": "Only choose the non-furiten wait when you need a fast ron or fold in late South 4.",
+    "provenance": "Standard Theories (2022-2025) by room & Textbook Statistical Riichi Data."
+  },
+  "cheatsheet": {
+    "rule": "Take closed furiten three-way waits (Tsumo + Pinfu) over a non-furiten kanchan.",
+    "metric": "46% vs 43% T8 (Textbook Data)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "5m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "1s",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "2s",
+          "5s",
+          "8s"
+        ],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "2s"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "kamicha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "2s"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "1s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        -7700,
+        0,
+        9700
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "N",
+          "winner_role": "shimocha",
+          "target_seat": 1,
+          "target_wind": "S",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "8s",
+          "winning_turn": 12,
+          "winning_shape": "Ryanmen",
+          "han": 4,
+          "fu": 30,
+          "base_hand_points": 7700,
+          "actual_payment_received": 9700,
+          "deal_in_payment": 7700,
+          "yaku_names": [
+            "riichi",
+            "pinfu",
+            "dora",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "9m"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Reach(S2)",
+        "D(S2:1s)",
+        "ReachAccepted(S2)",
+        "T(S3:7s)",
+        "D(S3:P)",
+        "T(S0:S)",
+        "D(S0:8m)",
+        "T(S1:4s)",
+        "D(S1:P)",
+        "T(S2:3m)",
+        "D(S2:3m_)",
+        "T(S3:C)"
+      ]
+    }
+  }
+}

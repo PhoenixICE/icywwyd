@@ -1,0 +1,812 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-74",
+  "meta": {
+    "title": "The \"Only One Genbutsu\" Trap (49% No Genbutsu Next Turn)",
+    "category": "GENBUTSU STOCK · PUSH / FOLD",
+    "section": "Push/Fold Judgement",
+    "finding_ref": "Catalog Offense #10 (genbutsuByYear)",
+    "stat_family": "only_genbutsu_depletion",
+    "difficulty": "medium",
+    "difficulty_score": 60,
+    "difficulty_reason": "Multi-factor push/fold tradeoff: folding your only genbutsu on Turn 7 leaves you with no genbutsu 49% of the time next turn while 8s Pon makes 9s one-chance."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2025010215gm-00a9-0000-926b6411",
+    "date": "2025-01-02",
+    "round_index": 4,
+    "event_index": 54,
+    "log_url": "https://tenhou.net/0/?log=2025010215gm-00a9-0000-926b6411"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 4,
+      "round_label": "East 4",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 3,
+      "player_seat": 3,
+      "turn": 7,
+      "live_wall_remaining": 45,
+      "dora_indicators": [
+        "4p"
+      ],
+      "dora_tiles": [
+        "5p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 16500,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "9m",
+          "9m",
+          "9m",
+          "1p",
+          "3p",
+          "0p",
+          "6p",
+          "7p",
+          "8p",
+          "3s",
+          "3s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 36400,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "6m",
+          "6m",
+          "2s",
+          "2s",
+          "4s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "C",
+              "C",
+              "C"
+            ],
+            "called_tile": "C",
+            "from_seat": 0
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "8s",
+              "8s",
+              "8s"
+            ],
+            "called_tile": "8s",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "5s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 23700,
+        "rank": 2,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 7,
+          "declaration_tile": "2p",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "6m",
+          "7m",
+          "8m",
+          "1p",
+          "1p",
+          "4p",
+          "6p",
+          "1s",
+          "2s",
+          "3s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 6,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "5p"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 22400,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2p",
+          "3p",
+          "4p",
+          "4p",
+          "5p",
+          "6p",
+          "4s",
+          "5s",
+          "5s",
+          "6s",
+          "7s",
+          "9s",
+          "E",
+          "E"
+        ],
+        "drawn_tile": "3p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 4, Turn 7 (45 live tiles left). Sitting 3rd as East Dealer (22,400) with Dora 5p, Player draws 3p for closed 3s–6s ryanmen tenpai against Kamicha's early Ippatsu-live Riichi (*2p).",
+      "Check Player's genbutsu count against Kamicha: you hold exactly one genbutsu tile (2p), and cutting 2p breaks tenpai. Meanwhile, 1st-place Toimen (36,400) has 2 open melds (Pon Chun and Pon 8s), creating a multi-threat table while making outer terminal 9s one-chance.",
+      "With 45 live draws still left and only one genbutsu in hand, do you fold with 2p or chase Riichi cutting one-chance 9s?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "ONLY 1 GENBUTSU (2p) · 45 DRAWS LEFT · 8s ×3 ONE-CHANCE 9s"
+    },
+    "guided_hint": "If you discard your only genbutsu (2p) on Turn 7 and break Dealer ryanmen tenpai, how often are you out of genbutsu on Turn 8?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "2p",
+        "title": "Fold your only genbutsu 2p",
+        "subtitle": "Breaks tenpai · 0 genbutsu left for Turn 8",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "9s",
+        "title": "Push one-chance 9s & Chase Riichi",
+        "subtitle": "Dealer Dora 1 ryanmen 3s–6s (3× 8s out)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Push One-Chance 9s & Declare Chase Riichi",
+    "verdict_sub": "Cutting the only genbutsu leaves Player with no genbutsu on the next turn 48%–49% of the time (vs 0.2% with 2).",
+    "trap_label": "A (Fold your only genbutsu 2p): breaks Dealer ryanmen tenpai, then has no genbutsu ~49% of the time on Turn 8",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 6,
+        "title": "Only One Genbutsu (*2p) = 49.09% No Genbutsu on Turn 8",
+        "body": "In Houou (n=11,007), players who fold their only genbutsu have zero genbutsu on the next turn 49.09% of the time (Throne 47.59%, Jade 47.81%), vs. 0.20% with 2 genbutsu, and later deal-ins to the same Riichi rise +1.3 to +2.0 pp.",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "2p"
+          }
+        ]
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "meld_index": 1,
+        "title": "Toimen's 2 Open Melds & 8s Pon Make Terminal 9s One-Chance",
+        "body": "Alongside Kamicha's Riichi, 1st-place Toimen (36,400) holds 2 open melds (Pon Chun and Pon 8s) in a multi-threat spot (1 Riichi + 2-meld open hand). With three 8s already locked in Toimen's open Pon, only 1 copy of 8s remains live, limiting Kamicha's 7s8s → 6s–9s ryanmen risk on 9s."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "9s",
+        "title": "Borderline Dealer Ryanmen Tips From Fold → Chase Now",
+        "body": "When folding leaves Player with no genbutsu next turn with 45 tiles still left in the wall, pushing one-chance 9s for Dealer Riichi + Dora 1 (5p) on a live 3s–6s ryanmen is the higher-EV play."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 2,
+        "role_tag": "KAMICHA · NORTH · RIICHI #1 (IPPATSU LIVE)",
+        "wait_label": "DORA WAIT",
+        "value_badge": "One-chance 9s passes: Kamicha later deals in with 6s"
+      }
+    ],
+    "outcome_text": "Dealer kept their only genbutsu 2p on Turn 7, pushed one-chance 9s to declare Chase Riichi on 3s–6s, and won a 3,900-pt Ron off Kamicha on 6s (Riichi, Dora 5p).",
+    "stat_preview": {
+      "headline": "No Genbutsu Next Turn: 49.09% (Held 1) vs. 0.20% (Held 2) in Houou",
+      "sub": "Later deal-in to the same Riichi rises +1.49 pp Houou (2026) · +1.68 pp Throne · +1.30–1.97 pp Jade"
+    }
+  },
+  "chart": {
+    "slide_title": "The \"Only One Genbutsu\" Trap: 48–49% No Genbutsu Next Turn & Higher Later Deal-Ins to the Same Riichi",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "49.09% vs 0.20%",
+        "delta": "2026 later deal-in +1.49 pp",
+        "delta_good": false,
+        "sub": "5,403 / 11,007 no genbutsu next turn (vs 34 / 16,848)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "47.59% vs 0.17%",
+        "delta": "2024 later deal-in +1.68 pp",
+        "delta_good": false,
+        "sub": "3,876 / 8,145 no genbutsu next turn (2026: +2.90 pp)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "47.81% vs 0.20%",
+        "delta": "Later deal-in +1.30–1.97 pp",
+        "delta_good": false,
+        "sub": "17,502 / 36,608 no genbutsu next turn (2024 & 2026)"
+      }
+    ],
+    "svg": {
+      "title": "Probability of Being Completely Out of Genbutsu on the Next Turn (%) After Folding Tenpai",
+      "x_max": 55,
+      "x_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Held Only 1 Genbutsu (No Genbutsu Next Turn)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Held 2 Genbutsu (Safe Cushion)",
+          "color": "#34D399"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (2022–2026 · Later Deal-In 2026: 5.77% vs 4.28%)",
+          "subtitle": "1 genbutsu n=11,007 vs 2 genbutsu n=16,848 · Spare suji 1/9 fails to substitute (4.49% vs 4.53%)",
+          "rows": [
+            {
+              "label": "Only 1 Genbutsu (2p here)",
+              "value": 49.09,
+              "display": "49.09%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": true,
+              "tag": "No genbutsu next turn",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "2 Genbutsu Cushion",
+              "value": 0.2,
+              "display": "0.20%",
+              "color": "#34D399",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (2022–2026 · Later Deal-In 2024: 6.30% vs 4.62%)",
+          "subtitle": "1 genbutsu n=8,145 vs 2 genbutsu n=13,176",
+          "rows": [
+            {
+              "label": "Only 1 Genbutsu",
+              "value": 47.59,
+              "display": "47.59%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "2 Genbutsu Cushion",
+              "value": 0.17,
+              "display": "0.17%",
+              "color": "#34D399",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (2022–2026 · Later Deal-In 2024: 6.72% vs 5.42%)",
+          "subtitle": "1 genbutsu n=36,608 vs 2 genbutsu n=57,282",
+          "rows": [
+            {
+              "label": "Only 1 Genbutsu",
+              "value": 47.81,
+              "display": "47.81%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "2 Genbutsu Cushion",
+              "value": 0.2,
+              "display": "0.20%",
+              "color": "#34D399",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "footnote": "A spare suji 1/9 does not substitute for a 2nd genbutsu (Houou 4.49% vs 4.53% later deal-in). Early/mid-game 1-genbutsu tenpai tips toward Push now."
+    },
+    "controls": "First response vs 1 paid Riichi, closed tenpai where every genbutsu breaks tenpai and 1 non-genbutsu keeps non-furiten tenpai; later-deal-in controls match turn, outs, dora, push danger & place (genbutsuByYear).",
+    "table_rule": "When holding a borderline early/mid-game closed tenpai with only one genbutsu (and a reasonable push), tip toward pushing/chasing now: folding leaves you with no genbutsu ~49% of the time on the next turn.",
+    "caveat": "With a truly junk 1,300 bad-wait hand facing a raw central 4/5/6 or dora push in South 4 with a big lead, folding your 1 genbutsu can still beat an instant Ippatsu deal-in.",
+    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (genbutsuByYear) · 2022–2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Only 1 genbutsu in early/mid tenpai: 49% no genbutsu next turn; tip borderline hands to push.",
+    "metric": "49.1% vs 0.2% empty next turn"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "2p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "kamicha"
+        ]
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "8s"
+        ],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "3s",
+          "6s"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "E",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "9s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        -3900,
+        5900
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "E",
+          "winner_role": "player",
+          "target_seat": 2,
+          "target_wind": "N",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "6s",
+          "winning_turn": 12,
+          "winning_shape": "Ambiguous",
+          "han": 2,
+          "fu": 40,
+          "base_hand_points": 3900,
+          "actual_payment_received": 5900,
+          "deal_in_payment": 3900,
+          "yaku_names": [
+            "riichi",
+            "dora"
+          ],
+          "ura_indicators": [
+            "P"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Reach(S3)",
+        "D(S3:9s)",
+        "ReachAccepted(S3)",
+        "T(S0:1s)",
+        "D(S0:1s_)",
+        "T(S1:2p)",
+        "D(S1:2p_)",
+        "T(S2:7s)",
+        "D(S2:7s_)",
+        "T(S3:2p)",
+        "D(S3:2p_)",
+        "T(S0:E)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-43",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Early 9p Protects 8p, Not 7p",
+    "category": "DEFENSE · EDGE READING",
+    "finding_ref": "Defense Catalog #18 (sotoOuter)",
+    "stat_family": "early_outer_edge_cut",
+    "difficulty": "easy",
+    "difficulty_score": 32,
+    "difficulty_reason": "Single-opponent fold using one simple early-terminal clue: early 9p tedashi helps adjacent 8p, not 7p."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024070223gm-00a9-0000-127242a4",
+    "date": "2024-07-02",
+    "round_index": 8,
+    "event_index": 48,
+    "log_url": "https://tenhou.net/0/?log=2024070223gm-00a9-0000-127242a4"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 3,
+      "round_label": "South 3",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 2,
+      "player_seat": 2,
+      "turn": 7,
+      "live_wall_remaining": 47,
+      "dora_indicators": [
+        "S"
+      ],
+      "dora_tiles": [
+        "W"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 35200,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "0m",
+          "5m",
+          "7m",
+          "7m",
+          "2p",
+          "3p",
+          "4p",
+          "4p",
+          "6p",
+          "7p",
+          "4s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 2
+          },
+          {
+            "turn": 5,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24500,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "5m",
+          "6m",
+          "6m",
+          "1p",
+          "7p",
+          "8p",
+          "8p",
+          "4s",
+          "0s",
+          "7s",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 4,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 24900,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "8m",
+          "1p",
+          "2p",
+          "2p",
+          "5p",
+          "6p",
+          "7p",
+          "8p",
+          "2s",
+          "2s",
+          "3s"
+        ],
+        "drawn_tile": "6p",
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "E",
+              "E",
+              "E"
+            ],
+            "called_tile": "E",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "7s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 14400,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 5,
+          "declaration_tile": "1s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "8m",
+          "8m",
+          "3p",
+          "3p",
+          "3p",
+          "5p",
+          "6p",
+          "1s",
+          "2s",
+          "3s",
+          "6s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4p",
+          "7p"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 3 (Turn 7, 47 left). Player (East Dealer, 2nd, 24,900) has Pon East, 2-shanten, zero genbutsu, zero suji, and zero honors vs. Shimocha's Turn-5 Riichi (*1s).",
+      "Shimocha's only Pinzu discard is Turn-2 9p tedashi, and Shimocha has zero Manzu discards.",
+      "You hold 8p, 7p, and 8m (all shonpai, 3 live). Which tile does early 9p actually protect?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "EARLY 9p TEDASHI: 8p VS 7p"
+    },
+    "guided_hint": "Check which wait on 8p (79p kanchan) vs. 7p (56p ryanmen & 68p kanchan) an early 9p tedashi actually suppresses.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "7p",
+        "title": "Discard 7p",
+        "subtitle": "Two away from early 9p tedashi, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "8m",
+        "title": "Discard 8m",
+        "subtitle": "Unprotected musuji 8m (0 Manzu cut), shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "8p",
+        "title": "Discard 8p",
+        "subtitle": "Adjacent to early Turn-2 9p tedashi, shonpai (3 live)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Discard 3s",
+        "subtitle": "Two away from *1s Riichi tile (no 1→3 safety)",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "C: Discard 8p",
+    "verdict_sub": "Early 9 tedashi cuts 8 risk by −2.21 pp (6.23% vs. 8.44%), while giving zero safety to 7 (9.09%).",
+    "trap_label": "A (7p): deals into Shimocha's 56p → 4p/7p ryanmen.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "pond_index": 1,
+        "title": "Turn-2 Early 9p Suppresses 79p Kanchan (Helping 8p)",
+        "body": "An early 9p tedashi makes 79p kanchan far less likely, lowering 8p deal-in risk from 8.44% down to 6.23% in Houou (beating unprotected 8m)."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "7p",
+        "title": "Why Early 9p Gives Zero Safety to A (7p: 9.09%)",
+        "body": "Cutting 9p does not touch 56p ryanmen or 68p kanchan: hands cutting 9p early often kept 56p or 678p shapes, making A (7p) slightly worse (9.09% vs. 7.95% control)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "8p",
+        "title": "Cut C (8p): Safer Than B (8m), A (7p), and D (3s)",
+        "body": "C (8p, 6.23%) cleanly beats unprotected B (8m, 8.44%), trapped A (7p, 9.09%), and D (3s, 9.09%: also 2 away from *1s with zero 1→3 protection)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "SHIMOCHA · SOUTH · RIICHI #1",
+        "wait_label": "RYANMEN WAIT",
+        "value_badge": "Riichi · 56p untouched by Turn-2 9p"
+      }
+    ],
+    "outcome_text": "In the real game Player cut 1p then 8m, avoiding Shimocha's 4p/7p wait (Toimen later won 2,600 on 7m). Choosing 8p over 7p directly avoids Shimocha's 56p ryanmen.",
+    "stat_preview": {
+      "headline": "Houou Early 1/9 Tedashi: 2/8 = 6.23% (−2.21 pp) vs. 3/7 = 9.09% (+1.14 pp)",
+      "sub": "Early 1/9 protects 2/8 across all 3 rooms, never 3/7."
+    }
+  },
+  "chart": {
+    "slide_title": "Early 1/9 Tedashi Protects 2/8 (−1.8 to −2.2 pp), While 3/7 Gets Zero Safety",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "6.23% vs 9.09%",
+        "delta": "2/8 −2.21 pp · 3/7 +1.14 pp",
+        "delta_good": true,
+        "sub": "n = 14,351 (1→2) · 8,079 (1→3)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "6.31% vs 8.44%",
+        "delta": "2/8 −2.02 pp · 3/7 +0.04 pp",
+        "delta_good": true,
+        "sub": "n = 27,165 (1→2) · 15,903 (1→3)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "6.63% vs 8.39%",
+        "delta": "2/8 −1.78 pp · 3/7 +0.28 pp",
+        "delta_good": true,
+        "sub": "n = 173,743 (1→2) · 112,946 (1→3)"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Risk (%) After Sole Early 1/9 Tedashi: Adjacent 2/8 vs. Two-Away 3/7 (2024 Matched)",
+      "x_max": 10.5,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "3/7 After Early 1/9 (Trap 7p: zero safety)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Unprotected 2/8 Control (8m)",
+          "color": "#94A3B8"
+        },
+        {
+          "label": "2/8 After Early 1/9 (Recommended 8p)",
+          "color": "#34D399"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "1→2 (n=14.4k/12.2k) · 1→3 (n=8.1k/7.3k)",
+          "rows": [
+            {
+              "label": "3/7 After Early 1/9 (7p Trap)",
+              "value": 9.09,
+              "display": "9.09%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+1.14 pp vs ctrl",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Unprotected 2/8 Control (8m)",
+              "value": 8.44,
+              "display": "8.44%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "2/8 After Early 1/9 (8p)",
+              "value": 6.23,
+              "display": "6.23%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−2.21 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "1→2 (n=27.2k/22.2k) · 1→3 (n=15.9k/14.0k)",
+          "rows": [
+            {
+              "label": "3/7 After Early 1/9",
+              "value": 8.44,
+              "display": "8.44%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "0 safety",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Unprotected 2/8 Control",
+              "value": 8.32,
+              "display": "8.32%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "2/8 After Early 1/9",
+              "value": 6.31,
+              "display": "6.31%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−2.02 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "1→2 (n=173.7k/127.2k) · 1→3 (n=112.9k/89.6k)",
+          "rows": [
+            {
+              "label": "3/7 After Early 1/9",
+              "value": 8.39,
+              "display": "8.39%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "0 safety",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Unprotected 2/8 Control",
+              "value": 8.4,
+              "display": "8.40%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "2/8 After Early 1/9",
+              "value": 6.63,
+              "display": "6.63%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−1.78 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        }
+      ],
+      "footnote": "Early 1/9 suppresses 13/79 kanchan (helping 2/8), but leaves 45/56 ryanmen and 24/68 kanchan completely intact on 3/7."
+    },
+    "controls": "2024 matched sole discard in suit is T1–6 pre-Riichi tedashi 1 (or 9), musuji non-dora, ≥2 unseen connectors.",
+    "table_rule": "Early 1/9 tedashi protects 2/8 (~−2 pp, beats unprotected 2/8), but never assume early 1/9 protects 3/7 (8.4%–9.1%: zero benefit).",
+    "caveat": "Remember the contrast with early 2/8 tedashi: early 2/8 does protect 3/7 strongly (−2.8 to −4.7 pp), whereas early 1/9 only protects 2/8.",
+    "provenance": "Source: replay-census.json (sotoOuter.early-td) · 2024 standard 4-player games."
+  },
+  "cheatsheet": {
+    "rule": "Early 1/9 protects 2/8 (6.2% vs 8.4%), not 3/7 (9.1%: zero protection).",
+    "metric": "6.23% (2/8) vs 9.09% (3/7) Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "8m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "1p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "shimocha"
+        ]
+      },
+      {
+        "tile": "8p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "1p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        3600,
+        0,
+        -2600,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "W",
+          "winner_role": "toimen",
+          "target_seat": 2,
+          "target_wind": "E",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "7m",
+          "winning_turn": 10,
+          "winning_shape": "Shanpon",
+          "han": 2,
+          "fu": 40,
+          "base_hand_points": 2600,
+          "actual_payment_received": 3600,
+          "deal_in_payment": 2600,
+          "yaku_names": [
+            "tanyao",
+            "akadora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:1p)",
+        "T(S3:E)",
+        "D(S3:E_)",
+        "T(S0:5p)",
+        "D(S0:5m)",
+        "T(S1:6s)",
+        "D(S1:1p)",
+        "T(S2:4m)",
+        "D(S2:8m)",
+        "T(S3:4s)",
+        "D(S3:4s_)",
+        "T(S0:4p)"
+      ]
+    }
+  }
+}

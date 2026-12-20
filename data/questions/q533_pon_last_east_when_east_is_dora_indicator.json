@@ -1,0 +1,468 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-533",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "East Is the Dora Indicator: Pon Turn-1 East Even at 3-Shanten",
+    "category": "CALLING · DORA INDICATOR LAST COPY",
+    "finding_ref": "dora-indicator study (+22.4 pp win, +744 EV)",
+    "stat_family": "ck_yakuhai_dora_marker_last",
+    "difficulty": "medium",
+    "difficulty_score": 47,
+    "difficulty_reason": "Turn 1 3-shanten hand looks slow, EXCEPT East is the dora indicator (0 East left in wall.) and Player holds Haku-Haku + Hatsu-Hatsu + Outside-Hand/Honitsu potential."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010214gm-00a9-0000-63d347d9",
+    "date": "2022-01-02",
+    "round_index": 4,
+    "event_index": 1,
+    "log_url": "https://tenhou.net/0/?log=2022010214gm-00a9-0000-63d347d9"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 2,
+      "player_seat": 3,
+      "turn": 1,
+      "live_wall_remaining": 69,
+      "dora_indicators": [
+        "E"
+      ],
+      "dora_tiles": [
+        "S"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "E",
+      "offered_by_seat": 2
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 34300,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "5m",
+          "5p",
+          "7p",
+          "7p",
+          "1s",
+          "5s",
+          "6s",
+          "8s",
+          "S",
+          "W",
+          "F",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [],
+        "shanten": 5,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20400,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "8m",
+          "9m",
+          "9m",
+          "4p",
+          "8p",
+          "2s",
+          "2s",
+          "0s",
+          "7s",
+          "9s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 23600,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "3m",
+          "4m",
+          "6m",
+          "8m",
+          "1p",
+          "2p",
+          "4p",
+          "5p",
+          "4s",
+          "6s",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "9d",
+        "score": 21700,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "7m",
+          "7p",
+          "9p",
+          "7s",
+          "9s",
+          "E",
+          "E",
+          "S",
+          "P",
+          "P",
+          "F",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, Turn 1 (69 live tiles left). Player (South, 3rd, 21,700) holds 47m 79p 79s East-East South Haku-Haku Hatsu-Hatsu, with East sitting face-up as the dora indicator.",
+      "Kamicha (East Dealer) just discarded East on Turn 1. Because East is the dora indicator, ZERO copies remain in the wall.",
+      "Even at 3-shanten, passing leaves East dead completely while Haku-Haku, Hatsu-Hatsu, and 79p/79s Outside-Hand/Toitoi need speed. Call Pon East or Pass?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "DORA INDICATOR EAST · TURN-1 LAST COPY"
+    },
+    "guided_hint": "Even on Turn 1 at 3-shanten, East is the dora indicator (1 in indicator + 2 in hand + 1 discarded = 4/4.). Passing gives up East completely (9.6% win rate).",
+    "options": [
+      {
+        "id": "A",
+        "action": "Pon",
+        "tile": "E",
+        "title": "Pon East (cut 4m -> Outside-Hand / 3-pair route)",
+        "subtitle": "Last East copy; locks round wind + pairs Haku/Hatsu/Outside-Hand (3,900+)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Pass",
+        "tile": "E",
+        "title": "Pass East (too far at 3-shanten on Turn 1)",
+        "subtitle": "Leaves 0 East in wall; win rate drops to 9.6-11.1%",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Call Pon East (Cut 4m -> 3,900+ Outside-Hand/Yakuhai)",
+    "verdict_sub": "Calling the last copy of a dora-indicator yakuhai lifts win rate (32.0-34.2% vs 9.6-11.1%) and gains +566 to +744 pts EV.",
+    "trap_label": "Option B (Pass): loses that East is locked in the dora indicator, fully ending your East triplet on Turn 1.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 0,
+        "title": "Kamicha Cuts Last East on Turn 1",
+        "body": "With East face-up as the dora indicator, no 4th East exists in the wall."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "E",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "F"
+          }
+        ],
+        "title": "East + Haku + Hatsu + Outside-Hand Value",
+        "body": "47m is the only simple tile; Pon East + cutting 4m opens East + Hatsu/Haku + Outside-Hand (3,900+)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "4m",
+        "title": "Cut 4m First Toward Outside-Hand / Toitoi",
+        "body": "79p and 79s cleanly fit Outside-Hand (789) or Toitoi alongside Haku and Hatsu pairs."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player called Pon East, cut 4m, called Hatsu, and won East + Hatsu + Outside-Hand for 3,900 off Shimocha on Turn 6.",
+    "stat_preview": {
+      "headline": "Dora-Indicator Last Yakuhai: 32.0-34.2% vs 9.6-11.1% Win",
+      "sub": "Houou +711 EV · Throne +566 EV · Jade +744 EV"
+    }
+  },
+  "chart": {
+    "slide_title": "Calling the Last Visible Yakuhai (Dora Indicator) Raises Win Rate From ~10% to 32-34%",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "32.02% vs 9.58%",
+        "delta": "+22.44 pp win",
+        "delta_good": true,
+        "sub": "Last copy in dora indicator (2022-25): -69 vs -780 EV (+711 lift); n = 33,377"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "32.15% vs 10.95%",
+        "delta": "+566 EV lift",
+        "delta_good": true,
+        "sub": "Last copy in dora indicator (2022-25): -22 vs -588 EV; n = 35,033"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "34.16% vs 11.05%",
+        "delta": "+744 EV lift",
+        "delta_good": true,
+        "sub": "Last copy in dora indicator (2022-25): +100 vs -644 EV; n = 150,829"
+      }
+    ],
+    "svg": {
+      "title": "Win Rate (%): Call Last Visible Yakuhai (Dora Indicator) vs Pass (2022-25)",
+      "x_max": 40,
+      "x_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Call Pon (Last Live Copy)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Pass (Dead Triplet)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n = 33,377 call / 4,648 pass)",
+          "subtitle": "EV improves +711 pts (-69 vs -780) because 1 copy sits locked in the dora indicator",
+          "rows": [
+            {
+              "label": "Call Pon on last copy",
+              "value": 32.02,
+              "display": "32.02%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "+711 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Pass (triplet now dead)",
+              "value": 9.58,
+              "display": "9.58%",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "EV improves +566 pts (-22 vs -588)",
+          "rows": [
+            {
+              "label": "Call Pon on last copy",
+              "value": 32.15,
+              "display": "32.15%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "+566 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Pass (triplet now dead)",
+              "value": 10.95,
+              "display": "10.95%",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "EV improves +744 pts (+100 vs -644)",
+          "rows": [
+            {
+              "label": "Call Pon on last copy",
+              "value": 34.16,
+              "display": "34.16%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "+744 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Pass (triplet now dead)",
+              "value": 11.05,
+              "display": "11.05%",
+              "color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "One copy of that honor sits locked in the dora indicator, so passing leaves zero copies in the live wall for a triplet."
+    },
+    "controls": "First legal Pon offer on a yakuhai pair whose 4th copy is locked in the dora indicator.",
+    "table_rule": "Call Pon immediately when the call yakuhai is also the dora indicator (or last visible copy): passing leaves zero copies in the wall.",
+    "caveat": "Only pass if your hand easily shifts to closed Pinfu, Tanyao, or Chiitoi without needing that honor triplet.",
+    "provenance": "Source: standard-theories.json (2022-25 dora-indicator last copy). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Even at 3-shanten on Turn 1, Pon a yakuhai when its 4th copy sits in the dora indicator.",
+    "metric": "32.0% vs 9.6% win"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Pon",
+        "tile": "E",
+        "consumed": [
+          "E",
+          "E"
+        ],
+        "post_call_discard": "4m",
+        "tsumogiri": null
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -3900,
+        0,
+        0,
+        3900
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "S",
+          "winner_role": "player",
+          "target_seat": 0,
+          "target_wind": "W",
+          "target_role": "shimocha",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "F",
+          "winning_turn": 6,
+          "winning_shape": "Shanpon",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 3900,
+          "actual_payment_received": 3900,
+          "deal_in_payment": 3900,
+          "yaku_names": [
+            "hatsu",
+            "yakuhai_round_e",
+            "chanta"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "Pon(S3<-S2:E)",
+        "D(S3:4m)",
+        "T(S0:3p)",
+        "D(S0:1s)",
+        "T(S1:5m)",
+        "D(S1:8p)",
+        "T(S2:9m)",
+        "D(S2:C)",
+        "T(S3:2p)",
+        "D(S3:7m)",
+        "T(S0:2m)",
+        "D(S0:C)"
+      ]
+    }
+  }
+}

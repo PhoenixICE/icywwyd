@@ -1,0 +1,845 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-649",
+  "meta": {
+    "section": "Endgame & Placement",
+    "title": "All-Last 1st (29,300): Dama (Cut 4p) Clears 30,000 Before West",
+    "category": "ENDGAME · PLACEMENT",
+    "placement_context": true,
+    "finding_ref": "Standard Theories (in South 4 West 30,000 threshold)",
+    "stat_family": "eg_south4_west_extension",
+    "difficulty": "medium",
+    "difficulty_score": 52,
+    "difficulty_reason": "At 29,300 in 1st (all under 30,000), a 1,000-pt Pinfu Dama win reaches 30,300 (>=30,000) to end the game cleanly rather than slowing via Riichi."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010309gm-00a9-0000-961eda44",
+    "date": "2022-01-03",
+    "round_index": 10,
+    "event_index": 66,
+    "log_url": "https://tenhou.net/0/?log=2022010309gm-00a9-0000-961eda44"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 4,
+      "round_label": "South 4",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 3,
+      "player_seat": 0,
+      "turn": 9,
+      "live_wall_remaining": 36,
+      "dora_indicators": [
+        "F"
+      ],
+      "dora_tiles": [
+        "C"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 29300,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "2p",
+          "2p",
+          "3p",
+          "4p",
+          "4p",
+          "5p",
+          "1s",
+          "2s",
+          "3s",
+          "6s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": "2s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "6m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "7p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "6m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 26100,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "3m",
+          "3m",
+          "5m",
+          "7m",
+          "6p",
+          "7p",
+          "7p",
+          "8p",
+          "8p",
+          "1s",
+          "1s",
+          "0s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 16900,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "5m",
+          "7m",
+          "8m",
+          "3p",
+          "4p",
+          "5p",
+          "5s",
+          "6s",
+          "8s",
+          "8s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 27700,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "6m",
+          "8m",
+          "1p",
+          "1p",
+          "1p",
+          "6p",
+          "7p",
+          "3s",
+          "4s",
+          "5s",
+          "7s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 4 (Turn 9, 36 left). You are 1st (29,300), +1,600 ahead of Kamicha 2nd Dealer (27,700), with all players under 30,000.",
+      "Cutting 4p leaves 5m/8m Pinfu tenpai (1 han 30 fu = 1,000 pts Dama).",
+      "Do you declare Riichi or stay Dama on 4p to reach 30,000 and end South 4?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "29,300 -> 30,300 ENDS SOUTH 4"
+    },
+    "guided_hint": "Even a 1,000-pt Pinfu Dama win pushes you to 30,300 (>=30,000) and ends the game immediately in 1st; do not declare Riichi.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "4p",
+        "title": "Riichi (Discard 4p)",
+        "subtitle": "Drops to 28,300 (+600 over 2nd) and warns the table",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "4p",
+        "title": "Dama (Discard 4p)",
+        "subtitle": "5m/8m Pinfu (1 han 30 fu = 1,000 pts -> 30,300 ends game in 1st)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "2s",
+        "title": "Discard 2s (Fold Early)",
+        "subtitle": "Breaks tenpai at Turn 9 with 0 Riichis on board",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "6m",
+        "title": "Discard 6m (Break Tenpai)",
+        "subtitle": "Breaks 5m/8m Pinfu tenpai",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Dama (Discard 4p)",
+    "verdict_sub": "Houou 3rd/4th push more under 30,000 (+8.13 pp / +7.80 pp), so 1st ends fast with Dama >=30,000.",
+    "trap_label": "Option A (Riichi 4p): shrinks your lead to +600 and warns all opponents; C (2s) and D (6m) give up a game-ending tenpai.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 8,
+        "title": "29,300 -> 30,300 ENDS SOUTH 4",
+        "body": "Table cue at kamicha (#2) (27,700 pts vs. your 29,300 pts)."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "4p",
+        "title": "Recommended B: Dama (Discard 4p)",
+        "body": "Option B (Dama, cut 4p) scores 1,000 pts (Pinfu) on 5m/8m to reach 30,300 and finish 1st without going to West. Option A (Riichi) adds unnecessary risk; Options C (2s) and D (6m) break tenpai."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the real game, Player discarded 4p. Toimen (North) won by Ron on 4s from Kamicha (East) (2 han / 30 fu, 2,000 pts [Riichi, Pinfu]).",
+    "stat_preview": {
+      "headline": "+8.13 pp / +7.80 pp (Tenhou Houou)",
+      "sub": "n = 575 (3rd) / 1,055 (4th) | Throne +16.51 pp / +9.89 pp | Jade +11.13 pp / +4.72 pp"
+    },
+    "speaker_notes": "Option B (Dama, cut 4p) scores 1,000 pts (Pinfu) on 5m/8m to reach 30,300 and finish 1st without going to West. Option A (Riichi) adds unnecessary risk; Options C (2s) and D (6m) break tenpai."
+  },
+  "chart": {
+    "slide_title": "Empirical Proof: South 4 <30,000 West Threshold Lifts Riichi (+7.80 to +16.51 pp)",
+    "kpis": [
+      {
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "+8.13 pp / +7.80 pp",
+        "delta": "Extra Riichi when win enters West (3rd / 4th)",
+        "delta_good": true,
+        "sub": "n = 575 (3rd) / 1,055 (4th)"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "+16.51 pp / +9.89 pp",
+        "delta": "Extra Riichi when win enters West (3rd / 4th)",
+        "delta_good": true,
+        "sub": "n = 613 (3rd) / 1,021 (4th)"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "+11.13 pp / +4.72 pp",
+        "delta": "Extra Riichi when win enters West (3rd / 4th)",
+        "delta_good": true,
+        "sub": "n = 2,578 (3rd) / 4,278 (4th)"
+      }
+    ],
+    "svg": {
+      "title": "South 4 Riichi rate (4th place): Win Enters West vs. Ends Game (%)",
+      "x_max": 75,
+      "x_ticks": [
+        0,
+        25,
+        50,
+        75
+      ],
+      "unit": "% Riichi rate",
+      "legend": [
+        {
+          "label": "At least one win enters West (<30,000)",
+          "color": "#34D399"
+        },
+        {
+          "label": "All wins end the game",
+          "color": "#38BDF8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou Houou",
+          "subtitle": "n = 1,055 vs. 18,868",
+          "rows": [
+            {
+              "label": "Win leads to West",
+              "value": 54.39,
+              "display": "54.39%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "All wins end game",
+              "value": 46.59,
+              "display": "46.59%",
+              "color": "#38BDF8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne",
+          "subtitle": "n = 1,021 vs. 19,529",
+          "rows": [
+            {
+              "label": "Win leads to West",
+              "value": 64.98,
+              "display": "64.98%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "All wins end game",
+              "value": 55.08,
+              "display": "55.08%",
+              "color": "#38BDF8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade",
+          "subtitle": "n = 4,278 vs. 81,382",
+          "rows": [
+            {
+              "label": "Win leads to West",
+              "value": 63.51,
+              "display": "63.51%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "All wins end game",
+              "value": 58.79,
+              "display": "58.79%",
+              "color": "#38BDF8"
+            }
+          ]
+        }
+      ],
+      "footnote": "Source: Standard Theories (in South 4 West 30,000 threshold study, 2022–2025)."
+    },
+    "controls": "South 4 non-dealer hands near the 30,000-pt West limit.",
+    "table_rule": "Check the 30,000 threshold in South 4: clear 30,000 as 1st to end immediately, or push to West when behind.",
+    "caveat": "For 2nd place, avoid cheap Dama wins that leave 1st under 30,000 and push to West when you want 2nd locked.",
+    "provenance": "tools/BuildHtmlReport/standard-theories.json"
+  },
+  "cheatsheet": {
+    "rule": "Check 30,000-pt West rule: finish 1st >=30,000 or push to West from behind.",
+    "metric": "+7.80 pp Riichi (Houou)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "6m",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "kamicha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "5m",
+          "8m"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "1s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha",
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "4p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        3000,
+        -2000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 2,
+          "winner_wind": "N",
+          "winner_role": "toimen",
+          "target_seat": 3,
+          "target_wind": "E",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "4s",
+          "winning_turn": 14,
+          "winning_shape": "Ryanmen",
+          "han": 2,
+          "fu": 30,
+          "base_hand_points": 2000,
+          "actual_payment_received": 3000,
+          "deal_in_payment": 2000,
+          "yaku_names": [
+            "riichi",
+            "pinfu"
+          ],
+          "ura_indicators": [
+            "P"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:4p)",
+        "T(S1:E)",
+        "D(S1:E_)",
+        "T(S2:C)",
+        "D(S2:C_)",
+        "T(S3:N)",
+        "D(S3:N_)",
+        "T(S0:2m)",
+        "D(S0:2m_)",
+        "T(S1:1s)",
+        "D(S1:0s)",
+        "T(S2:9m)"
+      ]
+    }
+  }
+}

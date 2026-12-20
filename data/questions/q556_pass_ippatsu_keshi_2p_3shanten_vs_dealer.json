@@ -1,0 +1,633 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-556",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "Ippatsu Break Trap vs Dealer: Pass 3-Shanten 2p With 0 Dora",
+    "category": "CALLING · IPPATSU BREAK TRAP",
+    "finding_ref": "0-dora study / weak-shape study",
+    "stat_family": "ck_ippatsu_keshi_trap",
+    "difficulty": "medium",
+    "difficulty_score": 50,
+    "difficulty_reason": "Toimen East Dealer just declared Riichi on Turn 7 with live Ippatsu. Calling Chi 2p at 3-shanten leaves 2-shanten 0-dora holding (34788m 2357s 3p S) while cutting South or 7m into Dealer Riichi."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2026113022gm-00a9-0000-ded3648c",
+    "date": "2026-11-30",
+    "round_index": 0,
+    "event_index": 53,
+    "log_url": "https://tenhou.net/0/?log=2026113022gm-00a9-0000-ded3648c"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 2,
+      "turn": 7,
+      "live_wall_remaining": 44,
+      "dora_indicators": [
+        "F"
+      ],
+      "dora_tiles": [
+        "C"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "2p",
+      "offered_by_seat": 1
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24000,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 7,
+          "declaration_tile": "6s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "7m",
+          "7p",
+          "7p",
+          "8p",
+          "8p",
+          "9p",
+          "9p",
+          "3s",
+          "4s",
+          "0s",
+          "5s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "0p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "2s",
+          "5s"
+        ]
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "2p",
+          "5s",
+          "6s",
+          "7s",
+          "8s",
+          "8s",
+          "P",
+          "P",
+          "P",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "9d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "7m",
+          "8m",
+          "8m",
+          "3p",
+          "3p",
+          "4p",
+          "2s",
+          "3s",
+          "5s",
+          "7s",
+          "S"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "5m",
+          "8m",
+          "4p",
+          "6p",
+          "6p",
+          "6p",
+          "7p",
+          "6s",
+          "7s",
+          "8s",
+          "8s",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1, Turn 7 (44 live tiles left, 1 Riichi stick). Player (West, 2nd, 25,000) holds 34788m 334p 2357s South (3-shanten, 0 dora) facing Toimen (East Dealer, 24,000) Riichi with live Ippatsu.",
+      "Kamicha discarded 2p. Calling Chi 2p (3p4p) just to erase Dealer Ippatsu leaves a 2-shanten 0-dora hand while making a live South or 7m discard and cutting from 13 to 10 tiles.",
+      "Should you break Dealer Ippatsu with Chi 2p or Pass and fold safely?"
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "DEALER IPPATSU · 3-SHANTEN 0-DORA TRAP"
+    },
+    "guided_hint": "At 3-shanten with 0 dora against Dealer Riichi, calling 2p shrinks your fold buffer from 13 to 10 tiles and forces a live discard (South/7m) just to cancel Ippatsu.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Pass",
+        "tile": "2p",
+        "title": "Pass 2p (keep 13 safe fold tiles)",
+        "subtitle": "3-shanten 0-dora cannot race Dealer Riichi; saves 3 fold tiles & avoids live cut",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Chi",
+        "tile": "2p",
+        "title": "Chi 2p (3p4p, cut South or 7m)",
+        "subtitle": "Cuts live South/7m into Dealer Ippatsu for a 2-shanten 0-dora hand",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Pass 2p (Never Sacrifice 13-Tile Defense for Ippatsu Break)",
+    "verdict_sub": "2+ shanten 0-dora weak-shape calls raise deal-in risk +2.98 to +4.65 pp (-245 EV) and hand the Riichi player an extra draw without reaching tenpai.",
+    "trap_label": "Option B (Chi 2p): forces a completely non-genbutsu South or 7m discard into Dealer Ippatsu while remaining 2-shanten with 0 dora.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 6,
+        "title": "Dealer Riichi With Live Ippatsu",
+        "body": "Ippatsu break only helps if your own hand has real tenpai speed; here Player is 3-shanten with 0 dora."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "S",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "7m"
+          }
+        ],
+        "title": "Calling Forces Live South or 7m Discard",
+        "body": "Neither South nor 7m is genbutsu to Toimen; passing lets Player fold with 1p/4m/1s/2s/3p."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "3p",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "4p"
+          }
+        ],
+        "title": "Cutting 13 -> 10 Tiles Hurts Late Defense",
+        "body": "With 44 tiles left in the wall, keeping 13 tiles avoids being trapped without safe discards later."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 0,
+        "role_tag": "TOIMEN · EAST DEALER (4TH) · RIICHI #1",
+        "wait_label": "2s-5s RYANMEN",
+        "value_badge": "Held Dealer tenpai into exhaustive draw"
+      }
+    ],
+    "outcome_text": "Player passed 2p cleanly and folded safely through Turn 18 without dealing into Toimen Dealer Riichi.",
+    "stat_preview": {
+      "headline": "2+ Shanten 0-Dora Calls: +2.98 to +4.65 pp Deal-In",
+      "sub": "Keep 13 safe fold tiles vs Dealer Riichi instead of chasing Ippatsu break"
+    }
+  },
+  "chart": {
+    "slide_title": "2+ Shanten 0-Dora Calls Against Riichi Drop 3 Safe Tiles and Raise Deal-In +3.0 to +4.7 pp",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+4.13 pp deal-in",
+        "delta": "-245 EV (0 dora, 2+ shanten)",
+        "delta_good": false,
+        "sub": "Weak shape (+4.13 pp deal, n = 30,488) & 0 dora (+2.98 pp)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+4.65 pp deal-in",
+        "delta": "-223 EV (0 dora, 2+ shanten)",
+        "delta_good": false,
+        "sub": "Weak shape (+4.65 pp deal, n = 31,378 / 12,708): Pass keeps defense"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+3.84 pp deal-in",
+        "delta": "-181 EV (0 dora, 2+ shanten)",
+        "delta_good": false,
+        "sub": "Weak shape (+3.84 pp deal, n = 136,293 / 54,972): Pass vs Ippatsu"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Penalty (pp) & Negative EV of Slow 0-Dora / Weak-Shape Calls (2022-25)",
+      "x_max": 6,
+      "x_ticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unit": " pp",
+      "legend": [
+        {
+          "label": "Deal-In Rise (<=12 Ukeire 2+ Shanten)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Deal-In Rise (0 Dora 2+ Shanten)",
+          "color": "#F59E0B"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n = 30,488 / 682,965)",
+          "subtitle": "Opening at 2+ shanten shrinks hand from 13 to 10 tiles & raises deal-in +2.98 to +4.13 pp",
+          "rows": [
+            {
+              "label": "Weak-shape (<=12 ukeire) deal-in",
+              "value": 4.13,
+              "display": "+4.13 pp deal",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": true,
+              "tag": "PASS",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "0-dora deal-in",
+              "value": 2.98,
+              "display": "+2.98 pp deal",
+              "color": "#F59E0B"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "Weak-shape deal-in rises +4.65 pp; 0-dora EV -223 pts",
+          "rows": [
+            {
+              "label": "Weak-shape (<=12 ukeire) deal-in",
+              "value": 4.65,
+              "display": "+4.65 pp deal",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": true,
+              "tag": "PASS",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "0-dora EV",
+              "value": 2.23,
+              "display": "-223 EV",
+              "color": "#F59E0B"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "Weak-shape deal-in rises +3.84 pp; 0-dora EV -181 pts",
+          "rows": [
+            {
+              "label": "Weak-shape (<=12 ukeire) deal-in",
+              "value": 3.84,
+              "display": "+3.84 pp deal",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": true,
+              "tag": "PASS",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "0-dora EV",
+              "value": 1.81,
+              "display": "-181 EV",
+              "color": "#F59E0B"
+            }
+          ]
+        }
+      ],
+      "footnote": "Opening a 2-3 shanten 0-dora hand just to erase Ippatsu drops 3 safe tiles and hands the Riichi player an extra draw far from tenpai."
+    },
+    "controls": "2+ shanten call offers with 0 dora or <=12 ukeire against active Riichi Ippatsu.",
+    "table_rule": "Never make a dead-end 2+ shanten call just to erase an opponent Ippatsu: you lose 3 safe tiles, raise deal-in risk +3.0 to +4.7 pp, and stay far from tenpai.",
+    "caveat": "Only break Ippatsu if the call truly puts your hand into tenpai (or fast high-value 1-shanten with genbutsu cuts).",
+    "provenance": "Source: standard-theories.json (2022-25 slow 0-dora call study). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Never break Dealer Ippatsu from 3-shanten 0-dora: keep 13 fold tiles and avoid cutting live discards.",
+    "metric": "+3.0 to +4.7 pp deal"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Pass",
+        "tile": "2p",
+        "tsumogiri": null
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        3000,
+        -1000,
+        -1000,
+        -1000
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "T(S2:F)",
+        "D(S2:4p)",
+        "T(S3:C)",
+        "D(S3:6s)",
+        "T(S0:E)",
+        "D(S0:E_)",
+        "T(S1:3m)",
+        "D(S1:2p)",
+        "T(S2:3p)",
+        "D(S2:3p_)",
+        "T(S3:6p)",
+        "D(S3:4p)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-08",
+  "meta": {
+    "section": "Wait Selection & Shape",
+    "title": "The Late-Game Honor Tanki Inversion",
+    "category": "WAIT SELECTION · TANKI",
+    "finding_ref": "Finding 8",
+    "stat_family": "late_honor_tanki",
+    "difficulty": "medium",
+    "difficulty_score": 52,
+    "difficulty_reason": "Counter-intuitive wait inversion (2-live 1-gire West beats 3-live shonpai Chun on Turn 11) plus Riichi vs Dama choice."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024011110gm-00a9-0000-2cd85958",
+    "date": "2024-01-11",
+    "round_index": 2,
+    "event_index": 80,
+    "log_url": "https://tenhou.net/0/?log=2024011110gm-00a9-0000-2cd85958"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 2,
+      "player_seat": 3,
+      "turn": 11,
+      "live_wall_remaining": 31,
+      "dora_indicators": [
+        "N"
+      ],
+      "dora_tiles": [
+        "E"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 21000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "8m",
+          "9m",
+          "2p",
+          "4p",
+          "6p",
+          "7p",
+          "7p",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Chi",
+            "tiles": [
+              "2m",
+              "3m",
+              "4m"
+            ],
+            "called_tile": "2m",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 18500,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "6m",
+          "8m",
+          "8m",
+          "2p",
+          "3p",
+          "4p",
+          "4s",
+          "5s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "3s",
+              "3s",
+              "3s"
+            ],
+            "called_tile": "3s",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4m",
+          "7m"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 21500,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "6m",
+          "7m",
+          "7m",
+          "8m",
+          "9m",
+          "3p",
+          "5p",
+          "5p",
+          "7p",
+          "8p",
+          "9p"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 39000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6p",
+          "6p",
+          "9p",
+          "9p",
+          "1s",
+          "1s",
+          "E",
+          "E",
+          "W",
+          "N",
+          "N",
+          "P",
+          "P",
+          "C"
+        ],
+        "drawn_tile": "E",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 7,
+            "tile": "0s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 9,
+            "tile": "4s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "6s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, Turn 11 (31 left). Leading 1st (39,000), Player draws Dora East to reach Chiitoi Dora 2 tenpai.",
+      "Choose between two non-dora honor tanki waits: Chun (shonpai = 3 live) vs. Guest Wind West (1-gire in Shimocha's pond = 2 live).",
+      "Should you wait on 3-live Chun or 2-live West, and declare Riichi or stay Dama?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "CHECK TABLE: 1-GIRE WEST VS SHONPAI CHUN"
+    },
+    "guided_hint": "It is Turn 11. Shimocha already discarded West (1-gire = 2 live), while Chun is shonpai (3 live). Which honor gets locked in pairs vs. discarded by defenders?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "W",
+        "title": "Discard West & Riichi on Chun",
+        "subtitle": "Shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "W",
+        "title": "Discard West & Stay Dama on Chun",
+        "subtitle": "6,400 pts",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "C",
+        "title": "Discard Chun & Stay Dama on West",
+        "subtitle": "6,400 pts",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Reach",
+        "tile": "C",
+        "title": "Discard Chun & Riichi on West",
+        "subtitle": "1-gire (2 live)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "D: Cut Chun & Riichi on West",
+    "verdict_sub": "Mid/late game 1-gire (2 live) honor beats shonpai (3 live) by +16 pp & +1,573 EV",
+    "trap_label": "A/B (Wait on shonpai 3-live Chun): 2 of 3 locked in West's hand",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "title": "A/B's Shonpai Honors Late Are Locked Up & Feared",
+        "body": "By Turn 11, shonpai yakuhai like A/B (wait on 3-live Chun) are heavily concentrated as opponent pairs/triplets or dead wall, and defenders refuse to discard shonpai dragons.",
+        "pond_index": 8
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "title": "1-Gire Guest Wind Gets Discarded Into Riichi",
+        "body": "Once 1 copy of West sits in Shimocha's pond (1-gire), opponents treat West as safe betaori (1.51% normal deal-in) and discard it into Player's Riichi tanki.",
+        "player_tile": "W"
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "title": "D (Riichi) Upgrades C (Dama 6,400) → 8,000+ Mangan",
+        "body": "T7–11 2-live Guest Wind wins 56.4% (+3,883 EV) vs. 40.4% (+2,310 EV) for 3-live Yakuhai. Unlike option C (staying Dama on West for 6,400), at ~39k in East with 0 opponent Riichis, declaring D (Riichi) on 1-gire West (56.4% win) still beats Dama by unlocking Mangan/Haneman while defenders discard 1-gire West (whereas against an existing Riichi at 40k+, a win is worth less to a leader, so the choice tips toward Dama or fold).",
+        "player_tile": "C"
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 0,
+        "role_tag": "SHIMOCHA · WEST · OPEN ×1 (HOLDING CHUN PAIR)",
+        "wait_label": "NOTEN · 1-SHANTEN",
+        "value_badge": "Holding Rd Rd: 2 of 3 remaining Chun were dead in West's hand"
+      },
+      {
+        "seat": 1,
+        "role_tag": "TOIMEN · NORTH · OPEN ×1",
+        "wait_label": "RYANMEN WAIT",
+        "value_badge": "Both remaining West tiles were live in the wall"
+      }
+    ],
+    "outcome_text": "Player cut Chun (West called Pon on it) and declared Riichi on 1-gire West. On the next cycle, East drew a West tile, saw 1 copy in West's pond, discarded it, and Player won an 8,000-pt Mangan Ron (39,000 → 47,000).",
+    "stat_preview": {
+      "headline": "T7–11: 2-Live Wind 56.4% (+3,883) vs. 3-Live Yakuhai 40.4% (+2,310)",
+      "sub": "T12+ Inversion: 40.9% (+2,579) vs. 21.3% (+648), nearly 4× Net EV"
+    }
+  },
+  "chart": {
+    "slide_title": "Mid-to-Late Honor Tanki Inversion: 1-Gire (2 Live) Beats Shonpai (3 Live) by Up to 4× EV",
+    "kpis": [
+      {
+        "room": "MID GAME (TURNS 7–11 · THIS HAND)",
+        "color": "#14B8A6",
+        "headline": "56.4% vs 40.4%",
+        "delta": "+16.0 pp · +1,573 EV",
+        "delta_good": true,
+        "sub": "2-Live Wind (+3,883) vs 3-Live Yakuhai (+2,310)"
+      },
+      {
+        "room": "LATE GAME (T12+ · GUEST WIND)",
+        "color": "#818CF8",
+        "headline": "41.4% vs 25.6%",
+        "delta": "+15.8 pp · +1,515 EV",
+        "delta_good": true,
+        "sub": "Even 1-Live (36.4% / +2,357) beats 3-Live"
+      },
+      {
+        "room": "LATE GAME (T12+ · YAKUHAI)",
+        "color": "#F59E0B",
+        "headline": "40.9% vs 21.3%",
+        "delta": "1.9× Win% · 4.0× Net EV",
+        "delta_good": true,
+        "sub": "2-Live (+2,579) vs 3-Live (+648) · 2.60M games"
+      }
+    ],
+    "svg": {
+      "title": "Riichi Honor Tanki Win Rate (%) & Net EV by Live Outs (2024–2026 · 20.27M Riichis)",
+      "x_max": 66,
+      "x_ticks": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "2 Live (1-Gire: Best)",
+          "color": "#34D399"
+        },
+        {
+          "label": "1 Live (2-Gire)",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "3 Live (Shonpai)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Mid Game (Turns 7–11): Guest Wind vs. Yakuhai",
+          "subtitle": "Player's exact Turn 11 choice: 2-live Guest Wind West vs. 3-live Yakuhai Chun",
+          "rows": [
+            {
+              "label": "Guest Wind · 1-Gire (2 live West)",
+              "value": 56.4,
+              "display": "56.4%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "+3,883 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Guest Wind · Shonpai (3 live)",
+              "value": 47.2,
+              "display": "47.2%",
+              "color": "#FB923C",
+              "tag": "+3,070 EV",
+              "tag_color": "#94A3B8"
+            },
+            {
+              "label": "Yakuhai · 1-Gire (2 live)",
+              "value": 54.7,
+              "display": "54.7%",
+              "color": "#14B8A6",
+              "bold": true,
+              "tag": "+3,619 EV",
+              "tag_color": "#14B8A6"
+            },
+            {
+              "label": "Yakuhai · Shonpai (3 live Chun)",
+              "value": 40.4,
+              "display": "40.4%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+2,310 EV",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "Late Game (Turns 12+): Inversion Widens (Even 1-Live Beats 3-Live)",
+          "subtitle": "Combined across Houou, Throne & Jade (2,604,187 games)",
+          "rows": [
+            {
+              "label": "Guest Wind · 1-Gire (2 live)",
+              "value": 41.4,
+              "display": "41.4%",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,630 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Guest Wind · 2-Gire (1 live)",
+              "value": 36.4,
+              "display": "36.4%",
+              "color": "#38BDF8",
+              "tag": "+2,357 EV",
+              "tag_color": "#38BDF8"
+            },
+            {
+              "label": "Guest Wind · Shonpai (3 live)",
+              "value": 25.6,
+              "display": "25.6%",
+              "color": "#F87171",
+              "tag": "+1,115 EV",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Yakuhai · 1-Gire (2 live)",
+              "value": 40.9,
+              "display": "40.9%",
+              "color": "#14B8A6",
+              "bold": true,
+              "tag": "+2,579 EV (4×)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Yakuhai · 2-Gire (1 live)",
+              "value": 35.8,
+              "display": "35.8%",
+              "color": "#818CF8",
+              "tag": "+2,227 EV",
+              "tag_color": "#818CF8"
+            },
+            {
+              "label": "Yakuhai · Shonpai (3 live)",
+              "value": 21.3,
+              "display": "21.3%",
+              "color": "#DC2626",
+              "bold": true,
+              "tag": "+648 EV",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Why: Late-game shonpai honors are disproportionately held in opponent pairs (3.22% deal-in fear), whereas 1-gire honors get discarded freely."
+    },
+    "controls": "2024–2026 combined Riichi tanki study (2,604,187 games / 20,266,822 Riichis across Houou, Throne & Jade), split by turn window (T7–11 vs. T12+), honor type, and live copies.",
+    "table_rule": "From Turn 7 onward, always pick a 1-gire (2 live) honor tanki over a shonpai (3 live) honor; in T12+, even a 2-gire (1 live) honor beats shonpai.",
+    "caveat": "In early game (Turns 1–6), 3-live Guest Winds still slightly edge 2-live (70.8% / +5,497 vs 69.5% / +4,981) because opponents have not yet locked pairs. At ~39k in East with 0 Riichis, 1-gire West Riichi (56.4% win) still beats Dama (6,400), whereas against an existing Riichi at 40k+, a win is worth less to a leader, so the choice tips toward Dama or fold.",
+    "provenance": "Source: discovery_full_2024_2026.txt (Part C [C3]) & mahjong_theories_report.md (Sec 2c #8) · 2024–2026 (2.60M games, 20.27M Riichis)."
+  },
+  "cheatsheet": {
+    "rule": "Turn 7+ honor tanki: prefer 1-gire (2 live) over shonpai (3 live).",
+    "metric": "56.4% vs 40.4% (+1,573 EV)"
+  }
+}

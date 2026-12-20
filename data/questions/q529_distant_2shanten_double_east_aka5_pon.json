@@ -1,0 +1,530 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-529",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "2-Shanten Dealer: Always Pon Double-East With Aka 5m",
+    "category": "CALLING · SLOW YAKUHAI RULE",
+    "finding_ref": "2+ dora study (+982 EV)",
+    "stat_family": "ck_yakuhai_distant_dora_gate",
+    "difficulty": "easy",
+    "difficulty_score": 32,
+    "difficulty_reason": "With Double-East (2 han) plus aka 5m (1 han = 5,800 Dealer), even a 2-shanten hand must Pon East immediately (+982 vs -7 EV)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010117gm-00a9-0000-a2ac8af3",
+    "date": "2022-01-01",
+    "round_index": 0,
+    "event_index": 15,
+    "log_url": "https://tenhou.net/0/?log=2022010117gm-00a9-0000-a2ac8af3"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 3,
+      "live_wall_remaining": 62,
+      "dora_indicators": [
+        "1s"
+      ],
+      "dora_tiles": [
+        "2s"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "E",
+      "offered_by_seat": 3
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "6m",
+          "6m",
+          "1p",
+          "2p",
+          "2s",
+          "3s",
+          "9s",
+          "9s",
+          "E",
+          "E",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "7m",
+          "9m",
+          "1p",
+          "2p",
+          "3p",
+          "5p",
+          "5p",
+          "6p",
+          "4s",
+          "5s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "8m",
+          "2p",
+          "2p",
+          "6p",
+          "2s",
+          "3s",
+          "4s",
+          "4s",
+          "8s",
+          "9s",
+          "F",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "3m",
+          "5m",
+          "5m",
+          "7m",
+          "9m",
+          "4p",
+          "0p",
+          "6p",
+          "3s",
+          "4s",
+          "0s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1, Turn 3 (62 live tiles left). Player (East Dealer, 25,000) holds 066m 12p 2399s East-East North-North (2-shanten, holding Double-East + aka 5m).",
+      "Kamicha discarded East. Calling Pon East locks 2 han (Double-East) + aka 5m = 5,800 Dealer value despite still being 2-shanten.",
+      "Many players hesitate to open a 2-shanten hand with 12p / 23s / 99s shapes; should you Pon East or Pass?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "DOUBLE-EAST + AKA 5m = 5,800 · PON"
+    },
+    "guided_hint": "Double-East (2 han) + aka 5m (1 han) removes the 2+ dora/3-han threshold: 2+ dora study gains +970 to +1,038 EV across all rooms.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Pon",
+        "tile": "E",
+        "title": "Pon East (cut 1p or 2p)",
+        "subtitle": "Double-East + aka 5m (5,800+) · 3 han worth opening at 2-shanten",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Pass",
+        "tile": "E",
+        "title": "Pass East (wait for shapes to improve)",
+        "subtitle": "Gives up +982 EV and risks losing the 3rd Double-East copy",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Call Pon East (Double-East + Aka 5m = 5,800)",
+    "verdict_sub": "High-value 2+ shanten yakuhai calls gain +970 to +1,038 pts EV vs passing (-7 to +37 EV) across Houou, Throne, and Jade.",
+    "trap_label": "Option B (Pass): forfeits a 5,800+ Dealer Double-East + aka 5m hand at Turn 3 when North-North & 66m/99s pairs still save Toitoi/Chiitoi or fast melds.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 1,
+        "title": "Double-East Gives Instant 2 Han",
+        "body": "In East 1 as Dealer, East counts for both seat and round wind (2 han), and Kamicha cut the first copy."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "0m",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "E"
+          }
+        ],
+        "title": "3-Han Base Value Unlocks Early Open",
+        "body": "With Double-East + aka 5m (5,800 pts base) plus 66m/99s/North-North pairs, opening is +982 EV."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "1p",
+        "title": "Cut 12p Penchan First",
+        "body": "Cutting 1p cuts the edge penchan while keeping aka 5m, 66m, 23s, 99s, and North-North live."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player called Pon East and cut 2p; Kamicha won a fast 12,000 Riichi off Player's 6s on Turn 9, yet the Turn-3 Pon East remains +982 EV.",
+    "stat_preview": {
+      "headline": "2+ Shanten Pon With 2+ Value: +982 vs -7 pts EV",
+      "sub": "Houou +982 · Throne +1,038 · Jade +970 pts"
+    }
+  },
+  "chart": {
+    "slide_title": "2+ Shanten Yakuhai Pon Gains +982 pts EV With 2+ Dora vs -245 EV & +3-4.7 pp Deal-In at 0 Dora",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+982 vs -245 pts",
+        "delta": "+4.13 pp deal (weak shapes)",
+        "delta_good": true,
+        "sub": "2+ dora (n = 258,199) vs 0 dora (n = 682,965) & <=12 ukeire"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+1,038 vs -223 pts",
+        "delta": "+4.65 pp deal (weak shapes)",
+        "delta_good": true,
+        "sub": "2+ dora (n = 266,315) vs 0 dora (n = 683,052) & <=12 ukeire negative"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+970 vs -181 pts",
+        "delta": "+3.84 pp deal (weak shapes)",
+        "delta_good": true,
+        "sub": "2+ dora (n = 1,174,800) vs 0 dora (n = 2,984,470) decides 2+ shanten"
+      }
+    ],
+    "svg": {
+      "title": "Net Call EV (pts): 2+ Shanten Yakuhai Pon With 2+ Dora vs 0 Dora (2022-25)",
+      "x_max": 1200,
+      "x_ticks": [
+        -400,
+        0,
+        400,
+        800,
+        1200
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "2+ Shanten Pon With 2+ Dora (Call)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "2+ Shanten Pon With 0 Dora (Negative EV / Deal-In Trap)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "2+ dora beats Pass +982 vs -7 EV; 0 dora stays -245 EV and <=12 ukeire adds +4.13 pp deal-in",
+          "rows": [
+            {
+              "label": "2+ dora (call)",
+              "value": 982,
+              "display": "+982 pts",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "CLEAR CALL",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "0 dora (negative EV)",
+              "value": -245,
+              "display": "-245 pts",
+              "color": "#F87171",
+              "tag": "+2.98 pp deal",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "2+ dora +1,038 vs +6 EV; <=12 ukeire adds +4.65 pp deal-in",
+          "rows": [
+            {
+              "label": "2+ dora (call)",
+              "value": 1038,
+              "display": "+1,038 pts",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "CLEAR CALL",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "0 dora (negative EV)",
+              "value": -223,
+              "display": "-223 pts",
+              "color": "#F87171",
+              "tag": "+4.65 pp deal",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "2+ dora +970 vs +37 EV; <=12 ukeire adds +3.84 pp deal-in",
+          "rows": [
+            {
+              "label": "2+ dora (call)",
+              "value": 970,
+              "display": "+970 pts",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "CLEAR CALL",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "0 dora (negative EV)",
+              "value": -181,
+              "display": "-181 pts",
+              "color": "#F87171",
+              "tag": "+3.84 pp deal",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Opening a 2+ shanten yakuhai hand without dora or shapes costs 3 safe fold tiles for a 1,000-pt hand while adding deal-in risk."
+    },
+    "controls": "2+ shanten hands with a yakuhai pair, split by held dora count (2+ dora vs 0 dora) and post-pon ukeire (<=12).",
+    "table_rule": "Call a 2+ shanten yakuhai pair when holding 2+ dora or Double-Wind + dora (+970 to +1,038 EV); pass 0-dora / weak-shape pairs.",
+    "caveat": "In South when trailing closely or chasing 2+ han Honitsu or Toitoi, even 1-dora 2-shanten pairs can become strong.",
+    "provenance": "Source: standard-theories.json (2022-25 2+ shanten yakuhai). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Open a 2-shanten yakuhai hand immediately when holding Double-Wind + dora or 2+ dora (+970 to +1,038 EV).",
+    "metric": "+982 vs -7 EV"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Pon",
+        "tile": "E",
+        "consumed": [
+          "E",
+          "E"
+        ],
+        "post_call_discard": "2p",
+        "tsumogiri": null
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -12000,
+        0,
+        0,
+        13000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "N",
+          "winner_role": "kamicha",
+          "target_seat": 0,
+          "target_wind": "E",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "6s",
+          "winning_turn": 9,
+          "winning_shape": "Ryanmen",
+          "han": 6,
+          "fu": 30,
+          "base_hand_points": 12000,
+          "actual_payment_received": 13000,
+          "deal_in_payment": 12000,
+          "yaku_names": [
+            "riichi",
+            "ippatsu",
+            "pinfu",
+            "tanyao",
+            "akadora"
+          ],
+          "ura_indicators": [
+            "C"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Pon(S0<-S3:E)",
+        "D(S0:2p)",
+        "T(S1:8p)",
+        "D(S1:1m)",
+        "T(S2:5p)",
+        "D(S2:8s)",
+        "T(S3:8s)",
+        "D(S3:9m)",
+        "T(S0:7s)",
+        "D(S0:1p)",
+        "T(S1:W)",
+        "D(S1:2m)"
+      ]
+    }
+  }
+}

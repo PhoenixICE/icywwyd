@@ -1,0 +1,668 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-839",
+  "meta": {
+    "section": "Riichi vs Dama",
+    "title": "South 4 4th (Furiten 3p/6p/9p): Why 700/1,300 Dama Must Declare Riichi",
+    "category": "RIICHI VS DAMA · SOUTH 4 FURITEN 4TH",
+    "finding_ref": "Standard Theories (South 4 4th Furiten Riichi: +44.5 pp) & Furiten Study (3-Sided (3+) / T1-8)",
+    "stat_family": "rd_south4_pass_tsumo_furiten",
+    "difficulty": "hard",
+    "difficulty_score": 72,
+    "difficulty_reason": "South 4 4th (11,500 vs 3rd Kamicha 20,600) with 9-live furiten 3p/6p/9p (3p in pond): 700/1,300 Dama reaches only 14,200 (4th), whereas Furiten Riichi reaches 19,500-23,500 (3rd) with Ippatsu/Ura.",
+    "placement_context": true
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022020520gm-00a9-0000-1902f5d4",
+    "date": "2022-02-05",
+    "round_index": 9,
+    "event_index": 66,
+    "log_url": "https://tenhou.net/0/?log=2022020520gm-00a9-0000-1902f5d4"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 4,
+      "round_label": "South 4",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 3,
+      "player_seat": 2,
+      "turn": 8,
+      "live_wall_remaining": 37,
+      "dora_indicators": [
+        "C"
+      ],
+      "dora_tiles": [
+        "P"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 28100,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5p",
+          "6p",
+          "7p",
+          "8p",
+          "9p",
+          "2s",
+          "2s",
+          "4s",
+          "4s",
+          "4s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "F",
+              "F",
+              "F"
+            ],
+            "called_tile": "F",
+            "from_seat": 1
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4p",
+          "7p"
+        ]
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20600,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "2p",
+          "2p",
+          "4p",
+          "4p",
+          "5p",
+          "1s",
+          "2s",
+          "2s",
+          "3s",
+          "6s",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 7,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "4m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 11500,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "1p",
+          "1p",
+          "4p",
+          "0p",
+          "6p",
+          "7p",
+          "8p",
+          "3s",
+          "4s",
+          "5s",
+          "5s"
+        ],
+        "drawn_tile": "4p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 39800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "0m",
+          "5m",
+          "7m",
+          "6p",
+          "9p",
+          "S",
+          "S",
+          "W",
+          "W",
+          "W",
+          "P",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "0s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 4 (Turn 8, 37 left). Player sits 4th at 11,500 (-9,100 behind 3rd Kamicha at 20,600; 2nd Toimen 28,100 with Hatsu; 1st Dealer Shimocha 39,800) and draws 4p with Dora Haku.",
+      "Cutting 5s (genbutsu to Dealer Shimocha) leaves a 9-live furiten 3p/6p/9p wait (3p is in Player pond, Tsumo-only) worth 700/1,300 (14,200 = still 4th) in Dama vs 1,300/2,600-3,000/6,000 on Furiten Riichi (Mangan/Haneman Tsumo overtakes Kamicha).",
+      "With 37 live tiles left, should you declare Furiten Riichi cutting 5s or stay Dama?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "SOUTH 4 4TH (-9,100) · FURITEN 3p/6p/9p · 9 LIVE TSUMO OUTS"
+    },
+    "guided_hint": "Check 11,500 + 2,700 = 14,200 vs Kamicha 19,900 on Dama Tsumo, compared with 2,000/4,000 (19,500 vs 18,600 = 3rd) on Furiten Riichi.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "5s",
+        "title": "Cut 5s & Declare Furiten Riichi",
+        "subtitle": "3p/6p/9p (9 live) · Mangan/Haneman Tsumo leaves 4th",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "5s",
+        "title": "Cut 5s & Stay Dama",
+        "subtitle": "700/1,300 Dama Tsumo leaves you 4th by 5,700",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 5s & Declare Furiten Riichi",
+    "verdict_sub": "A 700/1,300 Dama Tsumo (Option B) still ends 4th behind Kamicha (14,200 vs 19,900), whereas Furiten Riichi on 9-live 3p/6p/9p unlocks 2,000/4,000 (19,500 vs 18,600 = 3rd) and 3,000/6,000.",
+    "trap_label": "B (Stay Dama): stays at 2 han (700/1,300) on a 9-live furiten wait when only 4+ han Mangan leaves 4th",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "pond_index": 5,
+        "title": "3p in Pond Makes 3p/6p/9p Furiten (Need 2,000/4,000+)",
+        "body": "3p was discarded on Turn 6, so 3p/6p/9p can only win by Tsumo. With Pinfu + Aka 5p, Riichi + Tsumo + 1 Ippatsu/Ura reaches 2,000/4,000 (19,500 vs Kamicha 18,600 = 3rd)."
+      },
+      {
+        "pin": 2,
+        "seat": "kamicha",
+        "title": "82.6% Houou Furiten Riichi Rate When Extra Han Leaves 4th",
+        "body": "Option B cannot leave 4th even on Tsumo (14,200 vs 19,900). Houou 4ths pass losing Tsumo 93.4% and declare Furiten Riichi 82.6% when +1 han + Ura reaches 3rd."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player declared Furiten Riichi cutting 5s on Turn 8 and held tenpai (+3,000) to Exhaustive Draw.",
+    "stat_preview": {
+      "headline": "Houou South 4 4th Furiten Riichi: 82.6% When +1 Han Leaves 4th (3-Sided (3+) 45.74% Tsumo)",
+      "sub": "93.4% pass Tsumo that stays 4th; Furiten 3-Sided (3+) Riichi wins 45.74% (+3,305 nf EV) vs 29.28% Dama (+395)"
+    }
+  },
+  "chart": {
+    "slide_title": "South 4 4th Place Furiten / Pass-Tsumo Rule: +44.5 pp Riichi Rise When Extra Han Leaves 4th",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "82.6% vs 38.0%",
+        "delta": "+44.5 pp Riichi rate (93.4% pass Tsumo)",
+        "delta_good": true,
+        "sub": "n=189 vs 247 · Furiten 3-Sided (3+) Riichi 45.74% (+3,305 nf EV, 4th 26.24%) vs Dama 29.28% (+395)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "75.7% vs 41.8%",
+        "delta": "+33.9 pp Riichi rate (85.5% pass Tsumo)",
+        "delta_good": true,
+        "sub": "n=224 vs 240 · Furiten 3-Sided (3+) Riichi 39.11% (+2,503 nf EV) vs Dama 30.67% (+821)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "68.9% vs 44.0%",
+        "delta": "+24.9 pp Riichi rate (74.4% pass Tsumo)",
+        "delta_good": true,
+        "sub": "n=949 vs 1,106 · Furiten 3-Sided (3+) Riichi 41.95% (+2,774 nf EV) vs Dama 27.40% (non-final EV only)"
+      }
+    ],
+    "svg": {
+      "title": "South 4 4th Place Furiten Riichi Rate (%): Extra Han Leaves 4th vs Still Short",
+      "x_max": 100,
+      "x_ticks": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Riichi Can Leave 4th",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Riichi Still Falls Short",
+          "color": "#64748B"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n=357 vs 1,526)",
+          "subtitle": "93.4% pass Tsumo leaving 4th · Furiten T1-8: 43.10% (+2,683) Riichi vs 40.89% (+1,259) Dama",
+          "rows": [
+            {
+              "label": "Riichi + Ura Can Leave 4th",
+              "value": 82.56,
+              "display": "82.6%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "+44.5 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Riichi Still Falls Short",
+              "value": 38.05,
+              "display": "38.0%",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (n=360 vs 1,209)",
+          "subtitle": "85.5% pass Tsumo leaving 4th · Furiten T1-8: 39.91% (+2,147) Riichi vs 43.24% (+2,005) Dama",
+          "rows": [
+            {
+              "label": "Riichi + Ura Can Leave 4th",
+              "value": 75.71,
+              "display": "75.7%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "+33.9 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Riichi Still Falls Short",
+              "value": 41.83,
+              "display": "41.8%",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (n=1,284 vs 4,569)",
+          "subtitle": "74.4% pass Tsumo leaving 4th · Furiten T1-8: 46.81% (+2,905) Riichi vs 37.79% (non-final EV only)",
+          "rows": [
+            {
+              "label": "Riichi + Ura Can Leave 4th",
+              "value": 68.94,
+              "display": "68.9%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "+24.9 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Riichi Still Falls Short",
+              "value": 43.99,
+              "display": "44.0%",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
+            }
+          ]
+        }
+      ],
+      "footnote": "93.4% of Houou 4th seats pass a Tsumo leaving them 4th, and 82.6% declare Furiten Riichi when +1 han leaves 4th. Across closed Furiten 3-Sided (3+) hands, Riichi wins 45.74% Tsumo (+3,305 nf EV) vs 29.28% (+395) Dama (Dama retains 4.94% Ron via wait shifts)."
+    },
+    "controls": "standard-theories.json (South 4 4th Pass-Tsumo / Furiten Riichi) & Furiten Riichi vs Dama Study (docs, 3-Sided (3+) / T1-8); Jade reports non-final EV only.",
+    "table_rule": "In South 4 4th place, never take a Dama win that leaves you 4th: pass losing Tsumo or declare Furiten Riichi whenever +1 han plus ura-dora can overtake 3rd.",
+    "caveat": "In T1-8, Furiten Riichi lifts EV over Dama (+2,683 vs +1,259 Houou, +2,147 vs +2,005 Throne, +2,905 vs +1,250 Jade); stay Dama only if even Riichi + Tsumo + Ura falls short or a fast wait shift gives a clean Haneman route.",
+    "provenance": "Source: standard-theories.json & Furiten Riichi vs Dama Study (docs, 2022-2026) · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "South 4 4th: pass Tsumo that leaves you 4th (93.4%); declare Furiten Riichi (+44.5 pp) when it can leave 4th.",
+    "metric": "82.6% vs 38.0% Riichi (Houou)"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "5s",
+        "tsumogiri": false
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        -1000,
+        -1000,
+        3000,
+        -1000
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "Reach(S2)",
+        "D(S2:5s)",
+        "ReachAccepted(S2)",
+        "T(S3:9p)",
+        "D(S3:S)",
+        "T(S0:4m)",
+        "D(S0:4m_)",
+        "T(S1:3p)",
+        "D(S1:1s)",
+        "T(S2:E)",
+        "D(S2:E_)",
+        "T(S3:6p)"
+      ]
+    }
+  }
+}

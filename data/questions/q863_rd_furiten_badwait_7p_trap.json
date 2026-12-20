@@ -1,0 +1,698 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-863",
+  "meta": {
+    "section": "Riichi vs Dama",
+    "title": "Furiten 7p Kanchan (0 Dora): Never Declare Riichi on a 3-Live Furiten Bad Wait",
+    "category": "RIICHI VS DAMA · FURITEN 3-SIDED vs BAD WAIT",
+    "finding_ref": "Furiten Study (2022-2026): BadWait (1) Furiten Dama 25.38% (+699 EV) vs Riichi 0.00% (-425 EV)",
+    "stat_family": "rd_furiten_3menchan_vs_badwait",
+    "difficulty": "hard",
+    "difficulty_score": 72,
+    "difficulty_reason": "East 1 Turn 8 furiten 7p kanchan (7p in pond, 0 dora, 300/500 Tsumo): locking a 3-live furiten kanchan into Riichi yields a weak 1-han Tsumo-only trap; stay Dama or break 6p toward 1s-9s."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010411gm-00a9-0000-fb9a713e",
+    "date": "2022-01-04",
+    "round_index": 0,
+    "event_index": 58,
+    "log_url": "https://tenhou.net/0/?log=2022010411gm-00a9-0000-fb9a713e"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 2,
+      "turn": 8,
+      "live_wall_remaining": 41,
+      "dora_indicators": [
+        "9p"
+      ],
+      "dora_tiles": [
+        "1p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "8m",
+          "9m",
+          "1p",
+          "1p",
+          "9p",
+          "9p",
+          "1s",
+          "2s",
+          "2s",
+          "7s",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "4s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "0m",
+          "6m",
+          "7m",
+          "2p",
+          "3p",
+          "6p",
+          "7p",
+          "0s",
+          "5s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "E",
+              "E",
+              "E"
+            ],
+            "called_tile": "E",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "6m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "9d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6p",
+          "8p",
+          "1s",
+          "2s",
+          "3s",
+          "4s",
+          "5s",
+          "6s",
+          "6s",
+          "7s",
+          "8s",
+          "8s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": "8p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "3m",
+          "4m",
+          "7m",
+          "7m",
+          "1p",
+          "1p",
+          "6p",
+          "7p",
+          "8p",
+          "7s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 7,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1 (Turn 8, 41 left). Player sits 3rd at 25,000 (Kamicha at 25,000 with East pon) and draws 8p with Dora 1p.",
+      "Cutting 9s or 6s reaches tenpai on a 3-live furiten 7p kanchan (7p is in Player pond, 0 dora, 300/500 Tsumo), whereas cutting 6p breaks the furiten kanchan cleanly toward a wide souzu hand.",
+      "Facing a 3-live furiten 7p kanchan with 0 dora, what is the best discipline?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "FURITEN 7p KANCHAN · 0 DORA · NEVER LOCK BAD FURITEN"
+    },
+    "guided_hint": "Check why declaring Riichi on a 3-live 0-dora furiten kanchan (300/500 Tsumo-only) is a trap compared with breaking 6p or staying Dama.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "6p",
+        "title": "Cut 6p & Fold / Shift",
+        "subtitle": "Breaks furiten 7p kanchan for wide souzu upgrades",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "9s",
+        "title": "Cut 9s & Stay Dama",
+        "subtitle": "Holds furiten 7p Dama to shift on 5p/9p/4s/7s",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Reach",
+        "tile": "9s",
+        "title": "Cut 9s & Declare Furiten Riichi",
+        "subtitle": "Locks 3-live 0-dora furiten 7p (1,300 Tsumo trap)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 6p & Fold / Shift",
+    "verdict_sub": "Declaring Option C (Furiten Riichi) locks a 0-dora 3-live furiten 7p kanchan into a weak 1,300 Tsumo-only hand, whereas cutting 6p (safe vs pond 6p, breaking tenpai for souzu ryanmen/Ittsu) or Option B (Dama shift) keeps open upgrades.",
+    "trap_label": "C (Furiten Riichi): locks into a 3-live 0-dora furiten 7p kanchan with zero Ron wins and low Tsumo return",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "pond_index": 3,
+        "title": "7p in Pond Locks Out Ron on a 0-Dora Kanchan",
+        "body": "7p was cut on Turn 4 and 4p on Turn 3. Locking Option C onto 3-live furiten 7p yields only 1,300 Tsumo while risking deal-ins into Kamicha (East pon)."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "6p",
+        "title": "6p Break (or Option B Dama) Keeps Souzu + Safety",
+        "body": "Cutting 6p (already in your pond) moves toward 4s/7s/6s/9s souzu ryanmen/Ittsu without locking a furiten bad wait (Option B Dama also shifts on 5p/9p/4s/7s draws)."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player avoided Option C and cut 6p on Turn 8 to leave the furiten kanchan (later dealing 4p for 3,900 into Kamicha East Aka 5).",
+    "stat_preview": {
+      "headline": "Furiten BadWait (1): Dama Wins 25.38% (+699 nf EV) vs Riichi 0.00% (-425)",
+      "sub": "Unlike Non-Furiten BadWait (1) Riichi (43.39% win), Furiten BadWait (1) Riichi locks out Dama wait shifts (12.88% Ron)"
+    }
+  },
+  "chart": {
+    "slide_title": "Furiten BadWait (1) vs 3-Sided (3+): Never Lock a Furiten Kanchan Into Riichi (-425 vs +699 EV)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "25.38% Dama vs 0.00% Riichi",
+        "delta": "+699 vs -425 nf EV (12.88% Dama Ron) · 4th 23.86% vs 29.41%",
+        "delta_good": true,
+        "sub": "Furiten BadWait (1) Dama n=264 vs Riichi n=17 · Non-Furiten Control Riichi 43.39% (+2,176)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "25.27% Dama vs 16.67% Riichi",
+        "delta": "+1,129 vs -33 nf EV (12.45% Dama Ron)",
+        "delta_good": true,
+        "sub": "Furiten BadWait (1) Dama n=273 vs Riichi n=24 · Non-Furiten Control Riichi 44.32% (+2,291)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "20.90% Dama vs 16.67% Riichi",
+        "delta": "11.07% Dama Ron vs 0.00% Riichi Ron (Dama n=244, Riichi n=18)",
+        "delta_good": true,
+        "sub": "Furiten BadWait (1) nf EV: +402 Dama vs +2,680 Riichi (small n=18) · reports non-final EV only"
+      }
+    ],
+    "svg": {
+      "title": "Furiten BadWait (1) Win Rate (%) vs. Non-Furiten Control Across 3 Rooms",
+      "x_max": 52,
+      "x_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Furiten BadWait (1) · Dama (Allows Shift & Fold)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Furiten BadWait (1) · Riichi (Locked Tsumo-Only)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Non-Furiten Control · Riichi (BadWait (1))",
+          "color": "#818CF8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (Furiten Dama n=264 · Riichi n=17 · Non-Furiten n=40,192)",
+          "subtitle": "Furiten BadWait (1) nf EV: +699 Dama vs -425 Riichi · Deal-in 13.26% vs 17.65%",
+          "rows": [
+            {
+              "label": "Furiten BadWait (1) · Dama",
+              "value": 25.38,
+              "display": "25.38%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "+699 nf EV (12.88% Ron)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Furiten BadWait (1) · Riichi",
+              "value": 0,
+              "display": "0.00%",
+              "color": "#F87171",
+              "tag": "-425 nf EV (29.41% 4th)",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Non-Furiten Control · Riichi",
+              "value": 43.39,
+              "display": "43.39%",
+              "color": "#818CF8",
+              "tag": "+2,176 nf EV",
+              "tag_color": "#818CF8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (Furiten Dama n=273 · Riichi n=24 · Non-Furiten n=36,075)",
+          "subtitle": "Furiten BadWait (1) nf EV: +1,129 Dama vs -33 Riichi · Deal-in 10.62% vs 25.00%",
+          "rows": [
+            {
+              "label": "Furiten BadWait (1) · Dama",
+              "value": 25.27,
+              "display": "25.27%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "+1,129 nf EV (12.45% Ron)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Furiten BadWait (1) · Riichi",
+              "value": 16.67,
+              "display": "16.67%",
+              "color": "#F87171",
+              "tag": "-33 nf EV (25.00% deal-in)",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Non-Furiten Control · Riichi",
+              "value": 44.32,
+              "display": "44.32%",
+              "color": "#64748B",
+              "tag": "+2,291 nf EV",
+              "tag_color": "#94A3B8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (Furiten Dama n=244 · Riichi n=18 · Non-Furiten n=32,870)",
+          "subtitle": "Jade reports non-final EV rather than 4th rate · Furiten Dama +402 vs Riichi +2,680 (small n=18)",
+          "rows": [
+            {
+              "label": "Furiten BadWait (1) · Dama",
+              "value": 20.9,
+              "display": "20.90%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "+402 nf EV (11.07% Ron)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Furiten BadWait (1) · Riichi",
+              "value": 16.67,
+              "display": "16.67%",
+              "color": "#F87171",
+              "tag": "16.67% Tsumo (n=18)",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Non-Furiten Control · Riichi",
+              "value": 44.53,
+              "display": "44.53%",
+              "color": "#64748B",
+              "tag": "+2,299 nf EV",
+              "tag_color": "#94A3B8"
+            }
+          ]
+        }
+      ],
+      "footnote": "While Non-Furiten BadWait (1) Riichi wins 43.39% in Houou, Furiten BadWait (1) Riichi drops to 0.00% (-425 nf EV, 17 rare cases) vs Dama 25.38% (12.88% Ron via shift, +699 nf EV)."
+    },
+    "controls": "Furiten Riichi vs Dama Study (docs, 2022-2026): uncontested closed discard-furiten BadWait (1) vs Non-Furiten Control (score>=1,000, live_wall>=4); Jade reports non-final EV only.",
+    "table_rule": "Never declare Riichi on a 0-dora furiten kanchan/penchan when draws remain: break tenpai or stay Dama to shift out of furiten rather than locking Tsumo-only.",
+    "caveat": "Even in Throne (+1,129 Dama vs -33 Riichi) and Houou (+699 vs -425), Furiten BadWait (1) strongly favors Dama or folding; only Furiten 3-Sided (3+) flips to Riichi (45.74% win).",
+    "provenance": "Source: Furiten Riichi vs Dama Study (docs, 2022-2026) · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Furiten BadWait (1): never declare Riichi (0.00% win, -425 nf EV Houou); stay non-furiten, shift in Dama (25.38%), or fold.",
+    "metric": "25.38% Dama vs 0.00% Riichi"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "6p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        3900,
+        -3900,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "S",
+          "winner_role": "kamicha",
+          "target_seat": 2,
+          "target_wind": "W",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "4p",
+          "winning_turn": 13,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 3900,
+          "actual_payment_received": 3900,
+          "deal_in_payment": 3900,
+          "yaku_names": [
+            "yakuhai_round_e",
+            "akadora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:6p)",
+        "T(S3:6m)",
+        "D(S3:3m)",
+        "T(S0:5p)",
+        "D(S0:6m)",
+        "T(S1:2p)",
+        "D(S1:2p_)",
+        "T(S2:2m)",
+        "D(S2:8p)",
+        "T(S3:1s)",
+        "D(S3:1s_)",
+        "T(S0:3s)"
+      ]
+    }
+  }
+}

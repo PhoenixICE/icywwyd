@@ -1,0 +1,803 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-428",
+  "meta": {
+    "title": "Wait Quality: 11 Ukeire Beats 12 Ukeire",
+    "category": "OFFENSE",
+    "finding_ref": "Replay Census (2024)",
+    "section": "Wait Selection & Shape",
+    "stat_family": "ws_projected_1shanten_wait_quality",
+    "difficulty": "hard"
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010315gm-00a9-0000-4177efe1",
+    "date": "2022-01-03",
+    "round_index": 8,
+    "event_index": 70,
+    "log_url": "https://tenhou.net/0/?log=2022010315gm-00a9-0000-4177efe1"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 3,
+      "round_label": "South 3",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 2,
+      "player_seat": 2,
+      "turn": 10,
+      "live_wall_remaining": 35,
+      "dora_indicators": [
+        "4s"
+      ],
+      "dora_tiles": [
+        "5s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 23100,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "6m",
+          "7m",
+          "9m",
+          "9m",
+          "1p",
+          "2p",
+          "3p",
+          "6p",
+          "8p",
+          "2s",
+          "4s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 31800,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "6m",
+          "6m",
+          "5p",
+          "7p",
+          "1s",
+          "1s",
+          "0s",
+          "5s",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "2s",
+              "2s",
+              "2s"
+            ],
+            "called_tile": "2s",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 32000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "5m",
+          "3s",
+          "3s",
+          "5s",
+          "6s",
+          "8s",
+          "8s",
+          "9s",
+          "9s",
+          "E",
+          "E",
+          "E"
+        ],
+        "drawn_tile": "8s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 13100,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "8m",
+          "8m",
+          "1p",
+          "1p",
+          "6p",
+          "6p",
+          "1s",
+          "4s",
+          "4s",
+          "6s",
+          "6s",
+          "N",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 3, Turn 10 (35 live left). Leading 32,000 vs 31,800, holding 345m, 33568899s, and East triplet.",
+      "Cutting 6s keeps two pairs plus 89s/33s, while cutting 9s keeps 56s ryanmen with 3388s.",
+      "Which 1-shanten discard do you choose?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "1-SHANTEN: UKEIRE VS WAIT QUALITY"
+    },
+    "guided_hint": "Compare raw ukeire against the quality of the final tenpai waits each cut leaves.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "6s",
+        "title": "Cut 6s",
+        "subtitle": "Keeps 3358899s in souzu",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "9s",
+        "title": "Cut 9s",
+        "subtitle": "Keeps 3356889s in souzu",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "recommended_option": "B",
+    "verdict_headline": "B: Cut 9s for 5.82 average wait outs",
+    "verdict_sub": "Raw ukeire favors Option A (12 vs 11), yet cutting 6s leaves 3358899s - locking into low-out shanpon or kanchan waits (3.08 average outs). Cutting 9s (Option B) gives up just one 9s draw to keep 56s ryanmen on 4s-7s (5.82 average outs). At equal 8-15 ukeire, 5+ outs beat <3 outs across all 3 rooms.",
+    "trap_label": "Option A chases 12 raw ukeire while lowering final wait quality",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "9s",
+        "title": "Cut 9s for 5.82 average wait outs",
+        "body": "Keeps 335688s so drawing 3s or 8s yields a clean 4s-7s ryanmen."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "6s",
+        "title": "Option A drops to 3.08 average outs",
+        "body": "One extra 9s ukeire leaves weak waits on 3s/8s/9s or 5s at tenpai."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the real game, Player discarded 9s. Shimocha (South) won by Ron on 1s from Kamicha (North) (2 han / 25 fu, 1,600 pts [Chiitoi]).",
+    "stat_preview": {
+      "headline": "9.45% vs 8.18% Houou (9.76% vs 5.48% Throne)",
+      "sub": "Replay Census 2024 (5+ vs <3 average outs)"
+    },
+    "speaker_notes": "Giving up 1 ukeire at 1-shanten to raise final wait outs from 3.08 to 5.82 wins across Houou, Throne, and Jade."
+  },
+  "chart": {
+    "slide_title": "Empirical Proof: Wait-Quality vs Raw Ukeire (Replay Census 2024)",
+    "kpis": [
+      {
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "9.45% vs 8.18%",
+        "delta": "+1.28 pp win",
+        "delta_good": true,
+        "sub": "2024 push win (n = 47,594 vs 1,825)"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "9.76% vs 5.48%",
+        "delta": "+4.28 pp win",
+        "delta_good": true,
+        "sub": "2024 push win (n = 74,151 vs 3,331)"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "9.43% vs 5.71%",
+        "delta": "+3.72 pp win",
+        "delta_good": true,
+        "sub": "2024 push win (n = 228,938 vs 12,574)"
+      }
+    ],
+    "svg": {
+      "title": "Equal 8-15 Ukeire Push Win Rate: 5+ Wait Outs vs <3 Wait Outs (%)",
+      "x_max": 12,
+      "x_ticks": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "5+ average wait outs",
+          "color": "#34D399"
+        },
+        {
+          "label": "<3 average wait outs",
+          "color": "#F43F5E"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou Houou (2024)",
+          "subtitle": "n = 47,594 vs 1,825",
+          "rows": [
+            {
+              "label": "5+ outs",
+              "value": 9.45,
+              "display": "9.45%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+1.28 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "<3 outs",
+              "value": 8.18,
+              "display": "8.18%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (2024)",
+          "subtitle": "n = 74,151 vs 3,331",
+          "rows": [
+            {
+              "label": "5+ outs",
+              "value": 9.76,
+              "display": "9.76%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+4.28 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "<3 outs",
+              "value": 5.48,
+              "display": "5.48%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (2024)",
+          "subtitle": "n = 228,938 vs 12,574",
+          "rows": [
+            {
+              "label": "5+ outs",
+              "value": 9.43,
+              "display": "9.43%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+3.72 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "<3 outs",
+              "value": 5.71,
+              "display": "5.71%",
+              "color": "#F43F5E"
+            }
+          ]
+        }
+      ]
+    },
+    "controls": "2024 Replay Census 1-shanten hands matched at 8-15 ukeire comparing 5+ final wait outs against <3 outs.",
+    "table_rule": "At equal or near-equal 1-shanten ukeire, take the cut giving 5+ average final wait outs.",
+    "caveat": "Only prefer the narrower shape when it adds a large ukeire lead or keeps critical dora.",
+    "provenance": "Replay Census (2024): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
+  },
+  "cheatsheet": {
+    "rule": "At 1-shanten, sacrifice 1 ukeire when that cut lifts final tenpai from <3.5 to 5+ outs.",
+    "metric": "9.76% vs 5.48% Throne (+4.28 pp)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9s",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "E",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "9s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        -1600,
+        0,
+        1600
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "S",
+          "winner_role": "shimocha",
+          "target_seat": 1,
+          "target_wind": "N",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "1s",
+          "winning_turn": 12,
+          "winning_shape": "Chiitoitsu",
+          "han": 2,
+          "fu": 25,
+          "base_hand_points": 1600,
+          "actual_payment_received": 1600,
+          "deal_in_payment": 1600,
+          "yaku_names": [
+            "chiitoitsu"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:9s)",
+        "T(S3:8s)",
+        "D(S3:8s_)",
+        "Pon(S2<-S3:8s)",
+        "D(S2:9s)",
+        "T(S3:N)",
+        "D(S3:P)",
+        "T(S0:W)",
+        "D(S0:W_)",
+        "T(S1:3s)",
+        "D(S1:1s)",
+        "Hora(S3<-S1:1s)"
+      ]
+    }
+  }
+}

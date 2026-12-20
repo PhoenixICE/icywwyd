@@ -1,0 +1,775 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-258",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Outer-to-Inner Cut on 1s->2s: Two Steps Inside (4s) Beats One Step on 3s",
+    "category": "ORDERED DOUBLE-TEDASHI",
+    "finding_ref": "discovery_full_2024_2026.txt [3]",
+    "stat_family": "dr_ordered_double_tedashi",
+    "difficulty": "hard",
+    "difficulty_score": 74,
+    "difficulty_reason": "After outer-to-inner cuts on 1s->2s, the 1-step neighbor (3s) rises to 10.43% Houou, while 2 steps inside (4s) drops to 7.12% (-3.31 pp)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022012419gm-00a9-0000-31238d4e",
+    "date": "2022-01-24",
+    "round_index": 2,
+    "event_index": 48,
+    "log_url": "https://tenhou.net/0/?log=2022012419gm-00a9-0000-31238d4e"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 1,
+      "riichi_sticks": 2,
+      "dealer_seat": 1,
+      "player_seat": 0,
+      "turn": 6,
+      "live_wall_remaining": 46,
+      "dora_indicators": [
+        "7p"
+      ],
+      "dora_tiles": [
+        "8p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 22200,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "5m",
+          "5m",
+          "7m",
+          "8m",
+          "9m",
+          "9m",
+          "2p",
+          "3p",
+          "6p",
+          "7p",
+          "7p",
+          "3s",
+          "4s"
+        ],
+        "drawn_tile": "7m",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 22800,
+        "rank": 2,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 6,
+          "declaration_tile": "W",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "6m",
+          "6m",
+          "8p",
+          "8p",
+          "S",
+          "S",
+          "W",
+          "W",
+          "P",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "P"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 30200,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "6m",
+          "7p",
+          "9p",
+          "2s",
+          "3s",
+          "4s",
+          "6s",
+          "8s",
+          "S",
+          "S",
+          "F",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 22800,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "8m",
+          "2p",
+          "3p",
+          "4p",
+          "5p",
+          "8p",
+          "0s",
+          "5s",
+          "9s",
+          "9s",
+          "9s",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 2, 1 Honba, 2 Kyotaku, Turn 6 (46 live tiles left). Player (North, 4th, 22,200) is closed 1-shanten with no genbutsu, no suji, and no safe honors against Shimocha's Turn-6 Ippatsu Riichi (tedashi *West).",
+      "Shimocha discarded 1s tedashi (Turn 2) followed by 2s tedashi (Turn 3), cutting outer to inner in Souzu. Both 4s (1 out) and 3s (1 out) are non-dora (Dora is 8p).",
+      "Both 4s and 3s keep 2-shanten. Which tile is safer?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "OUTER->INNER TEDASHI ON 1s->2s"
+    },
+    "guided_hint": "When a hand cuts 1s then 2s inward, ask whether the remaining shape waits 1 step or 2 steps from 2s.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Discard 3s",
+        "subtitle": "One step inside 1s->2s (1 out)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Discard 4s",
+        "subtitle": "Two steps inside 1s->2s (1 out)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Discard 4s",
+    "verdict_sub": "After outer-to-inner cuts on 1s->2s, 2 steps inside (4s) is 7.12% Houou vs 10.43% for 1 step inside (A: 3s, -3.31 pp).",
+    "trap_label": "A (3s, 1 step inside 1s->2s): 10.43% Houou (10.86% Jade, 10.50% Throne)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "pond_index": 1,
+        "extra_targets": [
+          {
+            "seat": "shimocha",
+            "pond_index": 2
+          }
+        ],
+        "title": "Outer-to-Inner Cut on 1s -> 2s",
+        "body": "Cutting outer to inner on 1s -> 2s leaves the 1-step connector (A: 3s) at 10.43% Houou while cutting 2 steps inside (4s) down to 7.12%."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "4s",
+        "title": "Cut 2-Step Tile 4s Over 1-Step Tile 3s",
+        "body": "Even though 4s sits closer to the middle than 3s, outer-to-inner order makes 4s 3.31 pp safer."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "SHIMOCHA · EAST · RIICHI #1",
+        "wait_label": "SINGLE WAIT (Wh)",
+        "value_badge": "Riichi closed hand"
+      }
+    ],
+    "outcome_text": "In the real game, Player discarded 9m and passed cleanly. Player won by Tsumo on 5p for 4,000 pts (Riichi, Tsumo, Aka dora).",
+    "stat_preview": {
+      "headline": "Outer->Inner Double Tedashi: 2 Steps Inside 7.12% vs 1 Step Inside 10.43%",
+      "sub": "-3.31 pp Houou (Houou n = 2,553,336 Riichis; 3-room n = 218,108 vs 244,935)"
+    }
+  },
+  "chart": {
+    "slide_title": "Outer-to-Inner Double Tedashi: 2 Steps Inside Is Over 3 pp Safer Than 1 Step Inside",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "7.12% vs 10.43%",
+        "delta": "-3.31 pp safer +2 steps",
+        "delta_good": true,
+        "sub": "n = 2,553,336 Riichis (3-room n = 218,108 / 244,935)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "7.04% vs 10.50%",
+        "delta": "-3.46 pp safer +2 steps",
+        "delta_good": true,
+        "sub": "n = 2,380,709 Riichis (311,461 games)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "7.63% vs 10.86%",
+        "delta": "-3.23 pp safer +2 steps",
+        "delta_good": true,
+        "sub": "n = 15,332,777 Riichis (1,953,416 games)"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Rate (%) After Ordered Double-Tedashi",
+      "x_max": 12,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Outer->Inner +2 Steps",
+          "color": "#34D399"
+        },
+        {
+          "label": "Outer->Inner +1 Step",
+          "color": "#F87171"
+        },
+        {
+          "label": "Inner->Outer +1 Step (Control)",
+          "color": "#94A3B8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "2024-2026 Houou (n = 2,553,336 Riichis)",
+          "rows": [
+            {
+              "label": "Outer->Inner +2 Steps",
+              "value": 7.12,
+              "display": "7.12%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "-3.31 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Outer->Inner +1 Step",
+              "value": 10.43,
+              "display": "10.43%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Inner->Outer +1 Step",
+              "value": 8.62,
+              "display": "8.62%",
+              "color": "#94A3B8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "2024-2026 Throne (n = 2,380,709 Riichis)",
+          "rows": [
+            {
+              "label": "Outer->Inner +2 Steps",
+              "value": 7.04,
+              "display": "7.04%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "-3.46 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Outer->Inner +1 Step",
+              "value": 10.5,
+              "display": "10.50%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Inner->Outer +1 Step",
+              "value": 8.72,
+              "display": "8.72%",
+              "color": "#94A3B8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "2024-2026 Jade (n = 15,332,777 Riichis)",
+          "rows": [
+            {
+              "label": "Outer->Inner +2 Steps",
+              "value": 7.63,
+              "display": "7.63%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "-3.23 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Outer->Inner +1 Step",
+              "value": 10.86,
+              "display": "10.86%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Inner->Outer +1 Step",
+              "value": 8.62,
+              "display": "8.62%",
+              "color": "#94A3B8"
+            }
+          ]
+        }
+      ],
+      "footnote": "3-room combined n = 218,108 (+2 steps) vs 244,935 (+1 step); matched +2 baseline is 10.82% Houou (n = 845,581)."
+    },
+    "controls": "2024-2026 consecutive same-suit tedashi pairs across 2.60M games.",
+    "table_rule": "After outer-to-inner tedashi (e.g. 9->8 or 1->2), cut 2 steps inside (6/4) ahead of 1 step inside (7/3).",
+    "caveat": "Inner-to-outer order (8->9 or 2->1) keeps +1 step at 8.62% instead of 10.43%.",
+    "provenance": "Source: discovery_full_2024_2026.txt [3] · 2024-2026."
+  },
+  "cheatsheet": {
+    "rule": "Outer->inner double-tedashi: +2 steps (7.12%) beats +1 step (10.43%).",
+    "metric": "7.12% vs 10.43% Houou (-3.31 pp)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "0m",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9m",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "9m",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        7300,
+        -2100,
+        -1100,
+        -1100
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "N",
+          "winner_role": "player",
+          "target_seat": 0,
+          "target_wind": "N",
+          "target_role": "player",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "5p",
+          "winning_turn": 11,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 4000,
+          "actual_payment_received": 7300,
+          "yaku_names": [
+            "riichi",
+            "tsumo",
+            "akadora"
+          ],
+          "ura_indicators": [
+            "7s"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:9m)",
+        "T(S1:9p)",
+        "D(S1:9p_)",
+        "T(S2:4m)",
+        "D(S2:9p)",
+        "T(S3:7s)",
+        "D(S3:9s)",
+        "T(S0:4s)",
+        "D(S0:3s)",
+        "T(S1:9m)",
+        "D(S1:9m_)",
+        "T(S2:1s)"
+      ]
+    }
+  }
+}

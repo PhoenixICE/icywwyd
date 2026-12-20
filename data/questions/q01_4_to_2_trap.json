@@ -1,0 +1,604 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-01",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "The 4 → *2 Riichi-Tile Trap",
+    "category": "RIICHI READING",
+    "finding_ref": "Finding 2",
+    "stat_family": "reverse_order_4_to_2",
+    "difficulty": "medium",
+    "difficulty_score": 54,
+    "difficulty_reason": "Counter-intuitive suji inversion: 4p -> *2p tedashi turns suji 1p into a 9.31% shanpon trap while 7p drops to 2.38%."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024041016gm-00a9-0000-a8502194",
+    "date": "2024-04-10",
+    "round_index": 5,
+    "event_index": 46,
+    "log_url": "https://tenhou.net/0/?log=2024041016gm-00a9-0000-a8502194"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 2,
+      "turn": 6,
+      "live_wall_remaining": 47,
+      "dora_indicators": [
+        "4m"
+      ],
+      "dora_tiles": [
+        "5m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 9900,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "3m",
+          "0m",
+          "9m",
+          "9m",
+          "1p",
+          "2s",
+          "2s",
+          "3s",
+          "3s",
+          "7s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 28300,
+        "rank": 2,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 6,
+          "declaration_tile": "2p",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "8m",
+          "1p",
+          "1p",
+          "7p",
+          "8p",
+          "9p",
+          "0s",
+          "6s",
+          "7s",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "1p",
+          "N"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 26300,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "4m",
+          "7m",
+          "7m",
+          "1p",
+          "3p",
+          "3p",
+          "0p",
+          "6p",
+          "6p",
+          "7p",
+          "9p",
+          "C"
+        ],
+        "drawn_tile": "4m",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 34500,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "6m",
+          "8m",
+          "5p",
+          "6p",
+          "8p",
+          "8p",
+          "4s",
+          "S",
+          "S",
+          "N",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1 (Turn 6, 47 left). You are 3rd (26,300), 2-shanten with zero genbutsu.",
+      "Kamicha (South, 2nd at 28,300) declared Riichi with tedashi 2p right after tedashi 4p: Ippatsu live.",
+      "Both 1p (shonpai, 3 live) and 7p (shonpai, 3 live) are suji to Kamicha's turn-5 4p. Which tile do you cut?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "WATCH KAMICHA ROW 1"
+    },
+    "guided_hint": "Look at Kamicha's turns 5–6 tedashi sequence (4p → *2p). What 3-tile shape cuts 4p then 2p on tenpai, and which suji end does it leave dangerous?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "1p",
+        "title": "Discard 1p",
+        "subtitle": "Suji terminal to 4p, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "7p",
+        "title": "Discard 7p",
+        "subtitle": "Suji 7 to 4p, shonpai (3 live)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "C",
+        "title": "Discard Chun",
+        "subtitle": "Shonpai Chun (3 live)",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Discard 7p",
+    "verdict_sub": "Suji 3/7 beats Suji 1/9 by −6.93 pp after 4 → *2 tedashi",
+    "trap_label": "A (Suji 1p): classic 112p shanpon trap · C (Shonpai Chun): 3.22% deal-in",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "title": "The 4p → *2p Tedashi Tell",
+        "body": "Cutting 4p then declaring Riichi on tedashi *2p points to 112p (or 1124p → 112p → 11p). Kamicha kept 1p as a pair and discarded the redundant 2p on tenpai.",
+        "pond_index": 4
+      },
+      {
+        "pin": 2,
+        "seat": "kamicha",
+        "title": "Why Suji 1p Rises to 9.31%",
+        "body": "Suji only blocks ryanmen, never shanpon. With 1p shonpai (3 live), 78.4% of all 1p deal-ins after 4 → *2 are shanpon waits.",
+        "pond_index": 5
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "title": "Why Suji 7p Beats Both A (1p) and C (Chun)",
+        "body": "Because 4p already eliminated 56p ryanmen and the 2p Riichi tile confirms Kamicha's last shape was on the low side of Pinzu, B (7p) drops to 2.38%: nearly 4× safer than A (1p, 9.31%) and safer than C (Chun, shonpai 3.22% deal-in / 4.32% wait with 3.38% shanpon and yakuhai risk).",
+        "player_tile": "7p"
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "KAMICHA · SOUTH · RIICHI #1",
+        "wait_label": "SHANPON WAIT",
+        "value_badge": "Riichi · Ippatsu · 0s (5,200+)"
+      }
+    ],
+    "outcome_text": "Player read 4p → *2p and cut 7p. Two turns later on Ippatsu, East fell for suji 1p and dealt 5,200 pts into Kamicha's 1p/N shanpon (+6,200 to South).",
+    "stat_preview": {
+      "headline": "Houou Paired Risk: 9.31% (1p) vs. 2.38% (7p)",
+      "sub": "+6.93 pp reversal · 78.4% shanpon (n = 1,891)"
+    }
+  },
+  "chart": {
+    "slide_title": "4 → *2 Tedashi Reverses Suji Order by +5.1 to +6.9 pp",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "2.38% vs 9.31%",
+        "delta": "−6.93 pp safer (3/7)",
+        "delta_good": true,
+        "sub": "n = 1,891 paired hands · 78.4% shanpon"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "2.83% vs 9.13%",
+        "delta": "−6.29 pp safer (3/7)",
+        "delta_good": true,
+        "sub": "n = 1,589 paired hands"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "2.79% vs 7.87%",
+        "delta": "−5.08 pp safer (3/7)",
+        "delta_good": true,
+        "sub": "n = 6,707 paired hands"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Risk (%): Suji 1/9 Trap vs. Suji 3/7 After 4 → *2 Tedashi Riichi",
+      "x_max": 11,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Trap Suji 1/9 (4 → *2)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Safer Suji 3/7 (Recommended)",
+          "color": "#34D399"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 1,891 paired hands",
+          "rows": [
+            {
+              "label": "Suji 1/9 (Trap 1p)",
+              "value": 9.31,
+              "display": "9.31%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+6.93 pp",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Suji 3/7 (Cut 7p)",
+              "value": 2.38,
+              "display": "2.38%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "RECOMMENDED",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 1,589 paired hands",
+          "rows": [
+            {
+              "label": "Suji 1/9 (Trap 1p)",
+              "value": 9.13,
+              "display": "9.13%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+6.29 pp",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Suji 3/7 (Cut 7p)",
+              "value": 2.83,
+              "display": "2.83%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "RECOMMENDED",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 6,707 paired hands",
+          "rows": [
+            {
+              "label": "Suji 1/9 (Trap 1p)",
+              "value": 7.87,
+              "display": "7.87%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+5.08 pp",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Suji 3/7 (Cut 7p)",
+              "value": 2.79,
+              "display": "2.79%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "RECOMMENDED",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "Reference Benchmarks (Normal Suji: Houou & Shonpai Honor: 99k Balanced)",
+          "subtitle": "Normal suji 1/9 beats 3/7; shonpai 0-gire honor (C: Chun) is 3.22% deal-in",
+          "rows": [
+            {
+              "label": "Normal Suji 1/9 (Houou)",
+              "value": 2.32,
+              "display": "2.32%",
+              "color": "#64748B"
+            },
+            {
+              "label": "Shonpai 0-Gire Honor (C: Chun, 99k)",
+              "value": 3.22,
+              "display": "3.22%",
+              "color": "#FB923C",
+              "tag": "> 2.38% (7p)",
+              "tag_color": "#FB923C"
+            },
+            {
+              "label": "Normal Suji 3/7 (Houou)",
+              "value": 4.07,
+              "display": "4.07%",
+              "color": "#475569"
+            }
+          ]
+        }
+      ],
+      "footnote": "In Houou, 138 of 176 deal-ins on suji 1/9 after 4 → *2 tedashi are shanpon waits (78.4%), proving the 112p shape mechanism."
+    },
+    "controls": "Same-hand comparison holding both suji 1/9 and suji 3/7 in the same suit after earlier 4 (or 6) + tedashi 2 (or 8) Riichi tile (no intervening 3/5/6). Equal in-hand & on-table copies, non-dora, non-genbutsu.",
+    "table_rule": "When a Riichi cuts 4 → *2 (or 6 → *8) tedashi, never trust suji 1/9: cut the opposite-end suji 3/7 instead (3×–4× safer across all 3 rooms).",
+    "caveat": "Only triggers when 2 (or 8) is tedashi (especially the Riichi tile) with ≤1 copy of 1/9 on table. Without a later 2/3, normal suji 1/9 (2.32%) still beats suji 3/7 (4.07%). Shonpai 0-gire honor deal-in rate (3.22%, 99,000 Balanced Games pooled) is also worse than 7p (2.38%).",
+    "provenance": "Source: replay-census.json (defenseShow.defenseNeighbor) · 2022–2026 · Rooms separate; Shonpai 0-gire honor from mahjong_theories_report.md (99,000 Balanced Games)."
+  },
+  "cheatsheet": {
+    "rule": "After 4 → *2 tedashi Riichi, skip suji 1/9 and cut suji 3/7.",
+    "metric": "2.38% vs 9.31% (−6.93 pp)"
+  }
+}

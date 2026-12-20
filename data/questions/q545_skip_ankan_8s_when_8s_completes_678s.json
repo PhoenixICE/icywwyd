@@ -1,0 +1,770 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-545",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "Skip Ankan 8s: The 4th 8s Makes 678s (Ankan Drops Shanten)",
+    "category": "KAN · SHAPE SAFETY",
+    "finding_ref": "shape-safety study (7.4% vs 53.5% kan)",
+    "stat_family": "ck_ankan_ukeire_loss_trap",
+    "difficulty": "easy",
+    "difficulty_score": 22,
+    "difficulty_reason": "With 678888s, three 8s form the triplet while the 4th 8s makes 678s. Declaring Ankan 8s breaks 678s and drops the hand backwards from 1-shanten to 2-shanten."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010121gm-00a9-0000-4bd78aba",
+    "date": "2022-01-01",
+    "round_index": 5,
+    "event_index": 88,
+    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-4bd78aba"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 12,
+      "live_wall_remaining": 26,
+      "dora_indicators": [
+        "6p"
+      ],
+      "dora_tiles": [
+        "7p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 31600,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "7m",
+          "7m",
+          "6p",
+          "7p",
+          "2s",
+          "4s",
+          "6s",
+          "7s",
+          "8s",
+          "8s",
+          "8s",
+          "8s"
+        ],
+        "drawn_tile": "8s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "6p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 32800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "7m",
+          "2p",
+          "3p",
+          "6p",
+          "8p",
+          "3s",
+          "4s",
+          "E",
+          "E",
+          "P",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 15500,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "6m",
+          "5p",
+          "8p",
+          "3s",
+          "0s",
+          "5s",
+          "5s",
+          "6s",
+          "7s",
+          "W",
+          "W",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 8,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20100,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "5m",
+          "8m",
+          "8m",
+          "3p",
+          "4p",
+          "5p",
+          "7p",
+          "8p"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "C",
+              "C",
+              "C"
+            ],
+            "called_tile": "C",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "6s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "6p",
+          "9p"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, Turn 12 (26 live tiles left). Player (East Dealer, 2nd, 31,600) holds 4577m 67p 2467888s and just drew the 4th 8s.",
+      "Look carefully at 678888s: 678s + 888s are TWO complete blocks. Declaring Ankan 8s cuts 8s out of 678s, dropping the hand from 1-shanten back to 2-shanten.",
+      "Instead of Ankan, which discard keeps 678s + 888s intact at 1-shanten?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "678888s = 678s + 888s · DO NOT ANKAN"
+    },
+    "guided_hint": "Count the blocks in 678888s: 678s + 888s. Declaring Ankan leaves 67s alone and pushes shanten from 1 back to 2. Cut 2s or 4s instead.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Skip Ankan, cut 4s (or 2s)",
+        "subtitle": "Keeps 1-shanten (4577m 67p 678s 888s) for 36m/58p",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Ankan",
+        "tile": "8s",
+        "title": "Declare Ankan 8s",
+        "subtitle": "Cuts 8s out of 678s and drops from 1-shanten back to 2-shanten",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "6p",
+        "title": "Skip Ankan, cut 6p",
+        "subtitle": "Breaks 67p ryanmen instead of cutting 24s kanchan",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Skip Ankan 8s & Cut 4s (Keep 678s + 888s)",
+    "verdict_sub": "Strong players declare Ankan only 7.4-10.9% when it loses ukeire or shanten (vs 52.5-53.5% when shapes remain intact).",
+    "trap_label": "Options B/C: Option B breaks a the 678s meld, dropping from 1-shanten to 2-shanten; Option C cuts away the 67p ryanmen.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "8s",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "6s"
+          },
+          {
+            "seat": "player",
+            "player_tile": "7s"
+          }
+        ],
+        "title": "678888s Splits Into 678s + 888s",
+        "body": "Drawing the 4th 8s the 678s AND 888s simultaneously; Ankan cuts away the the 678s sequence."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "4s",
+        "title": "Cut 4s (or 2s) to Stay 1-Shanten",
+        "body": "With 45m + 77m + 67p + 678s + 888s already 5 blocks, 24s is extra (cut 4s, keep 2s safe vs Kamicha)."
+      },
+      {
+        "pin": 3,
+        "seat": "kamicha",
+        "meld_index": 0,
+        "title": "Kamicha Open Pon Chun Pushing",
+        "body": "Kamicha is open on 6p/9p; staying 1-shanten with 36m/58p ryanmen is far stronger than dropping to 2-shanten."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "KAMICHA · NORTH (3RD) · 1 MELD",
+        "wait_label": "6p-9p RYANMEN",
+        "value_badge": "Open Pon Chun tenpai"
+      }
+    ],
+    "outcome_text": "Player skipped Ankan 8s, cut 4s cleanly, and reached tenpai for an exhaustive draw (+1,500 Dealer bappu).",
+    "stat_preview": {
+      "headline": "Ankan Rate: 53.5% Intact vs 7.4% Bad Shape (shape-safety study)",
+      "sub": "Never Ankan a quad whose 4th copy makes a sequence"
+    }
+  },
+  "chart": {
+    "slide_title": "Strong Players Declare Ankan 53% When Shapes Stay Intact vs Only 7-11% When Ukeire Drops",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "53.50% vs 7.44%",
+        "delta": "46 pp shape gap",
+        "delta_good": true,
+        "sub": "Shape rule (2022-25): Intact n = 227,480 vs Lost n = 58,101"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "52.91% vs 9.00%",
+        "delta": "44 pp shape gap",
+        "delta_good": true,
+        "sub": "Shape rule (2022-25): Intact n = 239,898 vs Lost n = 62,407"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "52.52% vs 10.93%",
+        "delta": "42 pp shape gap",
+        "delta_good": true,
+        "sub": "Shape rule (2022-25): Intact n = 1,038,953 vs Lost n = 271,970"
+      }
+    ],
+    "svg": {
+      "title": "Ankan Declaration Rate (%): Intact Shapes vs Ukeire/Shanten Loss (2022-25)",
+      "x_max": 60,
+      "x_ticks": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Intact Shapes / Same Shanten (Kan Safe)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Ukeire or Shanten Loss (Hold 4th Tile)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n = 227,480 / 58,101)",
+          "subtitle": "When the 4th tile also completes an adjacent block like 22223p or 678888s, Ankan hurts shanten or waits",
+          "rows": [
+            {
+              "label": "Intact shape / no ukeire loss",
+              "value": 53.5,
+              "display": "53.50%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "Loses ukeire or pushes back shanten",
+              "value": 7.44,
+              "display": "7.44%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "HOLD QUAD",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "52.91% intact vs 9.00% lost shape",
+          "rows": [
+            {
+              "label": "Intact shape / no ukeire loss",
+              "value": 52.91,
+              "display": "52.91%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "Loses ukeire or pushes back shanten",
+              "value": 9,
+              "display": "9.00%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "52.52% intact vs 10.93% lost shape",
+          "rows": [
+            {
+              "label": "Intact shape / no ukeire loss",
+              "value": 52.52,
+              "display": "52.52%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "Loses ukeire or pushes back shanten",
+              "value": 10.93,
+              "display": "10.93%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "footnote": "Never freeze four identical tiles as an Ankan if the 4th copy also works in an adjacent sequence or pair."
+    },
+    "controls": "Closed hands holding 4 identical tiles, split by whether Ankan keeps shanten & ukeire intact vs loses shape.",
+    "table_rule": "Hold the quad whenever declaring Ankan hurts your shanten or cuts sequence ukeire (22223, 678888); keep all 4 tiles live.",
+    "caveat": "Only break an adjacent quad when you badly need extra fu or dora in South 4 All-Last to clear a point bar.",
+    "provenance": "Source: standard-theories.json (2022-25 quad shape study). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Never declare Ankan if the 4th tile is part of a sequence (678888 = 678 + 888); keep 1-shanten intact.",
+    "metric": "53.5% vs 7.4% kan"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "4s",
+        "tsumogiri": false
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        1500,
+        -1500,
+        -1500,
+        1500
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "D(S0:4s)",
+        "T(S1:3m)",
+        "D(S1:4s)",
+        "T(S2:S)",
+        "D(S2:S_)",
+        "T(S3:2s)",
+        "D(S3:2s_)",
+        "T(S0:4p)",
+        "D(S0:4p_)",
+        "T(S1:7s)",
+        "D(S1:E)",
+        "T(S2:5s)"
+      ]
+    }
+  }
+}

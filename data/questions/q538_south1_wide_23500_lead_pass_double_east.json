@@ -1,0 +1,539 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-538",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "South 1 (+23,500 Lead): Pass Double-East to Protect 13-Tile Defense",
+    "category": "CALLING · SOUTH PLACEMENT",
+    "finding_ref": "South wide-1st study (-2.46 pp 1st)",
+    "stat_family": "ck_yakuhai_south_placement",
+    "difficulty": "hard",
+    "difficulty_score": 81,
+    "difficulty_reason": "Runaway +23,500 South 1 lead (45,000 vs 21,500): opening a 3-shanten Double-East hand strips 3 safe fold tiles, raising deal-in risk and cutting 1st keep rate -2.46 pp.",
+    "placement_context": true
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022121218gm-00a9-0000-c1bef688",
+    "date": "2022-12-12",
+    "round_index": 4,
+    "event_index": 21,
+    "log_url": "https://tenhou.net/0/?log=2022121218gm-00a9-0000-c1bef688"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 4,
+      "live_wall_remaining": 59,
+      "dora_indicators": [
+        "S"
+      ],
+      "dora_tiles": [
+        "W"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "E",
+      "offered_by_seat": 2
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 45000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "7m",
+          "7p",
+          "7p",
+          "9p",
+          "1s",
+          "3s",
+          "6s",
+          "6s",
+          "8s",
+          "E",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 13000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "2p",
+          "6p",
+          "6p",
+          "7p",
+          "4s",
+          "5s",
+          "5s",
+          "N",
+          "N",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 20500,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "9m",
+          "4p",
+          "1s",
+          "3s",
+          "3s",
+          "0s",
+          "7s",
+          "8s",
+          "P",
+          "F",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 4,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 21500,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "0p",
+          "6p",
+          "8p",
+          "9p",
+          "1s",
+          "7s",
+          "7s",
+          "8s",
+          "9s",
+          "W",
+          "W"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, Turn 4 (59 live tiles left). Player (East Dealer, 1st, 45,000) holds a large +23,500 lead over Kamicha (21,500) and Toimen (20,500).",
+      "Player holds 347m 779p 13668s East-East (3-shanten, 0 dora). Toimen just discarded Double-East.",
+      "Players fast Pon Double-East, yet South wide-1st study shows South 1st place >=8,000 ahead LOSE 1st-keep rate by calling slow yakuhai. Pon East or Pass?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "SOUTH 1 (+23,500 LEAD) · PASS DOUBLE-EAST"
+    },
+    "guided_hint": "With a +23,500 lead in South 1 and 3-shanten hand (with 7m, 779p, 13668s), only a Mangan/Haneman deal-in hurts you -- keep 13 safe fold tiles (South wide-1st study: -2.46 pp).",
+    "options": [
+      {
+        "id": "A",
+        "action": "Pass",
+        "tile": "E",
+        "title": "Pass Double-East (keep 13-tile shield)",
+        "subtitle": "+23,500 South lead: avoids cutting to 10 tiles on 3-shanten 0-dora hand",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Pon",
+        "tile": "E",
+        "title": "Pon Double-East (cut 7m or 9p)",
+        "subtitle": "Drops 3 safe/fold tiles at 2-shanten (-2.46 pp 1st keep rate)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Pass Double-East (Protect +23,500 Lead)",
+    "verdict_sub": "With >=8,000 South lead, calling a 2+ shanten yakuhai drops 1st-place finish rate by -2.46 pp (Houou) and -2.03 pp (Throne) by exposing 10-tile hands.",
+    "trap_label": "Option B (Pon Double-East): forces a +23,500 runaway leader into an awkward 10-tile 2-shanten race with 7m, 779p, 13668s) with zero fold buffer.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 2,
+        "title": "Avoid the Double-East Reflex at 45,000",
+        "body": "When leading South 1 by 23,500 pts, Dealer does not need 2,900; avoiding a 8,000-12,000 deal-in locks 1st place."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "E",
+        "title": "Two Safe East Tiles Keep Fold Safety",
+        "body": "East-East can even work as safe exits later, whereas Pon East drops 3 tiles and leaves 2-shanten with 7m/13s/779p."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "7m",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "9p"
+          }
+        ],
+        "title": "Awkward Side Shapes Need Too Many Draws",
+        "body": "34m + 77p + 66s + 13s + 8s requires several hits just to reach tenpai."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player passed Double-East safely, held full defense, and saw Toimen win 3,900 off Kamicha (-0 to Player, keeping the +23,500 lead).",
+    "stat_preview": {
+      "headline": "South 1st Wide (>=8k Lead): -2.46 / -2.03 pp 1st Keep Rate",
+      "sub": "Protect 13 safe fold tiles when leading safely in South"
+    }
+  },
+  "chart": {
+    "slide_title": "South Yakuhai Pon Flips From +7.1 pp 1st-Place Edge (Close Lead) to -2.5 pp (Wide Lead)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+7.08 vs -2.46 pp 1st",
+        "delta": "-3.74 pp avoid 4th (3rd)",
+        "delta_good": true,
+        "sub": "Close 1st (n = 61,393/8,027), Wide 1st (n = 141,744/43,662), Close 3rd"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+7.29 vs -2.03 pp 1st",
+        "delta": "-3.86 pp avoid 4th (3rd)",
+        "delta_good": true,
+        "sub": "Close 1st (n = 62,858/9,724), Wide 1st (n = 149,217/44,719), Close 3rd"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+2.4..+11.7 pp 1st (Close)",
+        "delta": "-1.4..-7.3 pp 4th (3rd)",
+        "delta_good": true,
+        "sub": "Close 1st (n = 271,121/42,784), Wide 1st (n = 687,700/169,629) hold"
+      }
+    ],
+    "svg": {
+      "title": "Placement Rate Change (pp): South Yakuhai Pon vs Pass (2022-25)",
+      "x_max": 10,
+      "x_ticks": [
+        -6,
+        -3,
+        0,
+        3,
+        6,
+        9
+      ],
+      "unit": " pp",
+      "legend": [
+        {
+          "label": "1st Close (<=3k lead): 1st Rate",
+          "color": "#34D399"
+        },
+        {
+          "label": "1st Wide (>=8k lead): 1st Rate",
+          "color": "#F87171"
+        },
+        {
+          "label": "3rd Close (<=3k vs 4th): Avoid 4th Rate",
+          "color": "#F59E0B"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "Close 1st gains +7.08 pp 1st; wide 1st loses -2.46 pp; 3rd close loses -3.74 pp 4th-avoid",
+          "rows": [
+            {
+              "label": "1st Close (<=3k lead) -> 1st%",
+              "value": 7.08,
+              "display": "+7.08 pp",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "CALL",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "1st Wide (>=8k lead) -> 1st%",
+              "value": -2.46,
+              "display": "-2.46 pp",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "HOLD LEAD",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "3rd Close (<=3k vs 4th) -> avoid 4th%",
+              "value": -3.74,
+              "display": "-3.74 pp",
+              "color": "#F59E0B",
+              "tag": "PASS SLOW",
+              "tag_color": "#F59E0B"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "Same South placement thresholds across 2022-25",
+          "rows": [
+            {
+              "label": "1st Close (<=3k lead) -> 1st%",
+              "value": 7.29,
+              "display": "+7.29 pp",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "1st Wide (>=8k lead) -> 1st%",
+              "value": -2.03,
+              "display": "-2.03 pp",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "3rd Close (<=3k vs 4th) -> avoid 4th%",
+              "value": -3.86,
+              "display": "-3.86 pp",
+              "color": "#F59E0B"
+            }
+          ]
+        }
+      ],
+      "footnote": "Opening at 2+ shanten in South when holding a wide lead or defending closely against 4th drops 3 safe fold tiles for small placement upside."
+    },
+    "controls": "South round yakuhai Pon offers grouped by placement & lead (Close 1st <=3k, Wide 1st >=8k, Close 3rd <=3k vs 4th).",
+    "table_rule": "In South, call yakuhai fast from a close 1st (<=3,000 lead, +7.1 pp 1st), but hold safe tiles when leading wide (>=8,000, -2.5 pp) or defending a tight 3rd (-3.7 pp avoid 4th) on a slow hand.",
+    "caveat": "In close 3rd, if calling directly reaches tenpai or holds 2+ dora to overtake 2nd or 1st, calling overrides slow-hand defense.",
+    "provenance": "Source: standard-theories.json (2022-25 South placement). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "In South leading by >=8,000 with a 2-3 shanten 0-dora hand, pass even Double-East to preserve 13-tile defense (-2.46 pp 1st if opened).",
+    "metric": "-2.46 pp 1st"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Pass",
+        "tile": "E",
+        "tsumogiri": null
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        5900,
+        -3900
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 2,
+          "winner_wind": "W",
+          "winner_role": "toimen",
+          "target_seat": 3,
+          "target_wind": "N",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "9s",
+          "winning_turn": 11,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 3900,
+          "actual_payment_received": 5900,
+          "deal_in_payment": 3900,
+          "yaku_names": [
+            "riichi",
+            "pinfu",
+            "akadora"
+          ],
+          "ura_indicators": [
+            "2m",
+            "9p"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "T(S3:3m)",
+        "D(S3:1s)",
+        "T(S0:9p)",
+        "D(S0:7m)",
+        "T(S1:1m)",
+        "D(S1:1m_)",
+        "T(S2:8m)",
+        "D(S2:F)",
+        "T(S3:W)",
+        "D(S3:7s)",
+        "T(S0:2s)",
+        "D(S0:7p)"
+      ]
+    }
+  }
+}

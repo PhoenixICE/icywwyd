@@ -1,0 +1,4748 @@
+{
+  "schema": "wwyd-deck-v2",
+  "title": "{N} Data-Driven Riichi Mahjong",
+  "title_accent": "What Would You Do?",
+  "title_suffix": "Decisions",
+  "beta_banner": "BETA",
+  "kicker": "MAHJONGANALYTICS EMPIRICAL RESEARCH · 2022–2026",
+  "subtitle": "Real recorded Tenhou Houou hands with large-sample 3-room empirical data, featuring traditional table-rotated AMOS boards, authentic 4-corner open calls, and full Japanese Riichi terminology.",
+  "footer_title": "MahjongAnalytics · 2022–2026 Empirical WWYD Deck (v3 Stream Edition)",
+  "default_guide": "off",
+  "twitch_handle": "IcyFenix",
+  "include_title": true,
+  "include_legend": true,
+  "include_glossary": true,
+  "include_cheatsheet": true,
+  "include_provenance": true,
+  "glossary_slides": [
+    {
+      "part": "1 / 3",
+      "title": "Discards, Calls & Tile Safety (14 Terms)",
+      "pill": "JAPANESE RIICHI GLOSSARY · 1 / 3",
+      "columns": [
+        {
+          "title": "Discards, Calls & Yaku (7 Terms)",
+          "accent": "#38BDF8",
+          "items": [
+            [
+              "Tedashi (手出し)",
+              "Cutting a tile already held in hand (bright ivory + cyan bar). Signals hand movement."
+            ],
+            [
+              "Tsumogiri (ツモ切り)",
+              "Cutting the tile just drawn (dim slate wash). Signals an unchanged hand."
+            ],
+            [
+              "Riichi tile",
+              "The declaration tile turned sideways when declaring Riichi (still shows tedashi vs. tsumogiri)."
+            ],
+            [
+              "Aka dora / Aka-soba",
+              "Aka 5 tiles (0m / 0p / 0s, +1 han). Aka-soba = tiles next to a cut aka 5 (suppresses 5-based waits)."
+            ],
+            [
+              "Shonpai / 1-gire / 2-gire · X out / X live",
+              "Shonpai = 0 on table (1-gire = 1, 2-gire = 2). X out = copies visible anywhere (table + hand); X live = 4 - X out unseen."
+            ],
+            [
+              "Chi / Pon / Kan",
+              "Open calls: sequence from left (Chi), triplet (Pon), quad (Kan). Claimed tile rotates sideways."
+            ],
+            [
+              "Chiitoi / Core Yaku",
+              "Seven Pairs (Chiitoi, always tanki). Core yaku: Tanyao (simples), Pinfu, Yakuhai, Ittsu (1–9)."
+            ]
+          ]
+        },
+        {
+          "title": "Defense & Tile Safety (7 Terms)",
+          "accent": "#34D399",
+          "items": [
+            [
+              "Genbutsu (現物)",
+              "100% safe tile against a specific Riichi (in their pond or passed after their accepted Riichi)."
+            ],
+            [
+              "Suji (筋)",
+              "Line safety (1–4–7, 2–5–8, 3–6–9): e.g., 4 blocks 1–4 & 4–7 ryanmen (not bad waits)."
+            ],
+            [
+              "Nakasuji (中筋)",
+              "Central 4/5/6 with both suji ends genbutsu (e.g., 6s with 3s & 9s safe), blocking all ryanmen."
+            ],
+            [
+              "Half-suji / Musuji",
+              "Half-suji: only 1 suji end safe. Musuji: neither end safe (all ryanmen routes remain open)."
+            ],
+            [
+              "Morohikkake",
+              "Declaration-tile suji trap: suji from a tedashi 4/5/6 Riichi tile (raises 2/8 & 3/7 kanchan 5×)."
+            ],
+            [
+              "Kabe / One-chance",
+              "Wall (4 out / 0 live, blocking adjacent ryanmen) vs. 3 out / 1 live (only 1 connector unseen)."
+            ],
+            [
+              "Sotogawa / Betaori",
+              "Sotogawa: outside an early tedashi (1–2 after early 3). Betaori: full defensive fold."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "part": "2 / 3",
+      "title": "Waits, Riichi & Endgame Scoring (13 Terms)",
+      "pill": "JAPANESE RIICHI GLOSSARY · 2 / 3",
+      "columns": [
+        {
+          "title": "Waits & Hand Progress (6 Terms)",
+          "accent": "#FBBF24",
+          "items": [
+            [
+              "Ryanmen (両面)",
+              "Two-sided wait (e.g., 67p waiting 5p–8p, up to 8 outs)."
+            ],
+            [
+              "Kanchan (嵌張)",
+              "Closed middle wait (e.g., 79p waiting 8p, 4 outs max)."
+            ],
+            [
+              "Penchan (辺張)",
+              "Edge wait (12 waiting 3, or 89 waiting 7, 4 outs max)."
+            ],
+            [
+              "Shanpon (双碰)",
+              "Double-pair wait (e.g., 11p + NN waiting 1p or N, 4 outs max)."
+            ],
+            [
+              "Tanki (単騎)",
+              "Single-tile pair wait (needed for Chiitoi or 4 completed melds, 3 outs max)."
+            ],
+            [
+              "Shanten / Tenpai",
+              "Steps away from ready (1-shanten = 1 away; Tenpai = 0-shanten, ready to win)."
+            ]
+          ]
+        },
+        {
+          "title": "Riichi, Calling & Endgame Scoring (7 Terms)",
+          "accent": "#C084FC",
+          "items": [
+            [
+              "Dama (ダマ)",
+              "Silent tenpai: staying closed and ready without Riichi (hides threat, keeps fold flexibility)."
+            ],
+            [
+              "Sensei / Chase Riichi",
+              "First Riichi (Sensei) vs. Chase Riichi (Oikake, declaring after an opponent's Riichi)."
+            ],
+            [
+              "Ippatsu / Ura-dora",
+              "+1 han for winning within 1 uninterrupted turn cycle (Ippatsu); hidden bonus dora flipped on win (Ura)."
+            ],
+            [
+              "Keiten (形式聴牌)",
+              "Formal tenpai (no yaku): cannot Ron, but still collects draw payments (noten bappu)."
+            ],
+            [
+              "Noten bappu",
+              "Draw penalty: 3,000 pts transferred from noten players to tenpai players at Exhaustive Draw."
+            ],
+            [
+              "Renchan / Haitei",
+              "Dealer repeat (Renchan, Dealer stays East on win/tenpai) and final wall draw/discard (Haitei/Houtei)."
+            ],
+            [
+              "Honba / Kyotaku",
+              "Repeat counters (+300 pts per honba on Ron) and unclaimed 1,000-pt Riichi sticks (Kyotaku)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "part": "3 / 3",
+      "title": "Advanced Reading, Calls & Special Tactics (10 Terms)",
+      "pill": "JAPANESE RIICHI GLOSSARY · 3 / 3",
+      "columns": [
+        {
+          "title": "Advanced Discard Reading (5 Terms)",
+          "accent": "#F472B6",
+          "items": [
+            [
+              "Gyakugiri (逆切り)",
+              "Reverse-order discard: cutting an inner tile before an outer tile (e.g., 4 → 2 or 5 → 2), signaling a trapped wait."
+            ],
+            [
+              "Matagi / Matagi-suji",
+              "Straddle tiles around a late tedashi (e.g., cutting 5 from 4556 leaves 3–6 / 4–7), erasing early sotogawa safety."
+            ],
+            [
+              "Ura-suji (裏筋)",
+              "Back-suji tiles adjacent to a discard's suji partner (e.g., 4 / 7 after 5); far weaker than direct matagi."
+            ],
+            [
+              "Kara-dama (空ダマ)",
+              "Staying silently tenpai (Dama) temporarily, then declaring a tsumogiri Riichi later without changing the wait."
+            ],
+            [
+              "Ukeire (受け入れ)",
+              "Effective tile acceptance: the number of unseen live tiles that advance a hand toward tenpai or win."
+            ]
+          ]
+        },
+        {
+          "title": "Open Calling & Special Tactics (5 Terms)",
+          "accent": "#2DD4BF",
+          "items": [
+            [
+              "Kuinobashi (食い伸ばし)",
+              "Extending a sequence via Chi and cutting the far end (e.g., calling 2 for 234, cutting 8); often telegraphs 4–7."
+            ],
+            [
+              "Katagari (片上がり)",
+              "Wait where only one of the two winning tiles actually gives a yaku."
+            ],
+            [
+              "Ankan / Daiminkan / Shouminkan",
+              "Three quad types: Ankan (closed self-drawn quad), Daiminkan (open called quad), and Shouminkan (added quad to a Pon, also called Kakan)."
+            ],
+            [
+              "Houtei (河底撈魚)",
+              "Winning by Ron on the very last discard of the hand (+1 han), giving even yaku-less open hands a sudden win."
+            ],
+            [
+              "Sanshoku (三色同順)",
+              "Mixed Triple Sequence: identical 3-tile sequence across Manzu, Pinzu, and Souzu (+2 han closed / +1 han open)."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "q201_suji_19_vs_37_1p_vs_7p.json",
+    "q204_kabe_vs_one_chance_3s_vs_8p.json",
+    "q213_busy_vs_silent_456_5m_vs_6p.json",
+    "q210_remaining_suji_narrow_7p_vs_8s.json",
+    "q216_dora_soba_vs_nondora_3p_vs_3m.json",
+    "q219_honor_riichi_prev_sotogawa_2p_vs_2s.json",
+    "q49_holding_aka5_sotogawa_discount.json",
+    "q22_normal_order_2_to_5_contrast.json",
+    "q202_suji_19_vs_37_9s_vs_3s.json",
+    "q205_kabe_vs_one_chance_1s_vs_1p.json",
+    "q214_busy_vs_silent_456_5s_vs_6p.json",
+    "q211_remaining_suji_narrow_2m_vs_7s.json",
+    "q222_early_matagi_safe_3s_vs_3m.json",
+    "q43_early_outer_edge_1_not_3.json",
+    "q207_half_suji_kabe_6s_vs_6p.json",
+    "q246_chiitoi_signal_1s_vs_F.json",
+    "q44_row2_first_simple_sotogawa.json",
+    "q35_sotogawa_beats_both_sides_456.json",
+    "q217_dora_soba_vs_nondora_5p_vs_5m.json",
+    "q220_honor_riichi_prev_sotogawa_2p_vs_2m.json",
+    "q203_suji_19_vs_37_9m_vs_3m.json",
+    "q206_kabe_vs_one_chance_1p_vs_9s.json",
+    "q215_busy_vs_silent_456_6m_vs_5s.json",
+    "q212_remaining_suji_narrow_2p_vs_9s.json",
+    "q03_morohikkake_suji.json",
+    "q243_shape_cut_suji_7m_vs_1p.json",
+    "q231_repeated_tedashi_1away_3m_vs_3p.json",
+    "q02_aka5_half_suji.json",
+    "q01_4_to_2_trap.json",
+    "q20_gyakugiri_5_to_2_decl.json",
+    "q208_half_suji_kabe_6s_vs_6p.json",
+    "q223_early_matagi_safe_5s_vs_5p.json",
+    "q47_late_urasuji_keeps_sotogawa.json",
+    "q228_sotogawa_first_vs_last_simple_8m_vs_1s.json",
+    "q237_urasuji_1away_vs_4away_8p_vs_5p.json",
+    "q225_tsumogiri_riichi_suji_inversion_1s_vs_3m.json",
+    "q23_aka5_musuji_3_vs_1.json",
+    "q28_double_inward_decl_backfire.json",
+    "q240_aida_yon_ken_7m_vs_7s.json",
+    "q48_suji_dora_gravity_trap.json",
+    "q247_chiitoi_signal_1s_vs_N.json",
+    "q218_dora_soba_vs_nondora_2p_vs_2s.json",
+    "q42_early_outer_edge_2_to_3.json",
+    "q221_honor_riichi_prev_sotogawa_7s_vs_7p.json",
+    "q15_decl_suji_kanchan_wall.json",
+    "q45_simple_to_terminal_return_myth.json",
+    "q234_adjacent_different_tedashi_3s_vs_3p.json",
+    "q257_outer_inner_adj2_beats_adj1_6s_vs_7s.json",
+    "q34_central_both_sides_tedashi.json",
+    "q254_second_37_9p_vs_9m.json",
+    "q249_consecutive_order_6m_to_8m_9m_vs_6p.json",
+    "q76_riichi_tile_half_suji_4_vs_1.json",
+    "q25_aka5_to_riichi3_suji2_trap.json",
+    "q260_honor_riichi_2vis_2p_vs_2m.json",
+    "q244_shape_cut_suji_7m_vs_1s.json",
+    "q232_repeated_tedashi_1away_2m_vs_2p.json",
+    "q13_aka5_half_suji_vs_nakasuji.json",
+    "q11_5_to_3_symmetry_breaker.json",
+    "q209_half_suji_kabe_6m_vs_6s.json",
+    "q224_early_matagi_safe_3m_vs_3p.json",
+    "q46_late_matagi_undoes_sotogawa.json",
+    "q229_sotogawa_first_vs_last_simple_9s_vs_9m.json",
+    "q238_urasuji_1away_vs_4away_2s_vs_5s.json",
+    "q226_tsumogiri_riichi_suji_inversion_1p_vs_7s.json",
+    "q24_aka5_musuji_3_vs_suji3.json",
+    "q27_double_inward_row1_backfire.json",
+    "q241_aida_yon_ken_5s_vs_5p.json",
+    "q14_decl_suji_19_immunity.json",
+    "q265_cross_suit_pivot_7m_vs_7p.json",
+    "q268_suji_step_9m_to_6m_8m_vs_8s.json",
+    "q248_chiitoi_signal_1p_vs_N.json",
+    "q235_adjacent_different_tedashi_7p_vs_7s.json",
+    "q258_outer_inner_adj2_beats_adj1_4s_vs_3s.json",
+    "q75_tanyao_half_suji_cost_flip.json",
+    "q255_second_37_9p_vs_9s.json",
+    "q250_consecutive_order_4s_to_2s_1s_vs_3p.json",
+    "q261_honor_riichi_2vis_2s_vs_2m.json",
+    "q263_ankou_vs_1plus2_3p_vs_7p.json",
+    "q252_four_four_repeat_5_5p_vs_5s.json",
+    "q245_shape_cut_suji_3s_vs_1s.json",
+    "q233_repeated_tedashi_1away_3s_vs_3p.json",
+    "q12_4_to_2_three_known_counter.json",
+    "q227_tsumogiri_riichi_suji_inversion_1m_vs_3p.json",
+    "q230_sotogawa_first_vs_last_simple_8p_vs_2s.json",
+    "q239_urasuji_1away_vs_4away_5s_vs_8s.json",
+    "q266_cross_suit_pivot_2m_vs_2s.json",
+    "q242_aida_yon_ken_2p_vs_2m.json",
+    "q269_suji_step_9m_to_6m_8m_vs_8p.json",
+    "q236_adjacent_different_tedashi_3m_vs_3s.json",
+    "q77_half_suji_6_beats_outer_3.json",
+    "q259_outer_inner_adj2_beats_adj1_6s_vs_7s.json",
+    "q256_second_37_5s_vs_5p.json",
+    "q251_consecutive_order_4m_to_2m_1m_vs_7p.json",
+    "q262_honor_riichi_2vis_2m_vs_2s.json",
+    "q264_ankou_vs_1plus2_1s_vs_1m.json",
+    "q253_four_four_repeat_5_5m_vs_5p.json",
+    "q267_cross_suit_pivot_6m_vs_6p.json",
+    "q270_suji_step_1s_to_4s_2s_vs_2m.json",
+    "q316_honor_yakuhai_vs_guest.json",
+    "q301_suji_rank_hierarchy.json",
+    "q307_kabe_vs_one_chance.json",
+    "q304_nakasuji_vs_half_suji.json",
+    "q313_dora_risk_gravity.json",
+    "q310_kabe_vs_suji.json",
+    "q29_sotogawa_1c_vs_suji.json",
+    "q32_one_chance_who_cut.json",
+    "q317_honor_yakuhai_vs_guest.json",
+    "q302_suji_rank_hierarchy.json",
+    "q308_kabe_vs_one_chance.json",
+    "q305_nakasuji_vs_half_suji.json",
+    "q314_dora_risk_gravity.json",
+    "q311_kabe_vs_suji.json",
+    "q38_fourth_copy_sequence_trap.json",
+    "q51_open_1meld_middle_tsumogiri.json",
+    "q318_honor_yakuhai_vs_guest.json",
+    "q303_suji_rank_hierarchy.json",
+    "q309_kabe_vs_one_chance.json",
+    "q306_nakasuji_vs_half_suji.json",
+    "q315_dora_risk_gravity.json",
+    "q312_kabe_vs_suji.json",
+    "q319_half_suji_terminal_myth.json",
+    "q325_double_one_chance.json",
+    "q337_open_yakuhai_shanpon_risk.json",
+    "q322_half_suji_combo_defense.json",
+    "q331_honitsu_suit_tells.json",
+    "q334_open_ittsu_missing_seq.json",
+    "q328_remaining_suji_count.json",
+    "q340_open_pon_matagi.json",
+    "q31_half_suji_sotogawa_1c.json",
+    "q05_open_3rd_suit.json",
+    "q16_chiitoi_row1_3known_honor.json",
+    "q320_half_suji_terminal_myth.json",
+    "q326_double_one_chance.json",
+    "q338_open_yakuhai_shanpon_risk.json",
+    "q323_half_suji_combo_defense.json",
+    "q332_honitsu_suit_tells.json",
+    "q335_open_ittsu_missing_seq.json",
+    "q329_remaining_suji_count.json",
+    "q341_open_pon_matagi.json",
+    "q41_uncut_suit_myth_vs_related.json",
+    "q86_kuinobashi_chi_read.json",
+    "q30_sotogawa_1c_19_exception.json",
+    "q17_open_sanshoku_3rd_suit.json",
+    "q321_half_suji_terminal_myth.json",
+    "q04_chiitoitsu_opening.json",
+    "q327_double_one_chance.json",
+    "q339_open_yakuhai_shanpon_risk.json",
+    "q324_half_suji_combo_defense.json",
+    "q333_honitsu_suit_tells.json",
+    "q336_open_ittsu_missing_seq.json",
+    "q330_remaining_suji_count.json",
+    "q342_open_pon_matagi.json",
+    "q06_two_riichi_paradox.json",
+    "q349_chiitoi_honors_tell.json",
+    "q343_betaori_toitsu_order.json",
+    "q355_3out_honor_vs_suji_and_doublekabe.json",
+    "q346_betaori_ankou_order.json",
+    "q352_open_pass_vs_kabe_and_stale.json",
+    "q358_riichi_plus_open_crossfire.json",
+    "q37_3known_suji_19_beats_honor.json",
+    "q39_passed_genbutsu_after_tedashi.json",
+    "q33_one_chance_held_vs_public.json",
+    "q50_closed_musuji_456_dama_detector.json",
+    "q19_two_riichi_kabe_ryanmen.json",
+    "q350_chiitoi_honors_tell.json",
+    "q344_betaori_toitsu_order.json",
+    "q356_3out_honor_vs_suji_and_doublekabe.json",
+    "q347_betaori_ankou_order.json",
+    "q353_open_pass_vs_kabe_and_stale.json",
+    "q359_riichi_plus_open_crossfire.json",
+    "q93_open_passed_tile_beats_suji.json",
+    "q36_honor_3_known_1plus2_split.json",
+    "q40_cross_suit_tedashi_stale_pass.json",
+    "q18_two_riichi_2nd_dealer_flip.json",
+    "q351_chiitoi_honors_tell.json",
+    "q345_betaori_toitsu_order.json",
+    "q357_3out_honor_vs_suji_and_doublekabe.json",
+    "q348_betaori_ankou_order.json",
+    "q354_open_pass_vs_kabe_and_stale.json",
+    "q360_riichi_plus_open_crossfire.json",
+    "q419_karaten_0live_east_vs_tanki.json",
+    "q431_isolated_2p_over_1s_32uk.json",
+    "q407_penchan3_12m_beats_kanchan5_46s.json",
+    "q434_pair_over_taatsu_2pairs_18uk.json",
+    "q437_multi_pair_5pairs_keep_pairs_12uk.json",
+    "q61_kanchan28_beats_kanchan5.json",
+    "q401_ari_ryanmen_5live_vs_7live_pinzu.json",
+    "q422_yakuless_penchan7_break_t6_33uk.json",
+    "q420_karaten_0live_west_vs_nobetan.json",
+    "q432_isolated_2p_over_9m_30uk.json",
+    "q444_shanpon_honor_3live_vs_kanchan_3live.json",
+    "q408_penchan3_12s_beats_kanchan5_46p.json",
+    "q435_pair_over_taatsu_2pairs_synergy.json",
+    "q438_multi_pair_3pairs_keep_pairs_20uk.json",
+    "q421_karaten_0live_north_vs_multiwait.json",
+    "q433_isolated_9s_over_guest_west_43uk.json",
+    "q55_late_terminal_vs_middle_tanki.json",
+    "q52_1shanten_genbutsu_first_order.json",
+    "q402_ari_ryanmen_3live_vs_6live_manzu.json",
+    "q60_outer_1469_ryanmen_rank.json",
+    "q423_yakuless_penchan7_break_t6_29uk.json",
+    "q426_discard_order_genbutsu_vs_2extra_uk.json",
+    "q404_both_ends_live_47m_vs_14p_dead.json",
+    "q409_penchan7_89s_beats_kanchan5_46p.json",
+    "q08_late_honor_tanki.json",
+    "q413_shanpon_suited_4live_vs_ryanmen.json",
+    "q416_furiten_3menchan_souzu_vs_kanchan.json",
+    "q429_projected_wait_quality_11uk_55vs33.json",
+    "q436_pair_over_taatsu_2pairs_16uk.json",
+    "q439_multi_pair_3pairs_keep_66p_12uk.json",
+    "q440_six_blocks_over_five_34uk_eff14.json",
+    "q443_keep_guest_west_pair_over_8p_16uk.json",
+    "q53_1shanten_safe_tenpai_ukeire.json",
+    "q62_term_honor_shanpon_beats_ryanmen.json",
+    "q403_ari_ryanmen_5live_vs_7live_678s.json",
+    "q424_yakuless_penchan7_break_t8_28uk.json",
+    "q54_late_honor_1live_vs_3live.json",
+    "q410_kanchan28_3live_vs_kanchan6_4live.json",
+    "q425_discard_order_genbutsu_vs_3extra_uk.json",
+    "q405_both_ends_live_36s_vs_14s_dead.json",
+    "q414_shanpon_suited_3live_vs_4live_ryanmen.json",
+    "q417_furiten_3menchan_manzu_vs_tanki.json",
+    "q428_projected_wait_quality_11uk_58vs31.json",
+    "q441_six_blocks_over_five_30uk_eff15.json",
+    "q445_tanki_2live_8m_vs_depleted_14s.json",
+    "q411_kanchan28_3live_vs_kanchan6_4live_rs2.json",
+    "q427_discard_order_genbutsu_vs_1extra_uk.json",
+    "q406_exhausted_edge_69p_vs_live_58m.json",
+    "q415_shanpon_3live_vs_dead_end_4live_ryanmen.json",
+    "q418_furiten_3menchan_tanyao_dora_choice.json",
+    "q430_projected_wait_quality_14uk_63vs29.json",
+    "q442_six_blocks_over_five_4pairs_33uk.json",
+    "q412_kanchan28_pinzu_3live_vs_4live.json",
+    "q526_dealer_ponten_haku_cut_7m_vs_9m.json",
+    "q84_sole_riichi_ankan_ev.json",
+    "q78_cheap_genbutsu_call_tenpai.json",
+    "q545_skip_ankan_8s_when_8s_completes_678s.json",
+    "q501_dealer_genbutsu_east_chiiten.json",
+    "q548_tenpai_0_riichi_ankan_1s_before_riichi.json",
+    "q510_chi_kanchan_2m_keep_4m7m_ryanmen.json",
+    "q551_1shanten_0riichi_ankan_4s_before_cut_8s.json",
+    "q532_pon_last_haku_locked_in_dora_indicator.json",
+    "q516_high_open_chi_3m_cut_south.json",
+    "q504_pass_unsafe_7p_vs_dealer_riichi.json",
+    "q82_late_wall_south_2nd_call.json",
+    "q555_pass_ippatsu_keshi_6s_2shanten_0dora.json",
+    "q529_distant_2shanten_double_east_aka5_pon.json",
+    "q534_turn2_4shanten_pass_first_north_vs_47k_dealer.json",
+    "q537_south3_close_lead_pon_chun.json",
+    "q540_two_riichi_sticks_pon_hatsu_cut_3m.json",
+    "q83_ankan_vs_riichi_trap.json",
+    "q527_turn4_south_ponten_cut_5s_for_7m.json",
+    "q79_wide_ukeire_pass_katagari.json",
+    "q507_pass_katagari_6s9s_and_keep_dora_chun.json",
+    "q546_skip_ankan_2p_that_breaks_123p_tenpai.json",
+    "q511_chi_kanchan_3m_cut_2m_keep_5m8m.json",
+    "q549_tenpai_vs_1riichi_ankan_haku_keep_3s_east.json",
+    "q502_two_meld_genbutsu_west_chiiten.json",
+    "q517_zero_upgrade_chi_4s_cut_1p.json",
+    "q552_1shanten_0riichi_ankan_hatsu_for_32fu.json",
+    "q533_pon_last_east_when_east_is_dora_indicator.json",
+    "q553_south3_1st_hold_6m_quad_deny_kandora.json",
+    "q556_pass_ippatsu_keshi_2p_3shanten_vs_dealer.json",
+    "q505_pass_unsafe_5m_vs_dealer_ippatsu.json",
+    "q530_distant_3shanten_0dora_pass_hatsu.json",
+    "q528_turn5_ponten_east_cut_6s_for_8out_5s8s.json",
+    "q80_cheap_ryanmen_open_call.json",
+    "q519_chi_5s_when_all_four_2s_visible.json",
+    "q81_late_wall_cheap_noten_call.json",
+    "q513_pass_4m_shanpon_keep_closed_riichi.json",
+    "q85_interrupted_chi_tell.json",
+    "q543_late_wall_12_left_chi_5s_cut_7s_not_7p.json",
+    "q535_turn9_west_pon_last_copy_1shanten.json",
+    "q521_south1_close_lead_chi_8m_cut_5p_keep_aka5p.json",
+    "q523_south4_4th_pass_1000_cant_escape.json",
+    "q508_pass_katagari_6m9m_turn9.json",
+    "q512_chi_kanchan_8s_keep_6p9p_ryanmen.json",
+    "q518_turn10_chi_3s_vs_two_2meld_opponents.json",
+    "q541_four_honba_4th_place_pon_double_east.json",
+    "q538_south1_wide_23500_lead_pass_double_east.json",
+    "q547_skip_ankan_4s_that_breaks_246s_and_east4_lead.json",
+    "q503_genbutsu_pon_4m_vs_riichi.json",
+    "q550_tenpai_vs_1riichi_ankan_8s_keep_5m_hatsu.json",
+    "q506_pass_unsafe_7m_vs_riichi_and_double_east.json",
+    "q554_south4_1st_14700_lead_hold_2m_quad.json",
+    "q531_distant_0dora_4pair_pass_chun_chiitoi.json",
+    "q514_pass_5p_ryanmen_t8_for_mangan_riichi.json",
+    "q520_chi_6s_when_all_four_9s_visible.json",
+    "q524_south4_4th_pass_8m_gap_5100.json",
+    "q536_turn10_hatsu_pon_3900_4m7m_tenpai.json",
+    "q509_pass_open_katagari_6m9m_turn6.json",
+    "q522_south2_close_lead_chi_4s_vs_3meld_kamicha.json",
+    "q544_south4_2nd_100_behind_1st_late_wall_chi_0s.json",
+    "q542_three_honba_two_sticks_pon_3p_overtake_1st.json",
+    "q539_south2_3rd_close_pass_south_with_hatsu_triplet.json",
+    "q515_pass_4p_chasing_for_riichi_aka5.json",
+    "q525_south4_2nd_only_1st_direct_chi_7p.json",
+    "q603_haitei_1st_13200_cushion_all_genbutsu.json",
+    "q641_south4_3rd_900_lead_dama_3s.json",
+    "q650_south_1st_700_lead_pon_chun.json",
+    "q627_south3_1st_dealer_13100_cushion_fold.json",
+    "q653_south1_3rd_500_lead_pon_haku.json",
+    "q615_haitei_dora_6s_push_loses_fold_1p.json",
+    "q91_south_2nd_vs_4th_riichi.json",
+    "q87_last_wall_genbutsu_keiten.json",
+    "q604_south4_dealer_8100_noten_end.json",
+    "q632_south3_3rd_2100_lead_chiiten_6p.json",
+    "q622_haitei_2seat_houtei_trap_8m.json",
+    "q624_south3_3rd_vs_4th_dealer_riichi_fold.json",
+    "q10_south3_endgame.json",
+    "q601_haitei_1st_20k_cushion_fold.json",
+    "q652_south3_1st_1400_close_lead_pon_haku.json",
+    "q642_south4_3rd_900_lead_no_yaku_dama_7m.json",
+    "q626_south3_1st_mangan_cushion_2sticks_fold.json",
+    "q654_south2_3rd_1400_lead_pon_chun.json",
+    "q616_haitei_dora_3p_trap_all_genbutsu_2m.json",
+    "q92_south_1st_vs_2nd_riichi.json",
+    "q620_haitei_honor_south_push_east3.json",
+    "q631_south4_3rd_1300_lead_dama_9m.json",
+    "q623_haitei_2seat_houtei_trap_2p.json",
+    "q647_south4_4th_west_extension_riichi_3s.json",
+    "q609_south4_haitei_3rd_1900_lead_vs_2nd_riichi.json",
+    "q613_haitei_one_chance_2m_push.json",
+    "q605_south4_dealer_5300_noten_end.json",
+    "q633_south3_3rd_500_lead_chiiten_7p.json",
+    "q602_haitei_1st_5200_cushion_fold.json",
+    "q625_south3_3rd_vs_4th_dealer_and_1st_meld.json",
+    "q655_south3_3rd_700_lead_pon_south.json",
+    "q628_south3_1st_vs_double_riichi_fold_6p.json",
+    "q643_south4_3rd_900_lead_after_4th_riichi_reach_1m.json",
+    "q619_haitei_honor_south_push_400_lead.json",
+    "q617_haitei_aka5p_fold_8p.json",
+    "q629_south4_3rd_2000_lead_dama_north.json",
+    "q90_south_2nd_vs_leader_riichi.json",
+    "q657_south4_4th_dealer_4honba_3s_ryanmen.json",
+    "q646_south3_2nd_900_lead_dama_5p.json",
+    "q659_south4_4th_dealer_1500_survive_push_1s.json",
+    "q608_south3_haitei_3rd_3200_lead_push_7p.json",
+    "q637_south4_2nd_2600_behind_riichi_6m.json",
+    "q621_haitei_3seat_houtei_trap_8s.json",
+    "q649_south4_1st_29300_dama_4p_ends_before_west.json",
+    "q611_south3_haitei_3rd_2000_lead_vs_1st_dealer.json",
+    "q614_haitei_double_one_chance_3p_push.json",
+    "q618_haitei_honor_1seen_hatsu_push.json",
+    "q630_south4_3rd_1700_lead_dama_5m.json",
+    "q640_south4_4th_furiten_riichi_8p_6sided.json",
+    "q88_last_wall_forced_suji_push.json",
+    "q635_south4_2nd_chiiten_no_yaku_4300_short_pass.json",
+    "q94_open_passed_houtei_trap.json",
+    "q651_south3_1st_13200_wide_lead_pass_hatsu.json",
+    "q59_south4_4100_cushion_fold.json",
+    "q658_south4_2nd_dealer_dual_genbutsu_riichi_5s.json",
+    "q644_south4_2nd_400_behind_1stick_dama_1p.json",
+    "q606_haitei_2nd_3400_behind_1st_push.json",
+    "q660_south4_4th_800pts_cannot_riichi_chiitoi_5m.json",
+    "q636_south4_2nd_3500_behind_riichi_over_dama.json",
+    "q610_south3_haitei_3rd_1100_lead_furiten_suji_5s.json",
+    "q648_south4_2nd_28500_dama_clears_30k_3s.json",
+    "q639_south4_4th_furiten_riichi_3sided_8p.json",
+    "q612_south4_haitei_3000_exact_tie_seat_order.json",
+    "q89_last_wall_intact_musuji_fold.json",
+    "q634_south4_4th_chiiten_no_yaku_4800_short_pass.json",
+    "q656_south4_3rd_2sticks_target_reach_3m.json",
+    "q645_south3_2nd_dealer_700_lead_chase_8s.json",
+    "q607_south4_haitei_3rd_3600_lead_push_2p.json",
+    "q638_south4_4th_furiten_3600_short_fold_2p.json",
+    "q755_pf_narrow_1sh_0dora_fold.json",
+    "q734_pf_open_high_wide_mangan_push.json",
+    "q731_pf_closed_goodwait_low_chase_early.json",
+    "q69_cheap_open_musuji_fold.json",
+    "q770_pf_2sh_row2_1dora_fold.json",
+    "q710_pf_two_riichi_1shanten_fold.json",
+    "q728_pf_closed_badwait_thin_1han_fold.json",
+    "q716_pf_child_1sh_vs_dealer_fold.json",
+    "q746_pf_no_def_hold_tenpai_push.json",
+    "q767_pf_late_row3_1sh_fold.json",
+    "q95_mangan_tenpai_musuji_push.json",
+    "q701_pf_pon_dora3_2meld_fold.json",
+    "q719_pf_dealer_goodwait_renchan_push.json",
+    "q737_pf_open_cheap_thin_1000_fold.json",
+    "q64_true_wide_1shanten_push.json",
+    "q704_pf_open_2meld_2dora_1sh_fold.json",
+    "q725_pf_closed_badwait_3han_push.json",
+    "q752_pf_16plus_ukeire_2dora_push.json",
+    "q778_pf_tedashi_riichi_1sh_fold.json",
+    "q117_pf_no_defense_theory.json",
+    "q749_pf_no_gen_kabe_route_push.json",
+    "q118_pf_south34_placement_push.json",
+    "q756_pf_narrow_1sh_1dora_fold.json",
+    "q736_pf_open_high_wide_ryanmen_push.json",
+    "q733_pf_closed_goodwait_pinfu_chase.json",
+    "q771_pf_2sh_2dora_fold.json",
+    "q758_pf_mid_11_15_0dora_fold.json",
+    "q742_pf_chase_riichi_low_goodwait.json",
+    "q747_pf_no_def_open_tenpai_push.json",
+    "q58_first_tsumogiri_riichi_push.json",
+    "q779_pf_kyotaku_2plus_ryanmen_push.json",
+    "q73_early_sotogawa_1shanten_push.json",
+    "q68_cheap_open_limited_push.json",
+    "q729_pf_closed_badwait_thin_2han_fold.json",
+    "q70_smaller_push_ryanmen_route.json",
+    "q74_only_one_genbutsu_depletion.json",
+    "q711_pf_two_riichi_cheap_badwait_fold.json",
+    "q722_pf_dealer_row3_1sh_fold.json",
+    "q768_pf_late_turn11_2dora_1sh_fold.json",
+    "q115_pf_pon_dora_3plus.json",
+    "q717_pf_child_badwait_vs_dealer_fold.json",
+    "q738_pf_open_cheap_thin_2000_fold.json",
+    "q702_pf_pon_dora3_1meld_tenpai_push.json",
+    "q720_pf_dealer_2han_badwait_push.json",
+    "q753_pf_16plus_ukeire_3dora_push.json",
+    "q726_pf_closed_badwait_mangan_push.json",
+    "q705_pf_open_2meld_0dora_1sh_push.json",
+    "q776_pf_first_tsumogiri_tenpai_push.json",
+    "q750_pf_no_gen_1c_sotogawa_push.json",
+    "q732_pf_closed_goodwait_low_chase_mid.json",
+    "q735_pf_open_high_wide_3han_push.json",
+    "q764_pf_mawashi_gen_vs_betaori.json",
+    "q773_pf_after_gen_next_wide_chase.json",
+    "q96_open_dora_threat_musuji_push.json",
+    "q743_pf_no_def_1sh_16plus_ukeire.json",
+    "q757_pf_narrow_1sh_2dora_fold.json",
+    "q761_pf_smaller_push_suji_trade.json",
+    "q782_pf_south34_1st_cushion_fold.json",
+    "q707_pf_multi_threat_1sh_double_safe.json",
+    "q713_pf_two_riichi_mangan_ryanmen_push.json",
+    "q772_pf_2sh_tempting_dora_fold.json",
+    "q740_pf_dama_mangan_badwait_push.json",
+    "q759_pf_mid_11_15_3dora_push.json",
+    "q748_pf_no_def_badwait_tenpai_push.json",
+    "q780_pf_honba_4plus_fast_tenpai_push.json",
+    "q754_pf_16plus_ukeire_musuji_push.json",
+    "q777_pf_first_tsumogiri_ryanmen_chase.json",
+    "q63_fake_wide_1shanten_fold.json",
+    "q71_smaller_push_self_copy_trap.json",
+    "q730_pf_closed_badwait_thin_central_fold.json",
+    "q723_pf_dealer_row3_badwait_fold.json",
+    "q769_pf_late_turn_open_1sh_fold.json",
+    "q712_pf_two_riichi_2han_badwait_fold.json",
+    "q739_pf_open_cheap_thin_musuji_fold.json",
+    "q703_pf_pon_dora3_badwait_fold.json",
+    "q718_pf_child_2dora_1sh_vs_dealer_fold.json",
+    "q727_pf_closed_badwait_high_late_push.json",
+    "q721_pf_dealer_1sh_safekeep_push.json",
+    "q751_pf_no_gen_route_block_push.json",
+    "q706_pf_open_2meld_2dora_badwait_fold.json",
+    "q765_pf_mawashi_keep_1sh_ukeire.json",
+    "q762_pf_smaller_push_1c_kabe_trade.json",
+    "q744_pf_no_def_1sh_shape_keep.json",
+    "q774_pf_after_gen_later_thin_fold.json",
+    "q783_pf_south4_4th_desperate_push.json",
+    "q709_pf_multi_threat_cheap_tenpai_fold.json",
+    "q714_pf_two_riichi_good_wait_chase.json",
+    "q760_pf_mid_11_15_mangan_push.json",
+    "q741_pf_dama_mangan_badwait_keep_fold.json",
+    "q781_pf_honba_4plus_slow_1sh_fold.json",
+    "q97_no_genbutsu_1shanten_sacrifice_ev.json",
+    "q116_pf_multi_tenpai_crossfire.json",
+    "q724_pf_dealer_row3_3dora_push.json",
+    "q766_pf_mawashi_shape_preserve.json",
+    "q763_pf_smaller_push_route_safety.json",
+    "q745_pf_no_def_1sh_dora_push.json",
+    "q775_pf_after_gen_late_1out_fold.json",
+    "q784_pf_south34_3rd_stick_drops_fold.json",
+    "q708_pf_multi_threat_mangan_ryanmen_push.json",
+    "q715_pf_two_riichi_good_wait_ev.json",
+    "q814_rd_dealer_pinfu_riichi_1500.json",
+    "q803_rd_he2_mid_goodwait_riichi_t7.json",
+    "q847_rd_dealer_chase_vs_child_2sticks.json",
+    "q810_rd_he2_late_mangan_dama_7700.json",
+    "q809_rd_he2_late_goodwait_low_s2.json",
+    "q876_rd_south3_leading_cushion_8000.json",
+    "q816_rd_south_leader_pinfu_dama_s1.json",
+    "q870_rd_chiitoi_value_vs_tile_dama_8000.json",
+    "q813_rd_dealer_pinfu_riichi_2900.json",
+    "q802_rd_he2_mid_goodwait_riichi_4th.json",
+    "q846_rd_dealer_chase_vs_child_5800.json",
+    "q811_rd_he2_late_mangan_dama_dealer.json",
+    "q807_rd_he2_late_goodwait_low_e1.json",
+    "q877_rd_south3_leading_cushion_16600.json",
+    "q98_uncontested_cheap_goodwait_riichi.json",
+    "q99_uncontested_mangan_goodwait_dama.json",
+    "q100_uncontested_cheap_badwait_riichi.json",
+    "q815_rd_dealer_pinfu_riichi_ittsu.json",
+    "q817_rd_south_leader_pinfu_dama_s2.json",
+    "q801_rd_he2_mid_goodwait_riichi_dealer.json",
+    "q872_rd_chiitoi_value_vs_tile_dama_6400.json",
+    "q848_rd_dealer_chase_vs_child_t9.json",
+    "q812_rd_he2_late_mangan_dama_vs_dealer.json",
+    "q808_rd_he2_late_goodwait_low_t14.json",
+    "q878_rd_south3_leading_cushion_47000.json",
+    "q869_rd_kyotaku_honba_riichi_flip_dora6p.json",
+    "q860_rd_2visible_badwait_dama_9600.json",
+    "q865_rd_aka5_dama_upgrade_keep_chiitoi.json",
+    "q824_rd_stick_drops_1st_s3_600lead.json",
+    "q841_rd_chase_vs_dealer_3sided.json",
+    "q856_rd_open_2plus_dora_dama_8000.json",
+    "q805_rd_he2_badwait_high_riichi_haneman.json",
+    "q845_rd_chase_vs_dealer_badwait_4s.json",
+    "q09_genbutsu_wait_dama.json",
+    "q851_rd_chase_after_genbutsu_next_t11.json",
+    "q66_medium2nd_chase_riichi.json",
+    "q818_rd_south_leader_pinfu_dama_genbutsu.json",
+    "q871_rd_chiitoi_value_vs_tile_dama_2400.json",
+    "q867_rd_kyotaku_honba_riichi_flip_2sticks.json",
+    "q859_rd_2visible_badwait_dama_chiitoi_6p.json",
+    "q864_rd_aka5_dama_upgrade_keep_3s.json",
+    "q822_rd_stick_drops_1st_s4_500lead.json",
+    "q840_rd_chase_vs_dealer_58m.json",
+    "q855_rd_open_2plus_dora_dama_9s.json",
+    "q806_rd_he2_badwait_high_dama_t13.json",
+    "q844_rd_chase_vs_dealer_badwait_2600.json",
+    "q861_rd_furiten_3menchan_10live.json",
+    "q873_rd_ari_ryanmen_ari_cheap_riichi.json",
+    "q112_rd_south4_narrow_lead.json",
+    "q101_wait_study_rival_payer_dama.json",
+    "q111_rd_stick_drops_4th.json",
+    "q57_musuji_tedashi_still_dama.json",
+    "q849_rd_chase_after_genbutsu_3sided_t14.json",
+    "q868_rd_kyotaku_honba_riichi_flip_4honba.json",
+    "q858_rd_2visible_badwait_dama_6s.json",
+    "q866_rd_aka5_dama_upgrade_keep_9p.json",
+    "q842_rd_chase_vs_dealer_t8_3p6p.json",
+    "q857_rd_open_2plus_dora_dama_t16.json",
+    "q823_rd_stick_drops_1st_s3_furiten.json",
+    "q804_rd_he2_badwait_high_riichi_t6.json",
+    "q843_rd_chase_vs_dealer_badwait_t15.json",
+    "q820_rd_tenhou_3_damaten_2nd_7700.json",
+    "q831_rd_south4_direct_hit_2nd_1300.json",
+    "q852_rd_two_riichi_fold_double_gen.json",
+    "q828_rd_south4_3rd_dama_takes_1st_gap.json",
+    "q835_rd_south4_west_1st_dama.json",
+    "q839_rd_south4_furiten_4th_3p6p9p.json",
+    "q827_rd_south4_stick_noyaku_1000lead.json",
+    "q65_close2nd_chase_stick_dama.json",
+    "q862_rd_furiten_badwait_stay_nonfuriten.json",
+    "q875_rd_ari_ryanmen_12000_dama.json",
+    "q56_south2_dama_leader_sniper.json",
+    "q850_rd_chase_after_genbutsu_both_safe.json",
+    "q819_rd_tenhou_3_damaten_chiitoi.json",
+    "q833_rd_south4_direct_hit_4th_1000.json",
+    "q853_rd_two_riichi_fold_8s.json",
+    "q830_rd_south4_3rd_dama_takes_1st_1000.json",
+    "q834_rd_south4_west_3rd_dealer.json",
+    "q838_rd_south4_furiten_4th_t16.json",
+    "q825_rd_south4_stick_noyaku_500lead.json",
+    "q114_rd_furiten_good_wait.json",
+    "q113_rd_multi_tenpai_freeze.json",
+    "q67_close3rd_chase_stick_dama.json",
+    "q863_rd_furiten_badwait_7p_trap.json",
+    "q874_rd_ari_ryanmen_3live_vs_dealer.json",
+    "q821_rd_tenhou_3_damaten_mangan.json",
+    "q832_rd_south4_direct_hit_2nd_2900.json",
+    "q854_rd_two_riichi_safe_cut_dama.json",
+    "q829_rd_south4_3rd_dama_takes_1st_mangan.json",
+    "q836_rd_south4_west_2nd_noyaku.json",
+    "q837_rd_south4_furiten_4th_noyaku.json",
+    "q826_rd_south4_stick_noyaku_700lead.json"
+  ],
+  "sections": [
+    {
+      "key": "discard-reading",
+      "title": "Riichi Discard Reading",
+      "count": 98,
+      "start_index": 0,
+      "end_index": 97
+    },
+    {
+      "key": "defense-reading",
+      "title": "Defense & Threat Reading",
+      "count": 82,
+      "start_index": 98,
+      "end_index": 179
+    },
+    {
+      "key": "wait-shape",
+      "title": "Wait Selection & Shape",
+      "count": 53,
+      "start_index": 180,
+      "end_index": 232
+    },
+    {
+      "key": "calling-kan",
+      "title": "Calling & Kan",
+      "count": 64,
+      "start_index": 233,
+      "end_index": 296
+    },
+    {
+      "key": "endgame-placement",
+      "title": "Endgame & Placement",
+      "count": 69,
+      "start_index": 297,
+      "end_index": 365
+    },
+    {
+      "key": "push-fold",
+      "title": "Push/Fold Judgement",
+      "count": 100,
+      "start_index": 366,
+      "end_index": 465
+    },
+    {
+      "key": "riichi-dama",
+      "title": "Riichi vs Dama",
+      "count": 92,
+      "start_index": 466,
+      "end_index": 557
+    }
+  ],
+  "closing_counts": {
+    "unique_cheat_rules": 218,
+    "cheat_pages": 22,
+    "prov_pages": 47
+  },
+  "question_index": [
+    {
+      "file": "q201_suji_19_vs_37_1p_vs_7p.json",
+      "id": "WWYD-201",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q204_kabe_vs_one_chance_3s_vs_8p.json",
+      "id": "WWYD-204",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q213_busy_vs_silent_456_5m_vs_6p.json",
+      "id": "WWYD-213",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q210_remaining_suji_narrow_7p_vs_8s.json",
+      "id": "WWYD-210",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q216_dora_soba_vs_nondora_3p_vs_3m.json",
+      "id": "WWYD-216",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q219_honor_riichi_prev_sotogawa_2p_vs_2s.json",
+      "id": "WWYD-219",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q49_holding_aka5_sotogawa_discount.json",
+      "id": "WWYD-49",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q22_normal_order_2_to_5_contrast.json",
+      "id": "WWYD-22",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q202_suji_19_vs_37_9s_vs_3s.json",
+      "id": "WWYD-202",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q205_kabe_vs_one_chance_1s_vs_1p.json",
+      "id": "WWYD-205",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q214_busy_vs_silent_456_5s_vs_6p.json",
+      "id": "WWYD-214",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q211_remaining_suji_narrow_2m_vs_7s.json",
+      "id": "WWYD-211",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q222_early_matagi_safe_3s_vs_3m.json",
+      "id": "WWYD-222",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q43_early_outer_edge_1_not_3.json",
+      "id": "WWYD-43",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q207_half_suji_kabe_6s_vs_6p.json",
+      "id": "WWYD-207",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q246_chiitoi_signal_1s_vs_F.json",
+      "id": "WWYD-246",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q44_row2_first_simple_sotogawa.json",
+      "id": "WWYD-44",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q35_sotogawa_beats_both_sides_456.json",
+      "id": "WWYD-35",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q217_dora_soba_vs_nondora_5p_vs_5m.json",
+      "id": "WWYD-217",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q220_honor_riichi_prev_sotogawa_2p_vs_2m.json",
+      "id": "WWYD-220",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q203_suji_19_vs_37_9m_vs_3m.json",
+      "id": "WWYD-203",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q206_kabe_vs_one_chance_1p_vs_9s.json",
+      "id": "WWYD-206",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q215_busy_vs_silent_456_6m_vs_5s.json",
+      "id": "WWYD-215",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q212_remaining_suji_narrow_2p_vs_9s.json",
+      "id": "WWYD-212",
+      "section": "Riichi Discard Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q03_morohikkake_suji.json",
+      "id": "WWYD-03",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q243_shape_cut_suji_7m_vs_1p.json",
+      "id": "WWYD-243",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q231_repeated_tedashi_1away_3m_vs_3p.json",
+      "id": "WWYD-231",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q02_aka5_half_suji.json",
+      "id": "WWYD-02",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q01_4_to_2_trap.json",
+      "id": "WWYD-01",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q20_gyakugiri_5_to_2_decl.json",
+      "id": "WWYD-20",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q208_half_suji_kabe_6s_vs_6p.json",
+      "id": "WWYD-208",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q223_early_matagi_safe_5s_vs_5p.json",
+      "id": "WWYD-223",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q47_late_urasuji_keeps_sotogawa.json",
+      "id": "WWYD-47",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q228_sotogawa_first_vs_last_simple_8m_vs_1s.json",
+      "id": "WWYD-228",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q237_urasuji_1away_vs_4away_8p_vs_5p.json",
+      "id": "WWYD-237",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q225_tsumogiri_riichi_suji_inversion_1s_vs_3m.json",
+      "id": "WWYD-225",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q23_aka5_musuji_3_vs_1.json",
+      "id": "WWYD-23",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q28_double_inward_decl_backfire.json",
+      "id": "WWYD-28",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q240_aida_yon_ken_7m_vs_7s.json",
+      "id": "WWYD-240",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q48_suji_dora_gravity_trap.json",
+      "id": "WWYD-48",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q247_chiitoi_signal_1s_vs_N.json",
+      "id": "WWYD-247",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q218_dora_soba_vs_nondora_2p_vs_2s.json",
+      "id": "WWYD-218",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q42_early_outer_edge_2_to_3.json",
+      "id": "WWYD-42",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q221_honor_riichi_prev_sotogawa_7s_vs_7p.json",
+      "id": "WWYD-221",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q15_decl_suji_kanchan_wall.json",
+      "id": "WWYD-15",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q45_simple_to_terminal_return_myth.json",
+      "id": "WWYD-45",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q234_adjacent_different_tedashi_3s_vs_3p.json",
+      "id": "WWYD-234",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q257_outer_inner_adj2_beats_adj1_6s_vs_7s.json",
+      "id": "WWYD-257",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q34_central_both_sides_tedashi.json",
+      "id": "WWYD-34",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q254_second_37_9p_vs_9m.json",
+      "id": "WWYD-254",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q249_consecutive_order_6m_to_8m_9m_vs_6p.json",
+      "id": "WWYD-249",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q76_riichi_tile_half_suji_4_vs_1.json",
+      "id": "WWYD-76",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q25_aka5_to_riichi3_suji2_trap.json",
+      "id": "WWYD-25",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q260_honor_riichi_2vis_2p_vs_2m.json",
+      "id": "WWYD-260",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q244_shape_cut_suji_7m_vs_1s.json",
+      "id": "WWYD-244",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q232_repeated_tedashi_1away_2m_vs_2p.json",
+      "id": "WWYD-232",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q13_aka5_half_suji_vs_nakasuji.json",
+      "id": "WWYD-13",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q11_5_to_3_symmetry_breaker.json",
+      "id": "WWYD-11",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q209_half_suji_kabe_6m_vs_6s.json",
+      "id": "WWYD-209",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q224_early_matagi_safe_3m_vs_3p.json",
+      "id": "WWYD-224",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q46_late_matagi_undoes_sotogawa.json",
+      "id": "WWYD-46",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q229_sotogawa_first_vs_last_simple_9s_vs_9m.json",
+      "id": "WWYD-229",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q238_urasuji_1away_vs_4away_2s_vs_5s.json",
+      "id": "WWYD-238",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q226_tsumogiri_riichi_suji_inversion_1p_vs_7s.json",
+      "id": "WWYD-226",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q24_aka5_musuji_3_vs_suji3.json",
+      "id": "WWYD-24",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q27_double_inward_row1_backfire.json",
+      "id": "WWYD-27",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q241_aida_yon_ken_5s_vs_5p.json",
+      "id": "WWYD-241",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q14_decl_suji_19_immunity.json",
+      "id": "WWYD-14",
+      "section": "Riichi Discard Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q265_cross_suit_pivot_7m_vs_7p.json",
+      "id": "WWYD-265",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q268_suji_step_9m_to_6m_8m_vs_8s.json",
+      "id": "WWYD-268",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q248_chiitoi_signal_1p_vs_N.json",
+      "id": "WWYD-248",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q235_adjacent_different_tedashi_7p_vs_7s.json",
+      "id": "WWYD-235",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q258_outer_inner_adj2_beats_adj1_4s_vs_3s.json",
+      "id": "WWYD-258",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q75_tanyao_half_suji_cost_flip.json",
+      "id": "WWYD-75",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q255_second_37_9p_vs_9s.json",
+      "id": "WWYD-255",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q250_consecutive_order_4s_to_2s_1s_vs_3p.json",
+      "id": "WWYD-250",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q261_honor_riichi_2vis_2s_vs_2m.json",
+      "id": "WWYD-261",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q263_ankou_vs_1plus2_3p_vs_7p.json",
+      "id": "WWYD-263",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q252_four_four_repeat_5_5p_vs_5s.json",
+      "id": "WWYD-252",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q245_shape_cut_suji_3s_vs_1s.json",
+      "id": "WWYD-245",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q233_repeated_tedashi_1away_3s_vs_3p.json",
+      "id": "WWYD-233",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q12_4_to_2_three_known_counter.json",
+      "id": "WWYD-12",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q227_tsumogiri_riichi_suji_inversion_1m_vs_3p.json",
+      "id": "WWYD-227",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q230_sotogawa_first_vs_last_simple_8p_vs_2s.json",
+      "id": "WWYD-230",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q239_urasuji_1away_vs_4away_5s_vs_8s.json",
+      "id": "WWYD-239",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q266_cross_suit_pivot_2m_vs_2s.json",
+      "id": "WWYD-266",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q242_aida_yon_ken_2p_vs_2m.json",
+      "id": "WWYD-242",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q269_suji_step_9m_to_6m_8m_vs_8p.json",
+      "id": "WWYD-269",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q236_adjacent_different_tedashi_3m_vs_3s.json",
+      "id": "WWYD-236",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q77_half_suji_6_beats_outer_3.json",
+      "id": "WWYD-77",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q259_outer_inner_adj2_beats_adj1_6s_vs_7s.json",
+      "id": "WWYD-259",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q256_second_37_5s_vs_5p.json",
+      "id": "WWYD-256",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q251_consecutive_order_4m_to_2m_1m_vs_7p.json",
+      "id": "WWYD-251",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q262_honor_riichi_2vis_2m_vs_2s.json",
+      "id": "WWYD-262",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q264_ankou_vs_1plus2_1s_vs_1m.json",
+      "id": "WWYD-264",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q253_four_four_repeat_5_5m_vs_5p.json",
+      "id": "WWYD-253",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q267_cross_suit_pivot_6m_vs_6p.json",
+      "id": "WWYD-267",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q270_suji_step_1s_to_4s_2s_vs_2m.json",
+      "id": "WWYD-270",
+      "section": "Riichi Discard Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q316_honor_yakuhai_vs_guest.json",
+      "id": "WWYD-316",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q301_suji_rank_hierarchy.json",
+      "id": "WWYD-301",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q307_kabe_vs_one_chance.json",
+      "id": "WWYD-307",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q304_nakasuji_vs_half_suji.json",
+      "id": "WWYD-304",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q313_dora_risk_gravity.json",
+      "id": "WWYD-313",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q310_kabe_vs_suji.json",
+      "id": "WWYD-310",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q29_sotogawa_1c_vs_suji.json",
+      "id": "WWYD-29",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q32_one_chance_who_cut.json",
+      "id": "WWYD-32",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q317_honor_yakuhai_vs_guest.json",
+      "id": "WWYD-317",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q302_suji_rank_hierarchy.json",
+      "id": "WWYD-302",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q308_kabe_vs_one_chance.json",
+      "id": "WWYD-308",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q305_nakasuji_vs_half_suji.json",
+      "id": "WWYD-305",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q314_dora_risk_gravity.json",
+      "id": "WWYD-314",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q311_kabe_vs_suji.json",
+      "id": "WWYD-311",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q38_fourth_copy_sequence_trap.json",
+      "id": "WWYD-38",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q51_open_1meld_middle_tsumogiri.json",
+      "id": "WWYD-51",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q318_honor_yakuhai_vs_guest.json",
+      "id": "WWYD-318",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q303_suji_rank_hierarchy.json",
+      "id": "WWYD-303",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q309_kabe_vs_one_chance.json",
+      "id": "WWYD-309",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q306_nakasuji_vs_half_suji.json",
+      "id": "WWYD-306",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q315_dora_risk_gravity.json",
+      "id": "WWYD-315",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q312_kabe_vs_suji.json",
+      "id": "WWYD-312",
+      "section": "Defense & Threat Reading",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q319_half_suji_terminal_myth.json",
+      "id": "WWYD-319",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q325_double_one_chance.json",
+      "id": "WWYD-325",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q337_open_yakuhai_shanpon_risk.json",
+      "id": "WWYD-337",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q322_half_suji_combo_defense.json",
+      "id": "WWYD-322",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q331_honitsu_suit_tells.json",
+      "id": "WWYD-331",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q334_open_ittsu_missing_seq.json",
+      "id": "WWYD-334",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q328_remaining_suji_count.json",
+      "id": "WWYD-328",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q340_open_pon_matagi.json",
+      "id": "WWYD-340",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q31_half_suji_sotogawa_1c.json",
+      "id": "WWYD-31",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q05_open_3rd_suit.json",
+      "id": "WWYD-05",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q16_chiitoi_row1_3known_honor.json",
+      "id": "WWYD-16",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q320_half_suji_terminal_myth.json",
+      "id": "WWYD-320",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q326_double_one_chance.json",
+      "id": "WWYD-326",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q338_open_yakuhai_shanpon_risk.json",
+      "id": "WWYD-338",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q323_half_suji_combo_defense.json",
+      "id": "WWYD-323",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q332_honitsu_suit_tells.json",
+      "id": "WWYD-332",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q335_open_ittsu_missing_seq.json",
+      "id": "WWYD-335",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q329_remaining_suji_count.json",
+      "id": "WWYD-329",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q341_open_pon_matagi.json",
+      "id": "WWYD-341",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q41_uncut_suit_myth_vs_related.json",
+      "id": "WWYD-41",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q86_kuinobashi_chi_read.json",
+      "id": "WWYD-86",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q30_sotogawa_1c_19_exception.json",
+      "id": "WWYD-30",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q17_open_sanshoku_3rd_suit.json",
+      "id": "WWYD-17",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q321_half_suji_terminal_myth.json",
+      "id": "WWYD-321",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q04_chiitoitsu_opening.json",
+      "id": "WWYD-04",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q327_double_one_chance.json",
+      "id": "WWYD-327",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q339_open_yakuhai_shanpon_risk.json",
+      "id": "WWYD-339",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q324_half_suji_combo_defense.json",
+      "id": "WWYD-324",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q333_honitsu_suit_tells.json",
+      "id": "WWYD-333",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q336_open_ittsu_missing_seq.json",
+      "id": "WWYD-336",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q330_remaining_suji_count.json",
+      "id": "WWYD-330",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q342_open_pon_matagi.json",
+      "id": "WWYD-342",
+      "section": "Defense & Threat Reading",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q06_two_riichi_paradox.json",
+      "id": "WWYD-06",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q349_chiitoi_honors_tell.json",
+      "id": "WWYD-349",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q343_betaori_toitsu_order.json",
+      "id": "WWYD-343",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q355_3out_honor_vs_suji_and_doublekabe.json",
+      "id": "WWYD-355",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q346_betaori_ankou_order.json",
+      "id": "WWYD-346",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q352_open_pass_vs_kabe_and_stale.json",
+      "id": "WWYD-352",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q358_riichi_plus_open_crossfire.json",
+      "id": "WWYD-358",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q37_3known_suji_19_beats_honor.json",
+      "id": "WWYD-37",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q39_passed_genbutsu_after_tedashi.json",
+      "id": "WWYD-39",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q33_one_chance_held_vs_public.json",
+      "id": "WWYD-33",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q50_closed_musuji_456_dama_detector.json",
+      "id": "WWYD-50",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q19_two_riichi_kabe_ryanmen.json",
+      "id": "WWYD-19",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q350_chiitoi_honors_tell.json",
+      "id": "WWYD-350",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q344_betaori_toitsu_order.json",
+      "id": "WWYD-344",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q356_3out_honor_vs_suji_and_doublekabe.json",
+      "id": "WWYD-356",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q347_betaori_ankou_order.json",
+      "id": "WWYD-347",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q353_open_pass_vs_kabe_and_stale.json",
+      "id": "WWYD-353",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q359_riichi_plus_open_crossfire.json",
+      "id": "WWYD-359",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q93_open_passed_tile_beats_suji.json",
+      "id": "WWYD-93",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q36_honor_3_known_1plus2_split.json",
+      "id": "WWYD-36",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q40_cross_suit_tedashi_stale_pass.json",
+      "id": "WWYD-40",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q18_two_riichi_2nd_dealer_flip.json",
+      "id": "WWYD-18",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q351_chiitoi_honors_tell.json",
+      "id": "WWYD-351",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q345_betaori_toitsu_order.json",
+      "id": "WWYD-345",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q357_3out_honor_vs_suji_and_doublekabe.json",
+      "id": "WWYD-357",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q348_betaori_ankou_order.json",
+      "id": "WWYD-348",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q354_open_pass_vs_kabe_and_stale.json",
+      "id": "WWYD-354",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q360_riichi_plus_open_crossfire.json",
+      "id": "WWYD-360",
+      "section": "Defense & Threat Reading",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q419_karaten_0live_east_vs_tanki.json",
+      "id": "WWYD-419",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q431_isolated_2p_over_1s_32uk.json",
+      "id": "WWYD-431",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q407_penchan3_12m_beats_kanchan5_46s.json",
+      "id": "WWYD-407",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q434_pair_over_taatsu_2pairs_18uk.json",
+      "id": "WWYD-434",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q437_multi_pair_5pairs_keep_pairs_12uk.json",
+      "id": "WWYD-437",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q61_kanchan28_beats_kanchan5.json",
+      "id": "WWYD-61",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q401_ari_ryanmen_5live_vs_7live_pinzu.json",
+      "id": "WWYD-401",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q422_yakuless_penchan7_break_t6_33uk.json",
+      "id": "WWYD-422",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q420_karaten_0live_west_vs_nobetan.json",
+      "id": "WWYD-420",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q432_isolated_2p_over_9m_30uk.json",
+      "id": "WWYD-432",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q444_shanpon_honor_3live_vs_kanchan_3live.json",
+      "id": "WWYD-444",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q408_penchan3_12s_beats_kanchan5_46p.json",
+      "id": "WWYD-408",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q435_pair_over_taatsu_2pairs_synergy.json",
+      "id": "WWYD-435",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q438_multi_pair_3pairs_keep_pairs_20uk.json",
+      "id": "WWYD-438",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q421_karaten_0live_north_vs_multiwait.json",
+      "id": "WWYD-421",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q433_isolated_9s_over_guest_west_43uk.json",
+      "id": "WWYD-433",
+      "section": "Wait Selection & Shape",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q55_late_terminal_vs_middle_tanki.json",
+      "id": "WWYD-55",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q52_1shanten_genbutsu_first_order.json",
+      "id": "WWYD-52",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q402_ari_ryanmen_3live_vs_6live_manzu.json",
+      "id": "WWYD-402",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q60_outer_1469_ryanmen_rank.json",
+      "id": "WWYD-60",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q423_yakuless_penchan7_break_t6_29uk.json",
+      "id": "WWYD-423",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q426_discard_order_genbutsu_vs_2extra_uk.json",
+      "id": "WWYD-426",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q404_both_ends_live_47m_vs_14p_dead.json",
+      "id": "WWYD-404",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q409_penchan7_89s_beats_kanchan5_46p.json",
+      "id": "WWYD-409",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q08_late_honor_tanki.json",
+      "id": "WWYD-08",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q413_shanpon_suited_4live_vs_ryanmen.json",
+      "id": "WWYD-413",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q416_furiten_3menchan_souzu_vs_kanchan.json",
+      "id": "WWYD-416",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q429_projected_wait_quality_11uk_55vs33.json",
+      "id": "WWYD-429",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q436_pair_over_taatsu_2pairs_16uk.json",
+      "id": "WWYD-436",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q439_multi_pair_3pairs_keep_66p_12uk.json",
+      "id": "WWYD-439",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q440_six_blocks_over_five_34uk_eff14.json",
+      "id": "WWYD-440",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q443_keep_guest_west_pair_over_8p_16uk.json",
+      "id": "WWYD-443",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q53_1shanten_safe_tenpai_ukeire.json",
+      "id": "WWYD-53",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q62_term_honor_shanpon_beats_ryanmen.json",
+      "id": "WWYD-62",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q403_ari_ryanmen_5live_vs_7live_678s.json",
+      "id": "WWYD-403",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q424_yakuless_penchan7_break_t8_28uk.json",
+      "id": "WWYD-424",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q54_late_honor_1live_vs_3live.json",
+      "id": "WWYD-54",
+      "section": "Wait Selection & Shape",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q410_kanchan28_3live_vs_kanchan6_4live.json",
+      "id": "WWYD-410",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q425_discard_order_genbutsu_vs_3extra_uk.json",
+      "id": "WWYD-425",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q405_both_ends_live_36s_vs_14s_dead.json",
+      "id": "WWYD-405",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q414_shanpon_suited_3live_vs_4live_ryanmen.json",
+      "id": "WWYD-414",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q417_furiten_3menchan_manzu_vs_tanki.json",
+      "id": "WWYD-417",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q428_projected_wait_quality_11uk_58vs31.json",
+      "id": "WWYD-428",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q441_six_blocks_over_five_30uk_eff15.json",
+      "id": "WWYD-441",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q445_tanki_2live_8m_vs_depleted_14s.json",
+      "id": "WWYD-445",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q411_kanchan28_3live_vs_kanchan6_4live_rs2.json",
+      "id": "WWYD-411",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q427_discard_order_genbutsu_vs_1extra_uk.json",
+      "id": "WWYD-427",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q406_exhausted_edge_69p_vs_live_58m.json",
+      "id": "WWYD-406",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q415_shanpon_3live_vs_dead_end_4live_ryanmen.json",
+      "id": "WWYD-415",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q418_furiten_3menchan_tanyao_dora_choice.json",
+      "id": "WWYD-418",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q430_projected_wait_quality_14uk_63vs29.json",
+      "id": "WWYD-430",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q442_six_blocks_over_five_4pairs_33uk.json",
+      "id": "WWYD-442",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q412_kanchan28_pinzu_3live_vs_4live.json",
+      "id": "WWYD-412",
+      "section": "Wait Selection & Shape",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q526_dealer_ponten_haku_cut_7m_vs_9m.json",
+      "id": "WWYD-526",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q84_sole_riichi_ankan_ev.json",
+      "id": "WWYD-84",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q78_cheap_genbutsu_call_tenpai.json",
+      "id": "WWYD-78",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q545_skip_ankan_8s_when_8s_completes_678s.json",
+      "id": "WWYD-545",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q501_dealer_genbutsu_east_chiiten.json",
+      "id": "WWYD-501",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q548_tenpai_0_riichi_ankan_1s_before_riichi.json",
+      "id": "WWYD-548",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q510_chi_kanchan_2m_keep_4m7m_ryanmen.json",
+      "id": "WWYD-510",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q551_1shanten_0riichi_ankan_4s_before_cut_8s.json",
+      "id": "WWYD-551",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q532_pon_last_haku_locked_in_dora_indicator.json",
+      "id": "WWYD-532",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q516_high_open_chi_3m_cut_south.json",
+      "id": "WWYD-516",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q504_pass_unsafe_7p_vs_dealer_riichi.json",
+      "id": "WWYD-504",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q82_late_wall_south_2nd_call.json",
+      "id": "WWYD-82",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q555_pass_ippatsu_keshi_6s_2shanten_0dora.json",
+      "id": "WWYD-555",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q529_distant_2shanten_double_east_aka5_pon.json",
+      "id": "WWYD-529",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q534_turn2_4shanten_pass_first_north_vs_47k_dealer.json",
+      "id": "WWYD-534",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q537_south3_close_lead_pon_chun.json",
+      "id": "WWYD-537",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q540_two_riichi_sticks_pon_hatsu_cut_3m.json",
+      "id": "WWYD-540",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q83_ankan_vs_riichi_trap.json",
+      "id": "WWYD-83",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q527_turn4_south_ponten_cut_5s_for_7m.json",
+      "id": "WWYD-527",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q79_wide_ukeire_pass_katagari.json",
+      "id": "WWYD-79",
+      "section": "Calling & Kan",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q507_pass_katagari_6s9s_and_keep_dora_chun.json",
+      "id": "WWYD-507",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q546_skip_ankan_2p_that_breaks_123p_tenpai.json",
+      "id": "WWYD-546",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q511_chi_kanchan_3m_cut_2m_keep_5m8m.json",
+      "id": "WWYD-511",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q549_tenpai_vs_1riichi_ankan_haku_keep_3s_east.json",
+      "id": "WWYD-549",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q502_two_meld_genbutsu_west_chiiten.json",
+      "id": "WWYD-502",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q517_zero_upgrade_chi_4s_cut_1p.json",
+      "id": "WWYD-517",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q552_1shanten_0riichi_ankan_hatsu_for_32fu.json",
+      "id": "WWYD-552",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q533_pon_last_east_when_east_is_dora_indicator.json",
+      "id": "WWYD-533",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q553_south3_1st_hold_6m_quad_deny_kandora.json",
+      "id": "WWYD-553",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q556_pass_ippatsu_keshi_2p_3shanten_vs_dealer.json",
+      "id": "WWYD-556",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q505_pass_unsafe_5m_vs_dealer_ippatsu.json",
+      "id": "WWYD-505",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q530_distant_3shanten_0dora_pass_hatsu.json",
+      "id": "WWYD-530",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q528_turn5_ponten_east_cut_6s_for_8out_5s8s.json",
+      "id": "WWYD-528",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q80_cheap_ryanmen_open_call.json",
+      "id": "WWYD-80",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q519_chi_5s_when_all_four_2s_visible.json",
+      "id": "WWYD-519",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q81_late_wall_cheap_noten_call.json",
+      "id": "WWYD-81",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q513_pass_4m_shanpon_keep_closed_riichi.json",
+      "id": "WWYD-513",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q85_interrupted_chi_tell.json",
+      "id": "WWYD-85",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q543_late_wall_12_left_chi_5s_cut_7s_not_7p.json",
+      "id": "WWYD-543",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q535_turn9_west_pon_last_copy_1shanten.json",
+      "id": "WWYD-535",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q521_south1_close_lead_chi_8m_cut_5p_keep_aka5p.json",
+      "id": "WWYD-521",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q523_south4_4th_pass_1000_cant_escape.json",
+      "id": "WWYD-523",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q508_pass_katagari_6m9m_turn9.json",
+      "id": "WWYD-508",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q512_chi_kanchan_8s_keep_6p9p_ryanmen.json",
+      "id": "WWYD-512",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q518_turn10_chi_3s_vs_two_2meld_opponents.json",
+      "id": "WWYD-518",
+      "section": "Calling & Kan",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q541_four_honba_4th_place_pon_double_east.json",
+      "id": "WWYD-541",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q538_south1_wide_23500_lead_pass_double_east.json",
+      "id": "WWYD-538",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q547_skip_ankan_4s_that_breaks_246s_and_east4_lead.json",
+      "id": "WWYD-547",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q503_genbutsu_pon_4m_vs_riichi.json",
+      "id": "WWYD-503",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q550_tenpai_vs_1riichi_ankan_8s_keep_5m_hatsu.json",
+      "id": "WWYD-550",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q506_pass_unsafe_7m_vs_riichi_and_double_east.json",
+      "id": "WWYD-506",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q554_south4_1st_14700_lead_hold_2m_quad.json",
+      "id": "WWYD-554",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q531_distant_0dora_4pair_pass_chun_chiitoi.json",
+      "id": "WWYD-531",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q514_pass_5p_ryanmen_t8_for_mangan_riichi.json",
+      "id": "WWYD-514",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q520_chi_6s_when_all_four_9s_visible.json",
+      "id": "WWYD-520",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q524_south4_4th_pass_8m_gap_5100.json",
+      "id": "WWYD-524",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q536_turn10_hatsu_pon_3900_4m7m_tenpai.json",
+      "id": "WWYD-536",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q509_pass_open_katagari_6m9m_turn6.json",
+      "id": "WWYD-509",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q522_south2_close_lead_chi_4s_vs_3meld_kamicha.json",
+      "id": "WWYD-522",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q544_south4_2nd_100_behind_1st_late_wall_chi_0s.json",
+      "id": "WWYD-544",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q542_three_honba_two_sticks_pon_3p_overtake_1st.json",
+      "id": "WWYD-542",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q539_south2_3rd_close_pass_south_with_hatsu_triplet.json",
+      "id": "WWYD-539",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q515_pass_4p_chasing_for_riichi_aka5.json",
+      "id": "WWYD-515",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q525_south4_2nd_only_1st_direct_chi_7p.json",
+      "id": "WWYD-525",
+      "section": "Calling & Kan",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q603_haitei_1st_13200_cushion_all_genbutsu.json",
+      "id": "WWYD-603",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q641_south4_3rd_900_lead_dama_3s.json",
+      "id": "WWYD-641",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q650_south_1st_700_lead_pon_chun.json",
+      "id": "WWYD-650",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q627_south3_1st_dealer_13100_cushion_fold.json",
+      "id": "WWYD-627",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q653_south1_3rd_500_lead_pon_haku.json",
+      "id": "WWYD-653",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q615_haitei_dora_6s_push_loses_fold_1p.json",
+      "id": "WWYD-615",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q91_south_2nd_vs_4th_riichi.json",
+      "id": "WWYD-91",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q87_last_wall_genbutsu_keiten.json",
+      "id": "WWYD-87",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q604_south4_dealer_8100_noten_end.json",
+      "id": "WWYD-604",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q632_south3_3rd_2100_lead_chiiten_6p.json",
+      "id": "WWYD-632",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q622_haitei_2seat_houtei_trap_8m.json",
+      "id": "WWYD-622",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q624_south3_3rd_vs_4th_dealer_riichi_fold.json",
+      "id": "WWYD-624",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q10_south3_endgame.json",
+      "id": "WWYD-10",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q601_haitei_1st_20k_cushion_fold.json",
+      "id": "WWYD-601",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q652_south3_1st_1400_close_lead_pon_haku.json",
+      "id": "WWYD-652",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q642_south4_3rd_900_lead_no_yaku_dama_7m.json",
+      "id": "WWYD-642",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q626_south3_1st_mangan_cushion_2sticks_fold.json",
+      "id": "WWYD-626",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q654_south2_3rd_1400_lead_pon_chun.json",
+      "id": "WWYD-654",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q616_haitei_dora_3p_trap_all_genbutsu_2m.json",
+      "id": "WWYD-616",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q92_south_1st_vs_2nd_riichi.json",
+      "id": "WWYD-92",
+      "section": "Endgame & Placement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q620_haitei_honor_south_push_east3.json",
+      "id": "WWYD-620",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q631_south4_3rd_1300_lead_dama_9m.json",
+      "id": "WWYD-631",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q623_haitei_2seat_houtei_trap_2p.json",
+      "id": "WWYD-623",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q647_south4_4th_west_extension_riichi_3s.json",
+      "id": "WWYD-647",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q609_south4_haitei_3rd_1900_lead_vs_2nd_riichi.json",
+      "id": "WWYD-609",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q613_haitei_one_chance_2m_push.json",
+      "id": "WWYD-613",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q605_south4_dealer_5300_noten_end.json",
+      "id": "WWYD-605",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q633_south3_3rd_500_lead_chiiten_7p.json",
+      "id": "WWYD-633",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q602_haitei_1st_5200_cushion_fold.json",
+      "id": "WWYD-602",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q625_south3_3rd_vs_4th_dealer_and_1st_meld.json",
+      "id": "WWYD-625",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q655_south3_3rd_700_lead_pon_south.json",
+      "id": "WWYD-655",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q628_south3_1st_vs_double_riichi_fold_6p.json",
+      "id": "WWYD-628",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q643_south4_3rd_900_lead_after_4th_riichi_reach_1m.json",
+      "id": "WWYD-643",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q619_haitei_honor_south_push_400_lead.json",
+      "id": "WWYD-619",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q617_haitei_aka5p_fold_8p.json",
+      "id": "WWYD-617",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q629_south4_3rd_2000_lead_dama_north.json",
+      "id": "WWYD-629",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q90_south_2nd_vs_leader_riichi.json",
+      "id": "WWYD-90",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q657_south4_4th_dealer_4honba_3s_ryanmen.json",
+      "id": "WWYD-657",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q646_south3_2nd_900_lead_dama_5p.json",
+      "id": "WWYD-646",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q659_south4_4th_dealer_1500_survive_push_1s.json",
+      "id": "WWYD-659",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q608_south3_haitei_3rd_3200_lead_push_7p.json",
+      "id": "WWYD-608",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q637_south4_2nd_2600_behind_riichi_6m.json",
+      "id": "WWYD-637",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q621_haitei_3seat_houtei_trap_8s.json",
+      "id": "WWYD-621",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q649_south4_1st_29300_dama_4p_ends_before_west.json",
+      "id": "WWYD-649",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q611_south3_haitei_3rd_2000_lead_vs_1st_dealer.json",
+      "id": "WWYD-611",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q614_haitei_double_one_chance_3p_push.json",
+      "id": "WWYD-614",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q618_haitei_honor_1seen_hatsu_push.json",
+      "id": "WWYD-618",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q630_south4_3rd_1700_lead_dama_5m.json",
+      "id": "WWYD-630",
+      "section": "Endgame & Placement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q640_south4_4th_furiten_riichi_8p_6sided.json",
+      "id": "WWYD-640",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q88_last_wall_forced_suji_push.json",
+      "id": "WWYD-88",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q635_south4_2nd_chiiten_no_yaku_4300_short_pass.json",
+      "id": "WWYD-635",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q94_open_passed_houtei_trap.json",
+      "id": "WWYD-94",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q651_south3_1st_13200_wide_lead_pass_hatsu.json",
+      "id": "WWYD-651",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q59_south4_4100_cushion_fold.json",
+      "id": "WWYD-59",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q658_south4_2nd_dealer_dual_genbutsu_riichi_5s.json",
+      "id": "WWYD-658",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q644_south4_2nd_400_behind_1stick_dama_1p.json",
+      "id": "WWYD-644",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q606_haitei_2nd_3400_behind_1st_push.json",
+      "id": "WWYD-606",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q660_south4_4th_800pts_cannot_riichi_chiitoi_5m.json",
+      "id": "WWYD-660",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q636_south4_2nd_3500_behind_riichi_over_dama.json",
+      "id": "WWYD-636",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q610_south3_haitei_3rd_1100_lead_furiten_suji_5s.json",
+      "id": "WWYD-610",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q648_south4_2nd_28500_dama_clears_30k_3s.json",
+      "id": "WWYD-648",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q639_south4_4th_furiten_riichi_3sided_8p.json",
+      "id": "WWYD-639",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q612_south4_haitei_3000_exact_tie_seat_order.json",
+      "id": "WWYD-612",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q89_last_wall_intact_musuji_fold.json",
+      "id": "WWYD-89",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q634_south4_4th_chiiten_no_yaku_4800_short_pass.json",
+      "id": "WWYD-634",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q656_south4_3rd_2sticks_target_reach_3m.json",
+      "id": "WWYD-656",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q645_south3_2nd_dealer_700_lead_chase_8s.json",
+      "id": "WWYD-645",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q607_south4_haitei_3rd_3600_lead_push_2p.json",
+      "id": "WWYD-607",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q638_south4_4th_furiten_3600_short_fold_2p.json",
+      "id": "WWYD-638",
+      "section": "Endgame & Placement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q755_pf_narrow_1sh_0dora_fold.json",
+      "id": "WWYD-755",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q734_pf_open_high_wide_mangan_push.json",
+      "id": "WWYD-734",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q731_pf_closed_goodwait_low_chase_early.json",
+      "id": "WWYD-731",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q69_cheap_open_musuji_fold.json",
+      "id": "WWYD-69",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q770_pf_2sh_row2_1dora_fold.json",
+      "id": "WWYD-770",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q710_pf_two_riichi_1shanten_fold.json",
+      "id": "WWYD-710",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q728_pf_closed_badwait_thin_1han_fold.json",
+      "id": "WWYD-728",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q716_pf_child_1sh_vs_dealer_fold.json",
+      "id": "WWYD-716",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q746_pf_no_def_hold_tenpai_push.json",
+      "id": "WWYD-746",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q767_pf_late_row3_1sh_fold.json",
+      "id": "WWYD-767",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q95_mangan_tenpai_musuji_push.json",
+      "id": "WWYD-95",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q701_pf_pon_dora3_2meld_fold.json",
+      "id": "WWYD-701",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q719_pf_dealer_goodwait_renchan_push.json",
+      "id": "WWYD-719",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q737_pf_open_cheap_thin_1000_fold.json",
+      "id": "WWYD-737",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q64_true_wide_1shanten_push.json",
+      "id": "WWYD-64",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q704_pf_open_2meld_2dora_1sh_fold.json",
+      "id": "WWYD-704",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q725_pf_closed_badwait_3han_push.json",
+      "id": "WWYD-725",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q752_pf_16plus_ukeire_2dora_push.json",
+      "id": "WWYD-752",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q778_pf_tedashi_riichi_1sh_fold.json",
+      "id": "WWYD-778",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q117_pf_no_defense_theory.json",
+      "id": "WWYD-117",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q749_pf_no_gen_kabe_route_push.json",
+      "id": "WWYD-749",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q118_pf_south34_placement_push.json",
+      "id": "WWYD-118",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q756_pf_narrow_1sh_1dora_fold.json",
+      "id": "WWYD-756",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q736_pf_open_high_wide_ryanmen_push.json",
+      "id": "WWYD-736",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q733_pf_closed_goodwait_pinfu_chase.json",
+      "id": "WWYD-733",
+      "section": "Push/Fold Judgement",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q771_pf_2sh_2dora_fold.json",
+      "id": "WWYD-771",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q758_pf_mid_11_15_0dora_fold.json",
+      "id": "WWYD-758",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q742_pf_chase_riichi_low_goodwait.json",
+      "id": "WWYD-742",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q747_pf_no_def_open_tenpai_push.json",
+      "id": "WWYD-747",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q58_first_tsumogiri_riichi_push.json",
+      "id": "WWYD-58",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q779_pf_kyotaku_2plus_ryanmen_push.json",
+      "id": "WWYD-779",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q73_early_sotogawa_1shanten_push.json",
+      "id": "WWYD-73",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q68_cheap_open_limited_push.json",
+      "id": "WWYD-68",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q729_pf_closed_badwait_thin_2han_fold.json",
+      "id": "WWYD-729",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q70_smaller_push_ryanmen_route.json",
+      "id": "WWYD-70",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q74_only_one_genbutsu_depletion.json",
+      "id": "WWYD-74",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q711_pf_two_riichi_cheap_badwait_fold.json",
+      "id": "WWYD-711",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q722_pf_dealer_row3_1sh_fold.json",
+      "id": "WWYD-722",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q768_pf_late_turn11_2dora_1sh_fold.json",
+      "id": "WWYD-768",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q115_pf_pon_dora_3plus.json",
+      "id": "WWYD-115",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q717_pf_child_badwait_vs_dealer_fold.json",
+      "id": "WWYD-717",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q738_pf_open_cheap_thin_2000_fold.json",
+      "id": "WWYD-738",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q702_pf_pon_dora3_1meld_tenpai_push.json",
+      "id": "WWYD-702",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q720_pf_dealer_2han_badwait_push.json",
+      "id": "WWYD-720",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q753_pf_16plus_ukeire_3dora_push.json",
+      "id": "WWYD-753",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q726_pf_closed_badwait_mangan_push.json",
+      "id": "WWYD-726",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q705_pf_open_2meld_0dora_1sh_push.json",
+      "id": "WWYD-705",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q776_pf_first_tsumogiri_tenpai_push.json",
+      "id": "WWYD-776",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q750_pf_no_gen_1c_sotogawa_push.json",
+      "id": "WWYD-750",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q732_pf_closed_goodwait_low_chase_mid.json",
+      "id": "WWYD-732",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q735_pf_open_high_wide_3han_push.json",
+      "id": "WWYD-735",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q764_pf_mawashi_gen_vs_betaori.json",
+      "id": "WWYD-764",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q773_pf_after_gen_next_wide_chase.json",
+      "id": "WWYD-773",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q96_open_dora_threat_musuji_push.json",
+      "id": "WWYD-96",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q743_pf_no_def_1sh_16plus_ukeire.json",
+      "id": "WWYD-743",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q757_pf_narrow_1sh_2dora_fold.json",
+      "id": "WWYD-757",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q761_pf_smaller_push_suji_trade.json",
+      "id": "WWYD-761",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q782_pf_south34_1st_cushion_fold.json",
+      "id": "WWYD-782",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q707_pf_multi_threat_1sh_double_safe.json",
+      "id": "WWYD-707",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q713_pf_two_riichi_mangan_ryanmen_push.json",
+      "id": "WWYD-713",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q772_pf_2sh_tempting_dora_fold.json",
+      "id": "WWYD-772",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q740_pf_dama_mangan_badwait_push.json",
+      "id": "WWYD-740",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q759_pf_mid_11_15_3dora_push.json",
+      "id": "WWYD-759",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q748_pf_no_def_badwait_tenpai_push.json",
+      "id": "WWYD-748",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q780_pf_honba_4plus_fast_tenpai_push.json",
+      "id": "WWYD-780",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q754_pf_16plus_ukeire_musuji_push.json",
+      "id": "WWYD-754",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q777_pf_first_tsumogiri_ryanmen_chase.json",
+      "id": "WWYD-777",
+      "section": "Push/Fold Judgement",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q63_fake_wide_1shanten_fold.json",
+      "id": "WWYD-63",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q71_smaller_push_self_copy_trap.json",
+      "id": "WWYD-71",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "risk"
+    },
+    {
+      "file": "q730_pf_closed_badwait_thin_central_fold.json",
+      "id": "WWYD-730",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q723_pf_dealer_row3_badwait_fold.json",
+      "id": "WWYD-723",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q769_pf_late_turn_open_1sh_fold.json",
+      "id": "WWYD-769",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q712_pf_two_riichi_2han_badwait_fold.json",
+      "id": "WWYD-712",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q739_pf_open_cheap_thin_musuji_fold.json",
+      "id": "WWYD-739",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q703_pf_pon_dora3_badwait_fold.json",
+      "id": "WWYD-703",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q718_pf_child_2dora_1sh_vs_dealer_fold.json",
+      "id": "WWYD-718",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q727_pf_closed_badwait_high_late_push.json",
+      "id": "WWYD-727",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q721_pf_dealer_1sh_safekeep_push.json",
+      "id": "WWYD-721",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q751_pf_no_gen_route_block_push.json",
+      "id": "WWYD-751",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q706_pf_open_2meld_2dora_badwait_fold.json",
+      "id": "WWYD-706",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q765_pf_mawashi_keep_1sh_ukeire.json",
+      "id": "WWYD-765",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q762_pf_smaller_push_1c_kabe_trade.json",
+      "id": "WWYD-762",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q744_pf_no_def_1sh_shape_keep.json",
+      "id": "WWYD-744",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q774_pf_after_gen_later_thin_fold.json",
+      "id": "WWYD-774",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q783_pf_south4_4th_desperate_push.json",
+      "id": "WWYD-783",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q709_pf_multi_threat_cheap_tenpai_fold.json",
+      "id": "WWYD-709",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q714_pf_two_riichi_good_wait_chase.json",
+      "id": "WWYD-714",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q760_pf_mid_11_15_mangan_push.json",
+      "id": "WWYD-760",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q741_pf_dama_mangan_badwait_keep_fold.json",
+      "id": "WWYD-741",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q781_pf_honba_4plus_slow_1sh_fold.json",
+      "id": "WWYD-781",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q97_no_genbutsu_1shanten_sacrifice_ev.json",
+      "id": "WWYD-97",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q116_pf_multi_tenpai_crossfire.json",
+      "id": "WWYD-116",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q724_pf_dealer_row3_3dora_push.json",
+      "id": "WWYD-724",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q766_pf_mawashi_shape_preserve.json",
+      "id": "WWYD-766",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q763_pf_smaller_push_route_safety.json",
+      "id": "WWYD-763",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q745_pf_no_def_1sh_dora_push.json",
+      "id": "WWYD-745",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q775_pf_after_gen_late_1out_fold.json",
+      "id": "WWYD-775",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q784_pf_south34_3rd_stick_drops_fold.json",
+      "id": "WWYD-784",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q708_pf_multi_threat_mangan_ryanmen_push.json",
+      "id": "WWYD-708",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q715_pf_two_riichi_good_wait_ev.json",
+      "id": "WWYD-715",
+      "section": "Push/Fold Judgement",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q814_rd_dealer_pinfu_riichi_1500.json",
+      "id": "WWYD-814",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q803_rd_he2_mid_goodwait_riichi_t7.json",
+      "id": "WWYD-803",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q847_rd_dealer_chase_vs_child_2sticks.json",
+      "id": "WWYD-847",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q810_rd_he2_late_mangan_dama_7700.json",
+      "id": "WWYD-810",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q809_rd_he2_late_goodwait_low_s2.json",
+      "id": "WWYD-809",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q876_rd_south3_leading_cushion_8000.json",
+      "id": "WWYD-876",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q816_rd_south_leader_pinfu_dama_s1.json",
+      "id": "WWYD-816",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q870_rd_chiitoi_value_vs_tile_dama_8000.json",
+      "id": "WWYD-870",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q813_rd_dealer_pinfu_riichi_2900.json",
+      "id": "WWYD-813",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q802_rd_he2_mid_goodwait_riichi_4th.json",
+      "id": "WWYD-802",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q846_rd_dealer_chase_vs_child_5800.json",
+      "id": "WWYD-846",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q811_rd_he2_late_mangan_dama_dealer.json",
+      "id": "WWYD-811",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q807_rd_he2_late_goodwait_low_e1.json",
+      "id": "WWYD-807",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q877_rd_south3_leading_cushion_16600.json",
+      "id": "WWYD-877",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q98_uncontested_cheap_goodwait_riichi.json",
+      "id": "WWYD-98",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q99_uncontested_mangan_goodwait_dama.json",
+      "id": "WWYD-99",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q100_uncontested_cheap_badwait_riichi.json",
+      "id": "WWYD-100",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q815_rd_dealer_pinfu_riichi_ittsu.json",
+      "id": "WWYD-815",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q817_rd_south_leader_pinfu_dama_s2.json",
+      "id": "WWYD-817",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q801_rd_he2_mid_goodwait_riichi_dealer.json",
+      "id": "WWYD-801",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q872_rd_chiitoi_value_vs_tile_dama_6400.json",
+      "id": "WWYD-872",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q848_rd_dealer_chase_vs_child_t9.json",
+      "id": "WWYD-848",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q812_rd_he2_late_mangan_dama_vs_dealer.json",
+      "id": "WWYD-812",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q808_rd_he2_late_goodwait_low_t14.json",
+      "id": "WWYD-808",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q878_rd_south3_leading_cushion_47000.json",
+      "id": "WWYD-878",
+      "section": "Riichi vs Dama",
+      "difficulty": "easy",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q869_rd_kyotaku_honba_riichi_flip_dora6p.json",
+      "id": "WWYD-869",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q860_rd_2visible_badwait_dama_9600.json",
+      "id": "WWYD-860",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q865_rd_aka5_dama_upgrade_keep_chiitoi.json",
+      "id": "WWYD-865",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q824_rd_stick_drops_1st_s3_600lead.json",
+      "id": "WWYD-824",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q841_rd_chase_vs_dealer_3sided.json",
+      "id": "WWYD-841",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q856_rd_open_2plus_dora_dama_8000.json",
+      "id": "WWYD-856",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q805_rd_he2_badwait_high_riichi_haneman.json",
+      "id": "WWYD-805",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q845_rd_chase_vs_dealer_badwait_4s.json",
+      "id": "WWYD-845",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q09_genbutsu_wait_dama.json",
+      "id": "WWYD-09",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q851_rd_chase_after_genbutsu_next_t11.json",
+      "id": "WWYD-851",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q66_medium2nd_chase_riichi.json",
+      "id": "WWYD-66",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q818_rd_south_leader_pinfu_dama_genbutsu.json",
+      "id": "WWYD-818",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q871_rd_chiitoi_value_vs_tile_dama_2400.json",
+      "id": "WWYD-871",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q867_rd_kyotaku_honba_riichi_flip_2sticks.json",
+      "id": "WWYD-867",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q859_rd_2visible_badwait_dama_chiitoi_6p.json",
+      "id": "WWYD-859",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q864_rd_aka5_dama_upgrade_keep_3s.json",
+      "id": "WWYD-864",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q822_rd_stick_drops_1st_s4_500lead.json",
+      "id": "WWYD-822",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q840_rd_chase_vs_dealer_58m.json",
+      "id": "WWYD-840",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q855_rd_open_2plus_dora_dama_9s.json",
+      "id": "WWYD-855",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q806_rd_he2_badwait_high_dama_t13.json",
+      "id": "WWYD-806",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q844_rd_chase_vs_dealer_badwait_2600.json",
+      "id": "WWYD-844",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q861_rd_furiten_3menchan_10live.json",
+      "id": "WWYD-861",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q873_rd_ari_ryanmen_ari_cheap_riichi.json",
+      "id": "WWYD-873",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q112_rd_south4_narrow_lead.json",
+      "id": "WWYD-112",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q101_wait_study_rival_payer_dama.json",
+      "id": "WWYD-101",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q111_rd_stick_drops_4th.json",
+      "id": "WWYD-111",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q57_musuji_tedashi_still_dama.json",
+      "id": "WWYD-57",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q849_rd_chase_after_genbutsu_3sided_t14.json",
+      "id": "WWYD-849",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q868_rd_kyotaku_honba_riichi_flip_4honba.json",
+      "id": "WWYD-868",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q858_rd_2visible_badwait_dama_6s.json",
+      "id": "WWYD-858",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q866_rd_aka5_dama_upgrade_keep_9p.json",
+      "id": "WWYD-866",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q842_rd_chase_vs_dealer_t8_3p6p.json",
+      "id": "WWYD-842",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q857_rd_open_2plus_dora_dama_t16.json",
+      "id": "WWYD-857",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q823_rd_stick_drops_1st_s3_furiten.json",
+      "id": "WWYD-823",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q804_rd_he2_badwait_high_riichi_t6.json",
+      "id": "WWYD-804",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q843_rd_chase_vs_dealer_badwait_t15.json",
+      "id": "WWYD-843",
+      "section": "Riichi vs Dama",
+      "difficulty": "medium",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q820_rd_tenhou_3_damaten_2nd_7700.json",
+      "id": "WWYD-820",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q831_rd_south4_direct_hit_2nd_1300.json",
+      "id": "WWYD-831",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q852_rd_two_riichi_fold_double_gen.json",
+      "id": "WWYD-852",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q828_rd_south4_3rd_dama_takes_1st_gap.json",
+      "id": "WWYD-828",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q835_rd_south4_west_1st_dama.json",
+      "id": "WWYD-835",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q839_rd_south4_furiten_4th_3p6p9p.json",
+      "id": "WWYD-839",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q827_rd_south4_stick_noyaku_1000lead.json",
+      "id": "WWYD-827",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q65_close2nd_chase_stick_dama.json",
+      "id": "WWYD-65",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q862_rd_furiten_badwait_stay_nonfuriten.json",
+      "id": "WWYD-862",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q875_rd_ari_ryanmen_12000_dama.json",
+      "id": "WWYD-875",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q56_south2_dama_leader_sniper.json",
+      "id": "WWYD-56",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q850_rd_chase_after_genbutsu_both_safe.json",
+      "id": "WWYD-850",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q819_rd_tenhou_3_damaten_chiitoi.json",
+      "id": "WWYD-819",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q833_rd_south4_direct_hit_4th_1000.json",
+      "id": "WWYD-833",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q853_rd_two_riichi_fold_8s.json",
+      "id": "WWYD-853",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q830_rd_south4_3rd_dama_takes_1st_1000.json",
+      "id": "WWYD-830",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q834_rd_south4_west_3rd_dealer.json",
+      "id": "WWYD-834",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q838_rd_south4_furiten_4th_t16.json",
+      "id": "WWYD-838",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q825_rd_south4_stick_noyaku_500lead.json",
+      "id": "WWYD-825",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q114_rd_furiten_good_wait.json",
+      "id": "WWYD-114",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q113_rd_multi_tenpai_freeze.json",
+      "id": "WWYD-113",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q67_close3rd_chase_stick_dama.json",
+      "id": "WWYD-67",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q863_rd_furiten_badwait_7p_trap.json",
+      "id": "WWYD-863",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q874_rd_ari_ryanmen_3live_vs_dealer.json",
+      "id": "WWYD-874",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q821_rd_tenhou_3_damaten_mangan.json",
+      "id": "WWYD-821",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q832_rd_south4_direct_hit_2nd_2900.json",
+      "id": "WWYD-832",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q854_rd_two_riichi_safe_cut_dama.json",
+      "id": "WWYD-854",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q829_rd_south4_3rd_dama_takes_1st_mangan.json",
+      "id": "WWYD-829",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q836_rd_south4_west_2nd_noyaku.json",
+      "id": "WWYD-836",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q837_rd_south4_furiten_4th_noyaku.json",
+      "id": "WWYD-837",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    },
+    {
+      "file": "q826_rd_south4_stick_noyaku_700lead.json",
+      "id": "WWYD-826",
+      "section": "Riichi vs Dama",
+      "difficulty": "hard",
+      "default_ref_tab": "baselines"
+    }
+  ]
+}

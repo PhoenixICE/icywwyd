@@ -1,0 +1,784 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "WWYD-73",
+  "meta": {
+    "title": "Early Sotogawa +12 Ukeire Push (17 Ukeire)",
+    "category": "1-SHANTEN · EARLY SOTOGAWA",
+    "section": "Push/Fold Judgement",
+    "finding_ref": "Catalog Offense #9 (sotoPush B+4)",
+    "stat_family": "one_shanten_ukeire_threshold",
+    "difficulty": "medium",
+    "difficulty_score": 54,
+    "difficulty_reason": "2-way South 1 push/fold tradeoff: Turn 5 7p tedashi halves 8p risk while raising ukeire +12 (5 to 17 wide) with 2 Dora."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2025090312gm-00a9-0000-ee023fed",
+    "date": "2025-09-03",
+    "round_index": 5,
+    "event_index": 66,
+    "log_url": "https://tenhou.net/0/?log=2025090312gm-00a9-0000-ee023fed"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 9,
+      "live_wall_remaining": 37,
+      "dora_indicators": [
+        "1s"
+      ],
+      "dora_tiles": [
+        "2s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 22200,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1p",
+          "1p",
+          "1p",
+          "5p",
+          "5p",
+          "6p",
+          "6p",
+          "7p",
+          "8p",
+          "2s",
+          "2s",
+          "3s",
+          "3s",
+          "5s"
+        ],
+        "drawn_tile": "5p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 21200,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 8,
+          "declaration_tile": "1s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "4m",
+          "6m",
+          "9p",
+          "9p",
+          "2s",
+          "3s",
+          "4s",
+          "6s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "5m"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24100,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "3m",
+          "0m",
+          "1p",
+          "2p",
+          "3p",
+          "7p",
+          "8p",
+          "9p",
+          "0s",
+          "7s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 31500,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "4m",
+          "4m",
+          "6m",
+          "7m",
+          "7m",
+          "8m",
+          "2p",
+          "3p",
+          "0p",
+          "5p",
+          "4s",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, Turn 9 (37 live tiles left). In a balanced table (East Dealer 3rd at 22,200 vs 21,200/24,100/31,500) holding 2 Dora (2s, 2s), Player draws 5p against 4th-place Shimocha's Ippatsu-live Riichi (*1s).",
+      "Look at Shimocha's pond: Turn 5 7p tedashi makes outer 8p classic early sotogawa, while that same 7p is 100% genbutsu.",
+      "Cutting genbutsu 7p keeps 1-shanten at only 5 ukeire (8p×2, 5s×3); pushing early-sotogawa 8p raises it to 17 ukeire (+12 extra draws into 16+ wide). Do you cut safe 7p or push early-sotogawa 8p?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "SHIMOCHA T5 7p TEDASHI -> 8p IS EARLY SOTOGAWA (+12 UKEIRE)"
+    },
+    "guided_hint": "Both 7p and 8p keep 2 Dora and 1-shanten, but 8p adds +12 ukeire (5 → 17 wide) while T5 7p tedashi cuts 8p's deal-in risk in half.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "8p",
+        "title": "Push early-sotogawa 8p (17 ukeire)",
+        "subtitle": "+12 ukeire (17 total) · T5 7p halves risk",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "7p",
+        "title": "Cut genbutsu 7p (5 ukeire)",
+        "subtitle": "100% safe, gives up 12 ukeire with 2 Dora",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Push Early-Sotogawa 8p (+12 Ukeire Into 17 Wide)",
+    "verdict_sub": "Early inside tedashi (T5 7p) halves deal-in (9.26% → 4.39%) while +4+ ukeire gains +6.75 pp wins.",
+    "trap_label": "B (Cut genbutsu 7p): lowers ukeire from 17 down to 5 with 2 Dora in hand when early-sotogawa 8p is half-risk",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "pond_index": 4,
+        "title": "Turn 5 Inside 7p Tedashi Halves 8p's Deal-In Risk",
+        "body": "When a Riichi player discards an inside tile (7p) tedashi on Turns 1–6, pushing the outside 8p/9p for +4+ ukeire halves deal-in across every room: Houou 9.26% → 4.39% (−4.87 pp), Throne 9.64% → 4.51%, Jade 9.83% → 4.24%."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "8p",
+        "title": "+12 Extra Ukeire (5 → 17 Wide) With 2 Dora + Dealer EV",
+        "body": "Cutting 8p keeps 55667p 22335s (4p×4, 7p×2, 2s×2, 3s×2, 4s×4, 5s×3 = 17 ukeire): moving past 16+ wide where early-sotogawa +4+ pushes deliver +6.75 pp wins (Houou) and +5.04 pp (Jade)."
+      },
+      {
+        "pin": 3,
+        "seat": "shimocha",
+        "pond_index": 7,
+        "title": "Zero-Gain Contrast: Only Push Sotogawa When It Adds Real Ukeire",
+        "body": "Pushing an early-sotogawa tile for zero extra ukeire adds +6.5 to +16.2 pp deal-ins for negative win gain: the +12 ukeire and 2 Dora (not blind sotogawa) are what make 8p mandatory here."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "SHIMOCHA · SOUTH (4TH) · RIICHI #1 (IPPATSU LIVE)",
+        "wait_label": "KANCHAN WAIT",
+        "value_badge": "Waiting on 5m kanchan: early-sotogawa 8p passes cleanly into Ippatsu."
+      }
+    ],
+    "outcome_text": "Player pushed early-sotogawa 8p cleanly into Shimocha's Ippatsu (keeping all 17 ukeire), drew 4s on Turn 10 to reach Riichi on 4p–7p, and won a 12,000-pt Dealer Mangan Ron on 7p directly off Shimocha (Riichi, Ippatsu, Iipeikou, Dora 2, +13,000 net with sticks).",
+    "stat_preview": {
+      "headline": "Early Sotogawa (+4+ Ukeire): Deal-In Halves 9.26% → 4.39% (Houou 2024)",
+      "sub": "Gains +6.75 pp wins (Houou) · Contrast: 0-extra-ukeire sotogawa push loses −6.21 pp wins"
+    }
+  },
+  "chart": {
+    "slide_title": "Early Sotogawa 1-Shanten Push: Halves Deal-In Risk & Pays Off Only for +4+ Extra Ukeire",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "9.26% → 4.39%",
+        "delta": "−4.87 pp deal-in (half)",
+        "delta_good": true,
+        "sub": "+4+ ukeire gains +6.75 pp wins (vs −6.21 pp at +0)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "9.64% → 4.51%",
+        "delta": "−5.13 pp deal-in (half)",
+        "delta_good": true,
+        "sub": "Early T1–6 inside tedashi lowers outer risk"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "9.83% → 4.24%",
+        "delta": "−5.59 pp deal-in (half)",
+        "delta_good": true,
+        "sub": "+4+ ukeire gains +5.04 pp wins"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Rate (%) on +4+ Ukeire 1-Shanten Push: Normal Outer vs. Early Sotogawa (2024)",
+      "x_max": 12,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "No Early Inside Tedashi (Control)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Early T1–6 Sotogawa (8p after T5 7p here)",
+          "color": "#34D399"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (2024 · +4+ Ukeire Push)",
+          "subtitle": "Win gain +6.75 pp for +4+ ukeire (vs −6.21 pp / +12.76 pp pay if +0 ukeire)",
+          "rows": [
+            {
+              "label": "Normal Outer Push (No T1–6 Cue)",
+              "value": 9.26,
+              "display": "9.26%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Early Sotogawa Push (T5 7p → 8p)",
+              "value": 4.39,
+              "display": "4.39%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−4.87 pp (half)",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (2024 · +4+ Ukeire Push)",
+          "subtitle": "Identical >50% legal-Ron drop",
+          "rows": [
+            {
+              "label": "Normal Outer Push",
+              "value": 9.64,
+              "display": "9.64%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Early Sotogawa Push",
+              "value": 4.51,
+              "display": "4.51%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−5.13 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (2024 · +4+ Ukeire Push)",
+          "subtitle": "Win gain +5.04 pp in Jade (+4+ ukeire)",
+          "rows": [
+            {
+              "label": "Normal Outer Push",
+              "value": 9.83,
+              "display": "9.83%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Early Sotogawa Push",
+              "value": 4.24,
+              "display": "4.24%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−5.59 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        }
+      ],
+      "footnote": "Two conditions must hold together: (1) early T1–6 inside tedashi (halving risk), and (2) +4+ real extra ukeire (never push sotogawa for +0 ukeire)."
+    },
+    "controls": "2024 closed 1-shanten vs. 1 paid Riichi where a genbutsu also keeps 1-shanten: compares pushing an outer tile outside an early T1–6 inside tedashi adding +4+ ukeire vs. +0 extra ukeire.",
+    "table_rule": "When holding a genbutsu that keeps 1-shanten and an early-sotogawa outer tile (after T1–6 inside tedashi), push the sotogawa only when it adds +4+ extra ukeire (especially into 16+ total with 2+ dora).",
+    "caveat": "If the early-sotogawa cut adds zero extra ukeire (\"just slightly cleaner shape\"), always cut the genbutsu instead (pushing adds +6.5 to +16.2 pp deal-ins for zero gain).",
+    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (sotoPush) · 2024 & 2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Early sotogawa 1-shanten push: yes for +4+ ukeire (halves risk); no for +0 ukeire.",
+    "metric": "9.26% → 4.39% deal-in (Houou)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1p",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "8p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        14000,
+        -12000,
+        0,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "E",
+          "winner_role": "player",
+          "target_seat": 1,
+          "target_wind": "S",
+          "target_role": "shimocha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "7p",
+          "winning_turn": 11,
+          "winning_shape": "Ryanmen",
+          "han": 5,
+          "fu": 40,
+          "base_hand_points": 12000,
+          "actual_payment_received": 14000,
+          "deal_in_payment": 12000,
+          "yaku_names": [
+            "riichi",
+            "ippatsu",
+            "iipeikou",
+            "dora"
+          ],
+          "ura_indicators": [
+            "S"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:8p)",
+        "T(S1:5s)",
+        "D(S1:5s_)",
+        "T(S2:6m)",
+        "D(S2:0s)",
+        "T(S3:2p)",
+        "D(S3:E)",
+        "T(S0:4s)",
+        "Reach(S0)",
+        "D(S0:3s)",
+        "ReachAccepted(S0)",
+        "T(S1:7p)"
+      ]
+    }
+  }
+}
