@@ -1,0 +1,768 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "5385ca35",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "Cheap 1,000-Pt 2-Out Call With Genbutsu Discard",
+    "category": "CALLING · OPEN OFFENSE",
+    "finding_ref": "Offense Family 12",
+    "stat_family": "open_call_vs_pass_ukeire",
+    "difficulty": "easy",
+    "difficulty_score": 24,
+    "difficulty_reason": "Basic open-calling principle: taking 1,000-pt tenpai with a 100% genbutsu 2m cut carries zero immediate risk (+553 to +1,063 pts EV)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2023030822gm-00a9-0000-9aefcb27",
+    "date": "2023-03-08",
+    "round_index": 3,
+    "event_index": 79,
+    "log_url": "https://tenhou.net/0/?log=2023030822gm-00a9-0000-9aefcb27"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 2,
+      "player_seat": 1,
+      "turn": 10,
+      "live_wall_remaining": 34,
+      "dora_indicators": [
+        "P"
+      ],
+      "dora_tiles": [
+        "F"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "4s",
+      "offered_by_seat": 0
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 43600,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "3m",
+          "6m",
+          "7m",
+          "8m",
+          "9m",
+          "4p",
+          "5p",
+          "6p",
+          "7p",
+          "8p",
+          "4s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 10,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 4700,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "7m",
+          "8m",
+          "9m",
+          "6p",
+          "6p",
+          "5s",
+          "6s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Chi",
+            "tiles": [
+              "1s",
+              "2s",
+              "3s"
+            ],
+            "called_tile": "2s",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25700,
+        "rank": 2,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 9,
+          "declaration_tile": "2s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "5m",
+          "5m",
+          "6m",
+          "6m",
+          "6p",
+          "7p",
+          "8p",
+          "9p",
+          "9p",
+          "9p",
+          "6s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": 3
+          },
+          {
+            "turn": 9,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "6m",
+          "6s"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "2p",
+          "3p",
+          "0p",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "F",
+              "F",
+              "F"
+            ],
+            "called_tile": "F",
+            "from_seat": 2
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "3s",
+              "4s",
+              "5s"
+            ],
+            "called_tile": "4s",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "7s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, Turn 10 (34 live tiles left). Player (North, 4th, 4,700) is already open with Chi 123s facing Shimocha Dealer (East, 2nd, 25,700) Riichi.",
+      "Kamicha just discarded 4s. Calling Chi 4s (with 56s) and cutting 2m enters 1,000-pt open Ittsu tenpai waiting only on 7s kanchan (2 live outs left: two 7s already in Toimen's pond).",
+      "Notice 2m was discarded by Toimen after Shimocha's Riichi (100% genbutsu). Should you call Chi 4s or Pass?"
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "2m IS 100% GENBUTSU · 2 LIVE OUTS"
+    },
+    "guided_hint": "Even for a 1,000-pt hand with only 2 live outs, how much extra deal-in risk do you pay when your post-call discard is 100% genbutsu?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Chi",
+        "tile": "4s",
+        "title": "Chi 4s (cut genbutsu 2m)",
+        "subtitle": "1,000-pt Ittsu · 7s wait (2 live outs) · 0% immediate risk",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Pass",
+        "tile": "4s",
+        "title": "Pass 4s & fold/stay 1-shanten",
+        "subtitle": "Avoids committing to a 1,000-pt 2-out bad wait",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Call Chi 4s (Cut Genbutsu 2m)",
+    "verdict_sub": "Calling into genbutsu tenpai gains +553 to +1,063 pts EV even at ≤2,000 pts and 1–2 outs.",
+    "trap_label": "B (Pass): gives up +17 to +19 pp win rate and free noten bappu at almost zero extra risk.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 9,
+        "title": "Free Entry Into Tenpai on 4s",
+        "body": "Calling Chi 4s immediately completes open Ittsu (123s + 456s + 789s wait) without giving up Player's safety."
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "pond_index": 8,
+        "title": "2m Is 100% Post-Riichi Genbutsu",
+        "body": "Because Toimen discarded 2m after Shimocha declared Riichi, Player's tenpai discard has 0.00% immediate deal-in risk, and Player can still fold later on a dangerous draw."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "2m",
+        "title": "Positive EV Even With 1–2 Outs",
+        "body": "On ≤2,000-pt open hands with only 1–2 live outs, calling with a genbutsu discard beats passing by +694 pts (Houou), +1,063 pts (Throne), and +553 pts (Jade)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 2,
+        "role_tag": "SHIMOCHA · EAST DEALER (2ND) · RIICHI #1",
+        "wait_label": "SHANPON WAIT",
+        "value_badge": "Dealer Riichi hand: ends up dealing 7s into Player"
+      }
+    ],
+    "outcome_text": "Player called Chi 4s, cut 100% genbutsu 2m, and won by Ron on 7s directly off Shimocha Dealer's Riichi (+1,000 hand + 1,000 Riichi stick = +2,000, stopping Dealer's renchan).",
+    "stat_preview": {
+      "headline": "≤2,000-Pt, 1–2 Out Genbutsu Call EV: +694 / +1,063 / +553 pts",
+      "sub": "Overall genbutsu call: +17.2 to +18.3 pp wins for only +2.4 to +4.5 pp deal-ins"
+    }
+  },
+  "chart": {
+    "slide_title": "Even Cheap (≤2,000-Pt) 1–2 Out Open Calls With a Genbutsu Cut Gain +553 to +1,063 pts EV",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+694 pts EV",
+        "delta": "+18.3 pp wins",
+        "delta_good": true,
+        "sub": "2024 1–2 outs [95% CI +257, +1,132] · 2026: +781 pts"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+1,063 pts EV",
+        "delta": "+17.5 pp wins",
+        "delta_good": true,
+        "sub": "2024 1–2 outs [95% CI +715, +1,411]"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+553 pts EV",
+        "delta": "+17.2 pp wins",
+        "delta_good": true,
+        "sub": "2024 1–2 outs [95% CI +356, +750]"
+      }
+    ],
+    "svg": {
+      "title": "Matched Net EV Gain (pts) for Cheap (≤2,000-Pt) Genbutsu Calls by Live Outs (2024)",
+      "x_max": 1200,
+      "x_ticks": [
+        0,
+        300,
+        600,
+        900,
+        1200
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "1–2 Live Outs (This Spot)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "3–4 Live Outs",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "5+ Live Outs",
+          "color": "#34D399"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "All genbutsu calls: +18.34 pp wins vs +2.41 pp deal-ins",
+          "rows": [
+            {
+              "label": "1–2 Outs (≤2,000 pts)",
+              "value": 694,
+              "display": "+694 pts",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "2026: +781",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "3–4 Outs (≤2,000 pts)",
+              "value": 636,
+              "display": "+636 pts",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "5+ Outs (≤2,000 pts)",
+              "value": 782,
+              "display": "+782 pts",
+              "color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "All genbutsu calls: +17.53 pp wins vs +4.35 pp deal-ins",
+          "rows": [
+            {
+              "label": "1–2 Outs (≤2,000 pts)",
+              "value": 1063,
+              "display": "+1,063 pts",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "CLEAR CALL",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "3–4 Outs (≤2,000 pts)",
+              "value": 515,
+              "display": "+515 pts",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "5+ Outs (≤2,000 pts)",
+              "value": 690,
+              "display": "+690 pts",
+              "color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "All genbutsu calls: +17.19 pp wins vs +4.51 pp deal-ins",
+          "rows": [
+            {
+              "label": "1–2 Outs (≤2,000 pts)",
+              "value": 553,
+              "display": "+553 pts",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "CLEAR CALL",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "3–4 Outs (≤2,000 pts)",
+              "value": 533,
+              "display": "+533 pts",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "5+ Outs (≤2,000 pts)",
+              "value": 894,
+              "display": "+894 pts",
+              "color": "#34D399"
+            }
+          ]
+        }
+      ],
+      "footnote": "Calling with a genbutsu cut gains free tenpai equity & Riichi-stick capture while preserving the option to fold later."
+    },
+    "controls": "Already-open 1-shanten facing 1 paid Riichi, first legal Chi/Pon into non-furiten tenpai with a genbutsu discard, matched on round, placement, melds, turn, dora, value, and wait.",
+    "table_rule": "Always take a genbutsu-discard call into non-furiten tenpai against Riichi, even for a 1,000-pt 1–2 out bad wait (+553 to +1,063 pts EV).",
+    "caveat": "Only skip if passing preserves a major hand upgrade (e.g., Mangan closed/open chase) or zero safe tiles remain for later turns in All Last.",
+    "provenance": "Source: replay-census.json (callPrice & offers.safe) · 2024 & 2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Open 1-shanten vs Riichi: always call genbutsu tenpai (+553–+1,063); pass wide 13+ ukeire risky/katagari calls.",
+    "metric": "+694 / +1,063 / +553 pts"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        2000,
+        -1000,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_role": "player",
+          "target_seat": 2,
+          "is_ron": true,
+          "winning_tile": "7s",
+          "han": 1,
+          "fu": 30,
+          "base_hand_points": 1000,
+          "yaku_names": [
+            "ittsu"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "Chi(S1<-S0:4s)",
+        "D(S1:2m)",
+        "T(S2:3p)",
+        "D(S2:3p_)",
+        "T(S3:1s)",
+        "D(S3:1s_)",
+        "T(S0:2p)",
+        "D(S0:4s)",
+        "T(S1:4p)",
+        "D(S1:4p_)",
+        "T(S2:1p)",
+        "D(S2:1p_)"
+      ]
+    },
+    "legacy_id": "WWYD-78",
+    "legacy_file": "q78_cheap_genbutsu_call_tenpai.json"
+  }
+}

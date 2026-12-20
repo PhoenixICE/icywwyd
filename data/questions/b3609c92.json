@@ -1,0 +1,859 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "b3609c92",
+  "meta": {
+    "section": "Push/Fold Judgement",
+    "title": "Mawashi vs Full Betaori: Keep 1-Shanten With Suji Cut",
+    "category": "PUSH / FOLD · MAWASHI 1-SHANTEN",
+    "finding_ref": "PF_H5 · Safe Mawashi vs Full Betaori",
+    "stat_family": "pf_mawashi_keep_1shanten_vs_betaori",
+    "difficulty": "hard",
+    "difficulty_score": 72,
+    "difficulty_reason": "Compare keeping 1-shanten with a low-risk mawashi cut against dropping to 2-shanten with full betaori."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022070918gm-00a9-0000-726e9609",
+    "date": "2022-07-09",
+    "round_index": 1,
+    "event_index": 70,
+    "log_url": "https://tenhou.net/0/?log=2022070918gm-00a9-0000-726e9609"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 1,
+      "player_seat": 1,
+      "turn": 10,
+      "live_wall_remaining": 36,
+      "dora_indicators": [
+        "W"
+      ],
+      "dora_tiles": [
+        "N"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 23000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "3m",
+          "9m",
+          "9m",
+          "9m",
+          "3p",
+          "8p",
+          "9p",
+          "4s",
+          "5s",
+          "6s",
+          "F",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 24000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "0m",
+          "3p",
+          "4p",
+          "0s",
+          "5s",
+          "6s",
+          "7s",
+          "7s",
+          "9s"
+        ],
+        "drawn_tile": "9s",
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "2s",
+              "2s",
+              "2s"
+            ],
+            "called_tile": "2s",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 22000,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 8,
+          "declaration_tile": "6p",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "3m",
+          "4m",
+          "5m",
+          "5p",
+          "5p",
+          "E",
+          "E",
+          "E",
+          "S",
+          "S"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "4s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "5m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "5p",
+          "S"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 30000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "4m",
+          "3p",
+          "4p",
+          "5p",
+          "6p",
+          "7p",
+          "8p",
+          "1s",
+          "1s",
+          "4s",
+          "5s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4m",
+          "1s"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 2, 1 Kyotaku, Turn 10 (36 live tiles left). Facing Shimocha (Riichi T8).",
+      "You sit East Dealer, 2nd at 24,000 at 1-shanten (2 Dora).",
+      "Choose between A: Cut suji 7s for mawashi, B: Full betaori genbutsu 0m, C: Push musuji 4p."
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "PUSH VS FOLD DECISION"
+    },
+    "guided_hint": "Compare keeping 1-shanten with a low-risk mawashi cut against dropping to 2-shanten with full betaori.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "7s",
+        "title": "Cut suji 7s for mawashi (keep 1-shanten)",
+        "subtitle": "suji vs Riichi · keeps 15 ukeire",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "0m",
+        "title": "Full betaori genbutsu 0m (2-shanten)",
+        "subtitle": "genbutsu vs Riichi · breaks to 2-shanten unnecessarily",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "4p",
+        "title": "Push musuji 4p (13 ukeire)",
+        "subtitle": "half-suji · cuts live risk when mawashi exists",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut suji 7s for mawashi (keep 1-shanten)",
+    "verdict_sub": "Option A (7s) is suji vs Riichi while keeping 15-ukeire 2-Dora 1-shanten, adding EV over full 2-shanten betaori in PF_H5 Houou. Option B (0m) drops to 2-shanten (genbutsu vs Riichi); Option C (4p) pushes half-suji unnecessarily.",
+    "trap_label": "Option B (0m): genbutsu vs Riichi · breaks to 2-shanten unnecessarily",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "pond_index": 7,
+        "title": "Shimocha Declared Riichi on Turn 8",
+        "body": "Shimocha (Riichi T8) puts Player in defense, comparing low-risk mawashi against full 2-shanten betaori."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "7s",
+        "title": "Option A (7s) Is the Recommended Line",
+        "body": "Option A (7s) is suji vs Riichi while keeping 15-ukeire 2-Dora 1-shanten, adding EV over full 2-shanten betaori in PF_H5 Houou."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "0m",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "4p"
+          }
+        ],
+        "title": "Why Option B (0m), Option C (4p) Lose EV",
+        "body": "Option B (0m) drops to 2-shanten (genbutsu vs Riichi); Option C (4p) pushes half-suji unnecessarily."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 2,
+        "role_tag": "SHIMOCHA · S · RIICHI T8",
+        "wait_label": "SHANPON WAIT",
+        "value_badge": "Wait: 5p-S"
+      }
+    ],
+    "outcome_text": "In the real game, Player discarded 9s tsumogiri. Player won by Tsumo on 2p for 7,000 pts (3 han 30 fu (Tanyao, Aka)).",
+    "stat_preview": {
+      "headline": "PF_H5 Mawashi vs Full Betaori: 9.2% vs 2.5% Win & +342 EV Edge (Houou)",
+      "sub": "Houou -862 vs -1,204 EV | Throne -855 vs -1,240 | Jade -881 vs -1,257 nf EV"
+    }
+  },
+  "chart": {
+    "slide_title": "Mawashi (Genbutsu Keeping 1-Shanten) vs Full Betaori: +342 EV Edge (PF_H5)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou (7d-8d)",
+        "color": "#14B8A6",
+        "headline": "9.2% vs 2.5% Win",
+        "delta": "+342 pts EV (-862 vs -1,204)",
+        "delta_good": true,
+        "sub": "n=96,713 vs 56,747 | deal-in 11.0% vs 6.5%"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "9.6% vs 2.6% Win",
+        "delta": "+385 pts EV (-855 vs -1,240)",
+        "delta_good": true,
+        "sub": "n=94,860 vs 50,848 | deal-in 11.5% vs 7.3%"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "9.5% vs 2.8% Win",
+        "delta": "+376 pts nf EV (-881 vs -1,257)",
+        "delta_good": true,
+        "sub": "n=430,070 vs 231,336 | deal-in 12.1% vs 7.9%"
+      }
+    ],
+    "svg": {
+      "title": "PF_H5 Good 1-Shanten vs Non-Dealer Riichi: Mawashi vs Fold Betaori (%) & EV",
+      "x_max": 20,
+      "x_ticks": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Mawashi (Safe Tile Keeping 1-Shanten)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Fold Betaori (Breaks to 2-Shanten)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (7d-8d · 2022-2026)",
+          "subtitle": "n = 96,713 vs 56,747 | deal-in 11.0% vs 6.5%",
+          "rows": [
+            {
+              "label": "Mawashi (Keep 1-Shanten)",
+              "value": 9.2,
+              "display": "9.2%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "all EV -862",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Fold Betaori (2-Shanten)",
+              "value": 2.5,
+              "display": "2.5%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": false,
+              "tag": "all EV -1,204",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (2022-2026)",
+          "subtitle": "n = 94,860 vs 50,848 | deal-in 11.5% vs 7.3%",
+          "rows": [
+            {
+              "label": "Mawashi (Keep 1-Shanten)",
+              "value": 9.6,
+              "display": "9.6%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "all EV -855",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Fold Betaori (2-Shanten)",
+              "value": 2.6,
+              "display": "2.6%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": false,
+              "tag": "all EV -1,240",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (2022-2026)",
+          "subtitle": "n = 430,070 vs 231,336 | deal-in 12.1% vs 7.9%",
+          "rows": [
+            {
+              "label": "Mawashi (Keep 1-Shanten)",
+              "value": 9.5,
+              "display": "9.5%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "nf EV -881",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Fold Betaori (2-Shanten)",
+              "value": 2.8,
+              "display": "2.8%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": false,
+              "tag": "nf EV -1,257",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Keeping 1-shanten with a genbutsu cut raises win rate to 9.2% (vs 2.5%) and gains +342 EV cleanly."
+    },
+    "controls": "PF_H5 (2022-2026) Child defender vs Non-Dealer Riichi on good 1-shanten, comparing safe mawashi cuts vs full 2-shanten betaori.",
+    "table_rule": "When two genbutsu tiles are available, always cut the genbutsu that keeps 1-shanten (mawashi) rather than breaking to 2-shanten (full betaori).",
+    "caveat": "Mawashi only works when the cut tile is 100% safe (genbutsu or 4-out honor); never cut dangerous musuji to keep 1-shanten when folding.",
+    "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "With two or more genbutsu: cut the safe tile that keeps 1-shanten (mawashi) over breaking to 2-shanten (+342 EV).",
+    "metric": "9.2% vs 2.5% win (+342 EV)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "0m",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "9s",
+        "tsumogiri": true
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -2000,
+        7000,
+        -2000,
+        -2000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "E",
+          "winner_role": "player",
+          "target_seat": 1,
+          "target_wind": "E",
+          "target_role": "player",
+          "is_ron": false,
+          "is_riichi": false,
+          "winning_tile": "2p",
+          "winning_turn": 14,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 6000,
+          "actual_payment_received": 7000,
+          "yaku_names": [
+            "tanyao",
+            "akadora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S1:9s_)",
+        "T(S2:1s)",
+        "D(S2:1s_)",
+        "T(S3:7p)",
+        "D(S3:1s)",
+        "T(S0:6s)",
+        "D(S0:9p)",
+        "T(S1:9s)",
+        "D(S1:9s_)",
+        "T(S2:8s)",
+        "D(S2:8s_)",
+        "T(S3:6m)"
+      ]
+    },
+    "legacy_id": "WWYD-765",
+    "legacy_file": "q765_pf_mawashi_keep_1sh_ukeire.json"
+  }
+}

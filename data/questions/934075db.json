@@ -1,0 +1,804 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "934075db",
+  "meta": {
+    "section": "Wait Selection & Shape",
+    "title": "5-Out 1–4 Ryanmen Beats 6-Out 4–7 Ryanmen",
+    "category": "WAIT SELECTION · RYANMEN",
+    "finding_ref": "Catalog Offense #2 (C1)",
+    "stat_family": "wait_rank_hierarchy",
+    "difficulty": "medium",
+    "difficulty_score": 42,
+    "difficulty_reason": "Counter-intuitive wait-quality tradeoff: outer 1-4/6-9 ryanmen beats central 3-6/4-7 even down 1 live out (50.8% at 4-5 live vs 48.9% at 6 live)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2025010719gm-00a9-0000-05a4b579",
+    "date": "2025-01-07",
+    "round_index": 1,
+    "event_index": 50,
+    "log_url": "https://tenhou.net/0/?log=2025010719gm-00a9-0000-05a4b579"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 1,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 1,
+      "turn": 7,
+      "live_wall_remaining": 44,
+      "dora_indicators": [
+        "2s"
+      ],
+      "dora_tiles": [
+        "3s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 37000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "3m",
+          "4m",
+          "8m",
+          "8m",
+          "9m",
+          "8p",
+          "9p",
+          "6s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 13000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "2m",
+          "3m",
+          "5p",
+          "6p",
+          "7p",
+          "7p",
+          "2s",
+          "3s",
+          "4s",
+          "5s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": "5s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "6m",
+          "6m",
+          "7m",
+          "7m",
+          "6p",
+          "6p",
+          "1s",
+          "2s",
+          "3s",
+          "S",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "5m",
+          "6m",
+          "1p",
+          "2p",
+          "3p",
+          "3s",
+          "4s",
+          "5s",
+          "6s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1, 1 Honba, Turn 7 (44 left). Trailing in 4th (13,000), Player draws 5s to reach closed Riichi + Pinfu + Dora 1 (3s) tenpai with zero active threats.",
+      "Two clean ryanmen choices give 100% identical yaku and han (neither is Tanyao): cut 1m for 6-live 4p–7p ryanmen, or cut 7p for 5-live 1m–4m ryanmen (one 1m already in Shimocha's pond).",
+      "Should you take 6 live outs on central 4p–7p, or 5 live outs on outer 1m–4m?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "5-LIVE 1m–4m VS 6-LIVE 4p–7p (IDENTICAL YAKU)"
+    },
+    "guided_hint": "Both waits have identical Riichi + Pinfu + Dora 1. Does a 6-out central 4p–7p ryanmen actually win more often than a 5-out outer 1m–4m ryanmen?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "1m",
+        "title": "Cut 1m & Riichi on 4p–7p",
+        "subtitle": "6 live outs · central ryanmen",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "7p",
+        "title": "Cut 7p & Riichi on 1m–4m",
+        "subtitle": "5 live outs · outer 1–4 ryanmen",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Cut 7p & Riichi on 5-Live 1m–4m",
+    "verdict_sub": "Outer 1–4/6–9 ryanmen outperforms central 3–6/4–7 by +8.9 pp at equal outs, even 4–5 live beats 6-live.",
+    "trap_label": "A (Take 6-live 4p–7p): raw out counting overlooks how much more often 1m gets discarded than 4p/7p",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "7p",
+        "title": "Not All Ryanmen Are Equal: 1–4/6–9 Beats 3–6/4–7",
+        "body": "In Mid Game (T7–11), 6-live 1–4/6–9 wins 57.8% (+3,193 EV) vs. 48.9% (+2,716 EV) for 6-live 3–6/4–7 (+8.9 pp). Even 4–5 live 1–4/6–9 (50.8%) still beats 6-live 3–6/4–7 (48.9%)."
+      },
+      {
+        "pin": 2,
+        "seat": "shimocha",
+        "pond_index": 5,
+        "title": "Terminal 1m Gets Discarded Far More Often Than 4p/7p",
+        "body": "Even with one 1m already in Shimocha's pond (5 live vs 6 live), opponents discard edge terminals 1m/9m early and during betaori, while central 4p and 7p stay locked inside melds."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "1m",
+        "title": "Identical Yaku & Value: Pure Wait Quality",
+        "body": "Because Player holds 1m 2m 3m either way, neither wait has Tanyao: both are identical Riichi + Pinfu + Dora 1 (3s). Wait quality alone decides the hand."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "TOIMEN · NORTH · 1-SHANTEN",
+        "wait_label": "NOTEN · DEALS IN",
+        "value_badge": "Discards terminal 1m into Player's 1m–4m Riichi"
+      },
+      {
+        "seat": 2,
+        "role_tag": "SHIMOCHA · WEST · HOLDING 6p 6p",
+        "wait_label": "NOTEN · 2-SHANTEN",
+        "value_badge": "Holds central Pinzu, far less likely to discard 4p or 7p"
+      }
+    ],
+    "outcome_text": "Player turned down the 6-out 4p–7p wait, cut 7p to declare Riichi on 5-out 1m–4m, and won a 3,900-pt Ron on terminal 1m from Toimen (Riichi, Pinfu, Dora 3s).",
+    "stat_preview": {
+      "headline": "T7–11 Ryanmen: 4–5 Live 1–4/6–9 (50.8%) > 6-Live 3–6/4–7 (48.9%)",
+      "sub": "At equal 6 live: 57.8% (+3,193) vs 48.9% (+2,716) · +8.9 pp gap"
+    }
+  },
+  "chart": {
+    "slide_title": "Ryanmen Hierarchy: Outer 1–4/6–9 Beats Central 3–6/4–7 by +8–10 pp (Even Down 1 Out)",
+    "kpis": [
+      {
+        "room": "T7–11 · 1–4/6–9 (6 LIVE)",
+        "color": "#34D399",
+        "headline": "57.8% (+3,193)",
+        "delta": "+8.9 pp vs 3–6/4–7",
+        "delta_good": true,
+        "sub": "4–5 live 1–4/6–9 (50.8%) still beats 6-live 3–6/4–7"
+      },
+      {
+        "room": "T7–11 · 2–5/5–8 (6 LIVE)",
+        "color": "#38BDF8",
+        "headline": "51.8% (+2,828)",
+        "delta": "+2.9 pp vs 3–6/4–7",
+        "delta_good": true,
+        "sub": "Middle tier across early, mid, and late turns"
+      },
+      {
+        "room": "T7–11 · 3–6/4–7 (6 LIVE)",
+        "color": "#F87171",
+        "headline": "48.9% (+2,716)",
+        "delta": "Weakest ryanmen tier",
+        "delta_good": false,
+        "sub": "Central tiles get locked in opponent shapes"
+      }
+    ],
+    "svg": {
+      "title": "Riichi Ryanmen Win Rate (%) by Wait Edge & Live Outs (2024–2026 · 20.27M Riichis)",
+      "x_max": 74,
+      "x_ticks": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Outer 1–4 / 6–9 Ryanmen",
+          "color": "#34D399"
+        },
+        {
+          "label": "Mid 2–5 / 5–8 Ryanmen",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "Central 3–6 / 4–7 Ryanmen",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Mid Game (Turns 7–11: Player's Exact Turn 7 Spot)",
+          "subtitle": "Combined across Houou (339k), Throne (311k) & Jade (1.95M)",
+          "rows": [
+            {
+              "label": "1–4/6–9 · 6 live",
+              "value": 57.8,
+              "display": "57.8%",
+              "color": "#14B8A6",
+              "bold": true,
+              "tag": "+3,193 EV",
+              "tag_color": "#14B8A6"
+            },
+            {
+              "label": "1–4/6–9 · 4–5 live (1m–4m here)",
+              "value": 50.8,
+              "display": "50.8%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "Beats 6-live 4–7",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "2–5/5–8 · 6 live",
+              "value": 51.8,
+              "display": "51.8%",
+              "color": "#38BDF8",
+              "tag": "+2,828 EV",
+              "tag_color": "#38BDF8"
+            },
+            {
+              "label": "3–6/4–7 · 6 live (4p–7p here)",
+              "value": 48.9,
+              "display": "48.9%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+2,716 EV",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "Early (T1–6) & Late (T12+): Same +7.5 to +9.8 pp Edge at 6 Live",
+          "subtitle": "Outer 1–4/6–9 leads at every stage of the round",
+          "rows": [
+            {
+              "label": "T1–6 · 1–4/6–9 (6 live)",
+              "value": 69.3,
+              "display": "69.3%",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+9.8 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "T1–6 · 3–6/4–7 (6 live)",
+              "value": 59.5,
+              "display": "59.5%",
+              "color": "#F87171"
+            },
+            {
+              "label": "T12+ · 1–4/6–9 (6 live)",
+              "value": 43.6,
+              "display": "43.6%",
+              "color": "#14B8A6",
+              "bold": true,
+              "tag": "+7.5 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "T12+ · 3–6/4–7 (6 live)",
+              "value": 36.1,
+              "display": "36.1%",
+              "color": "#DC2626"
+            }
+          ]
+        }
+      ],
+      "footnote": "Rule of thumb: an outer 1–4/6–9 ryanmen is worth roughly +1.5 extra live outs compared to a central 3–6/4–7 ryanmen."
+    },
+    "controls": "2024–2026 combined Riichi ryanmen study (2,604,187 games / 20,266,822 Riichis across Houou, Throne & Jade), split by turn stage, ryanmen edge, and live outs. Equal yaku on board (no Tanyao difference).",
+    "table_rule": "When yaku and value are equal, always prefer an outer 1–4/6–9 ryanmen over a central 3–6/4–7 ryanmen, even when 1–4/6–9 has 1 fewer live out.",
+    "caveat": "If the central 3–6/4–7 ryanmen adds Tanyao, Dora, or aka 5 (+1 han), the extra han usually outweighs the wait-edge difference.",
+    "provenance": "Source: docs/discovery_full_2024_2026.txt (Part C [C1]) · 2024–2026 (2.60M games)."
+  },
+  "cheatsheet": {
+    "rule": "Equal yaku: outer 1–4/6–9 ryanmen beats central 3–6/4–7 even down 1 live out.",
+    "metric": "50.8% (4–5 live) > 48.9% (6 live)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1m",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "4p",
+          "7p"
+        ],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "1m",
+          "4m"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "7p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        5200,
+        0,
+        -4200
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "S",
+          "winner_role": "player",
+          "target_seat": 3,
+          "target_wind": "N",
+          "target_role": "toimen",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "1m",
+          "winning_turn": 13,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 3900,
+          "actual_payment_received": 5200,
+          "deal_in_payment": 4200,
+          "yaku_names": [
+            "riichi",
+            "pinfu",
+            "dora"
+          ],
+          "ura_indicators": [
+            "P"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Reach(S1)",
+        "D(S1:7p)",
+        "ReachAccepted(S1)",
+        "T(S2:9m)",
+        "D(S2:9m_)",
+        "T(S3:4p)",
+        "D(S3:1p)",
+        "T(S0:8s)",
+        "D(S0:9m)",
+        "T(S1:2p)",
+        "D(S1:2p_)",
+        "T(S2:4p)"
+      ]
+    },
+    "legacy_id": "WWYD-60",
+    "legacy_file": "q60_outer_1469_ryanmen_rank.json"
+  }
+}

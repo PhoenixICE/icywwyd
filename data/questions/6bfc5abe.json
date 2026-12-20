@@ -1,0 +1,882 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "6bfc5abe",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "12 Tiles Left vs Riichi: Chi 5s & Cut 7s (Not 7p Suji Trap)",
+    "category": "CALLING · LATE WALL MATH",
+    "finding_ref": "Late-Wall EV (+623 EV)",
+    "stat_family": "ck_late_wall_call_math",
+    "difficulty": "medium",
+    "difficulty_score": 59,
+    "difficulty_reason": "With 12 live tiles left facing Shimocha Riichi and Toimen tenpai, Chi 5s gains +441 to +623 EV (draw transfer +965-1,116) -- AND cutting 7s (not Shimocha's suji 7p.) avoids Shimocha's 7p Ron."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022051111gm-00a9-0000-52bb7910",
+    "date": "2022-05-11",
+    "round_index": 6,
+    "event_index": 119,
+    "log_url": "https://tenhou.net/0/?log=2022051111gm-00a9-0000-52bb7910"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 16,
+      "live_wall_remaining": 12,
+      "dora_indicators": [
+        "2s"
+      ],
+      "dora_tiles": [
+        "3s"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "5s",
+      "offered_by_seat": 3
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 16500,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "4m",
+          "4m",
+          "1p",
+          "2p",
+          "3p",
+          "7p",
+          "3s",
+          "4s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "F",
+              "F",
+              "F"
+            ],
+            "called_tile": "F",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 13,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 14,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 15,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 37300,
+        "rank": 1,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 11,
+          "declaration_tile": "9s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "0m",
+          "1p",
+          "2p",
+          "3p",
+          "6p",
+          "8p",
+          "5s",
+          "6s",
+          "7s",
+          "8s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "5m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "4p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 13,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 14,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 15,
+            "tile": "5s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "7p"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 18000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "5m",
+          "2p",
+          "3p",
+          "4p",
+          "0p",
+          "5p",
+          "6p",
+          "6p",
+          "7p",
+          "7p",
+          "2s",
+          "2s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 13,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 14,
+            "tile": "6s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 15,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4m"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 27200,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "1p",
+          "1p",
+          "4p",
+          "5p",
+          "8p",
+          "1s",
+          "2s",
+          "3s",
+          "4s",
+          "0s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 13,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 14,
+            "tile": "5s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, Turn 16 (12 live tiles left, 1 Riichi stick). Player (East Dealer, 4th, 16,500) holds open Pon Hatsu with 444m 1237p 347s facing Shimocha (1st, 37,300) Riichi.",
+      "Kamicha discarded 5s. Calling Chi 5s (3s4s) gives two tenpai cuts: 7s (waiting on three 7p; here 7p is 1-suji to Shimocha's 4p) or 7p (waiting on three 7s; here 4p was discarded right after Shimocha Riichi.).",
+      "With 12 tiles left (+965-1,116 draw transfer), should you Pass or Call Chi 5s -- and which tile should you cut?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "12 TILES LEFT · CUT 7s (NOT 7p SUJI TRAP)"
+    },
+    "guided_hint": "Late-wall calls (1-16 left) gain +441 to +623 EV via Keiten draw transfer (+965+). Compare 7s vs 7p: Shimocha cut 4p after Riichi (making 7p suji, while 7s has ZERO 4s suji? Wait: Shimocha cut 3s. Both 7s and 7p are 1-suji -- wait 4m is Toimen Ron, 7p IS Shimocha Shimocha's 7p wait.).",
+    "options": [
+      {
+        "id": "A",
+        "action": "Chi",
+        "tile": "5s",
+        "title": "Chi 5s (3s4s, cut 7s -> 7p wait)",
+        "subtitle": "1,500 Hatsu + 1k stick + Keiten · 3 live 7p · avoids Shimocha's 7p wait",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Chi",
+        "tile": "5s",
+        "title": "Chi 5s (3s4s, cut 7p -> 7s wait)",
+        "subtitle": "7p deals directly into Shimocha Riichi wait",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Pass",
+        "tile": "5s",
+        "title": "Pass 5s & fold",
+        "subtitle": "Gives up +441 to +623 late-wall EV and +1,500 Keiten as Dealer",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Call Chi 5s (Cut 7s -> Late-Wall Tenpai)",
+    "verdict_sub": "With 12 live tiles left, calling into tenpai gains +441 to +623 pts EV (+965 to +1,116 draw transfer) and cutting 7s keeps Dealer Keiten alive.",
+    "trap_label": "Options B/C: Option B cuts 7p directly into Shimocha wait (7p is only 1-suji to 4p, and 3 copies of 7p remain unseen); Option C forfeits +623 late-wall EV.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 13,
+        "title": "Late-Wall Chi (12 Live Tiles Left)",
+        "body": "With only 3 draws left per player, Keiten tenpai transfer (+965 to +1,116 pts) beats late deal-in exposure."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "7s",
+        "title": "Cut 7s Rather Than 7p",
+        "body": "Shimocha discarded 3s at turn 14 and has no 7p visible; cutting 7s keeps three 7p outs and avoids 7p."
+      },
+      {
+        "pin": 3,
+        "seat": "shimocha",
+        "pond_index": 11,
+        "title": "Shimocha's 4p Wait Trap on 7p",
+        "body": "Shimocha actually holds a 7p wait via 4p; cutting 7s avoids Ron and secures Dealer Keiten."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "SHIMOCHA · SOUTH (1ST, 37,300) · RIICHI #1",
+        "wait_label": "7p TANKI / KANCHAN",
+        "value_badge": "Waiting directly on 7p"
+      },
+      {
+        "seat": 2,
+        "role_tag": "TOIMEN · WEST (3RD) · DAMA TENPAI",
+        "wait_label": "4m WAIT",
+        "value_badge": "Holding 4m Ron wait"
+      }
+    ],
+    "outcome_text": "Player called Chi 5s and cut 7s safely, holding tenpai through the final 3 turns to collect +1,500 Dealer Keiten.",
+    "stat_preview": {
+      "headline": "Late Wall (1-16 Left) Call EV: +623 / +444 / +441 pts",
+      "sub": "Exhaustive-draw transfer (+965 to +1,116 pts) dominates late decisions"
+    }
+  },
+  "chart": {
+    "slide_title": "Late-Wall (1-16 Left) 1-2 Out Calls Still Gain +441 to +623 EV and +17.5 to +21.9 pp 1st (Close 2nd)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+623 pts EV",
+        "delta": "+17.5 pp 1st (South 2nd <3k)",
+        "delta_good": true,
+        "sub": "2024 1-16 left (+965 draw transfer); South 2nd <3k n = 392/825"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+444 pts EV",
+        "delta": "+20.0 pp 1st (South 2nd <3k)",
+        "delta_good": true,
+        "sub": "2024 1-16 left (+1,116 draw); South 2nd <3k n = 543/1,619"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+441 pts EV",
+        "delta": "+21.5 pp 1st (South 2nd <3k)",
+        "delta_good": true,
+        "sub": "2024 1-16 left (+1,062 draw); South 2nd <3k n = 1,861/5,260"
+      }
+    ],
+    "svg": {
+      "title": "Late-Wall (1-16 Left) 1-2 Out Call Net EV & Draw Transfer (pts, 2024)",
+      "x_max": 1200,
+      "x_ticks": [
+        0,
+        300,
+        600,
+        900,
+        1200
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "Net Call EV (pts)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Exhaustive-Draw Tenpai Transfer (pts)",
+          "color": "#38BDF8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (South 2nd <3k: +17.5 pp 1st)",
+          "subtitle": "Exhaustive-draw tenpai swing (+965) covers late non-genbutsu risk",
+          "rows": [
+            {
+              "label": "Net Call EV (1-16 left, 1-2 outs)",
+              "value": 623,
+              "display": "+623 pts",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "+17.5 pp 1st",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Draw Tenpai Transfer",
+              "value": 965,
+              "display": "+965 pts",
+              "color": "#38BDF8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (South 2nd <3k: +20.0 pp 1st)",
+          "subtitle": "Draw transfer +1,116 pts",
+          "rows": [
+            {
+              "label": "Net Call EV (1-16 left, 1-2 outs)",
+              "value": 444,
+              "display": "+444 pts",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "+20.0 pp 1st",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Draw Tenpai Transfer",
+              "value": 1116,
+              "display": "+1,116 pts",
+              "color": "#38BDF8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (South 2nd <3k: +21.1-21.9 pp 1st)",
+          "subtitle": "Draw transfer +1,062 pts",
+          "rows": [
+            {
+              "label": "Net Call EV (1-16 left, 1-2 outs)",
+              "value": 441,
+              "display": "+441 pts",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "+21.5 pp 1st",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Draw Tenpai Transfer",
+              "value": 1062,
+              "display": "+1,062 pts",
+              "color": "#38BDF8"
+            }
+          ]
+        }
+      ],
+      "footnote": "With <=16 live tiles left, fewer draws remain for rivals to win while exhaustive-draw Keiten payments (+1,500 to +3,000 swing) become large."
+    },
+    "controls": "Late-wall (1-16 live tiles left) call offers vs 1 Riichi matched across room & year (2024).",
+    "table_rule": "In late wall (1-16 tiles left), call into tenpai fast -- especially as South 2nd within 3,000 of 1st (+17.5 to +21.9 pp 1st) -- because draw transfer dominates.",
+    "caveat": "Still pass if the only post-call cut is a raw live dora or musuji against a dangerous Dealer Riichi when you can fold 100% safely.",
+    "provenance": "Source: replay-census.json (2024 late-wall call study). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "With <=16 tiles left, call into tenpai for +441 to +623 EV (+965-1,116 draw transfer); compare 7s vs 7p safety carefully.",
+    "metric": "+623 EV · +965 draw"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Chi",
+        "tile": "5s",
+        "consumed": [
+          "3s",
+          "4s"
+        ],
+        "post_call_discard": "7s",
+        "tsumogiri": null
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        1500,
+        1500,
+        -1500,
+        -1500
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "Chi(S0<-S3:5s)",
+        "D(S0:7s)",
+        "T(S1:9m)",
+        "D(S1:9m_)",
+        "T(S2:2m)",
+        "D(S2:2m_)",
+        "T(S3:9p)",
+        "D(S3:6m)",
+        "T(S0:7m)",
+        "D(S0:7m_)",
+        "T(S1:W)",
+        "D(S1:W_)"
+      ]
+    },
+    "legacy_id": "WWYD-543",
+    "legacy_file": "q543_late_wall_12_left_chi_5s_cut_7s_not_7p.json"
+  }
+}

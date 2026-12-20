@@ -1,0 +1,818 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "73d55778",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "Open Flush With 0 P Cuts: Cut 9s",
+    "category": "DEFENSE · OPEN FLUSH READING",
+    "finding_ref": "standard-theories.json (Honitsu & Earlier Suit Cuts) · 2022–2025 · Rooms reported strictly separately.",
+    "stat_family": "def_honitsu_suit_tells",
+    "difficulty": "medium",
+    "difficulty_score": 54,
+    "difficulty_reason": "With 0 discards in the called suit, 1p faces 3.35%–4.09% flush risk vs 1.43%–1.81% for 9s in another suit."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010111gm-00a9-0000-8012c086",
+    "date": "2022-01-01",
+    "round_index": 2,
+    "event_index": 50,
+    "log_url": "https://tenhou.net/0/?log=2022010111gm-00a9-0000-8012c086"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 1,
+      "player_seat": 0,
+      "turn": 7,
+      "live_wall_remaining": 46,
+      "dora_indicators": [
+        "5s"
+      ],
+      "dora_tiles": [
+        "6s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 36900,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "6m",
+          "7m",
+          "1p",
+          "2p",
+          "3p",
+          "0p",
+          "7p",
+          "9p",
+          "3s",
+          "4s",
+          "4s",
+          "9s"
+        ],
+        "drawn_tile": "4s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 23300,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "3p",
+          "3p",
+          "4p",
+          "4p",
+          "6p",
+          "7p",
+          "8p",
+          "9p",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 19400,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "4p",
+          "5p",
+          "6p",
+          "6p",
+          "4s",
+          "6s",
+          "7s",
+          "8s",
+          "S",
+          "P",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 3
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20400,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "4m",
+          "8m",
+          "9m",
+          "1s",
+          "2s",
+          "3s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "E",
+              "E",
+              "E"
+            ],
+            "called_tile": "E",
+            "from_seat": 0
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "1p",
+              "2p",
+              "3p"
+            ],
+            "called_tile": "1p",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "7m"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 2, 0 Honba (Turn 7, 46 left). Player (North, rank 1, 36,900) is 2-shanten with dora 6s.",
+      "Kamicha (West) is open with Pon EEE + Chi 1p2p3p.",
+      "Comparing 9s, 1p, 3m, which discard gives the lowest deal-in risk here?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "CHECK CALLED SUIT IN POND"
+    },
+    "guided_hint": "Inspect Kamicha's open melds and pond discards to check whether the called suit is a live Honitsu.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "9s",
+        "title": "Discard 9s",
+        "subtitle": "musuji (3 live)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "1p",
+        "title": "Discard 1p",
+        "subtitle": "stale pass before kamicha tedashi",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "3m",
+        "title": "Discard 3m",
+        "subtitle": "musuji (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Discard 9s",
+    "verdict_sub": "With 0 discards in the called suit, 1p faces 3.35%–4.09% flush risk vs 1.43%–1.81% for 9s in another suit.",
+    "trap_label": "B (1p): higher-risk choice compared with A (9s).",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "meld_index": 1,
+        "title": "Kamicha's Open Melds & Threat Signal",
+        "body": "With 0 discards in the called suit, 1p faces 3.35%–4.09% flush risk vs 1.43%–1.81% for 9s in another suit."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "9s",
+        "title": "A (9s) Is the Lowest-Risk Cut",
+        "body": "A (9s) is the recommended cut here, beating Option B (1p: stale pass before kamicha tedashi), Option C (3m: musuji (3 live))."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "1p",
+        "title": "Why B (1p) Loses to A",
+        "body": "Cutting B (1p) carries higher risk (stale pass before kamicha tedashi) compared with A (9s)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "KAMICHA · WEST · OPEN TENPAI",
+        "wait_label": "SINGLE WAIT",
+        "value_badge": "East = 1,100"
+      }
+    ],
+    "outcome_text": "In the actual replay, Player cut 9s. Kamicha won by Tsumo (East, 1,100).",
+    "stat_preview": {
+      "headline": "Houou Open Flush: 3.35% (0 Cuts) vs. 1.81% (Other Suit)",
+      "sub": "Pure Honitsu: 4.09% vs 1.43% (+2.66 pp) · Earlier cut drops to 2.96% vs 4.61%"
+    }
+  },
+  "chart": {
+    "slide_title": "Open Flush Suit Danger: 0 Suit Cuts (3.35%–4.09%) vs. Earlier Suit Cuts (2.96%)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "1.43% vs 4.09%",
+        "delta": "−2.66 pp (Other Suit)",
+        "delta_good": true,
+        "sub": "n = 8,114 (Honitsu) · 0-cuts: 1.81% vs 3.35%"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "1.32% vs 3.92%",
+        "delta": "−2.60 pp (Other Suit)",
+        "delta_good": true,
+        "sub": "n = 9,088 (Honitsu) · 0-cuts: 1.67% vs 3.26%"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "1.18% vs 4.16%",
+        "delta": "−2.98 pp (Other Suit)",
+        "delta_good": true,
+        "sub": "n = 39,223 (Honitsu) · 0-cuts: 1.60% vs 3.39%"
+      }
+    ],
+    "svg": {
+      "title": "Open 2-Meld Flush Deal-In Rate (%): Called Suit vs. Other Suit",
+      "x_max": 5.5,
+      "x_ticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Other Suit (Recommended vs 0-Cut Flush)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Called Suit (0-Cut Flush)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Called Suit (Earlier Cut in Suit)",
+          "color": "#38BDF8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 8,114 (Honitsu) · n = 60,338 (Earlier Suit Cuts)",
+          "rows": [
+            {
+              "label": "Other Suit (vs 0-Cut Flush)",
+              "value": 1.43,
+              "display": "1.43%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "2.9× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Called Suit (Pure Honitsu)",
+              "value": 4.09,
+              "display": "4.09%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Called Suit (With Earlier Suit Cuts)",
+              "value": 2.96,
+              "display": "2.96%",
+              "color": "#38BDF8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 9,088 matched pairs",
+          "rows": [
+            {
+              "label": "Other Suit (vs 0-Cut Flush)",
+              "value": 1.32,
+              "display": "1.32%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.0× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Called Suit (Pure Honitsu)",
+              "value": 3.92,
+              "display": "3.92%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 39,223 matched pairs",
+          "rows": [
+            {
+              "label": "Other Suit (vs 0-Cut Flush)",
+              "value": 1.18,
+              "display": "1.18%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.5× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Called Suit (Pure Honitsu)",
+              "value": 4.16,
+              "display": "4.16%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "footnote": "When the caller already made two or more earlier discards in the called suit, called-suit risk drops to 2.96% vs 4.61% in Houou."
+    },
+    "controls": "Matched rank, held and table counts, suji, and kabe status; without dora or genbutsu.",
+    "table_rule": "Check the caller pond for the called suit: 0 discards means live Honitsu (cut other suits, 1.43% vs 4.09%); two or more earlier cuts in that suit flip safety.",
+    "caveat": "If only the very first discard was in the called suit (5.40% vs 2.66%), Honitsu danger stays high because players cut an isolated edge tile early.",
+    "provenance": "Source: standard-theories.json (Honitsu & Earlier Suit Cuts) · 2022–2025 · Rooms reported strictly separately."
+  },
+  "cheatsheet": {
+    "rule": "Against an open flush with 0 cuts in the called suit, cut other suits (1.43%–1.81% vs 3.35%–4.09%); reverse if cut early.",
+    "metric": "4.09% vs 1.43% Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "kamicha"
+        ]
+      },
+      {
+        "tile": "1p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9p",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "9s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -300,
+        -500,
+        -300,
+        1100
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "W",
+          "winner_role": "kamicha",
+          "target_seat": 3,
+          "target_wind": "W",
+          "target_role": "kamicha",
+          "is_ron": false,
+          "is_riichi": false,
+          "winning_tile": "7m",
+          "winning_turn": 8,
+          "winning_shape": "Penchan",
+          "han": 1,
+          "fu": 30,
+          "base_hand_points": 1100,
+          "actual_payment_received": 1100,
+          "yaku_names": [
+            "yakuhai_round_e"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:9s)",
+        "T(S1:8m)",
+        "D(S1:8m_)",
+        "T(S2:5m)",
+        "D(S2:S)",
+        "T(S3:7m)",
+        "Hora(S3<-S3:7m)"
+      ]
+    },
+    "legacy_id": "WWYD-333",
+    "legacy_file": "q333_honitsu_suit_tells.json"
+  }
+}

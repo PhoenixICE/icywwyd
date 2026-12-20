@@ -1,0 +1,678 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "7eb0ead4",
+  "meta": {
+    "title": "6 Blocks vs 5 Blocks: Keep 30 Ukeire Over Weak Cuts",
+    "category": "OFFENSE",
+    "finding_ref": "Standard Theories (5 vs 6 Blocks)",
+    "section": "Wait Selection & Shape",
+    "stat_family": "ws_five_vs_six_blocks",
+    "difficulty": "hard"
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010111gm-00a9-0000-d3286fb1",
+    "date": "2022-01-01",
+    "round_index": 4,
+    "event_index": 28,
+    "log_url": "https://tenhou.net/0/?log=2022010111gm-00a9-0000-d3286fb1"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 1,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 2,
+      "turn": 4,
+      "live_wall_remaining": 55,
+      "dora_indicators": [
+        "1m"
+      ],
+      "dora_tiles": [
+        "2m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24500,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "6m",
+          "8m",
+          "5p",
+          "7p",
+          "8p",
+          "2s",
+          "0s",
+          "7s",
+          "E",
+          "S",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 4,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 22200,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "4m",
+          "0m",
+          "5p",
+          "1s",
+          "1s",
+          "2s",
+          "3s",
+          "3s",
+          "6s",
+          "7s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 6500,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "4m",
+          "4m",
+          "5m",
+          "2p",
+          "4p",
+          "4p",
+          "6p",
+          "8p",
+          "8p",
+          "3s",
+          "4s"
+        ],
+        "drawn_tile": "4m",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 46800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "1p",
+          "1p",
+          "3p",
+          "0p",
+          "6p",
+          "7p",
+          "9p",
+          "4s",
+          "5s",
+          "E",
+          "E",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1 (1 honba), Turn 4 (55 live left). Trailing in 4th (6,500), holding 123445m, 244688p, 34s.",
+      "Compare cutting 4m vs cutting 2p or 5m in this 2-shanten shape.",
+      "Which 2-shanten cut do you choose?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "2-SHANTEN BLOCK EFFICIENCY"
+    },
+    "guided_hint": "Count remaining 2-draw ukeire across all blocks before cutting 2p or 5m early.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "4m",
+        "title": "Cut 4m",
+        "subtitle": "Keeps 12345m + 244688p + 34s",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "2p",
+        "title": "Cut 2p",
+        "subtitle": "Keeps 123445m + 44688p + 34s",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "5m",
+        "title": "Cut 5m",
+        "subtitle": "Keeps 12344m + 244688p + 34s",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "recommended_option": "A",
+    "verdict_headline": "A: Cut 4m or 8p (30 ukeire)",
+    "verdict_sub": "Option B cuts 2p down to 5 blocks (28 ukeire) and Option C drops to 25 ukeire. Cutting 4m (from 123445m) or 8p (Option A) keeps 30 total ukeire and follows Standard Theories where 6-block ukeire beats early 5-block cuts on 2-draw tenpai.",
+    "trap_label": "Option B/C give up 2-5 ukeire by cutting 2p or 5m early",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "4m",
+        "title": "Cut 4m (or 8p) for 30 ukeire",
+        "body": "Keeps 1235m + 244688p + 34s at full 30-tile ukeire."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "2p",
+        "title": "Option B drops to 28 ukeire",
+        "body": "Cutting 2p early cuts 3p draws and 2-draw tenpai speed."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the real game, Player discarded 1m. Player (West) won by Tsumo on 6m (5 han / 20 fu, 8,000 pts [Riichi, Tsumo, Pinfu, Tanyao, ura-dora]).",
+    "stat_preview": {
+      "headline": "9.40% vs 0.85% (+8.55 pp Houou)",
+      "sub": "Standard Theories across 3 rooms"
+    },
+    "speaker_notes": "Player cut 1m (also 30 ukeire); avoiding early 2p/5m cuts keeps max 30-tile speed."
+  },
+  "chart": {
+    "slide_title": "Empirical Proof: 6-Block Ukeire Beats Early 5-Block Cut (Standard Theories)",
+    "kpis": [
+      {
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "9.40% vs 0.85%",
+        "delta": "+8.55 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 117"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "7.14% vs 3.90%",
+        "delta": "+3.25 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 154"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "7.24% vs 2.48%",
+        "delta": "+4.76 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 525"
+      }
+    ],
+    "svg": {
+      "title": "Tenpai in Two Draws: 6-Block Ukeire vs 5-Block Cut (%)",
+      "x_max": 12,
+      "x_ticks": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Keep 6 blocks (max ukeire)",
+          "color": "#34D399"
+        },
+        {
+          "label": "Cut weakest block to 5 blocks early",
+          "color": "#F43F5E"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou Houou (2022-25)",
+          "subtitle": "n = 117",
+          "rows": [
+            {
+              "label": "6 blocks",
+              "value": 9.4,
+              "display": "9.4%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+8.55 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "5 blocks",
+              "value": 0.85,
+              "display": "0.85%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (2022-25)",
+          "subtitle": "n = 154",
+          "rows": [
+            {
+              "label": "6 blocks",
+              "value": 7.14,
+              "display": "7.14%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+3.25 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "5 blocks",
+              "value": 3.9,
+              "display": "3.9%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (2022-25)",
+          "subtitle": "n = 525",
+          "rows": [
+            {
+              "label": "6 blocks",
+              "value": 7.24,
+              "display": "7.24%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+4.76 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "5 blocks",
+              "value": 2.48,
+              "display": "2.48%",
+              "color": "#F43F5E"
+            }
+          ]
+        }
+      ]
+    },
+    "controls": "2022-2025 two-draw tenpai comparison on 2-shanten 6-block hands (1 set, 1 pair, 3 blocks, and a 334/335/112 shape).",
+    "table_rule": "At 2-shanten, take the max 2-draw ukeire across 6 blocks instead of cutting a ryanmen down to 5 blocks early.",
+    "caveat": "Switch to 5 blocks later at 1-shanten or when defensive safety requires holding a safe pair.",
+    "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
+  },
+  "cheatsheet": {
+    "rule": "At 2-shanten, keep max 2-draw speed instead of locking 5 blocks early.",
+    "metric": "9.40% vs 0.85% Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "1m",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -4100,
+        -2100,
+        9300,
+        -2100
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 2,
+          "winner_wind": "W",
+          "winner_role": "player",
+          "target_seat": 2,
+          "target_wind": "W",
+          "target_role": "player",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "6m",
+          "winning_turn": 13,
+          "winning_shape": "Ryanmen",
+          "han": 5,
+          "fu": 20,
+          "base_hand_points": 8000,
+          "actual_payment_received": 9300,
+          "yaku_names": [
+            "riichi",
+            "tsumo",
+            "pinfu",
+            "tanyao",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "2m"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:1m)",
+        "T(S3:3s)",
+        "D(S3:F)",
+        "T(S0:1s)",
+        "D(S0:E)",
+        "T(S1:7s)",
+        "D(S1:1s)",
+        "T(S2:C)",
+        "D(S2:C_)",
+        "T(S3:3m)",
+        "D(S3:9p)",
+        "T(S0:5m)"
+      ]
+    },
+    "legacy_id": "WWYD-441",
+    "legacy_file": "q441_six_blocks_over_five_30uk_eff15.json"
+  }
+}

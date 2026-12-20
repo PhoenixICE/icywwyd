@@ -1,0 +1,718 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "17517f69",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Honor Riichi Tile: Cut Outside Earlier Tedashi (7s Over 7p)",
+    "category": "HONOR RIICHI · EARLIER TEDASHI",
+    "finding_ref": "standard-theories.json · honor Riichi earlier tedashi",
+    "stat_family": "dr_previous_tedashi_sotogawa",
+    "difficulty": "medium",
+    "difficulty_score": 48,
+    "difficulty_reason": "When Riichi declares on an honor (*Hatsu), the last suited tedashi (6s) still grants strong sotogawa (3.68% vs 9.24% Houou)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022012819gm-00a9-0000-d0ba95e4",
+    "date": "2022-01-28",
+    "round_index": 4,
+    "event_index": 42,
+    "log_url": "https://tenhou.net/0/?log=2022012819gm-00a9-0000-d0ba95e4"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 6,
+      "live_wall_remaining": 49,
+      "dora_indicators": [
+        "8m"
+      ],
+      "dora_tiles": [
+        "9m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 14800,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "5m",
+          "6m",
+          "4p",
+          "5p",
+          "5p",
+          "6p",
+          "6p",
+          "7p",
+          "4s",
+          "4s",
+          "5s",
+          "7s"
+        ],
+        "drawn_tile": "4s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25200,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "3m",
+          "4m",
+          "6m",
+          "8m",
+          "6p",
+          "4s",
+          "6s",
+          "8s",
+          "8s",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 40000,
+        "rank": 1,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 5,
+          "declaration_tile": "F",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4m",
+          "3p",
+          "4p",
+          "7p",
+          "7p",
+          "1s",
+          "1s",
+          "1s",
+          "2s",
+          "3s",
+          "4s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "2p",
+          "5p"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 19000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "7m",
+          "9m",
+          "1p",
+          "2p",
+          "3p",
+          "8p",
+          "2s",
+          "7s",
+          "9s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, 0 Honba, Turn 6 (49 live tiles left). Player (East Dealer, 4th, 14,800) is closed tenpai with no genbutsu, no suji, and no safe honors against Toimen's Turn-5 Ippatsu Riichi (tedashi *Hatsu).",
+      "Toimen declared Riichi on an honor (*Hatsu) right after a pre-Riichi tedashi on 6s. Both 7s (1 out) and 7p (1 out) are non-dora (Dora is 9m).",
+      "Both 7s and 7p keep 1-shanten. Which same-rank tile is safer?"
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "HONOR RIICHI AFTER 6s TEDASHI"
+    },
+    "guided_hint": "An honor Riichi tile gives no suited matagi clue, so look one step back at the last suited tedashi.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "7s",
+        "title": "Discard 7s",
+        "subtitle": "Outside earlier tedashi on 6s (1 out)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "7p",
+        "title": "Discard 7p",
+        "subtitle": "Same rank in 3rd suit (1 out, 3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Discard 7s",
+    "verdict_sub": "Outside the last suited tedashi (6s), 7s drops to 3.68% Houou vs 9.24% for same-rank B (7p, -5.56 pp).",
+    "trap_label": "B (7p, 3rd suit with no sotogawa): 9.24% Houou vs 3.68% outside 6s",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 4,
+        "title": "Honor Riichi Tile (*Hatsu)",
+        "body": "Cutting an honor for Riichi leaves the prior suited tedashi (6s) as the last shape cut."
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "pond_index": 3,
+        "title": "Earlier Tedashi 6s Protects 7s",
+        "body": "Cutting 7s outside 6s lowers deal-in risk from 9.24% to 3.68% Houou (3.92% Throne, 4.25% Jade), beating B (7p)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "7s",
+        "title": "Cut Sotogawa 7s",
+        "body": "Even when the Riichi tile is an honor, read sotogawa from the earlier suited tedashi."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 2,
+        "role_tag": "TOIMEN · WEST · RIICHI #1",
+        "wait_label": "TWO-TILE WAIT (2p-5p)",
+        "value_badge": "Riichi closed hand"
+      }
+    ],
+    "outcome_text": "In the real game, Player discarded 5m and passed cleanly. Player won by Ron on 6s for 2,000 pts (Tanyao).",
+    "stat_preview": {
+      "headline": "Honor Riichi: Outside Earlier Tedashi 3.68% vs Other Suit 9.24%",
+      "sub": "-5.56 pp safer in Houou (n = 9,619 matched pairs)"
+    }
+  },
+  "chart": {
+    "slide_title": "On an Honor Riichi, Cutting Outside the Earlier Tedashi Cuts Risk by 5+ pp",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "3.68% vs 9.24%",
+        "delta": "-5.56 pp safer",
+        "delta_good": true,
+        "sub": "n = 9,619 matched pairs"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "3.92% vs 9.27%",
+        "delta": "-5.35 pp safer",
+        "delta_good": true,
+        "sub": "n = 9,209 matched pairs"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "4.25% vs 8.90%",
+        "delta": "-4.65 pp safer",
+        "delta_good": true,
+        "sub": "n = 39,223 matched pairs"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Rate (%): Outside Earlier Tedashi vs. Same Rank in Another Suit",
+      "x_max": 12,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Outside Last Suited Tedashi",
+          "color": "#34D399"
+        },
+        {
+          "label": "Same Rank in Other Suit",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "2022-2025 Houou (n = 9,619)",
+          "rows": [
+            {
+              "label": "Outside Last Suited Tedashi",
+              "value": 3.68,
+              "display": "3.68%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Same Rank in Other Suit",
+              "value": 9.24,
+              "display": "9.24%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+5.56 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "2022-2025 Throne (n = 9,209)",
+          "rows": [
+            {
+              "label": "Outside Last Suited Tedashi",
+              "value": 3.92,
+              "display": "3.92%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "Same Rank in Other Suit",
+              "value": 9.27,
+              "display": "9.27%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+5.35 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "2022-2025 Jade (n = 39,223)",
+          "rows": [
+            {
+              "label": "Outside Last Suited Tedashi",
+              "value": 4.25,
+              "display": "4.25%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "Same Rank in Other Suit",
+              "value": 8.9,
+              "display": "8.90%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+4.65 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Consistent across Houou, Throne, and Jade (3.68% vs 9.24% in Houou)."
+    },
+    "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
+    "table_rule": "When Riichi declares on an honor, read sotogawa off the last suited tedashi before Riichi.",
+    "caveat": "If the Riichi honor had 0 earlier copies on table, outside-tedashi drops even further (3.02% Houou); with 2+ copies, the gap shrinks to 6.04% vs 8.29%.",
+    "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
+  },
+  "cheatsheet": {
+    "rule": "On honor Riichi, cut outside the last suited tedashi (3.68% vs 9.24%).",
+    "metric": "3.68% vs 9.24% Houou (-5.56 pp)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "6s"
+        ],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "5m",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        3000,
+        -2000,
+        0,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "E",
+          "winner_role": "player",
+          "target_seat": 1,
+          "target_wind": "S",
+          "target_role": "shimocha",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "6s",
+          "winning_turn": 7,
+          "winning_shape": "Kanchan",
+          "han": 1,
+          "fu": 40,
+          "base_hand_points": 2000,
+          "actual_payment_received": 3000,
+          "deal_in_payment": 2000,
+          "yaku_names": [
+            "tanyao"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:5m)",
+        "T(S1:3s)",
+        "D(S1:6s)",
+        "Hora(S0<-S1:6s)"
+      ]
+    },
+    "legacy_id": "WWYD-221",
+    "legacy_file": "q221_honor_riichi_prev_sotogawa_7s_vs_7p.json"
+  }
+}

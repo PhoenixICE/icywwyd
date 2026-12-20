@@ -1,0 +1,969 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "3af16ae9",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "Debunking the \"Untouched Suit\" Myth",
+    "category": "DEFENSE · SUIT READING",
+    "finding_ref": "Defense Catalog #17 (suitStudy & sotoRelated)",
+    "stat_family": "uncut_suit_myth_vs_related",
+    "difficulty": "medium",
+    "difficulty_score": 58,
+    "difficulty_reason": "Multi-opponent defense myth: 4 unrelated high Souzu cuts add 0% safety to 3s, while untouched-suit terminal 9p has fewer waits and is genbutsu to open Shimocha."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024070709gm-00a9-0000-9bbb7b3e",
+    "date": "2024-07-07",
+    "round_index": 4,
+    "event_index": 92,
+    "log_url": "https://tenhou.net/0/?log=2024070709gm-00a9-0000-9bbb7b3e"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 1,
+      "riichi_sticks": 1,
+      "dealer_seat": 2,
+      "player_seat": 3,
+      "turn": 12,
+      "live_wall_remaining": 26,
+      "dora_indicators": [
+        "6p"
+      ],
+      "dora_tiles": [
+        "7p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 30800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "6m",
+          "6m",
+          "7m",
+          "8m",
+          "4p",
+          "5p",
+          "1s",
+          "1s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "C",
+              "C",
+              "C"
+            ],
+            "called_tile": "C",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "3p",
+          "6p"
+        ]
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 25800,
+        "rank": 2,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 7,
+          "declaration_tile": "9s",
+          "declaration_tsumogiri": true,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "3m",
+          "3m",
+          "4m",
+          "4m",
+          "0m",
+          "5m",
+          "6m",
+          "3p",
+          "4p",
+          "5p",
+          "3s",
+          "3s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "7s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 2
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "3m",
+          "6m",
+          "3s"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 16800,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "8m",
+          "2p",
+          "3p",
+          "3p",
+          "0p",
+          "6p",
+          "4s",
+          "0s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "7s",
+              "7s",
+              "7s"
+            ],
+            "called_tile": "7s",
+            "from_seat": 1
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 25600,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6p",
+          "6p",
+          "7p",
+          "7p",
+          "8p",
+          "9p",
+          "3s",
+          "4s",
+          "5s",
+          "5s",
+          "6s",
+          "6s",
+          "P",
+          "P"
+        ],
+        "drawn_tile": "5s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, 1 Honba (Turn 12, 26 left). Player (South, 3rd, 25,600) has zero genbutsu, zero suji, and zero safe honors against Toimen's Riichi.",
+      "Toimen's river has four Souzu discards (8s, *9s, 8s, 7s), and zero Pinzu discards (an untouched suit).",
+      "Does Toimen's busy Souzu river make musuji 3s safer than untouched-suit terminal 9p?"
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "4 SOUZU CUTS VS 0 PINZU CUTS"
+    },
+    "guided_hint": "Look closely at which Souzu tiles Toimen discarded (8s, 9s, 8s, 7s). Do unrelated high-end cuts actually reduce risk on low-end 3s, or is an untouched-suit terminal 9p far safer?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Discard 3s",
+        "subtitle": "Musuji 3s in \"busy\" Souzu (4 Souzu cut: 7s/8s/8s/9s)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "6p",
+        "title": "Discard 6p",
+        "subtitle": "Central musuji in untouched Pinzu (and live vs. Shimocha)",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "9p",
+        "title": "Discard 9p",
+        "subtitle": "Terminal 9p in untouched Pinzu (plus genbutsu to Shimocha)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "C: Discard 9p",
+    "verdict_sub": "Unrelated suit cuts add ~0.0% safety (8.50% vs. 8.14%): untouched-suit terminal C (9p) beats busy-suit A (3s) and central untouched B (6p).",
+    "trap_label": "A (3s): deals into Toimen's 8,000-pt 3m/6m/3s Mangan.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 5,
+        "title": "Four Unrelated Souzu Cuts Give Zero Safety to 3s",
+        "body": "Cutting 8s, *9s, 8s, 7s creates zero suji, zero sotogawa, and zero kabe for 3s. In the data, 3+ unrelated cuts in a suit actually carry 8.50% risk vs. 8.14% in an untouched suit.",
+        "extra_targets": [
+          {
+            "seat": "toimen",
+            "pond_index": 6
+          },
+          {
+            "seat": "toimen",
+            "pond_index": 10
+          }
+        ]
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "9p",
+        "title": "Untouched-Suit Terminal 9p Has Far Fewer Waits",
+        "body": "Terminal 9p can only lose to 78p ryanmen (and Player holds two 7p + 8p, blocking 78p combos), plus 9p is 100% genbutsu to Shimocha's open tenpai hand."
+      },
+      {
+        "pin": 3,
+        "seat": "shimocha",
+        "meld_index": 0,
+        "title": "Bonus: C (9p) Avoids Shimocha While B (6p) Deals In",
+        "body": "Shimocha (Pon Chun) is already tenpai on 3p/6p: cutting central untouched B (6p) carries 11.82% untouched-4/5/6 risk vs. Riichi and deals into Shimocha, while C (9p) was cut by Shimocha on Turn 1.",
+        "extra_targets": [
+          {
+            "seat": "shimocha",
+            "pond_index": 0
+          }
+        ]
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "TOIMEN · NORTH · RIICHI #1",
+        "wait_label": "3-SIDED WAIT",
+        "value_badge": "Riichi · Tanyao · 0m · Ura (8,000 Mangan)"
+      },
+      {
+        "seat": 0,
+        "role_tag": "SHIMOCHA · WEST · OPEN ×1",
+        "wait_label": "RYANMEN WAIT",
+        "value_badge": "Pon Chun · Tenpai on 3p/6p"
+      }
+    ],
+    "outcome_text": "Player ignored the \"untouched suit\" myth and cut 9p (safe vs both Toimen and Shimocha). On the next draw Toimen won by Tsumo on 3s for 8,000 Mangan.",
+    "stat_preview": {
+      "headline": "Houou Same-Rank Risk: 8.50% (3+ Unrelated Cuts) vs. 8.14% (0 Cuts)",
+      "sub": "Unrelated discards in a suit add no safety across all 3 rooms."
+    }
+  },
+  "chart": {
+    "slide_title": "The \"Untouched Suit\" Myth: Unrelated Cuts in a Suit Add ~0.0% Safety",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "8.50% vs 8.14%",
+        "delta": "0 safety from 3+ unrelated",
+        "delta_good": true,
+        "sub": "n = 1,670 pairs (0 vs 3+ unrelated)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "8.08% vs 8.44%",
+        "delta": "Noise only (−0.36 pp)",
+        "delta_good": true,
+        "sub": "n = 1,374 pairs (0 vs 3+ unrelated)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "8.87% vs 8.75%",
+        "delta": "0 safety from 3+ unrelated",
+        "delta_good": true,
+        "sub": "n = 6,057 pairs (0 vs 3+ unrelated)"
+      }
+    ],
+    "svg": {
+      "title": "Untouched Suit Myth (0 vs. 3+ Unrelated) & Rank Gap (9p vs. 6p vs. 3s)",
+      "x_max": 14,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Terminal 1/9 in Untouched Suit (C: 9p)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "0 Discards in Suit (Untouched Same-Rank)",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "3+ Unrelated Cuts (Trap A: 3s) / Untouched 4/5/6 (B: 6p)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou · Same-Rank Suit Cuts (2022–2026)",
+          "subtitle": "0 vs 3+ unrelated cuts (n=1,670 pairs)",
+          "rows": [
+            {
+              "label": "0 Discards (Untouched Suit)",
+              "value": 8.14,
+              "display": "8.14%",
+              "color": "#38BDF8",
+              "bold": true
+            },
+            {
+              "label": "3+ Unrelated Discards (A: 3s)",
+              "value": 8.5,
+              "display": "8.50%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "NO SAFETY",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne & Jade · Same-Rank (2022–2026)",
+          "subtitle": "0 vs 3+ unrelated (Throne n=1,374 · Jade n=6,057)",
+          "rows": [
+            {
+              "label": "Throne · 0 Discards (Untouched)",
+              "value": 8.44,
+              "display": "8.44%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "Throne · 3+ Unrelated Discards",
+              "value": 8.08,
+              "display": "8.08%",
+              "color": "#F87171"
+            },
+            {
+              "label": "Jade · 0 Discards (Untouched)",
+              "value": 8.75,
+              "display": "8.75%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "Jade · 3+ Unrelated Discards",
+              "value": 8.87,
+              "display": "8.87%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "NO SAFETY",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "Why C (9p) Beats B (6p) & A (3s) in Untouched Suits",
+          "subtitle": "99k Balanced Games (1/9 vs 3–7) & Houou 2024–2026 Untouched 4/5/6",
+          "rows": [
+            {
+              "label": "Non-Suji 1/9 (C: 9p · 99k Games)",
+              "value": 5.84,
+              "display": "5.84%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "CUT 9p · −3.77 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Non-Suji 3–7 (A: 3s Base · 99k Games)",
+              "value": 9.61,
+              "display": "9.61%",
+              "color": "#FB923C"
+            },
+            {
+              "label": "Untouched 4/5/6 (B: 6p · Houou 24–26)",
+              "value": 11.82,
+              "display": "11.82%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "AVOID 6p · +Live Open",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Why do raw stats make busy suits look safer (7.5% vs 9.6%)? Only because busy suits contain more suji/kabe/sotogawa. Free live musuji is actually 9.8%–9.9% vs. 9.6%–9.7%."
+    },
+    "controls": "Same-hand comparison of identical-rank musuji tiles with equal in-hand & on-table copies & ≥2 live connectors: 0 discards vs. 2 or 3+ strictly unrelated discards (e.g., 7/8/9 cut when holding 3).",
+    "table_rule": "Ignore how \"busy\" a suit looks unless its discards actually create suji, sotogawa, or kabe: always prefer a real clue or safer rank (terminal 9p, one-chance) in an untouched suit.",
+    "caveat": "Flush-like ponds (Honitsu/Chinitsu) are a separate pattern; against normal Riichis, unrelated far-end cuts do not protect the other end of a suit. Separately, untouched-suit 4/5/6 (6p) carries 11.82% (Houou) / 11.92% (Throne) / 12.04% (Jade) deal-in in 2024–2026 vs. 5.84% for non-suji 1/9 (9p) and 9.61% for non-suji 3–7 in 99,000 Balanced Games.",
+    "provenance": "Source: replay-census.json (suitStudy & sotoRelated · 2022–2026); mahjong_theories_report.md (99,000 Balanced Games, n=600,735 / 721,961); discovery_full_2024_2026.txt [4] (2024–2026)."
+  },
+  "cheatsheet": {
+    "rule": "Unrelated discards in a suit add ~0% safety; trust real clues/ranks in untouched suits.",
+    "metric": "8.50% (3+ cuts) vs 8.14% (0 cuts)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "6p",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "shimocha"
+        ]
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "4s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "P",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "9p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -2100,
+        9300,
+        -4100,
+        -2100
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "N",
+          "winner_role": "toimen",
+          "target_seat": 1,
+          "target_wind": "N",
+          "target_role": "toimen",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "3s",
+          "winning_turn": 12,
+          "winning_shape": "Shanpon",
+          "han": 5,
+          "fu": 30,
+          "base_hand_points": 8000,
+          "actual_payment_received": 9300,
+          "yaku_names": [
+            "riichi",
+            "tsumo",
+            "tanyao",
+            "akadora",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "4p"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S3:9p)",
+        "T(S0:1p)",
+        "D(S0:1p_)",
+        "T(S1:3s)",
+        "Hora(S1<-S1:3s)"
+      ]
+    },
+    "legacy_id": "WWYD-41",
+    "legacy_file": "q41_uncut_suit_myth_vs_related.json"
+  }
+}

@@ -1,0 +1,853 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "6f8356d3",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Consecutive Adjacent Tedashi Raises Nearby Risk (7p Over 7s)",
+    "category": "CONSECUTIVE ADJACENT TEDASHI",
+    "finding_ref": "standard-theories.json · consecutive adjacent tedashi",
+    "stat_family": "dr_different_adjacent_tedashi",
+    "difficulty": "hard",
+    "difficulty_score": 73,
+    "difficulty_reason": "Two consecutive adjacent tedashi (9s->8s) with no tedashi between signal an intact adjacent shape, lifting nearby risk to 15.4% Houou (+4.35 pp over 7p)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022011523gm-00a9-0000-9c8cafc0",
+    "date": "2022-01-15",
+    "round_index": 5,
+    "event_index": 78,
+    "log_url": "https://tenhou.net/0/?log=2022011523gm-00a9-0000-9c8cafc0"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 1,
+      "riichi_sticks": 4,
+      "dealer_seat": 2,
+      "player_seat": 0,
+      "turn": 10,
+      "live_wall_remaining": 31,
+      "dora_indicators": [
+        "0p"
+      ],
+      "dora_tiles": [
+        "6p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 32100,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "4p",
+          "5p",
+          "6p",
+          "7p",
+          "8p",
+          "2s",
+          "2s",
+          "2s",
+          "3s",
+          "3s",
+          "3s",
+          "7s"
+        ],
+        "drawn_tile": "7s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 17100,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "5m",
+          "5m",
+          "6p",
+          "8p",
+          "3s",
+          "5s",
+          "5s",
+          "7s",
+          "9s",
+          "9s",
+          "S",
+          "S"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 26100,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "3m",
+          "4m",
+          "0m",
+          "6m",
+          "3p",
+          "4p",
+          "5p",
+          "6p",
+          "7p",
+          "4s",
+          "4s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20700,
+        "rank": 3,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 8,
+          "declaration_tile": "8m",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "6m",
+          "6m",
+          "6m",
+          "7m",
+          "8m",
+          "9m",
+          "5p",
+          "6p",
+          "0s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4p",
+          "7p"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, 1 Honba, 4 Kyotaku, Turn 10 (31 live tiles left). Player (West, 1st, 32,100) is closed 1-shanten with no genbutsu, no suji, and no safe honors against Kamicha's Turn-8 Riichi (tedashi *8m).",
+      "Kamicha cut two adjacent tedashi in a row with no other tedashi in between: 9s (Turn 4) then 8s (Turn 7). Both 7p (1 out) and 7s (1 out) are non-dora (Dora is 6p).",
+      "Both 7p and 7s keep 1-shanten. Which same-rank tile is safer?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "ADJACENT TEDASHI ON 9s->8s"
+    },
+    "guided_hint": "Compare double same-rank tedashi against two different adjacent ranks cut straight in a row: ask what each pattern leaves in the hand.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "7p",
+        "title": "Discard 7p",
+        "subtitle": "Same rank in other suit (1 out, 3 live)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "7s",
+        "title": "Discard 7s",
+        "subtitle": "Near adjacent 9s->8s tedashi (1 out)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Discard 7p",
+    "verdict_sub": "Consecutive adjacent tedashi (9s->8s) raises nearby B (7s) up to 15.4% Houou vs 11.05% for 7p (+4.35 pp).",
+    "trap_label": "B (7s, near 9s->8s): 15.4% Houou (+4.35 pp jump)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 3,
+        "extra_targets": [
+          {
+            "seat": "kamicha",
+            "pond_index": 6
+          }
+        ],
+        "title": "Adjacent Tedashi 9s -> 8s",
+        "body": "Cutting two straight adjacent ranks without an intervening tedashi leaves strong residual shapes nearby, raising B (7s) to 15.4% Houou."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "7p",
+        "title": "Switch Away to 7p",
+        "body": "Same-rank 7p in another suit avoids the 15.4%-11.05% adjacent-tedashi jump (13.98% Throne, 14.63% Jade)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "KAMICHA · SOUTH · RIICHI #1",
+        "wait_label": "TWO-TILE WAIT (4p-7p)",
+        "value_badge": "Riichi + Tsumo + Dora + Aka dora · 4 han 30 fu (7,900 pts)"
+      }
+    ],
+    "outcome_text": "In the real game, Player discarded 2s and passed cleanly. Kamicha won by Tsumo on 7p for 7,900 pts (Riichi, Tsumo, Dora, Aka dora).",
+    "stat_preview": {
+      "headline": "Adjacent Tedashi (No Gap): 15.4% vs 11.05% (Houou)",
+      "sub": "+4.35 pp higher risk (+6.18 pp two ranks away)"
+    }
+  },
+  "chart": {
+    "slide_title": "Adjacent Tedashi Without an Intervening Hand Cut Raises Nearby Risk to 14%-17%",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "11.05% vs 15.40%",
+        "delta": "-4.35 pp safer",
+        "delta_good": true,
+        "sub": "n = 2,688 matched pairs"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "10.00% vs 13.98%",
+        "delta": "-3.98 pp safer",
+        "delta_good": true,
+        "sub": "n = 2,961 matched pairs"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "10.55% vs 14.63%",
+        "delta": "-4.08 pp safer",
+        "delta_good": true,
+        "sub": "n = 13,552 matched pairs"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Rate (%): Adjacent Consecutive Tedashi vs. Neither Cut",
+      "x_max": 18,
+      "x_ticks": [
+        0,
+        4,
+        8,
+        12,
+        16
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Other Suit Baseline",
+          "color": "#34D399"
+        },
+        {
+          "label": "Adjacent Consecutive Tedashi",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "2022-2025 Houou (n = 2,688)",
+          "rows": [
+            {
+              "label": "Other Suit Baseline",
+              "value": 11.05,
+              "display": "11.05%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Adjacent Consecutive Tedashi",
+              "value": 15.4,
+              "display": "15.40%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+4.35 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "2022-2025 Throne (n = 2,961)",
+          "rows": [
+            {
+              "label": "Other Suit Baseline",
+              "value": 10,
+              "display": "10.00%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "Adjacent Consecutive Tedashi",
+              "value": 13.98,
+              "display": "13.98%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+3.98 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "2022-2025 Jade (n = 13,552)",
+          "rows": [
+            {
+              "label": "Other Suit Baseline",
+              "value": 10.55,
+              "display": "10.55%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "Adjacent Consecutive Tedashi",
+              "value": 14.63,
+              "display": "14.63%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+4.08 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Consistent across Houou, Throne, and Jade (11.05% vs 15.40% in Houou)."
+    },
+    "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
+    "table_rule": "Unlike double same-rank tedashi (safe), consecutive cuts on adjacent ranks (e.g. 2->1) signal high danger 1-2 ranks away.",
+    "caveat": "At 2 ranks away, risk rises even higher to 17.18% vs 11.00% Houou (+6.18 pp).",
+    "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
+  },
+  "cheatsheet": {
+    "rule": "Consecutive adjacent tedashi raises nearby risk to 15.4%-17.2% Houou.",
+    "metric": "11.05% vs 15.40% Houou (-4.35 pp)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "kamicha"
+        ]
+      },
+      {
+        "tile": "5p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "kamicha"
+        ]
+      },
+      {
+        "tile": "8p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 1,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "2s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -2100,
+        -2100,
+        -4000,
+        13200
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "S",
+          "winner_role": "kamicha",
+          "target_seat": 3,
+          "target_wind": "S",
+          "target_role": "kamicha",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "7p",
+          "winning_turn": 17,
+          "winning_shape": "Ryanmen",
+          "han": 4,
+          "fu": 30,
+          "base_hand_points": 7900,
+          "actual_payment_received": 13200,
+          "yaku_names": [
+            "riichi",
+            "tsumo",
+            "dora",
+            "akadora"
+          ],
+          "ura_indicators": [
+            "2p"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:2s)",
+        "T(S1:9m)",
+        "D(S1:9s)",
+        "T(S2:3m)",
+        "Reach(S2)",
+        "D(S2:6s)",
+        "ReachAccepted(S2)",
+        "T(S3:4m)",
+        "D(S3:4m_)",
+        "T(S0:P)",
+        "D(S0:P_)",
+        "T(S1:4m)"
+      ]
+    },
+    "legacy_id": "WWYD-235",
+    "legacy_file": "q235_adjacent_different_tedashi_7p_vs_7s.json"
+  }
+}

@@ -1,0 +1,597 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "6f5dc380",
+  "meta": {
+    "section": "Riichi vs Dama",
+    "title": "South 4 3rd (1,300 Dama vs 2,300 Riichi): Only Riichi Takes 1st From Any Seat",
+    "category": "RIICHI VS DAMA · SOUTH 4 3RD PLACEMENT",
+    "finding_ref": "Standard Theories (South 4 3rd Taking 1st vs Dama)",
+    "stat_family": "rd_south4_3rd_dama_takes_1st",
+    "difficulty": "hard",
+    "difficulty_score": 74,
+    "difficulty_reason": "South 4 1h 3rd (30,100) vs 1st Shimocha (31,900) and 2nd Dealer Kamicha (31,500) with 4th Toimen (6,500): 1,300 Dama Ron falls 500 short of 1st, while 2,300 Riichi reaches 32,400 from any seat.",
+    "placement_context": true
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010520gm-00a9-0000-508f8be0",
+    "date": "2022-01-05",
+    "round_index": 9,
+    "event_index": 42,
+    "log_url": "https://tenhou.net/0/?log=2022010520gm-00a9-0000-508f8be0"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 4,
+      "round_label": "South 4",
+      "honba": 1,
+      "riichi_sticks": 0,
+      "dealer_seat": 3,
+      "player_seat": 0,
+      "turn": 6,
+      "live_wall_remaining": 48,
+      "dora_indicators": [
+        "P"
+      ],
+      "dora_tiles": [
+        "F"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 30100,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "8m",
+          "6p",
+          "1s",
+          "1s",
+          "2s",
+          "3s",
+          "4s",
+          "5s",
+          "6s",
+          "7s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": "2s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 31900,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4m",
+          "3p",
+          "4p",
+          "5p",
+          "7p",
+          "8p",
+          "9p",
+          "0s",
+          "5s",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "5s",
+          "C"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 6500,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "3m",
+          "0m",
+          "6m",
+          "0p",
+          "7p",
+          "4s",
+          "6s",
+          "8s",
+          "8s",
+          "S",
+          "S",
+          "S"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 31500,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "5m",
+          "6m",
+          "7m",
+          "2p",
+          "3p",
+          "6p",
+          "6p",
+          "2s",
+          "3s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 4, 1 honba (Turn 6, 48 left). Player sits 3rd at 30,100 (1st Shimocha 31,900, 2nd Dealer Kamicha 31,500, 4th Toimen 6,500) and draws 2s with Dora Hatsu.",
+      "Cutting 6p leaves a 5-live 6m/9m ryanmen worth 1,300 Ron in Dama (31,400 = 2nd or 3rd) vs 2,300 Ron with Riichi (32,400 = 1st from any seat).",
+      "With 4th Toimen 23,600 behind, should you declare Riichi cutting 6p or stay Dama at 1,300?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "SOUTH 4 3RD (30,100 vs 31,900) · 1,300 DAMA SHORT vs 2,300 RIICHI 1ST"
+    },
+    "guided_hint": "Check what 30,100 + 1,300 scores on a Ron from 4th Toimen (3rd) vs Shimocha (2nd behind 31,500) compared with 2,300 Riichi (32,400 = 1st).",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "6p",
+        "title": "Cut 6p & Declare Riichi",
+        "subtitle": "6m/9m (5 live) · 2,300 reaches 32,400 (1st from any seat)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "6p",
+        "title": "Cut 6p & Stay Dama",
+        "subtitle": "1,300 Ron leaves 31,400 (2nd/3rd behind 31,900 / 31,500)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 6p & Declare Riichi",
+    "verdict_sub": "A 1,300 Dama Ron (Option B) only reaches 31,400 (3rd from Toimen, 2nd from Shimocha/Kamicha), whereas declaring Riichi turns any 6m/9m Ron into 2,300 + 1,000 back = 32,400 (1st over 31,900) with zero 4th risk.",
+    "trap_label": "B (Stay Dama): finishes 2nd or 3rd on any Ron at 31,400 when 2,300 Riichi wins 1st off all three seats",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "title": "1,300 Dama Falls 500 Short of 1st Shimocha (31,900)",
+        "body": "Option B (1,300 Dama) only takes 1st on Tsumo (31,900 vs 31,400). A Ron from Toimen stays 3rd at 31,400, and a direct hit on Shimocha stays 2nd behind Kamicha (31,500). Riichi makes any Ron 32,400 (1st)."
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "title": "Safe +23,600 Cushion Over 4th Toimen (6,500)",
+        "body": "With 4th Toimen at 6,500, paying 1,000 for Riichi cannot drop you into 4th and lets you claim +45 to +90 1st-place rank EV on any Ron."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player stayed Dama (Option B) cutting 6p on Turn 6; 1st Shimocha won 2,900 on Chun (Chun, Aka 5) from Toimen to lock out 1st.",
+    "stat_preview": {
+      "headline": "Houou South 4 3rd (<3,000 Lead): Dama Wins 58.7% vs 53.3% Riichi (-3.4 pp Deal-In)",
+      "sub": "Replicated in Throne (56.9% vs 53.4%) and Jade (57.1% vs 54.3%)"
+    }
+  },
+  "chart": {
+    "slide_title": "South 4 3rd Place: When Dama Already Takes 1st vs When Only Riichi Can",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "53.3% vs 58.7%",
+        "delta": "Dama +5.4 pp win rate (Riichi +3.4 pp deal-ins)",
+        "delta_good": true,
+        "sub": "n=3,072 vs 8,670 (matched 895 vs 1,224)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "53.3% vs 56.9%",
+        "delta": "Dama +3.6 pp win rate (Riichi +1.6 pp deal-ins)",
+        "delta_good": true,
+        "sub": "n=5,114 vs 7,755 (matched 1,877 vs 2,571)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "54.3% vs 57.1%",
+        "delta": "Dama +2.8 pp win rate (Riichi +1.4 pp deal-ins)",
+        "delta_good": true,
+        "sub": "n=19,275 vs 34,473 (matched 11,376 vs 18,830)"
+      }
+    ],
+    "svg": {
+      "title": "South 4 3rd Place (<3,000 Over 4th) Hand Win Rate (%): Riichi vs. Dama",
+      "x_max": 70,
+      "x_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Declare Riichi",
+          "color": "#F87171"
+        },
+        {
+          "label": "Stay Dama",
+          "color": "#14B8A6"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n=3,072 vs 8,670)",
+          "subtitle": "Matched 895 vs 1,224 hands",
+          "rows": [
+            {
+              "label": "Declare Riichi (<3,000 Over 4th)",
+              "value": 53.34,
+              "display": "53.3%",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "Stay Dama (<3,000 Over 4th)",
+              "value": 58.71,
+              "display": "58.7%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "+5.4 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (n=5,114 vs 7,755)",
+          "subtitle": "Matched 1,877 vs 2,571 hands",
+          "rows": [
+            {
+              "label": "Declare Riichi (<3,000 Over 4th)",
+              "value": 53.35,
+              "display": "53.3%",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "Stay Dama (<3,000 Over 4th)",
+              "value": 56.94,
+              "display": "56.9%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "+3.6 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (n=19,275 vs 34,473)",
+          "subtitle": "Matched 11,376 vs 18,830 hands",
+          "rows": [
+            {
+              "label": "Declare Riichi (<3,000 Over 4th)",
+              "value": 54.34,
+              "display": "54.3%",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "Stay Dama (<3,000 Over 4th)",
+              "value": 57.14,
+              "display": "57.1%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "+2.8 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        }
+      ],
+      "footnote": "When every Dama win already reaches 1st, Dama avoids +3.4 pp deal-ins and keeps 3rd safe; when only Riichi reaches 1st and 4th is far behind, Riichi unlocks 1st."
+    },
+    "controls": "standard-theories.json (2022-2025): South 4 3rd place with ordinary Ron yaku (<3,000 over 4th).",
+    "table_rule": "In South 4 3rd place, check whether Dama already overtakes 1st: if every Dama win takes 1st, stay Dama; declare Riichi only when only Riichi reaches 1st and your cushion over 4th is safe.",
+    "caveat": "With < 3,000 cushion over 4th, Riichi reduces win rate (-5.4 pp) and raises deal-ins (+3.4 pp) in Houou.",
+    "provenance": "Source: standard-theories.json · 2022-2025 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "South 4 3rd: stay Dama if Dama wins already take 1st; Riichi only if needed to catch 1st safely.",
+    "metric": "58.7% vs 53.3% win (<3,000 lead)"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "6p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        2900,
+        -2900,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "W",
+          "winner_role": "shimocha",
+          "target_seat": 2,
+          "target_wind": "N",
+          "target_role": "toimen",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "C",
+          "winning_turn": 7,
+          "winning_shape": "Shanpon",
+          "han": 2,
+          "fu": 40,
+          "base_hand_points": 2600,
+          "actual_payment_received": 2900,
+          "deal_in_payment": 2900,
+          "yaku_names": [
+            "chun",
+            "akadora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:6p)",
+        "T(S1:W)",
+        "D(S1:W_)",
+        "T(S2:C)",
+        "D(S2:C_)",
+        "Hora(S1<-S2:C)"
+      ]
+    },
+    "legacy_id": "WWYD-830",
+    "legacy_file": "q830_rd_south4_3rd_dama_takes_1st_1000.json"
+  }
+}

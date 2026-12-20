@@ -1342,7 +1342,7 @@ function buildQuestionSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) 
           qid: q.id,
           wwydNum: qIdx + 1,
           title: isGuessWait ? `WWYD #${num}: Guess the Wait` : `WWYD #${num}: What Would You Do?`,
-          rightPill: `${q.source.platform} ${q.source.room} · ${String(q.source.date).slice(0, 4)}`,
+          rightPill: `ID ${q.id} · ${q.source.platform} ${q.source.room} · ${String(q.source.date).slice(0, 4)}`,
           slideNum,
           totalSlides,
         })}
@@ -1508,7 +1508,7 @@ function buildRevealSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) {
           qid: q.id,
           wwydNum: qIdx + 1,
           title: `Answer: ${q.reveal.verdict_headline} (${q.meta.title})`,
-          rightPill: `${q.meta.category} · ${q.meta.finding_ref}`,
+          rightPill: `ID ${q.id} · ${q.meta.category} · ${q.meta.finding_ref}`,
           slideNum,
           totalSlides,
         })}
@@ -1640,7 +1640,7 @@ function buildChartSlide(q, qIdx, qTotal, slideNum, totalSlides) {
           qid: q.id,
           wwydNum: qIdx + 1,
           title: ch.slide_title,
-          rightPill: `${q.meta.finding_ref} · Houou · Throne · Jade`,
+          rightPill: `ID ${q.id} · ${q.meta.finding_ref} · Houou · Throne · Jade`,
           slideNum,
           totalSlides,
         })}
@@ -2313,6 +2313,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
       return `
         <tr>
           <td class="mono bold" style="color:#38BDF8;">WWYD #${String(num).padStart(2, '0')}</td>
+          <td class="mono" style="color:#94A3B8;font-size:13px;">${esc(q.id)}</td>
           <td style="font-weight:700;">${esc(q.meta.title)}</td>
           <td class="mono">${esc(q.meta.finding_ref)}</td>
           <td class="mono">${esc(q.source.date)}</td>
@@ -2362,6 +2363,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
                 <thead>
                   <tr>
                     <th>WWYD</th>
+                    <th>ID</th>
                     <th>Theme</th>
                     <th>Finding</th>
                     <th>Date</th>
@@ -2598,8 +2600,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
   if (gmTitleEl) gmTitleEl.textContent = 'Slide Navigator · ' + Q_TOTAL + ' WWYDs (' + TOTAL_SLIDES + ' Slides)';
   const gmJumpInputBoot = document.getElementById('gm-jump-num');
   if (gmJumpInputBoot) {
-    gmJumpInputBoot.max = String(Q_TOTAL);
-    gmJumpInputBoot.placeholder = '1–' + Q_TOTAL;
+    gmJumpInputBoot.placeholder = '# or ID';
   }
   const gmFilterWrap = document.getElementById('gm-filter-tabs');
   if (gmFilterWrap) {
@@ -2624,7 +2625,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
         const qSlideIdx = INTRO_COUNT + qIdx * 3;
         const numPad = String(qIdx + 1).padStart(2, '0');
         const diff = metaIt.difficulty || 'medium';
-        return '<button type="button" class="gm-trio-card" data-jump-idx="' + qSlideIdx + '" data-q-num="' + (qIdx + 1) + '" data-q-slide="' + qSlideIdx + '" data-diff="' + esc(diff) + '" data-section="' + esc(sr.spec.key) + '">' +
+        return '<button type="button" class="gm-trio-card" data-jump-idx="' + qSlideIdx + '" data-q-num="' + (qIdx + 1) + '" data-qid="' + esc(metaIt.id || '') + '" data-q-slide="' + qSlideIdx + '" data-diff="' + esc(diff) + '" data-section="' + esc(sr.spec.key) + '" title="ID: ' + esc(metaIt.id || '') + '">' +
           '<span class="gm-trio-num">WWYD #' + numPad + '</span>' +
           renderDiffPill(diff, true) +
         '</button>';
@@ -2641,6 +2642,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
   if (rmBasePanel) rmBasePanel.innerHTML = renderBaselinesReferenceBody(refStats);
 
   const initGuideRaw = manifest.default_guide === 'on' || manifest.default_guide === true ? 2 : (manifest.default_guide === 'half' ? 1 : 0);
+  const LEGACY_ID_MAP = (manifest.legacy_id_map && typeof manifest.legacy_id_map === 'object') ? manifest.legacy_id_map : {};
   const Q_IDX_BY_ID = Object.create(null);
   const ORIG_DIFF_BY_QID = Object.create(null);
   QUESTION_INDEX.forEach((it, idx) => {
@@ -2905,6 +2907,16 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
     } catch {}
     updateClearAnswersButton();
   }
+  function resolveCanonicalQid(rawId) {
+    if (!rawId) return null;
+    const s = String(rawId).trim();
+    if (Q_IDX_BY_ID[s] !== undefined) return s;
+    const low = s.toLowerCase();
+    if (Q_IDX_BY_ID[low] !== undefined) return low;
+    const mapped = LEGACY_ID_MAP[s] || LEGACY_ID_MAP[s.toUpperCase()];
+    if (mapped && Q_IDX_BY_ID[mapped] !== undefined) return mapped;
+    return null;
+  }
   function restoreSavedAnswers() {
     try {
       const raw = localStorage.getItem(ANSWERS_STORAGE_KEY);
@@ -2913,18 +2925,23 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
         return;
       }
       const parsed = JSON.parse(raw);
+      let migrated = false;
       if (parsed && typeof parsed === 'object') {
         if (parsed.picks && typeof parsed.picks === 'object') {
-          for (const qid of Object.keys(parsed.picks)) {
-            const wNum = qidToWNum[qid];
-            const p = parsed.picks[qid];
+          for (const rawQid of Object.keys(parsed.picks)) {
+            const qid = resolveCanonicalQid(rawQid);
+            if (qid && qid !== rawQid) migrated = true;
+            const wNum = qid ? qidToWNum[qid] : null;
+            const p = parsed.picks[rawQid];
             if (wNum && p && typeof p === 'object') userPicks[wNum] = p;
           }
         }
         if (parsed.waitGuesses && typeof parsed.waitGuesses === 'object') {
-          for (const qid of Object.keys(parsed.waitGuesses)) {
-            const wNum = qidToWNum[qid];
-            const gw = parsed.waitGuesses[qid];
+          for (const rawQid of Object.keys(parsed.waitGuesses)) {
+            const qid = resolveCanonicalQid(rawQid);
+            if (qid && qid !== rawQid) migrated = true;
+            const wNum = qid ? qidToWNum[qid] : null;
+            const gw = parsed.waitGuesses[rawQid];
             if (wNum && gw && typeof gw === 'object') {
               const suits = Array.isArray(gw.suits) ? gw.suits.slice(0, 2) : [];
               const tiles = Array.isArray(gw.tiles) ? gw.tiles.slice(0, 3) : [];
@@ -2939,6 +2956,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
           }
         }
       }
+      if (migrated) persistSavedAnswers();
     } catch {}
     updateClearAnswersButton();
   }
@@ -3180,9 +3198,12 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
       const parsed = JSON.parse(raw);
       const map = parsed && parsed.overrides && typeof parsed.overrides === 'object' ? parsed.overrides : parsed;
       if (!map || typeof map !== 'object') return;
-      Object.entries(map).forEach(([qid, d]) => {
+      let migratedDiff = false;
+      Object.entries(map).forEach(([rawQid, d]) => {
         if (DIFF_ORDER.includes(d)) {
-          const qIdx = Q_IDX_BY_ID[qid];
+          const qid = resolveCanonicalQid(rawQid);
+          if (qid && qid !== rawQid) migratedDiff = true;
+          const qIdx = qid ? Q_IDX_BY_ID[qid] : undefined;
           if (qIdx !== undefined) {
             const orig = ORIG_DIFF_BY_QID[qid];
             if (orig !== d) diffOverrides[qid] = d;
@@ -3190,6 +3211,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
           }
         }
       });
+      if (migratedDiff) persistOverridesToLocalStorage();
       updateSaveDiffsButton(false);
     } catch {}
   }
@@ -3390,7 +3412,16 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
   function syncHash() {
     if (captureMode) return;
     const g = GUIDE_LEVELS[guideIdx];
-    const h = '#slide=' + (current + 1) + (guideIdx > 0 ? '&guide=' + g : '');
+    const curSlide = slides[current];
+    const qid = curSlide ? curSlide.getAttribute('data-qid') : '';
+    const role = curSlide ? curSlide.getAttribute('data-slide-role') : '';
+    let h;
+    if (qid && (role === 'question' || role === 'reveal' || role === 'data')) {
+      const viewPart = role === 'question' ? '' : ('&view=' + role);
+      h = '#q=' + encodeURIComponent(qid) + viewPart + (guideIdx > 0 ? '&guide=' + g : '');
+    } else {
+      h = '#slide=' + (current + 1) + (guideIdx > 0 ? '&guide=' + g : '');
+    }
     try { history.replaceState(null, '', h); } catch {}
   }
 
@@ -3720,7 +3751,15 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
       const hv = params.get('hint');
       pendingGuideParam = (hv === '1' || hv === 'true') ? 2 : 0;
     }
-    if (params.has('slide')) {
+    if (params.has('q')) {
+      const qid = resolveCanonicalQid(params.get('q'));
+      if (qid !== null) {
+        const qIdx = Q_IDX_BY_ID[qid];
+        const v = String(params.get('view') || 'question').toLowerCase().trim();
+        const offset = v === 'reveal' ? 1 : (v === 'data' || v === 'chart' ? 2 : 0);
+        showSlide(INTRO_COUNT + qIdx * 3 + offset, true);
+      }
+    } else if (params.has('slide')) {
       const n = parseInt(params.get('slide'), 10);
       if (!isNaN(n)) showSlide(n - 1, true);
     }
@@ -3797,11 +3836,22 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
   if (gmJumpForm && gmJumpInput) {
     gmJumpForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const qNum = parseInt(gmJumpInput.value, 10);
-      const targetCard = trioCards.find((c) => parseInt(c.getAttribute('data-q-num'), 10) === qNum);
-      if (targetCard) {
-        showSlide(parseInt(targetCard.getAttribute('data-q-slide'), 10));
+      const rawVal = String(gmJumpInput.value || '').trim();
+      if (!rawVal) return;
+      const byId = resolveCanonicalQid(rawVal);
+      if (byId !== null) {
+        const qIdx = Q_IDX_BY_ID[byId];
+        showSlide(INTRO_COUNT + qIdx * 3);
         gridModal.classList.remove('open');
+        return;
+      }
+      if (/^\d+$/.test(rawVal)) {
+        const qNum = parseInt(rawVal, 10);
+        const targetCard = trioCards.find((c) => parseInt(c.getAttribute('data-q-num'), 10) === qNum);
+        if (targetCard) {
+          showSlide(parseInt(targetCard.getAttribute('data-q-slide'), 10));
+          gridModal.classList.remove('open');
+        }
       }
     });
   }

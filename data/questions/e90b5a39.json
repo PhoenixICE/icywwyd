@@ -1,0 +1,652 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "e90b5a39",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "Cheap 2,000-Pt Full-Yaku 6-Out Ryanmen Open Call",
+    "category": "CALLING · OPEN OFFENSE",
+    "finding_ref": "Offense Family 12",
+    "stat_family": "open_call_vs_pass_ukeire",
+    "difficulty": "medium",
+    "difficulty_score": 44,
+    "difficulty_reason": "Counter-intuitive calling tradeoff: 6 live full-yaku ryanmen outs turn a 2,000-pt non-genbutsu call positive (+463 to +638 pts EV vs passing)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2025100617gm-00a9-0000-87d783bf",
+    "date": "2025-10-06",
+    "round_index": 0,
+    "event_index": 52,
+    "log_url": "https://tenhou.net/0/?log=2025100617gm-00a9-0000-87d783bf"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 2,
+      "turn": 7,
+      "live_wall_remaining": 46,
+      "dora_indicators": [
+        "5s"
+      ],
+      "dora_tiles": [
+        "6s"
+      ],
+      "decision_type": "call_offer",
+      "offered_tile": "4s",
+      "offered_by_seat": 1
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "5m",
+          "2p",
+          "3p",
+          "4p",
+          "0p",
+          "8p",
+          "1s",
+          "3s",
+          "5s",
+          "9s",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 2
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 4,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "7m",
+          "1p",
+          "1p",
+          "1p",
+          "4p",
+          "6p",
+          "8p",
+          "2s",
+          "6s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "3p",
+          "4p",
+          "6p",
+          "7p",
+          "8p",
+          "3s",
+          "0s",
+          "E",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "F",
+              "F",
+              "F"
+            ],
+            "called_tile": "F",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24000,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 6,
+          "declaration_tile": "3m",
+          "declaration_tsumogiri": true,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "4m",
+          "5m",
+          "5m",
+          "8m",
+          "8m",
+          "9m",
+          "9m",
+          "9p",
+          "9p",
+          "4s",
+          "4s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "2m"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1, Turn 7 (46 live tiles left). Player (West, 3rd in a flat 25,000/25,000/25,000/24,000 table) is open with Pon Hatsu facing Shimocha (North, 4th, 24,000) Ippatsu-live Riichi from Turn 6.",
+      "Kamicha just discarded 4s. Calling Chi 4s (consuming 3s 0s) locks in Yakuhai Hatsu + aka 0s (2,000 pts, full yaku on both ends) and enters a 6-live-out 2p–5p ryanmen, requiring a non-genbutsu 7m discard into Ippatsu.",
+      "Passing keeps only an 8-ukeire 1-shanten stuck on a 2-live 4s kanchan. Should you call Chi 4s pushing 7m, or Pass?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "CHI 4s -> 6-OUT FULL-YAKU 2p–5p"
+    },
+    "guided_hint": "Even for a ≤2,000-pt open hand pushing a non-genbutsu tile, check how sharply expected value separates 1–2 outs from 5+ live full-yaku outs.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Pass",
+        "tile": "4s",
+        "title": "Pass 4s",
+        "subtitle": "Avoids pushing non-genbutsu 7m into Ippatsu (8-ukeire 1-shanten)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Chi",
+        "tile": "4s",
+        "title": "Chi 4s (cut non-genbutsu 7m)",
+        "subtitle": "2,000-pt Hatsu + aka 0s · full-yaku 2p–5p ryanmen (6 live outs)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Call Chi 4s (Cut 7m)",
+    "verdict_sub": "Cheap (≤2,000-pt) non-genbutsu calls with 5+ full-yaku outs gain +463 to +638 pts EV across all 3 rooms.",
+    "trap_label": "A (Pass): gives up a 6-out full-yaku ryanmen + Riichi stick (+3,000 total swing) for a slow 8-ukeire 1-shanten",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 5,
+        "title": "Chi 4s Unlocks Full-Yaku 2p–5p Ryanmen",
+        "body": "Filling the 3s–0s kanchan guarantees Yakuhai Hatsu + aka 0s (2,000 pts) on both 2p and 5p (6 live outs), avoiding katagari and reaching fast tenpai."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "7m",
+        "title": "5+ Live Outs Make Cheap Non-Genbutsu Calls Positive",
+        "body": "While 1–2 out cheap non-genbutsu calls are fragile mid-game, 5+ live full-yaku outs deliver +565 pts (Houou), +463 pts (Throne), and +638 pts (Jade)."
+      },
+      {
+        "pin": 3,
+        "seat": "shimocha",
+        "pond_index": 5,
+        "title": "7m Passes Ippatsu & 2p Wins the Round",
+        "body": "Shimocha's Turn 6 Riichi is Chiitoi waiting on 2m: raw 7m passes cleanly into Ippatsu, and winning captures Shimocha's 1,000-pt Riichi stick too."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "SHIMOCHA · NORTH (4TH) · RIICHI #1 (IPPATSU LIVE)",
+        "wait_label": "TANKI WAIT",
+        "value_badge": "Chiitoi 2m tanki: 7m passes cleanly into Ippatsu"
+      }
+    ],
+    "outcome_text": "Player called Chi on 4s, pushed 7m into Shimocha's Ippatsu, and won a 2,000-pt Ron on 2p from Toimen (East Dealer) plus the 1,000-pt Riichi stick (+3,000 total).",
+    "stat_preview": {
+      "headline": "Cheap ≤2,000 Non-Genbutsu Call (5+ Outs): +565 / +463 / +638 pts",
+      "sub": "Full-yaku non-genbutsu calls gain +20.4–21.6 pp wins (+1,043–+1,137 pts overall)"
+    }
+  },
+  "chart": {
+    "slide_title": "Even at ≤2,000 Pts, 5+ Out Full-Yaku Non-Genbutsu Calls Gain +463 to +638 pts EV",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+565 pts EV",
+        "delta": "2026: +598 pts",
+        "delta_good": true,
+        "sub": "≤2,000 non-genbutsu, 5+ outs (vs +130 on 1–2 outs)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+463 pts EV",
+        "delta": "+20.35 pp wins",
+        "delta_good": true,
+        "sub": "≤2,000 non-genbutsu, 5+ outs (vs +164 on 1–2 outs)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+638 pts EV",
+        "delta": "2026: +387 pts",
+        "delta_good": true,
+        "sub": "≤2,000 non-genbutsu, 5+ outs (full-yaku overall: +1,096)"
+      }
+    ],
+    "svg": {
+      "title": "Matched Net EV Gain (pts) for Cheap (≤2,000-Pt) Non-Genbutsu Calls (2024–2026)",
+      "x_max": 750,
+      "x_ticks": [
+        0,
+        150,
+        300,
+        450,
+        600,
+        750
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "5+ Live Full-Yaku Outs (Clear Call)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "1–2 Live Outs Mid-Game (Fragile)",
+          "color": "#94A3B8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "2024 & 2026 · Full-yaku non-genbutsu all-value: +1,137 pts",
+          "rows": [
+            {
+              "label": "5+ Outs (≤2,000, 2024)",
+              "value": 565,
+              "display": "+565 pts",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "2026: +598",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "1–2 Outs (≤2,000, 2026)",
+              "value": 130,
+              "display": "+130 pts",
+              "color": "#94A3B8",
+              "tag": "Noisy/Weak",
+              "tag_color": "#FBBF24"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "2024 · Full-yaku non-genbutsu all-value: +1,069 pts",
+          "rows": [
+            {
+              "label": "5+ Outs (≤2,000, 2024)",
+              "value": 463,
+              "display": "+463 pts",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "CLEAR CALL",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "1–2 Outs (≤2,000, 2024)",
+              "value": 164,
+              "display": "+164 pts",
+              "color": "#94A3B8",
+              "tag": "2026: −1",
+              "tag_color": "#FBBF24"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "2024 · Full-yaku non-genbutsu all-value: +1,096 pts",
+          "rows": [
+            {
+              "label": "5+ Outs (≤2,000, 2024)",
+              "value": 638,
+              "display": "+638 pts",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "2026: +387",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "5+ Outs (2026 Holdout)",
+              "value": 387,
+              "display": "+387 pts",
+              "color": "#38BDF8",
+              "tag": "CONFIRMED",
+              "tag_color": "#34D399"
+            }
+          ]
+        }
+      ],
+      "footnote": "Speed beats hand size: 5+ live full-yaku outs convert cheap 1,000–2,000 pt open calls into consistent EV winners."
+    },
+    "controls": "Already-open 1-shanten facing 1 paid Riichi, non-genbutsu call into ≤2,000-pt non-furiten tenpai with full yaku on all waits, matched on round, place, turn, danger, and melds.",
+    "table_rule": "Do not fold a cheap 1,000–2,000 pt open hand against Riichi when a call unlocks a 5+ live-out full-yaku ryanmen on a non-dora moderate discard (+463 to +638 pts EV).",
+    "caveat": "Avoid calling on a dangerous central dora musuji when the wait is katagari or only 1–2 outs mid-game.",
+    "provenance": "Source: replay-census.json (callPrice & offers.score) · 2024 & 2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Cheap ≤2,000 non-genbutsu open call into 5+ live full-yaku outs: call (+463–+638 pts EV).",
+    "metric": "+565 / +463 / +638 pts"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Chi",
+        "tile": "4s",
+        "consumed": [
+          "3s",
+          "0s"
+        ],
+        "dahai": "7m"
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -2000,
+        0,
+        3000,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 2,
+          "winner_wind": "W",
+          "winner_role": "player",
+          "target_seat": 0,
+          "target_wind": "E",
+          "target_role": "toimen",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "2p",
+          "winning_turn": 8,
+          "winning_shape": "Ryanmen",
+          "han": 2,
+          "fu": 30,
+          "base_hand_points": 2000,
+          "actual_payment_received": 3000,
+          "deal_in_payment": 2000,
+          "yaku_names": [
+            "hatsu",
+            "akadora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "Chi(S2<-S1:4s)",
+        "D(S2:7m)",
+        "T(S3:6m)",
+        "D(S3:6m_)",
+        "T(S0:5p)",
+        "D(S0:2p)",
+        "Hora(S2<-S0:2p)"
+      ]
+    },
+    "legacy_id": "WWYD-80",
+    "legacy_file": "q80_cheap_ryanmen_open_call.json"
+  }
+}

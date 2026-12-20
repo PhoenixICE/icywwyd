@@ -1,0 +1,713 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "29a97604",
+  "meta": {
+    "section": "Riichi vs Dama",
+    "title": "2-Visible Bad Wait (2-Live 6s Tanki): Stay Dama at 3,900 With Upgrades",
+    "category": "RIICHI VS DAMA · 2-VISIBLE BAD WAIT",
+    "finding_ref": "Standard Theories (1-2 Unseen Wait: 20.5% Win vs 39.2% Wide)",
+    "stat_family": "rd_2visible_badwait_dama",
+    "difficulty": "medium",
+    "difficulty_score": 48,
+    "difficulty_reason": "East 3 Turn 10 Dealer (26,000) holding 2 copies of 6s in hand for a 2-live 6s tanki (3,900 Tanyao Dora 1): 1-2 live waits win only 20.5%, so Dama keeps ryanmen upgrades and defense."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010217gm-00a9-0000-6222f303",
+    "date": "2022-01-02",
+    "round_index": 2,
+    "event_index": 70,
+    "log_url": "https://tenhou.net/0/?log=2022010217gm-00a9-0000-6222f303"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 2,
+      "player_seat": 2,
+      "turn": 10,
+      "live_wall_remaining": 35,
+      "dora_indicators": [
+        "3m"
+      ],
+      "dora_tiles": [
+        "4m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 21100,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2p",
+          "3p",
+          "3p",
+          "4p",
+          "5p",
+          "6p",
+          "1s",
+          "2s",
+          "3s",
+          "0s",
+          "6s",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "2m",
+          "2m",
+          "5m",
+          "8m",
+          "9m",
+          "F",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "E",
+              "E",
+              "E"
+            ],
+            "called_tile": "E",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 26000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "3m",
+          "4m",
+          "8p",
+          "8p",
+          "8p",
+          "2s",
+          "3s",
+          "4s",
+          "5s",
+          "6s",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": "4s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 28900,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "7m",
+          "7m",
+          "2p",
+          "2p",
+          "4p",
+          "4p",
+          "6p",
+          "7p",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3 (Turn 10, 35 left). Player is Dealer in 2nd at 26,000 (Kamicha 3rd at 24,000 with East pon; Shimocha 1st at 28,900) and draws 4s with Dora 4m.",
+      "Cutting 3m leaves a 6s tanki worth 3,900 (Tanyao, Dora 1; 2,000-all Tsumo) in Dama, yet two copies of 6s are already in Player hand (only 2 live outs remain), while 5s/7s/2m/4m shift cleanly onto ryanmen.",
+      "With only 2 live copies left on a 6s tanki at Turn 10, should you stay Dama cutting 3m or declare Riichi?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "DEALER T10 · 2-LIVE 6s TANKI · 20.5% WIN vs RYANMEN UPGRADES"
+    },
+    "guided_hint": "Check Standard Theories win rate on 1-2 unseen copies (20.5% vs 39.2% on 5+ unseen) and look at 5s/7s/2m/4m wait upgrades.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "3m",
+        "title": "Cut 3m & Stay Dama",
+        "subtitle": "6s tanki (2 live) · 3,900 + ryanmen shifts & fold exit",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "3m",
+        "title": "Cut 3m & Declare Riichi",
+        "subtitle": "Locks into a 2-live 6s tanki at Turn 10 (20.5% win)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "6s",
+        "title": "Cut 6s & Stay Dama",
+        "subtitle": "3m tanki (only 1 live copy & 0 Ron yaku)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 3m & Stay Dama",
+    "verdict_sub": "With 2 copies of 6s already in hand (only 2 live outs), locking into Option B (Riichi) drops win rate to 20.5% (vs 39.2% wide), whereas Dama holds 3,900 (2,000-all) while keeping ryanmen upgrades and defense (Option C has 1 live 3m and 0 yaku).",
+    "trap_label": "B (Declare Riichi) locks a 2-live 6s tanki at Turn 10; C (Cut 6s) leaves 1-live 3m with 0 Ron yaku",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "6s",
+        "title": "Two 6s Held in Hand Leaves Only 2 Live Outs + Upgrade Draws",
+        "body": "With 5s-6s-6s-7s, only 2 copies of 6s remain live. Staying Dama preserves easy upgrades on 2m, 4m, 5s, 7s, or 8s while holding 3,900 Tanyao Dora 1 (Option C has only 1 live 3m and 0 yaku)."
+      },
+      {
+        "pin": 2,
+        "seat": "center",
+        "title": "Option B Locks Into 20.5% Win Rate on 1-2 Unseen Copies",
+        "body": "In Standard Theories (1-2 Unseen Wait), win rate drops to 20.5% vs 39.2% on 5+ unseen copies (-18.7 pp in Houou). Do not lock a 3,900 yaku hand into a 2-live wait."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Dealer Player stayed Dama cutting 3m on Turn 10; later in the hand 1st Shimocha won 2,000 (Tanyao, Dora) on 8p.",
+    "stat_preview": {
+      "headline": "Houou 1-2 Unseen Copies: 20.5% Win Rate vs 39.2% With 5+ Live (-18.7 pp)",
+      "sub": "Avoid locking a yaku hand into Riichi when 2+ copies of a middle bad wait are already dead"
+    }
+  },
+  "chart": {
+    "slide_title": "2-Visible Bad Wait (1-2 Live Outs): Win Rate Drops to 20.5% vs 39.2% Wide",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "20.5% vs 6.3%",
+        "delta": "Only 20.5% win rate vs 39.2% on 5+ live",
+        "delta_good": true,
+        "sub": "n=12,561 vs 10,733 (matched 5,438 vs 5,920)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "21.2% vs 6.2%",
+        "delta": "Only 21.2% win rate vs 39.4% on 5+ live",
+        "delta_good": true,
+        "sub": "n=14,810 vs 10,708 (matched 7,238 vs 7,071)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "20.0% vs 6.0%",
+        "delta": "Only 20.0% win rate vs 39.9% on 5+ live",
+        "delta_good": true,
+        "sub": "n=72,205 vs 47,577 (matched 52,205 vs 41,728)"
+      }
+    ],
+    "svg": {
+      "title": "Closed Tenpai With 1-2 Unseen Copies vs 5+ Unseen Copies: Hand Win Rate (%)",
+      "x_max": 25,
+      "x_ticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "1-2 Live (Closed Low-Out)",
+          "color": "#F87171"
+        },
+        {
+          "label": "5+ Live (Closed Wide)",
+          "color": "#14B8A6"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n=12,561 vs 10,733)",
+          "subtitle": "Matched 5,438 vs 5,920 hands",
+          "rows": [
+            {
+              "label": "1-2 Unseen Copies (Low-Out Wait)",
+              "value": 20.51,
+              "display": "20.5%",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "5+ Unseen Copies (Wide Wait)",
+              "value": 6.31,
+              "display": "6.3%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "-14.2 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (n=14,810 vs 10,708)",
+          "subtitle": "Matched 7,238 vs 7,071 hands",
+          "rows": [
+            {
+              "label": "1-2 Unseen Copies (Low-Out Wait)",
+              "value": 21.22,
+              "display": "21.2%",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "5+ Unseen Copies (Wide Wait)",
+              "value": 6.19,
+              "display": "6.2%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "-15.0 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (n=72,205 vs 47,577)",
+          "subtitle": "Matched 52,205 vs 41,728 hands",
+          "rows": [
+            {
+              "label": "1-2 Unseen Copies (Low-Out Wait)",
+              "value": 20.04,
+              "display": "20.0%",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "5+ Unseen Copies (Wide Wait)",
+              "value": 6.01,
+              "display": "6.0%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "-14.0 pp",
+              "tag_color": "#34D399"
+            }
+          ]
+        }
+      ],
+      "footnote": "With <= 2 live copies left on a middle simple bad wait, win rate drops near 14-20% while deal-in stays high; Dama keeps wait-upgrade and fold exits."
+    },
+    "controls": "standard-theories.json (2022-2025) & closed 1-2 live wait benchmarks (14% win vs 19% deal-in at T10).",
+    "table_rule": "When 2 copies of a middle bad wait are already visible (<= 2 live outs) and you have a real yaku, stay Dama to shift or fold rather than locking into a 1-2 live wait.",
+    "caveat": "Terminal 1/9 bad waits with 2 visible (44-56% vs 23-36% middle) or no-yaku Dora 3+ hands can still justify Riichi early.",
+    "provenance": "Source: standard-theories.json · 2022-2025 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "2-visible middle bad wait (<=2 live) with yaku: stay Dama to keep wait upgrades and fold exits.",
+    "metric": "20.5% vs 39.2% win (Houou)"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "3m",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        -2000,
+        2000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "S",
+          "winner_role": "shimocha",
+          "target_seat": 2,
+          "target_wind": "E",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "8p",
+          "winning_turn": 14,
+          "winning_shape": "Ryanmen",
+          "han": 2,
+          "fu": 30,
+          "base_hand_points": 2000,
+          "actual_payment_received": 2000,
+          "deal_in_payment": 2000,
+          "yaku_names": [
+            "tanyao",
+            "dora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:3m)",
+        "T(S3:6m)",
+        "D(S3:4p)",
+        "T(S0:1m)",
+        "D(S0:1m_)",
+        "T(S1:7s)",
+        "D(S1:7s_)",
+        "T(S2:P)",
+        "D(S2:P_)",
+        "T(S3:6s)",
+        "D(S3:9s)",
+        "T(S0:W)"
+      ]
+    },
+    "legacy_id": "WWYD-858",
+    "legacy_file": "q858_rd_2visible_badwait_dama_6s.json"
+  }
+}

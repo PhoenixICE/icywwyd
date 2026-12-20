@@ -1,0 +1,983 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "3d959367",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "When 3-Out Honors Are Not Safe",
+    "category": "RIVER TELLS · CHIITOI 3-OUT HONOR",
+    "finding_ref": "Defense Family 4 (Twist)",
+    "stat_family": "chiitoitsu_row1_tell",
+    "difficulty": "medium",
+    "difficulty_score": 60,
+    "difficulty_reason": "Chiitoi river read vs 1 Riichi: Row-1 middle-heavy discards triple 3-out honor risk (0.99%, 92.9% Chiitoi), making 3-out suji 1s safer than Haku."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024011023gm-00a9-0000-7d07a150",
+    "date": "2024-01-10",
+    "round_index": 4,
+    "event_index": 98,
+    "log_url": "https://tenhou.net/0/?log=2024011023gm-00a9-0000-7d07a150"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 2,
+      "player_seat": 2,
+      "turn": 13,
+      "live_wall_remaining": 21,
+      "dora_indicators": [
+        "4s"
+      ],
+      "dora_tiles": [
+        "5s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 27900,
+        "rank": 1,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 12,
+          "declaration_tile": "9m",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "4m",
+          "4m",
+          "6m",
+          "6m",
+          "8m",
+          "8m",
+          "6p",
+          "6p",
+          "9p",
+          "9p",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "P"
+        ]
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 26500,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4m",
+          "5m",
+          "6m",
+          "6p",
+          "7p",
+          "7p",
+          "2s",
+          "3s",
+          "4s",
+          "8s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 24600,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3p",
+          "3p",
+          "4p",
+          "7p",
+          "7p",
+          "8p",
+          "9p",
+          "1s",
+          "1s",
+          "1s",
+          "0s",
+          "W",
+          "W",
+          "P"
+        ],
+        "drawn_tile": "0s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "4p",
+          "5p",
+          "3s",
+          "3s",
+          "5s",
+          "5s",
+          "6s",
+          "6s",
+          "7s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "4p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "3p",
+          "6p"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, 0 Honba, Turn 13 (21 left). Toimen (West, 1st, 27,900) declared Riichi on Turn 12 (*9m, Ippatsu live). Player (East Dealer, 3rd, 24,600) holds zero genbutsu and must choose a safe exit.",
+      "You hold 2-gire Haku (3 out, 1 live), 1-gire West (3 out, 1 live), 3-out suji 1s/8p/3p (1 live each), and shonpai suji 9p (3 live).",
+      "Look at Toimen's Row 1: 4s, 1p, 7m, 5p, 2s, 6p (four middle 3–7 tedashi, zero honors): which exit is safest? Dora is 5s."
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "ROW-1: 4s 7m 5p 6p · ZERO HONORS"
+    },
+    "guided_hint": "Against a normal Riichi, a 3-out (1 live) honor is almost genbutsu (0.29%). What happens to 3-out honors when the Riichi pond opens with four middle 3–7 tedashi (4s, 7m, 5p, 6p) and zero honors?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "P",
+        "title": "Discard Haku",
+        "subtitle": "2-gire honor, 3 out (1 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "1s",
+        "title": "Discard 1s",
+        "subtitle": "Suji 1/9 via 4s, 3 in hand (shonpai, 1 live)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "W",
+        "title": "Discard West",
+        "subtitle": "1-gire honor, 3 out (1 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "9p",
+        "title": "Discard 9p",
+        "subtitle": "Suji 1/9 via 6p, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "E",
+        "action": "Dahai",
+        "tile": "8p",
+        "title": "Discard 8p",
+        "subtitle": "Suji 2/8 via 5p, 3 out (1 live)",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "F",
+        "action": "Dahai",
+        "tile": "3p",
+        "title": "Discard 3p",
+        "subtitle": "Suji 3/7 via 6p + one-chance 4p, 3 out (1 live)",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Discard 1s",
+    "verdict_sub": "Middle-heavy Row-1 discards triple 3-out honor risk (A: Haku, C: West) to 0.99% (92.9% Chiitoi): 3-out suji terminal B (1s) beats all other suji (D/E/F) too.",
+    "trap_label": "A (Haku, 2-gire honor reflex) & C (West, 1-gire honor): Chiitoi traps / D (3-live 9p), E (8p kanchan) & F (3p penchan/kanchan)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 0,
+        "title": "Middle-Heavy Row-1 Chiitoi Alarm",
+        "body": "Cutting 4s, 7m, 5p, 6p from hand in Row 1 with zero honors raises Chiitoi odds 4.9× (20.38% vs 4.13% in Houou).",
+        "extra_targets": [
+          {
+            "seat": "toimen",
+            "pond_index": 2
+          },
+          {
+            "seat": "toimen",
+            "pond_index": 3
+          }
+        ]
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "pond_index": 5,
+        "title": "Even 3-Out Honors (A: Haku, C: West) Triple to ~1.00%",
+        "body": "Normally a 3-out honor is ~0.29% risk. Against a Row-1 middle-heavy pond, A (2-gire Haku) rises 3.4×–3.7× to 0.99%–1.09% (over 91% Chiitoi tanki), and C (1-gire West) is worse still (only 1 on table and breaks WW pair to 3-shanten)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "1s",
+        "title": "3-Out Suji 1s Beats D (9p), E (8p), and F (3p)",
+        "body": "With 3 copies of B (1s) in hand (1 live) and 4s cut, 1s has zero ryanmen/kanchan/penchan/shanpon (~0.28%). D (shonpai 9p) leaves 3 live Chiitoi copies + shanpon; E (8p) still loses to 79p kanchan; F (3p) still faces 12p penchan and 24p kanchan."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 0,
+        "role_tag": "TOIMEN · WEST · RIICHI (IPPATSU)",
+        "wait_label": "CHIITOI TANKI",
+        "value_badge": "Hell Wait Haku Tanki (6,400 Ippatsu; 1s passes)"
+      }
+    ],
+    "outcome_text": "Player trusted 2-gire Haku and dealt into Toimen's hell wait Haku tanki (Riichi + Ippatsu + Chiitoi = 6,400 paid; Toimen collected 7,400 with the Riichi stick).",
+    "stat_preview": {
+      "headline": "3-Out Honor Risk: 0.29% Normal → 0.99% vs. Row-1 Tell (3.4x)",
+      "sub": "Normal 3-out honor: 0.29% · 3-out suji 1/9 stays ~0.28%"
+    }
+  },
+  "chart": {
+    "slide_title": "Row-1 Middle-Heavy Discards Triple 3-Out Honor Deal-In Risk (92% Chiitoi)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "0.99% vs 0.28% (3.5×)",
+        "delta": "92.9% Chiitoi",
+        "delta_good": false,
+        "sub": "3-Out Suji 1/9: 0.28% (n=56,483) · Tell honor: 0.99% (n=44,362)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "1.09% vs 0.33% (3.3×)",
+        "delta": "91.7% Chiitoi",
+        "delta_good": false,
+        "sub": "3-Out Suji 1/9: 0.33% (n=51,640) · Tell honor: 1.09% (n=41,021)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "1.00% vs 0.29% (3.4×)",
+        "delta": "91.6% Chiitoi",
+        "delta_good": false,
+        "sub": "3-Out Suji 1/9: 0.29% (n=219,610) · Tell honor: 1.00% (n=169,766)"
+      }
+    ],
+    "svg": {
+      "title": "3-Out Honor (Row-1 Tell vs. Normal) vs. 3-Out Suji 1/9 (B: 1s) Deal-In Rate (%)",
+      "x_max": 1.4,
+      "x_ticks": [
+        0,
+        0.3,
+        0.6,
+        0.9,
+        1.2
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "3-Out Honor w/ Row-1 Tell (A: Haku)",
+          "color": "#F87171"
+        },
+        {
+          "label": "3-Out Suji 1/9 (B: 1s, Recommended)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "3-Out Honor (Normal Opening)",
+          "color": "#94A3B8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "3-OUT HONOR RISES TO ~1.0% UNDER ROW-1 TELL, WHILE 3-OUT SUJI 1/9 STAYS ~0.28%–0.33%",
+          "subtitle": "Row-1 tell: ≥3 distinct 3–7 tedashi across ≥2 suits, ≤1 honor in first 6 discards",
+          "rows": [
+            {
+              "label": "Houou · 3-Out Honor Tell (A: Haku)",
+              "value": 0.99,
+              "display": "0.99%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "3.5× > 1s",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Houou · 3-Out Suji 1/9 (B: 1s)",
+              "value": 0.28,
+              "display": "0.28%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "RECOMMENDED (n=56,483)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Houou · 3-Out Honor (Normal)",
+              "value": 0.29,
+              "display": "0.29%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Throne · 3-Out Honor Tell (A: Haku)",
+              "value": 1.09,
+              "display": "1.09%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "3.3× > 1s",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Throne · 3-Out Suji 1/9 (B: 1s)",
+              "value": 0.33,
+              "display": "0.33%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "RECOMMENDED (n=51,640)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Throne · 3-Out Honor (Normal)",
+              "value": 0.3,
+              "display": "0.30%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Jade · 3-Out Honor Tell (A: Haku)",
+              "value": 1,
+              "display": "1.00%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "3.4× > 1s",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Jade · 3-Out Suji 1/9 (B: 1s)",
+              "value": 0.29,
+              "display": "0.29%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "RECOMMENDED (n=219,610)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Jade · 3-Out Honor (Normal)",
+              "value": 0.27,
+              "display": "0.27%",
+              "color": "#94A3B8"
+            }
+          ]
+        }
+      ],
+      "footnote": "Shonpai honors rise even higher (Houou 4.49% vs nakasuji 2.58%). Under a Chiitoi Row-1 tell, prefer 3-out suji 1/9 over even 3-out honors."
+    },
+    "controls": "2022–2026 3-out (1 live) honors facing Row-1 Chiitoi tell (>=3 distinct 3–7 tedashi across >=2 suits, <=1 honor) vs normal openings.",
+    "table_rule": "Against a Row-1 middle-heavy pond (3+ distinct 3–7 tedashi, <=1 honor), treat even 3-out honors as ~1% Chiitoi risks and prefer 3-out suji terminals.",
+    "caveat": "Even at ~1.0%, a 3-out honor is still safer than raw musuji (~8%); only demote it below 3-out suji 1/9 (0.28%–0.33% overall; same-hand paired under the Row-1 tell: Houou 0.44% vs 1.33% on n=2,025, Jade 0.67% vs 1.50% on n=8,188) or genbutsu.",
+    "provenance": "Source: replay-census.json (defenseShow.draw & defenseShow.pair['suji terminal|-1|all']) · 2022–2026 · Honor Tell n=44,362/41,021/169,766 · Suji 1/9 n=56,483/51,640/219,610."
+  },
+  "cheatsheet": {
+    "rule": "Row-1 middle-heavy discards (3+ 3–7 tedashi): 3-out honors triple to ~1% (92% Chiitoi).",
+    "metric": "0.99%–1.09% vs 0.27%–0.30% (3.5×)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "3p",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": [
+          "shimocha"
+        ]
+      },
+      {
+        "tile": "4p",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8p",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "1s",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "W",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 3,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "P",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "P",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        7400,
+        0,
+        -6400,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "W",
+          "winner_role": "toimen",
+          "target_seat": 2,
+          "target_wind": "E",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "P",
+          "winning_turn": 13,
+          "winning_shape": "Chiitoitsu",
+          "han": 4,
+          "fu": 25,
+          "base_hand_points": 6400,
+          "actual_payment_received": 7400,
+          "deal_in_payment": 6400,
+          "yaku_names": [
+            "riichi",
+            "ippatsu",
+            "chiitoitsu"
+          ],
+          "ura_indicators": [
+            "S"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:P)",
+        "Hora(S0<-S2:P)"
+      ]
+    },
+    "legacy_id": "WWYD-16",
+    "legacy_file": "q16_chiitoi_row1_3known_honor.json"
+  }
+}

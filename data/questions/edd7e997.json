@@ -1,0 +1,751 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "edd7e997",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Tanyao Half-Suji Cost Flip (6 vs. 9 After Earlier 3)",
+    "category": "DEFENSE · COST PARADOX",
+    "finding_ref": "Offense Family 11",
+    "stat_family": "tanyao_half_suji_cost_flip",
+    "difficulty": "hard",
+    "difficulty_score": 74,
+    "difficulty_reason": "Subtle hit-rate vs EV cost paradox: half-suji 6s hits slightly less often (7.50% vs 7.94%) yet costs +26.5 pts more because it gives away Tanyao."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2023120315gm-00a9-0000-bd3a6c11",
+    "date": "2023-12-03",
+    "round_index": 2,
+    "event_index": 84,
+    "log_url": "https://tenhou.net/0/?log=2023120315gm-00a9-0000-bd3a6c11"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 2,
+      "player_seat": 1,
+      "turn": 11,
+      "live_wall_remaining": 30,
+      "dora_indicators": [
+        "6p"
+      ],
+      "dora_tiles": [
+        "7p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 22000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "1p",
+          "1p",
+          "1p",
+          "2p",
+          "3p",
+          "0p",
+          "2s",
+          "3s",
+          "4s",
+          "7s",
+          "E",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 5,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "0m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 20000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3p",
+          "4p",
+          "6p",
+          "6p",
+          "6s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": "9s",
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "F",
+              "F",
+              "F"
+            ],
+            "called_tile": "F",
+            "from_seat": 2
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "4s",
+              "0s",
+              "6s"
+            ],
+            "called_tile": "6s",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 37000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "2m",
+          "4m",
+          "4m",
+          "9m",
+          "5p",
+          "5p",
+          "7p",
+          "9p",
+          "5s",
+          "6s",
+          "S"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "8s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 20000,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 8,
+          "declaration_tile": "3m",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "5m",
+          "6m",
+          "6m",
+          "7m",
+          "2p",
+          "2p",
+          "4p",
+          "4p",
+          "4p",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "5m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "6s",
+          "9s"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, Turn 11 (30 live tiles left). Player (North, 3rd, 20,000) is open tenpai (waiting 2p–5p) facing Toimen (South, 4th, 20,000) Riichi from Turn 8.",
+      "Genbutsu 8s (passed by Shimocha on Turn 9) breaks your open 2p–5p tenpai, while pushing 6s or 9s keeps tenpai. Toimen cut 3s before Riichi (Turn 5), making 6s half-suji while 9s is a musuji terminal.",
+      "Both 6s and 9s are non-dora with equal visibility (2 out, 2 live each: 1 on table, 1 in hand). Which push loses fewer expected points?"
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "EARLIER 3s GENBUTSU · 6s VS 9s"
+    },
+    "guided_hint": "Half-suji 6s hits slightly less often than musuji 9s, yet one of these two tiles adds an extra yaku whenever both lose to a 78s ryanmen.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "6s",
+        "title": "Cut half-suji 6s",
+        "subtitle": "Half-suji to earlier 3s (8s one-chance), 2 out (2 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "9s",
+        "title": "Cut musuji terminal 9s",
+        "subtitle": "Musuji terminal (8s one-chance), 2 out (2 live)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Cut Musuji Terminal 9s",
+    "verdict_sub": "Half-suji 6s hits slightly less (7.50% vs 7.94%) yet costs more (+26.5 pts/cut) via Tanyao.",
+    "trap_label": "A (6s): adds Tanyao (+1 han) on 21–24% of shared 78s Rons (+524–+596 pts/Ron)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 4,
+        "title": "Earlier 3s Leaves Shared 78s Ryanmen (One-Chance via 8s)",
+        "body": "Toimen discarded 3s on Turn 5 before declaring Riichi on Turn 8. Three 8s are out (making 78s one-chance for both 6s and 9s symmetrically), and on that shared ryanmen, 6s is a simple while 9s is a terminal."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "9s",
+        "title": "Cut 9s to Deny Tanyao (+1 Han)",
+        "body": "Across 448,000+ hands, 4/6 deals in ~0.4 pp less than 1/9, yet expected cost flips completely (+22 to +30 pts cheaper for 1/9) because 4/6 adds Tanyao in 21–24% of shared Rons."
+      },
+      {
+        "pin": 3,
+        "seat": "toimen",
+        "pond_index": 7,
+        "title": "Only 1,300 Instead of 2,600+ Tanyao",
+        "body": "Toimen actually holds Tanyao-shaped 455667m 22444p 78s: 9s pays just 1,300 (Riichi 1 han 40 fu), whereas 6s adds Tanyao and doubles the cost to 2,600+."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "TOIMEN · SOUTH (4TH) · RIICHI #1",
+        "wait_label": "RYANMEN WAIT (TANYAO)",
+        "value_badge": "9s = 1,300 (Riichi only) vs 6s = 2,600+ (Riichi + Tanyao)"
+      }
+    ],
+    "outcome_text": "Player cut 9s and dealt into Toimen's 6s–9s ryanmen for only 1,300 pts (Riichi, 1 han 40 fu), saving 1,300+ pts compared to half-suji 6s, which would have added Tanyao.",
+    "stat_preview": {
+      "headline": "Expected Cost Flips: 1/9 (369.8 pts) Beats 4/6 (396.3 pts)",
+      "sub": "Houou +26.5 pts · Throne +29.6 pts · Jade +22.1 pts (Tanyao adds +524–+596/Ron)"
+    }
+  },
+  "chart": {
+    "slide_title": "After Earlier 3/7 Genbutsu, Musuji 1/9 Beats Half-Suji 4/6 in Expected Cost in All 3 Rooms",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "369.8 vs 396.3 pts",
+        "delta": "−26.5 pts for 1/9",
+        "delta_good": true,
+        "sub": "Hit: 7.94% vs 7.50% (n = 76,579) · Per Ron: 4,632 vs 5,253"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "378.9 vs 408.5 pts",
+        "delta": "−29.6 pts for 1/9",
+        "delta_good": true,
+        "sub": "Hit: 7.92% vs 7.60% (n = 68,073) · Per Ron: 4,701 vs 5,215"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "370.7 vs 392.8 pts",
+        "delta": "−22.1 pts for 1/9",
+        "delta_good": true,
+        "sub": "Hit: 7.86% vs 7.44% (n = 303,638) · Per Ron: 4,711 vs 5,261"
+      }
+    ],
+    "svg": {
+      "title": "Expected Deal-In Point Cost per Decision (2024): Earlier 3/7 Genbutsu (4 vs 1 / 6 vs 9)",
+      "x_max": 480,
+      "x_ticks": [
+        0,
+        100,
+        200,
+        300,
+        400
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "Musuji Terminal 1/9 (Denies Tanyao)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Half-Suji Simple 4/6 (Adds Tanyao in 21–24%)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 76,579 hands · Shared Ron: 4,805 vs 5,402 (+597)",
+          "rows": [
+            {
+              "label": "Musuji 1 / 9 (Cut 9s)",
+              "value": 369.8,
+              "display": "369.8 pts",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−26.5 pts",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Half-Suji 4 / 6 (Cut 6s)",
+              "value": 396.3,
+              "display": "396.3 pts",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "7.50% hit · Tanyao",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 68,073 hands · Per Ron: 4,701 vs 5,215 (+514)",
+          "rows": [
+            {
+              "label": "Musuji 1 / 9 (Cut 9s)",
+              "value": 378.9,
+              "display": "378.9 pts",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−29.6 pts",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Half-Suji 4 / 6 (Cut 6s)",
+              "value": 408.5,
+              "display": "408.5 pts",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "7.60% hit · Tanyao",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 303,638 hands · Per Ron: 4,711 vs 5,261 (+550)",
+          "rows": [
+            {
+              "label": "Musuji 1 / 9 (Cut 9s)",
+              "value": 370.7,
+              "display": "370.7 pts",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−22.1 pts",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Half-Suji 4 / 6 (Cut 6s)",
+              "value": 392.8,
+              "display": "392.8 pts",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "7.44% hit · Tanyao",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "When Tanyao is removed on shared 23/78 Rons, the gap reverses to −28 to −60 pts, proving Tanyao drives the entire reversal."
+    },
+    "controls": "Head-to-head 4 vs 1 (or 6 vs 9) in the same suit at equal in-hand & on-table copies, non-dora, vs 1 Riichi where 7 (or 3) passed before Riichi. Scores all standard yaku including Chiitoi (so Chiitoi 1/9 Rons are already inside 9s 7.94% & 369.8 pts).",
+    "table_rule": "When holding equal-copy 4 & 1 (or 6 & 9) after an earlier 7 (or 3) discard, prefer musuji terminal 1/9 over half-suji 4/6: denying Tanyao lowers expected cost by 22–30 pts.",
+    "caveat": "Chiitoi 1/9 tanki Rons are already included in 9s 7.94% and 369.8 pts average cost. Still reverse this against an obvious Row-1 Chiitoi pond (3+ middle 3–7 tedashi, ≤1 honor), when 1/9 is dora, or when even a 1,300 Ron ends the game for you.",
+    "provenance": "Source: replay-census.json (costPlace & pairedStudy.ends) · 2022–2026 & 2024 EV · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Earlier 3/7 genbutsu: cut musuji 1/9 over half-suji 4/6 (denies Tanyao); 9/1 genbutsu: cut 6/4 over 3/7.",
+    "metric": "370 vs 396 pts (−26.5)"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        -1300,
+        0,
+        2300
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_role": "toimen",
+          "target_seat": 1,
+          "is_ron": true,
+          "winning_tile": "9s",
+          "han": 1,
+          "fu": 40,
+          "base_hand_points": 1300,
+          "yaku_names": [
+            "riichi"
+          ],
+          "ura_indicators": [
+            "N"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S1:9s_)",
+        "Hora(S3<-S1:9s)"
+      ]
+    },
+    "legacy_id": "WWYD-75",
+    "legacy_file": "q75_tanyao_half_suji_cost_flip.json"
+  }
+}

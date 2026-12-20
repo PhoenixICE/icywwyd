@@ -1,0 +1,997 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "8c91fbbf",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "Active Open Pass (1m) Beats Both Kabe and Stale Earlier Passes",
+    "category": "DEFENSE · OPEN PASS VS KABE",
+    "finding_ref": "replay-census.json (Open Passes vs Kabe & Stale) · 2022–2026 · Rooms reported strictly separately.",
+    "stat_family": "def_open_pass_vs_kabe_and_stale",
+    "difficulty": "hard",
+    "difficulty_score": 82,
+    "difficulty_reason": "Active post-tedashi pass 1m deals in only 0.03%–0.16%, beating both one-side kabe (1.06%–1.16% full kabe, higher on one-side) and stale earlier passes (0.83%)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010423gm-00a9-0000-14500486",
+    "date": "2022-01-04",
+    "round_index": 4,
+    "event_index": 94,
+    "log_url": "https://tenhou.net/0/?log=2022010423gm-00a9-0000-14500486"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 1,
+      "riichi_sticks": 0,
+      "dealer_seat": 2,
+      "player_seat": 1,
+      "turn": 12,
+      "live_wall_remaining": 24,
+      "dora_indicators": [
+        "2s"
+      ],
+      "dora_tiles": [
+        "3s"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 33700,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "8m",
+          "9m",
+          "5p",
+          "6p",
+          "9p",
+          "9p",
+          "9p",
+          "4s",
+          "6s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 15100,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "3m",
+          "4m",
+          "6m",
+          "7m",
+          "8m",
+          "0p",
+          "6p",
+          "7p",
+          "2s",
+          "2s",
+          "2s",
+          "4s",
+          "5s"
+        ],
+        "drawn_tile": "1m",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "4m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 47200,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "2m",
+          "4m",
+          "5m",
+          "6m",
+          "7m",
+          "5p",
+          "6p",
+          "5s",
+          "7s",
+          "7s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 8,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 10,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 4000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "4m",
+          "6m",
+          "6s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "C",
+              "C",
+              "C"
+            ],
+            "called_tile": "C",
+            "from_seat": 2
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "2p",
+              "3p",
+              "4p"
+            ],
+            "called_tile": "3p",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "4p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "5m"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3, 1 Honba (Turn 12, 24 left). Player (North, rank 3, 15,100) is 1-shanten with dora 3s.",
+      "Toimen (South) is open with Pon RdRdRd + Chi 2p3p4p.",
+      "Comparing 4m, 4s, 1m, 8m, which discard gives the lowest deal-in risk here?"
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "CHECK PASS TIMING VS TEDASHI"
+    },
+    "guided_hint": "Check pass timing around Toimen's last tedashi and compare against kabe protection.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "4m",
+        "title": "Discard 4m",
+        "subtitle": "stale pass before toimen tedashi",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Discard 4s",
+        "subtitle": "one-side kabe, stale pass before toimen tedashi",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "1m",
+        "title": "Discard 1m",
+        "subtitle": "passed after toimen tedashi",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "8m",
+        "title": "Discard 8m",
+        "subtitle": "stale pass before toimen tedashi",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "C: Discard 1m",
+    "verdict_sub": "Active post-tedashi pass 1m deals in only 0.03%–0.16%, beating both one-side kabe (1.06%–1.16% full kabe, higher on one-side) and stale earlier passes (0.83%).",
+    "trap_label": "A (4m): higher-risk choice compared with C (1m).",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "meld_index": 1,
+        "title": "Toimen's Open Melds & Threat Signal",
+        "body": "Active post-tedashi pass 1m deals in only 0.03%–0.16%, beating both one-side kabe (1.06%–1.16% full kabe, higher on one-side) and stale earlier passes (0.83%)."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "1m",
+        "title": "C (1m) Is the Lowest-Risk Cut",
+        "body": "C (1m) is the recommended cut here, beating Option A (4m: stale pass before toimen tedashi), Option B (4s: one-side kabe, stale pass before toimen tedashi), Option D (8m: stale pass before toimen tedashi)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "4m",
+        "title": "Why A (4m) Loses to C",
+        "body": "Cutting A (4m) carries higher risk (stale pass before toimen tedashi) compared with C (1m)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "TOIMEN · SOUTH · OPEN TENPAI",
+        "wait_label": "SINGLE WAIT",
+        "value_badge": "5m wait"
+      }
+    ],
+    "outcome_text": "In the actual replay, Player cut 1m. Player later won by Ron off Toimen (Pinfu / Tanyao / Dora / Aka dora, 7,700).",
+    "stat_preview": {
+      "headline": "Houou Open Pass vs. Kabe: 0.03% vs. 1.16% (Stale = 0.83%)",
+      "sub": "n = 11,167 paired hands · Stale tedashi rises 27.6x"
+    }
+  },
+  "chart": {
+    "slide_title": "Active Open Pass (0.03%–0.16%) Beats 4-Out Kabe (1.06%–1.16%), Until a Tedashi",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "0.03% vs 1.16%",
+        "delta": "38× safer than Kabe",
+        "delta_good": true,
+        "sub": "n = 11,167 · Stale pass = 0.829%"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "0.16% vs 1.09%",
+        "delta": "6.8× safer than Kabe",
+        "delta_good": true,
+        "sub": "n = 10,058 · Stale pass = 0.831%"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "0.09% vs 1.06%",
+        "delta": "11.8× safer than Kabe",
+        "delta_good": true,
+        "sub": "n = 42,747 · Stale pass = 0.842%"
+      }
+    ],
+    "svg": {
+      "title": "Open Caller Deal-In Rate (%): Active Pass vs. Stale Earlier Pass & Kabe",
+      "x_max": 1.4,
+      "x_ticks": [
+        0,
+        0.3,
+        0.6,
+        0.9,
+        1.2
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Active Post-Tedashi Pass (Recommended)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Stale Pass (Before Tedashi)",
+          "color": "#FB923C"
+        },
+        {
+          "label": "4-Out Kabe (Not Passed)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 11,167 (Pass vs Kabe) · n = 11.00M (stale)",
+          "rows": [
+            {
+              "label": "Active Open-Passed Tile",
+              "value": 0.03,
+              "display": "0.03%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "38× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Stale Pass (Before Tedashi)",
+              "value": 0.83,
+              "display": "0.83%",
+              "color": "#FB923C",
+              "bold": true,
+              "tag": "27.6× STALE RISE",
+              "tag_color": "#FB923C"
+            },
+            {
+              "label": "4-Out Kabe (Not Passed)",
+              "value": 1.16,
+              "display": "1.16%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 10,058 (Pass vs Kabe)",
+          "rows": [
+            {
+              "label": "Active Open-Passed Tile",
+              "value": 0.16,
+              "display": "0.16%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "6.8× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Stale Pass (Before Tedashi)",
+              "value": 0.83,
+              "display": "0.83%",
+              "color": "#FB923C"
+            },
+            {
+              "label": "4-Out Kabe (Not Passed)",
+              "value": 1.09,
+              "display": "1.09%",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 42,747 (Pass vs Kabe)",
+          "rows": [
+            {
+              "label": "Active Open-Passed Tile",
+              "value": 0.09,
+              "display": "0.09%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "11.8× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Stale Pass (Before Tedashi)",
+              "value": 0.84,
+              "display": "0.84%",
+              "color": "#FB923C"
+            },
+            {
+              "label": "4-Out Kabe (Not Passed)",
+              "value": 1.06,
+              "display": "1.06%",
+              "color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Wait changes after a tedashi or meld immediately break old passes; only passes after the caller last tedashi stay active."
+    },
+    "controls": "Matched rank, held and table counts, before final draw; without dora, aka 5, or caller own discards.",
+    "table_rule": "Track every tile discarded after an open caller last tedashi: active passes (0.03%–0.16%) beat kabe (1.06%–1.16%), while stale earlier passes rise 27x.",
+    "caveat": "On the very last discard (Houtei), a caller can also gain a yaku on a previously passed tile.",
+    "provenance": "Source: replay-census.json (Open Passes vs Kabe & Stale) · 2022–2026 · Rooms reported strictly separately."
+  },
+  "cheatsheet": {
+    "rule": "An active post-tedashi open pass (0.03%–0.16%) beats 4-out kabe (1.06%–1.16%), while a tedashi resets old passes to 0.83%.",
+    "metric": "0.03% vs 1.16% Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [
+          "kamicha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 1,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "1m",
+        "tsumogiri": true
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        9000,
+        0,
+        -8000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "N",
+          "winner_role": "player",
+          "target_seat": 3,
+          "target_wind": "S",
+          "target_role": "toimen",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "2m",
+          "winning_turn": 16,
+          "winning_shape": "Ryanmen",
+          "han": 4,
+          "fu": 30,
+          "base_hand_points": 7700,
+          "actual_payment_received": 9000,
+          "deal_in_payment": 8000,
+          "yaku_names": [
+            "pinfu",
+            "tanyao",
+            "dora",
+            "akadora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S1:1m_)",
+        "T(S2:9p)",
+        "D(S2:9p_)",
+        "T(S3:9m)",
+        "D(S3:9m_)",
+        "T(S0:3s)",
+        "D(S0:9s)",
+        "T(S1:7p)",
+        "D(S1:7p_)",
+        "T(S2:N)",
+        "D(S2:N_)",
+        "T(S3:7p)"
+      ]
+    },
+    "legacy_id": "WWYD-354",
+    "legacy_file": "q354_open_pass_vs_kabe_and_stale.json"
+  }
+}

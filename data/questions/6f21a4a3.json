@@ -1,0 +1,568 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "6f21a4a3",
+  "meta": {
+    "section": "Riichi vs Dama",
+    "title": "Aka 5s + Tanyao Kanchan (T5): Cut 9p & Keep 3,900 Dama With Shifts",
+    "category": "RIICHI VS DAMA · AKA 5 WAIT UPGRADE",
+    "finding_ref": "HE_2 (BadWait | Mid +1,634 -> GoodWait | Mid +4,132 EV Upgrade)",
+    "stat_family": "rd_aka5_dama_upgrade_keep",
+    "difficulty": "medium",
+    "difficulty_score": 52,
+    "difficulty_reason": "East 3 Turn 5 Dealer (31,900) cutting genbutsu 9p for 6s kanchan (3,900 Tanyao Aka 5s): keeping Tanyao + Aka 5s in Dama at Turn 5 keeps shifts on 7s/9s/6p/9p toward +4,132 EV GoodWait."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010202gm-00a9-0000-42ad6f52",
+    "date": "2022-01-02",
+    "round_index": 3,
+    "event_index": 32,
+    "log_url": "https://tenhou.net/0/?log=2022010202gm-00a9-0000-42ad6f52"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 3,
+      "round_label": "East 3",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 2,
+      "player_seat": 2,
+      "turn": 5,
+      "live_wall_remaining": 53,
+      "dora_indicators": [
+        "4m"
+      ],
+      "dora_tiles": [
+        "5m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 19900,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4m",
+          "6m",
+          "7m",
+          "5p",
+          "6p",
+          "5s",
+          "6s",
+          "S",
+          "S",
+          "P",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20900,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "3m",
+          "4m",
+          "0m",
+          "7m",
+          "8p",
+          "8p",
+          "7s",
+          "8s",
+          "W",
+          "W",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 31900,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4p",
+          "4p",
+          "4p",
+          "6p",
+          "7p",
+          "8p",
+          "9p",
+          "2s",
+          "2s",
+          "2s",
+          "0s",
+          "7s",
+          "8s",
+          "8s"
+        ],
+        "drawn_tile": "4p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 27300,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "2p",
+          "3p",
+          "5p",
+          "6p",
+          "7p",
+          "5s",
+          "6s",
+          "6s",
+          "E",
+          "E",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 3 (Turn 5, 53 left). Player is Dealer leading at 31,900 and draws 4p with Dora 5m.",
+      "Cutting 9p (genbutsu to Shimocha) keeps Tanyao + Aka 5s for a 4-live 6s kanchan worth 3,900 (2,600-all Tsumo) in Dama with upgrades on 7s/9s/6p, whereas cutting 6p breaks Tanyao and leaves 0 Ron yaku.",
+      "At Turn 5 as Dealer with clean wait upgrades, what is the best play?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "DEALER T5 · KEEP TANYAO + AKA 5s · 3,900 DAMA + UPGRADES"
+    },
+    "guided_hint": "First keep Tanyao by cutting 9p (not 6p), then compare locking 6s kanchan at Turn 5 vs keeping 7s/9s ryanmen/shanpon upgrades in Dama.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "9p",
+        "title": "Cut 9p & Stay Dama",
+        "subtitle": "Keep Tanyao Aka 5s · 6s (4 live) 3,900 + T5 upgrades",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "9p",
+        "title": "Cut 9p & Declare Riichi",
+        "subtitle": "Locks into 6s kanchan at T5 (gives up shifts on 7s/9s/6p)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Reach",
+        "tile": "6p",
+        "title": "Cut 6p & Declare Riichi",
+        "subtitle": "Drops Tanyao (0 Ron yaku Dama) just to lock 6s",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 9p & Stay Dama",
+    "verdict_sub": "Cutting 9p keeps Tanyao + Aka 5s (3,900 Ron / 2,600-all Tsumo, unlike Option C cutting 6p which loses Tanyao), and staying Dama at Turn 5 keeps 7s/9s/5s upgrades toward a GoodWait (+4,132 EV vs Option B lock-in).",
+    "trap_label": "B (Declare Riichi on 9p) locks into a 6s kanchan at Turn 5; C (Cut 6p) breaks Tanyao unnecessarily",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "9p",
+        "title": "Cut 9p (Not Option C 6p) to Keep Tanyao + Aka 5s",
+        "body": "Cutting 9p keeps 6p-7p-8p + 0s-7s-8s-8s for Tanyao + Aka 5s (3,900 Ron / 2,600-all Tsumo). Option C (cutting 6p) keeps 7p-8p-9p and breaks Tanyao."
+      },
+      {
+        "pin": 2,
+        "seat": "center",
+        "title": "Turn 5 Dama Keeps +2,498 EV GoodWait Upgrade Route",
+        "body": "With 53 tiles left at Turn 5, 7s or 9s turns 0s-7s-8s-8s into a 6s/9s ryanmen or 4p/8s shanpon, jumping from BadWait | Mid (+2,214 Riichi) to GoodWait | Mid (+4,132 EV)."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the actual game Dealer Player declared Option B (Reach cutting 9p) at Turn 5 and Toimen drew 7p for a 5-han 20-fu Tsumo (10,000 total).",
+    "stat_preview": {
+      "headline": "Houou T5-8 Mid-Value: GoodWait Riichi +4,132 EV vs BadWait +2,214 EV",
+      "sub": "Keeping aka 5 and staying Dama preserves +1,918 to +2,498 EV ryanmen-upgrade upside"
+    }
+  },
+  "chart": {
+    "slide_title": "Aka 5 & Shifting Kanchan (T5-8): Keeping Dama Value vs Locking Bad-Wait Riichi",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+1,634 vs +2,214 EV",
+        "delta": "-580 EV (49.0% vs 44.6% win)",
+        "delta_good": true,
+        "sub": "Riichi n=322,611 · Dama n=360,755 (4th: 24.9% vs 16.4%)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+1,653 vs +2,292 EV",
+        "delta": "-639 EV (50.3% vs 44.9% win)",
+        "delta_good": true,
+        "sub": "Riichi n=294,857 · Dama n=391,103 (4th: 24.1% vs 17.9%)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+1,607 vs +2,416 EV",
+        "delta": "-809 non-final EV (51.2% vs 44.9% win)",
+        "delta_good": true,
+        "sub": "Riichi n=1,208,177 · Dama n=1,817,264 (non-final rounds)"
+      }
+    ],
+    "svg": {
+      "title": "Uncontested BadWait | Mid (T5-8) vs GoodWait | Mid (T5-8) EV (pts)",
+      "x_max": 3000,
+      "x_ticks": [
+        0,
+        1000,
+        2000,
+        3000
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "Stay Dama",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Declare Riichi",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (Riichi n=322,611 · Dama n=360,755)",
+          "subtitle": "Win rate 49.0% Riichi vs 44.6% Dama · 4th 24.9% vs 16.4%",
+          "rows": [
+            {
+              "label": "Dama (BadWait | Mid | T5-8)",
+              "value": 1634,
+              "display": "+1,634",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "-580 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Riichi (BadWait | Mid | T5-8)",
+              "value": 2214,
+              "display": "+2,214",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (Riichi n=294,857 · Dama n=391,103)",
+          "subtitle": "Win rate 50.3% Riichi vs 44.9% Dama · 4th 24.1% vs 17.9%",
+          "rows": [
+            {
+              "label": "Dama (BadWait | Mid | T5-8)",
+              "value": 1653,
+              "display": "+1,653",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "-639 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Riichi (BadWait | Mid | T5-8)",
+              "value": 2292,
+              "display": "+2,292",
+              "color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (Riichi n=1,208,177 · Dama n=1,817,264)",
+          "subtitle": "Win rate 51.2% Riichi vs 44.9% Dama (non-final EV)",
+          "rows": [
+            {
+              "label": "Dama (BadWait | Mid | T5-8)",
+              "value": 1607,
+              "display": "+1,607",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "-809 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Riichi (BadWait | Mid | T5-8)",
+              "value": 2416,
+              "display": "+2,416",
+              "color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Upgrading a 5,200 BadWait (+1,634 Dama EV) into a GoodWait (+4,132 Riichi EV) adds +2,498 EV when live upgrade draws remain and you hold yaku + aka 5."
+    },
+    "controls": "docs/new_discovery_2022_2026.json HE_2 (BadWait | Mid vs GoodWait | Mid, T5-8, 2022-2026): uncontested closed tenpai; Jade reports non-final EV.",
+    "table_rule": "When holding a 3,900-5,200 aka 5 bad wait with ryanmen or value upgrades, keep the aka 5 and stay Dama rather than locking a 3-live kanchan into Riichi.",
+    "caveat": "Once wait upgrades are gone or turns pass T9+ on a pure 1,300-2,600 bad wait, Riichi outperforms Dama.",
+    "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "3,900-5,200 aka 5 bad wait with ryanmen upgrades (T5-8): keep aka 5 and stay Dama for +2,498 EV upside.",
+    "metric": "+4,132 Good vs +2,214 Bad EV"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "9p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        10000,
+        -2000,
+        -4000,
+        -2000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "W",
+          "winner_role": "toimen",
+          "target_seat": 0,
+          "target_wind": "W",
+          "target_role": "toimen",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "7p",
+          "winning_turn": 14,
+          "winning_shape": "Ryanmen",
+          "han": 5,
+          "fu": 20,
+          "base_hand_points": 8000,
+          "actual_payment_received": 10000,
+          "yaku_names": [
+            "riichi",
+            "tsumo",
+            "pinfu",
+            "dora"
+          ],
+          "ura_indicators": [
+            "N",
+            "9p"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Reach(S2)",
+        "D(S2:9p)",
+        "ReachAccepted(S2)",
+        "T(S3:8s)",
+        "D(S3:C)",
+        "T(S0:4s)",
+        "D(S0:F)",
+        "T(S1:8m)",
+        "D(S1:F)",
+        "T(S2:S)",
+        "D(S2:S_)",
+        "T(S3:3p)"
+      ]
+    },
+    "legacy_id": "WWYD-866",
+    "legacy_file": "q866_rd_aka5_dama_upgrade_keep_9p.json"
+  }
+}

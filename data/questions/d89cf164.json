@@ -1,0 +1,809 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "d89cf164",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Holding 0s Gives a Sotogawa Discount",
+    "category": "DEFENSE · AKA DORA",
+    "finding_ref": "Defense Catalog #21 (sotoRed)",
+    "stat_family": "dora_suji_gravity",
+    "difficulty": "easy",
+    "difficulty_score": 24,
+    "difficulty_reason": "Straightforward single-Riichi fold: T3 6s sotogawa 7s pair + holding 0s clearly beats T5 6p sotogawa 7p next to live Dora 5p."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024111320gm-00a9-0000-24552006",
+    "date": "2024-11-13",
+    "round_index": 9,
+    "event_index": 66,
+    "log_url": "https://tenhou.net/0/?log=2024111320gm-00a9-0000-24552006"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 2,
+      "round_label": "South 2",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 1,
+      "player_seat": 2,
+      "turn": 9,
+      "live_wall_remaining": 41,
+      "dora_indicators": [
+        "4p"
+      ],
+      "dora_tiles": [
+        "5p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 13000,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 7,
+          "declaration_tile": "8m",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "3m",
+          "7m",
+          "8m",
+          "9m",
+          "0p",
+          "5p",
+          "6p",
+          "7p",
+          "8p",
+          "6s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 2
+          },
+          {
+            "turn": 3,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "2m"
+        ]
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 21000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "7m",
+          "2p",
+          "4p",
+          "4p",
+          "8p",
+          "8p",
+          "2s",
+          "2s",
+          "8s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 2
+          },
+          {
+            "turn": 5,
+            "tile": "6p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 28800,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1p",
+          "2p",
+          "7p",
+          "2s",
+          "4s",
+          "0s",
+          "7s",
+          "7s"
+        ],
+        "drawn_tile": "0s",
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "F",
+              "F",
+              "F"
+            ],
+            "called_tile": "F",
+            "from_seat": 0
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "4m",
+              "4m",
+              "4m"
+            ],
+            "called_tile": "4m",
+            "from_seat": 1
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 5,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 8,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 36200,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "2p",
+          "3p",
+          "N",
+          "N",
+          "P",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "C",
+              "C",
+              "C"
+            ],
+            "called_tile": "C",
+            "from_seat": 2
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "5m",
+              "5m",
+              "5m"
+            ],
+            "called_tile": "5m",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 2 (Turn 9, 41 left). Player (South, 2nd, 28,800) has 2 open Pons (Gr, 4m), zero genbutsu, zero suji, and zero honors vs. Toimen's Turn-7 Riichi (*8m).",
+      "Toimen cut early 6s tedashi (Turn 3) and early 6p tedashi (Turn 5), giving you two identical sotogawa 7s vs. 7p options.",
+      "You just drew 0s (aka 5s) in your own hand while 0p (and Dora 5p) are still live. Which sotogawa 7 do you cut?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "YOU HOLD 0s · 0p IS LIVE"
+    },
+    "guided_hint": "Both 7s (after T3 6s) and 7p (after T5 6p) are early sotogawa: how does holding 0s in your own hand change both the deal-in probability and expected point loss of 7s vs. 7p?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "7p",
+        "title": "Discard 7p",
+        "subtitle": "Early T5 6p sotogawa, 0p live (and 5p Dora), shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "7s",
+        "title": "Discard 7s",
+        "subtitle": "Early T3 6s sotogawa + you hold 0s (pair: 3 out, 1 live)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Discard 7s",
+    "verdict_sub": "Holding 0s lowers sotogawa 3/7 expected loss by −50 to −69 pts/tile across all 3 rooms (and avoids 0p/5p dora)",
+    "trap_label": "A (7p): 0p is live (and Toimen holds 0p + 5p Dora for a 12,000 Haneman)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "0s",
+        "title": "Holding 0s Shrinks Both Deal-In Rate & Cost on 7s",
+        "body": "Because Player holds 0s, Toimen cannot hold a 506s / 06s aka 5 block (reducing motivation to keep 56s and removing +1 aka han on any hit, saving −69 pts/tile in Houou)."
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "pond_index": 2,
+        "title": "Earlier T3 6s + 7s Pair Gives Two Clean Folding Turns",
+        "body": "6s was Toimen's Turn-3 opening simple (earlier than Turn-5 6p), and Player's 7s pair + 1 on table (3 out, 1 live) gives two consecutive low-cost folding turns."
+      },
+      {
+        "pin": 3,
+        "seat": "toimen",
+        "pond_index": 4,
+        "title": "Why 7p Is Far Costlier (Live 0p + Dora 5p)",
+        "body": "Toimen holds 0p + 5p (worth 3 dora). Even when 5p isn't regular dora, a live aka 5 raises both Ron rate (3.78% vs. 3.14%) and expected loss (287 vs. 218 pts/tile)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 0,
+        "role_tag": "TOIMEN · NORTH · RIICHI #1",
+        "wait_label": "KANCHAN WAIT",
+        "value_badge": "Holds 0p + 5p (Dora 3) → 12,000 Haneman"
+      }
+    ],
+    "outcome_text": "Player cut the 7s pair twice (safe) right after drawing 0s, protecting the 28,800 2nd-place stack from a Pinzu deal-in before Toimen later won by Tsumo on 2m.",
+    "stat_preview": {
+      "headline": "Houou Holding Aka 5 Sotogawa: 218 vs. 287 pts/tile (−69 pts/tile)",
+      "sub": "Ron rate 3.14% vs. 3.78% · −59 pts Throne · −50 pts Jade"
+    }
+  },
+  "chart": {
+    "slide_title": "Holding the Aka 5 in Your Own Hand Gives a Real −50 to −69 pts/Tile Sotogawa Discount",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "218 vs 287 pts",
+        "delta": "−69 pts/tile (3.14% vs 3.78%)",
+        "delta_good": true,
+        "sub": "n = 27,322 / 11,506 · 95% CI [−99, −40]"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "248 vs 307 pts",
+        "delta": "−59 pts/tile (3.61% vs 4.02%)",
+        "delta_good": true,
+        "sub": "n = 46,964 / 19,316 · 95% CI [−83, −35]"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "254 vs 304 pts",
+        "delta": "−50 pts/tile (3.61% vs 3.91%)",
+        "delta_good": true,
+        "sub": "n = 180,018 / 72,761 · 95% CI [−63, −38]"
+      }
+    ],
+    "svg": {
+      "title": "Expected Point Loss per Cut (pts/tile) on Early 4/6 Sotogawa 3/7: Holding Aka 5 vs. Ordinary 5",
+      "x_max": 340,
+      "x_ticks": [
+        0,
+        50,
+        100,
+        150,
+        200,
+        250,
+        300
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "Holding Ordinary 5 / Aka 5 Live (Trap 7p)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Holding Aka 5 (0m/0p/0s) in Hand (Recommended 7s)",
+          "color": "#34D399"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 27.3k / 11.5k · Ron 3.14% vs. 3.78%",
+          "rows": [
+            {
+              "label": "Aka 5 Live (7p)",
+              "value": 287,
+              "display": "287 pts",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Holding Aka 5 (7s)",
+              "value": 218,
+              "display": "218 pts",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−69 pts/tile",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 47.0k / 19.3k · Ron 3.61% vs. 4.02%",
+          "rows": [
+            {
+              "label": "Aka 5 Live",
+              "value": 307,
+              "display": "307 pts",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Holding Aka 5",
+              "value": 248,
+              "display": "248 pts",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−59 pts/tile",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 180.0k / 72.8k · Ron 3.61% vs. 3.91%",
+          "rows": [
+            {
+              "label": "Aka 5 Live",
+              "value": 304,
+              "display": "304 pts",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Holding Aka 5",
+              "value": 254,
+              "display": "254 pts",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−50 pts/tile",
+              "tag_color": "#34D399"
+            }
+          ]
+        }
+      ],
+      "footnote": "Two compounding effects: holding 0s denies Riichi +1 aka han on any 56s hit and reduces the odds Riichi kept a 56s shape around 0s (and here 5p is regular dora too)."
+    },
+    "controls": "2024 matched comparison on early 4/6 tedashi sotogawa 3/7, comparing holding the suit's aka 5 (0m/0p/0s) vs. an ordinary 5 while aka 5 is still live.",
+    "table_rule": "When breaking a tie between two early sotogawa 3/7 tiles, always cut the suit where you hold the aka 5 (0m/0p/0s), saving 50–69 pts/tile across all 3 rooms.",
+    "caveat": "This is a clean tiebreaker between comparable sotogawa tiles: don't let holding 0s override a much stronger structural clue like suji or genbutsu.",
+    "provenance": "Source: replay-census.json (sotoRed.stock-window) · 2024 standard 4-player games."
+  },
+  "cheatsheet": {
+    "rule": "Sotogawa 3/7 tiebreaker: cut the suit where you hold 0m/0p/0s (−50 to −69 pts/tile).",
+    "metric": "218 vs 287 pts/tile Houou (−69 pts)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "7s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        13000,
+        -6000,
+        -3000,
+        -3000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "N",
+          "winner_role": "toimen",
+          "target_seat": 0,
+          "target_wind": "N",
+          "target_role": "toimen",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "2m",
+          "winning_turn": 13,
+          "winning_shape": "Kanchan",
+          "han": 7,
+          "fu": 30,
+          "base_hand_points": 12000,
+          "actual_payment_received": 13000,
+          "yaku_names": [
+            "riichi",
+            "tsumo",
+            "dora",
+            "akadora",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "4p"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:7s)",
+        "T(S3:1m)",
+        "D(S3:3p)",
+        "T(S0:9m)",
+        "D(S0:9m_)",
+        "T(S1:4m)",
+        "D(S1:9s)",
+        "T(S2:3s)",
+        "D(S2:7s)",
+        "T(S3:1s)",
+        "D(S3:1s_)",
+        "T(S0:1p)"
+      ]
+    },
+    "legacy_id": "WWYD-49",
+    "legacy_file": "q49_holding_aka5_sotogawa_discount.json"
+  }
+}

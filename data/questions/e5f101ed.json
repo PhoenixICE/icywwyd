@@ -1,0 +1,754 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "e5f101ed",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "Open Ittsu Warning: Avoid Unseen 789 (7s)",
+    "category": "DEFENSE · OPEN ITTSU",
+    "finding_ref": "standard-theories.json (Open Ittsu) · 2022–2025 · Rooms reported strictly separately.",
+    "stat_family": "def_open_ittsu_missing_seq",
+    "difficulty": "medium",
+    "difficulty_score": 58,
+    "difficulty_reason": "The needed Ittsu sequence ranks (789, 7s) deal in 3.61%–4.02% vs 0.97%–1.01% for 3m in another suit."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022011007gm-00a9-0000-0def3b21",
+    "date": "2022-01-10",
+    "round_index": 1,
+    "event_index": 46,
+    "log_url": "https://tenhou.net/0/?log=2022011007gm-00a9-0000-0def3b21"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 1,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 3,
+      "turn": 6,
+      "live_wall_remaining": 48,
+      "dora_indicators": [
+        "S"
+      ],
+      "dora_tiles": [
+        "W"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 31800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "6m",
+          "0p",
+          "7p",
+          "5s",
+          "6s",
+          "6s",
+          "E",
+          "E",
+          "N",
+          "N",
+          "F",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1p",
+          "2p",
+          "3p",
+          "3p",
+          "5p",
+          "5p",
+          "6p",
+          "8p",
+          "8p",
+          "9p",
+          "E",
+          "N",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 2
+          },
+          {
+            "turn": 3,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 2
+          },
+          {
+            "turn": 4,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "5m",
+          "7m",
+          "8s",
+          "9s",
+          "W",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Chi",
+            "tiles": [
+              "1s",
+              "2s",
+              "3s"
+            ],
+            "called_tile": "2s",
+            "from_seat": 1
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "4s",
+              "0s",
+              "6s"
+            ],
+            "called_tile": "4s",
+            "from_seat": 1
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 18200,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "6m",
+          "6m",
+          "7m",
+          "7m",
+          "5p",
+          "2s",
+          "2s",
+          "7s",
+          "7s",
+          "F",
+          "F",
+          "C"
+        ],
+        "drawn_tile": "C",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1, 1 Honba (Turn 6, 48 left). Player (North, rank 4, 18,200) is 1-shanten with dora West.",
+      "Kamicha (West) is open with Chi 1s2s3s + Chi 4s0s6s.",
+      "Comparing 3m, 7s, 4m, which discard gives the lowest deal-in risk here?"
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "CHECK SAME-SUIT OPEN MELDS"
+    },
+    "guided_hint": "Inspect Kamicha's two open sequences in the same suit to read the needed block.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "3m",
+        "title": "Discard 3m",
+        "subtitle": "stale pass before kamicha tedashi",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "7s",
+        "title": "Discard 7s",
+        "subtitle": "2 in hand",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "4m",
+        "title": "Discard 4m",
+        "subtitle": "musuji (3 live)",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Discard 3m",
+    "verdict_sub": "The needed Ittsu sequence ranks (789, 7s) deal in 3.61%–4.02% vs 0.97%–1.01% for 3m in another suit.",
+    "trap_label": "B (7s): higher-risk choice compared with A (3m).",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "meld_index": 1,
+        "title": "Kamicha's Open Melds & Threat Signal",
+        "body": "The needed Ittsu sequence ranks (789, 7s) deal in 3.61%–4.02% vs 0.97%–1.01% for 3m in another suit."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "3m",
+        "title": "A (3m) Is the Lowest-Risk Cut",
+        "body": "A (3m) is the recommended cut here, beating Option B (7s: 2 in hand), Option C (4m: musuji (3 live))."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "7s",
+        "title": "Why B (7s) Loses to A",
+        "body": "Cutting B (7s) carries higher risk (2 in hand) compared with A (3m)."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the actual replay, Player cut 5p. Player later won by Ron off Shimocha (Riichi / Ippatsu / Chiitoi / Dora / Ura-dora, 16,000 Baiman).",
+    "stat_preview": {
+      "headline": "Houou Open Ittsu: 3.66% (Needed Seq) vs. 1.01% (Other Suit)",
+      "sub": "+2.65 pp (n = 793 pairs) · Unseen 789 = 4.48% vs 0.75%"
+    }
+  },
+  "chart": {
+    "slide_title": "Open Ittsu Warning: Needed Sequence Raises Risk 3.6× (3.66% vs. 1.01%)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "1.01% vs 3.66%",
+        "delta": "−2.65 pp (Other Suit)",
+        "delta_good": true,
+        "sub": "n = 793 pairs · Unseen 789: 4.48%"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "1.00% vs 4.02%",
+        "delta": "−3.01 pp (Other Suit)",
+        "delta_good": true,
+        "sub": "n = 896 pairs · Unseen 123: 5.52%"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "0.97% vs 3.61%",
+        "delta": "−2.64 pp (Other Suit)",
+        "delta_good": true,
+        "sub": "n = 3,298 pairs · Unseen 123: 4.14%"
+      }
+    ],
+    "svg": {
+      "title": "Open 2-Sequence Ittsu Deal-In Rate (%): Needed Ranks vs. Other Suit",
+      "x_max": 5,
+      "x_ticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Other Suit (Recommended)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Needed Ittsu Sequence Ranks",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 793 matched pairs",
+          "rows": [
+            {
+              "label": "Same Rank in Other Suit",
+              "value": 1.01,
+              "display": "1.01%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.6× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Needed Ittsu Sequence",
+              "value": 3.66,
+              "display": "3.66%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 896 matched pairs",
+          "rows": [
+            {
+              "label": "Same Rank in Other Suit",
+              "value": 1,
+              "display": "1.00%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "4.0× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Needed Ittsu Sequence",
+              "value": 4.02,
+              "display": "4.02%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 3,298 matched pairs",
+          "rows": [
+            {
+              "label": "Same Rank in Other Suit",
+              "value": 0.97,
+              "display": "0.97%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.7× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Needed Ittsu Sequence",
+              "value": 3.61,
+              "display": "3.61%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "footnote": "Already-called ranks in the Ittsu suit show no extra risk (1.72% vs 2.66% Houou); the danger stays on the needed 3-tile block."
+    },
+    "controls": "Matched rank, held and table copies, suji, and kabe status across suits; without dora, aka 5, or genbutsu.",
+    "table_rule": "Two open sequences in the same suit (123+456, 123+789, or 456+789) signal Ittsu: avoid the needed ranks (3.61%–4.02%) and cut another suit (0.97%–1.01%).",
+    "caveat": "Already-called ranks in that suit do not carry the extra Ittsu risk.",
+    "provenance": "Source: standard-theories.json (Open Ittsu) · 2022–2025 · Rooms reported strictly separately."
+  },
+  "cheatsheet": {
+    "rule": "When an open caller holds two Ittsu sequences (e.g. 123 + 789), the needed block rises 3.6x (3.66% vs 1.01%).",
+    "metric": "3.66% vs 1.01% Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "3m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 2,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha",
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "F",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "C",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "5p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -16300,
+        0,
+        0,
+        17300
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "N",
+          "winner_role": "player",
+          "target_seat": 0,
+          "target_wind": "E",
+          "target_role": "shimocha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "W",
+          "winning_turn": 12,
+          "winning_shape": "Chiitoitsu",
+          "han": 8,
+          "fu": 25,
+          "base_hand_points": 16000,
+          "actual_payment_received": 17300,
+          "deal_in_payment": 16300,
+          "yaku_names": [
+            "riichi",
+            "ippatsu",
+            "chiitoitsu",
+            "dora",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "6s"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S3:5p)",
+        "T(S0:4p)",
+        "D(S0:7p)",
+        "Chi(S1<-S0:7p)",
+        "D(S1:E)",
+        "Pon(S0<-S1:E)",
+        "D(S0:F)",
+        "T(S1:S)",
+        "D(S1:F)",
+        "T(S2:1m)",
+        "D(S2:P)",
+        "T(S3:7p)"
+      ]
+    },
+    "legacy_id": "WWYD-336",
+    "legacy_file": "q336_open_ittsu_missing_seq.json"
+  }
+}

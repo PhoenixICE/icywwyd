@@ -1,0 +1,837 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "7be7da37",
+  "meta": {
+    "title": "The \"Extra Self-Copy\" Smaller-Push Trap",
+    "category": "1-SHANTEN · SMALLER PUSH",
+    "section": "Push/Fold Judgement",
+    "finding_ref": "Catalog Offense #8 (smallerPush.stock)",
+    "stat_family": "smaller_push_1shanten",
+    "difficulty": "hard",
+    "difficulty_score": 72,
+    "difficulty_reason": "Three-way 1-shanten push/fold tradeoff from 4th: cutting 3s for 2 self-copies only saves -0.84 pp and gives up 3 ukeire compared to 7m."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2025011916gm-00a9-0000-059bb962",
+    "date": "2025-01-19",
+    "round_index": 10,
+    "event_index": 62,
+    "log_url": "https://tenhou.net/0/?log=2025011916gm-00a9-0000-059bb962"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 2,
+      "round_label": "South 2",
+      "honba": 2,
+      "riichi_sticks": 1,
+      "dealer_seat": 1,
+      "player_seat": 3,
+      "turn": 8,
+      "live_wall_remaining": 39,
+      "dora_indicators": [
+        "9m"
+      ],
+      "dora_tiles": [
+        "1m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 32900,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "8m",
+          "2p",
+          "3p",
+          "4p",
+          "6p",
+          "7p",
+          "3s",
+          "5s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 43800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "4m",
+          "6m",
+          "7m",
+          "8p",
+          "9p",
+          "0s",
+          "6s",
+          "8s",
+          "9s",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "5s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 14200,
+        "rank": 3,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 8,
+          "declaration_tile": "3p",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "3m",
+          "4m",
+          "5m",
+          "2p",
+          "3p",
+          "4p",
+          "2s",
+          "2s",
+          "5s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "4s",
+          "7s"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 8100,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "4m",
+          "5m",
+          "6m",
+          "7m",
+          "5p",
+          "6p",
+          "2s",
+          "3s",
+          "3s",
+          "6s",
+          "7s",
+          "8s"
+        ],
+        "drawn_tile": "4m",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 2, 2 Honba, Turn 8 (39 left). Deep in 4th (8,100) with Dora 1m ×2, Player draws 4m against Kamicha's Ippatsu-live Riichi (*3p).",
+      "Genbutsu 8s drops to 2-shanten. Compare two 1-shanten pushes at the exact same rank distance from 5 (7 vs 3), both with 1 unrestricted ryanmen (zero suji/kabe/one-chance on either):",
+      "Cut single 7m (15 ukeire, 1 self-copy) vs. cut pair-tile 3s (12 ukeire, −3 ukeire, 2 self-copies so \"slightly safer vs shanpon/tanki\"). Which cut wins?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "7m (15 UKE · 1 COPY) VS 3s (12 UKE · 2 COPIES): SAME RYANMEN"
+    },
+    "guided_hint": "Neither 7m nor 3s is suji, kabe, or one-chance: both face 1 full live ryanmen. How much deal-in risk do extra self-copies alone actually save?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Cut pair-tile 3s (12 ukeire)",
+        "subtitle": "−3 ukeire · \"safer\" with 2 self-copies",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "8s",
+        "title": "Fold genbutsu 8s",
+        "subtitle": "Give up 2-Dora double-ryanmen from 8,100 in 4th",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "7m",
+        "title": "Keep max ukeire: cut 7m (15 ukeire)",
+        "subtitle": "1 ryanmen dir · keeps full 15-tile speed",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "C: Discard 7m (Keep Full 15 Ukeire)",
+    "verdict_sub": "Same ryanmen directions + extra self-copies saves only −0.84 pp (8.68% → 7.84%), not worth losing 3 ukeire.",
+    "trap_label": "A (Cut pair-tile 3s): gives up 3 ukeire (15 → 12) for a −0.84 pp safety gain.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "7m",
+        "title": "Self-Copies Alone Barely Move Deal-In Risk (−0.64 to −0.84 pp)",
+        "body": "Unlike suji/kabe/one-chance (−5.75 pp), cutting a musuji with extra self-copies but the same live ryanmen only reduces deal-in from 8.68% → 7.84% in Houou (n=26,137), 8.76% → 7.93% Throne, and 8.65% → 8.01% Jade."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "3s",
+        "title": "Cutting 3s Gives Up 3 Improving Draws (15 → 12)",
+        "body": "Holding 2s 3s 3s keeps 1m (1) + 3s (2) as extra tenpai draws alongside 1s/4s/4p/7p (15 ukeire total). Breaking 3s loses 3 draws while still exposing Player to Kamicha's full 4s5s → 3s–6s ryanmen."
+      },
+      {
+        "pin": 3,
+        "seat": "kamicha",
+        "pond_index": 7,
+        "title": "Why C (7m) Beats Both A (3s) and B (Fold 8s)",
+        "body": "C (7m) has only 1 ryanmen direction (56m, not 89m) while keeping full 15-tile speed (1m, 4p, 7p, 1s, 4s) for a 2-Dora comeback hand from 8,100 in 4th: far better than A (3s, −3 ukeire for −0.84 pp) and B (Fold genbutsu 8s, which drops a 2-Dora double-ryanmen 1-shanten to 2-shanten in deep 4th)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 2,
+        "role_tag": "KAMICHA · SOUTH · RIICHI #1 (IPPATSU LIVE)",
+        "wait_label": "RYANMEN WAIT",
+        "value_badge": "7m passes. Player draws 1s next turn & declares Chase Riichi"
+      }
+    ],
+    "outcome_text": "Player avoided the self-copy trap, kept all 15 ukeire by pushing 7m, drew 1s on the very next turn to declare Chase Riichi on 4p–7p, and won by Ron on Kamicha's 7p for 7,700 pts (Riichi, Pinfu, Dora 1m ×2) to climb back into the game.",
+    "stat_preview": {
+      "headline": "Extra Self-Copies Only (Same Ryanmen): Deal-In 8.68% → 7.84% (−0.84 pp Houou)",
+      "sub": "2024 actual play (self-copies only): Houou Won −0.81 pp / All deal-ins −1.15 pp (vs −6.19 pp for ryanmen protection)"
+    }
+  },
+  "chart": {
+    "slide_title": "Self-Copies Trap: -0.6 to -0.8 pp Risk Cut vs. -0.8 to -3.0 pp Win Loss",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "−0.84 pp (8.68→7.84%)",
+        "delta": "2024 Play: Won −0.81 · All DI −1.15 pp",
+        "delta_good": false,
+        "sub": "Same-hand n=26,137 · 2024 stock Paid now −2.27 pp (route −6.11)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "−0.83 pp (8.76→7.93%)",
+        "delta": "2024 Play: Won −2.66 · Paid now −3.04",
+        "delta_good": false,
+        "sub": "Same-hand n=22,271 · 2024 stock All DI −6.46 pp (route −9.35)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "−0.64 pp (8.65→8.01%)",
+        "delta": "2024 Play: Won −3.02 · All DI −3.57 pp",
+        "delta_good": false,
+        "sub": "Same-hand n=96,622 · 2024 stock Paid now −3.93 pp (route −6.22)"
+      }
+    ],
+    "svg": {
+      "title": "Self-Copies Only (−1..3 Ukeire, Same Ryanmen): Same-Hand Deal-In Cut vs. 2024 Actual Play (Won / Paid Now / All Deal-Ins)",
+      "x_max": 7.5,
+      "x_ticks": [
+        0,
+        1.5,
+        3,
+        4.5,
+        6,
+        7.5
+      ],
+      "unit": " pp",
+      "legend": [
+        {
+          "label": "Ryanmen Protection Saved (Worth It)",
+          "color": "#34D399"
+        },
+        {
+          "label": "Self-Copies Only: Deal-In Reduced (|pp|)",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "Self-Copies Only: Actual Win Rate Lost (|pp|)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Same-Hand Immediate Deal-In Saved (2022–2026 Pooled)",
+          "subtitle": "Ryanmen protection (n=59.6k / 50.5k / 221.6k) vs. Self-copies only (n=26.1k / 22.3k / 96.6k)",
+          "rows": [
+            {
+              "label": "Houou · Ryanmen Protection",
+              "value": 5.75,
+              "display": "−5.75 pp",
+              "color": "#34D399",
+              "bold": true
+            },
+            {
+              "label": "Houou · Self-Copies Only (3s here)",
+              "value": 0.84,
+              "display": "−0.84 pp",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": true,
+              "tag": "7× smaller",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Jade · Self-Copies Only",
+              "value": 0.64,
+              "display": "−0.64 pp",
+              "color": "#F87171",
+              "tag": "9× smaller vs −5.70",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "2024 Actual Play (Self-Copies Only · Balanced): Win Lost vs. Deal-In Saved",
+          "subtitle": "Houou n=1,088/681 · Throne n=1,747/1,250 · Jade n=4,986/4,449 (smallerPush.actual.stock)",
+          "rows": [
+            {
+              "label": "Houou · Won Lost (9.08→8.27%)",
+              "value": 0.81,
+              "display": "−0.81 pp",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Houou · Paid Now / All Deal-Ins",
+              "value": 1.15,
+              "display": "−1.15 pp",
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "Paid now −2.27 · CI spans 0",
+              "tag_color": "#F59E0B"
+            },
+            {
+              "label": "Jade · Won Lost (10.31→7.29%)",
+              "value": 3.02,
+              "display": "−3.02 pp",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Jade · Paid Now / All Deal-Ins",
+              "value": 3.57,
+              "display": "−3.57 pp",
+              "color": "#38BDF8",
+              "bold": true,
+              "tag": "Paid now −3.93 (~1:1 vs Won)",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Actual play confirms it: in Houou 2024, self-copy cuts saved just −1.15 pp all deal-ins (95% CI [−7.25, +4.95]) and in Jade lost −3.02 pp wins for only −3.57 pp deal-ins (vs −7.18 pp on ryanmen protection)."
+    },
+    "controls": "2022–2026 closed 1-shanten vs 1 Riichi where the narrower push (−1..3 ukeire) faces the same live ryanmen waits and only has extra visible copies of the discard itself.",
+    "table_rule": "Only sacrifice 1–3 ukeire on 1-shanten when the safer tile actually removes a ryanmen wait (suji, kabe, or one-chance). Extra self-copies alone save under 1% and are not worth slowing down.",
+    "caveat": "When two cuts have equal ukeire and equal ryanmen directions (no ukeire lost), then extra self-copies are a free tiebreaker.",
+    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (smallerPush.paired.stock & smallerPush.actual.stock) · 2022–2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "1-shanten push: never give up 2–3 ukeire just for extra self-copies (same ryanmen).",
+    "metric": "Only −0.64 to −0.84 pp saved (7× less)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1m",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "kamicha"
+        ]
+      },
+      {
+        "tile": "8s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "7m",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        -8300,
+        10300
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "W",
+          "winner_role": "player",
+          "target_seat": 2,
+          "target_wind": "S",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "7p",
+          "winning_turn": 11,
+          "winning_shape": "Ryanmen",
+          "han": 4,
+          "fu": 30,
+          "base_hand_points": 7700,
+          "actual_payment_received": 10300,
+          "deal_in_payment": 8300,
+          "yaku_names": [
+            "riichi",
+            "pinfu",
+            "dora"
+          ],
+          "ura_indicators": [
+            "7m"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S3:7m)",
+        "T(S0:6m)",
+        "D(S0:7m)",
+        "T(S1:4s)",
+        "D(S1:8s)",
+        "T(S2:1s)",
+        "D(S2:1s_)",
+        "T(S3:1s)",
+        "Reach(S3)",
+        "D(S3:3s)",
+        "ReachAccepted(S3)",
+        "T(S0:1p)"
+      ]
+    },
+    "legacy_id": "WWYD-71",
+    "legacy_file": "q71_smaller_push_self_copy_trap.json"
+  }
+}

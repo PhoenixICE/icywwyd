@@ -2,20 +2,20 @@
 
 Interactive 558-question empirical Riichi Mahjong What Would You Do? study deck backed by Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade data.
 
-## Repository Layout (PR-Friendly JSON Architecture)
+## Repository Layout (PR-Friendly Permanent-ID JSON Architecture)
 
 All questions, charts, and reference statistics live in standalone JSON files loaded dynamically by the browser, so fixing a mistake or updating a stat only touches a single small JSON file with no build step required:
 
 - `index.html`, `styles.css`, `app.js`: Lightweight viewer shell, styling, and runtime renderer.
-- `data/questions/q*.json`: One standalone JSON file per WWYD question (board state, options, hidden reveal, spotlights, replay outcome, and 3-room chart data).
+- `data/questions/<id>.json`: One standalone JSON file per WWYD question named by its **permanent 8-character hex ID** (e.g. `data/questions/f6b326fa.json`). Permanent IDs are derived from the replay state and are **never** tied to question order (`WWYD #01`..`#558`).
+- `data/deck.json`: Deck manifest, title/front-page settings, glossary slides, and the **explicit ordering array** (`questions` / `question_index`). Reordering questions only touches `deck.json` and never renames question files or breaks permalinks (`#q=<id>`).
 - `data/reference_stats.json`: All stats shown in the `[R]` Quick Reference modal and Risk Reference slide (Discard Risk table, 3-Band Calibration, Baseline Defense Ladder, Wait Win-Rates, and Statistical Key).
-- `data/deck.json`: Deck manifest, title/front-page settings, glossary slides, section order, and question index.
 - `assets/tiles/*.png`: AMOS MAX Riichi Mahjong tile sprites.
 
 ## Fixing a Question or Stat via Pull Request
 
-1. Find the question file in `data/questions/` (or reference stats in `data/reference_stats.json`).
-2. Edit the JSON directly and open a Pull Request. Changes take effect immediately when merged; no HTML rebuild is needed.
+1. Copy the permanent 8-character ID shown in the top-right badge of any slide (e.g. `ID f6b326fa`) or from the URL (`#q=f6b326fa`).
+2. Edit `data/questions/<id>.json` (or `data/reference_stats.json`) directly and open a Pull Request. Changes take effect immediately when merged; no HTML rebuild is needed.
 
 ## Running Locally
 

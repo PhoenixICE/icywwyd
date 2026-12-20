@@ -1,0 +1,711 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "c5828c13",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Ura-Suji Split: 1 Rank Away Beats 4 Ranks Away (8p Over 5p)",
+    "category": "URA-SUJI · 1 RANK VS 4 RANKS AWAY",
+    "finding_ref": "standard-theories.json · ura-suji 1 vs 4 ranks away",
+    "stat_family": "dr_urasuji_near_vs_far",
+    "difficulty": "medium",
+    "difficulty_score": 53,
+    "difficulty_reason": "Textbook ura-suji gives equal risk to both ends, yet 1 rank away (8p, 8.01% Houou) is 3.35 pp safer than 4 ranks away (5p, 11.37% Houou)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010216gm-00a9-0000-ad8d7fdd",
+    "date": "2022-01-02",
+    "round_index": 5,
+    "event_index": 54,
+    "log_url": "https://tenhou.net/0/?log=2022010216gm-00a9-0000-ad8d7fdd"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 2,
+      "round_label": "South 2",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 1,
+      "player_seat": 3,
+      "turn": 7,
+      "live_wall_remaining": 45,
+      "dora_indicators": [
+        "6m"
+      ],
+      "dora_tiles": [
+        "7m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 18100,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "5m",
+          "5m",
+          "6m",
+          "7m",
+          "1p",
+          "1p",
+          "0p",
+          "6s",
+          "8s",
+          "F",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 20600,
+        "rank": 3,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 7,
+          "declaration_tile": "1p",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "3p",
+          "3p",
+          "6p",
+          "7p",
+          "1s",
+          "2s",
+          "3s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "0m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "5p",
+          "8p"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 32400,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "7m",
+          "8m",
+          "8m",
+          "9m",
+          "9m",
+          "4p",
+          "5p",
+          "1s",
+          "3s",
+          "5s",
+          "6s",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 7,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 27900,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "2p",
+          "5p",
+          "5p",
+          "6p",
+          "7p",
+          "8p"
+        ],
+        "drawn_tile": "2p",
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "P",
+              "P",
+              "P"
+            ],
+            "called_tile": "P",
+            "from_seat": 2
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "3m",
+              "4m",
+              "5m"
+            ],
+            "called_tile": "3m",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 2, 0 Honba, Turn 7 (45 live tiles left). Player (West, 2nd, 27,900) is closed tenpai with no genbutsu, no suji, and no safe honors against Toimen's Turn-7 Ippatsu Riichi (tedashi *1p).",
+      "Toimen cut 9p tedashi on Turn 4, leaving both 8p (1 rank away, 2 out) and 5p (4 ranks away, 2 out) on opposite ends of the same Pinzu line. Both are non-dora (Dora is 7m).",
+      "Both 8p and 5p keep 1-shanten. Which ura-suji end is safer?"
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "URA-SUJI FROM 9p: 1 VS 4 RANKS AWAY"
+    },
+    "guided_hint": "Both 8p and 5p sit on the same ura-suji ryanmen, yet proximity to 9p blocks one end far more than the other.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "8p",
+        "title": "Discard 8p",
+        "subtitle": "1 rank from tedashi 9p (2 out, 2 live)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "5p",
+        "title": "Discard 5p",
+        "subtitle": "4 ranks from tedashi 9p (2 out, 2 live)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Discard 8p",
+    "verdict_sub": "1 rank from 9p (8p) is 8.01% Houou (below baseline), while 4 ranks away (B: 5p) hits 11.37% (+3.35 pp).",
+    "trap_label": "B (5p, 4 ranks from 9p): 11.37% Houou vs 8.01% on 1-rank 8p",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 3,
+        "title": "Tedashi 9p Sets Opposite Ura-Suji Risks",
+        "body": "After tedashi 9p, 1 rank away (8p) drops to 8.01% Houou (8.41% Throne, 8.77% Jade), whereas 4 ranks away (B: 5p) stays at 11.37%."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "8p",
+        "title": "Cut 1-Rank 8p Over 4-Rank 5p",
+        "body": "Never read ura-suji ends as symmetric: 1 rank from the cut tile beats 4 ranks away by 2.5-3.4 pp."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "TOIMEN · EAST · RIICHI #1",
+        "wait_label": "TWO-TILE WAIT (5p-8p)",
+        "value_badge": "Riichi closed hand"
+      }
+    ],
+    "outcome_text": "In the real game, Player discarded 1m and passed cleanly. The hand ended in an Exhaustive Draw.",
+    "stat_preview": {
+      "headline": "Ura-Suji: 1 Rank Away 8.01% vs 4 Ranks Away 11.37% (Houou)",
+      "sub": "-3.35 pp Houou (-2.55 pp Throne, -2.46 pp Jade)"
+    }
+  },
+  "chart": {
+    "slide_title": "Ura-Suji Is Split: 1 Rank Away Beats 4 Ranks Away Across All 3 Rooms",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "8.01% vs 11.37%",
+        "delta": "-3.36 pp safer",
+        "delta_good": true,
+        "sub": "n = 13,831 matched pairs"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "8.41% vs 10.96%",
+        "delta": "-2.55 pp safer",
+        "delta_good": true,
+        "sub": "n = 13,739 matched pairs"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "8.77% vs 11.23%",
+        "delta": "-2.46 pp safer",
+        "delta_good": true,
+        "sub": "n = 60,261 matched pairs"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Rate (%): 1 Rank From Tedashi vs. 4 Ranks From Tedashi",
+      "x_max": 14,
+      "x_ticks": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "1 Rank Away",
+          "color": "#34D399"
+        },
+        {
+          "label": "4 Ranks Away",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "2022-2025 Houou (n = 13,831)",
+          "rows": [
+            {
+              "label": "1 Rank Away",
+              "value": 8.01,
+              "display": "8.01%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "4 Ranks Away",
+              "value": 11.37,
+              "display": "11.37%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+3.36 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "2022-2025 Throne (n = 13,739)",
+          "rows": [
+            {
+              "label": "1 Rank Away",
+              "value": 8.41,
+              "display": "8.41%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "4 Ranks Away",
+              "value": 10.96,
+              "display": "10.96%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+2.55 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "2022-2025 Jade (n = 60,261)",
+          "rows": [
+            {
+              "label": "1 Rank Away",
+              "value": 8.77,
+              "display": "8.77%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "4 Ranks Away",
+              "value": 11.23,
+              "display": "11.23%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+2.46 pp",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Consistent across Houou, Throne, and Jade (8.01% vs 11.37% in Houou)."
+    },
+    "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
+    "table_rule": "On any ura-suji pair (e.g. 2-5 after 1 or 6), cut the tile 1 rank from the tedashi rather than 4 ranks away.",
+    "caveat": "Compared to neither cut, 1 rank away is -2.09 pp safer than baseline (6.76% vs 8.86%), whereas 4 ranks away before Riichi rises +1.82 pp (11.37% vs 9.55%).",
+    "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
+  },
+  "cheatsheet": {
+    "rule": "Ura-suji split: 1 rank from tedashi (8.01%) beats 4 ranks away (11.37%).",
+    "metric": "8.01% vs 11.37% Houou (-3.35 pp)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "1m",
+          "5p"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "1m",
+        "tsumogiri": false
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        1500,
+        1500,
+        -1500,
+        -1500
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "D(S3:1m)",
+        "T(S0:4s)",
+        "D(S0:1p)",
+        "T(S1:7s)",
+        "D(S1:7s_)",
+        "T(S2:7s)",
+        "D(S2:1s)",
+        "T(S3:0s)",
+        "D(S3:1m)",
+        "T(S0:3s)",
+        "D(S0:1p)",
+        "T(S1:6s)"
+      ]
+    },
+    "legacy_id": "WWYD-237",
+    "legacy_file": "q237_urasuji_1away_vs_4away_8p_vs_5p.json"
+  }
+}

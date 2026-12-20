@@ -1,0 +1,705 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "9852ce68",
+  "meta": {
+    "section": "Riichi vs Dama",
+    "title": "Dealer 0-Yaku Ryanmen vs. Child Riichi (T9): Chase Riichi Beats Dama & Fold",
+    "category": "RIICHI VS DAMA · DEALER CHASE VS CHILD",
+    "finding_ref": "PF_H5 (Dealer vs Child | GoodWait: +2,389 vs +1,406 EV)",
+    "stat_family": "rd_dealer_chase_vs_child",
+    "difficulty": "easy",
+    "difficulty_score": 28,
+    "difficulty_reason": "East 1 Turn 9 Dealer 6-live 1m/4m ryanmen (0 Ron yaku) vs Child Shimocha Riichi (R@T6): Chase Riichi unlocks Ron + renchan (+2,389 EV vs +1,406 Dama)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010114gm-00a9-0000-68435ac8",
+    "date": "2022-01-01",
+    "round_index": 0,
+    "event_index": 66,
+    "log_url": "https://tenhou.net/0/?log=2022010114gm-00a9-0000-68435ac8"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 1,
+      "round_label": "East 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 9,
+      "live_wall_remaining": 37,
+      "dora_indicators": [
+        "4m"
+      ],
+      "dora_tiles": [
+        "5m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "6m",
+          "4p",
+          "5p",
+          "5p",
+          "6p",
+          "6p",
+          "7p",
+          "6s",
+          "7s",
+          "8s",
+          "F",
+          "F"
+        ],
+        "drawn_tile": "5p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24000,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 6,
+          "declaration_tile": "0m",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "2p",
+          "2p",
+          "6s",
+          "7s",
+          "7s",
+          "8s",
+          "8s",
+          "E",
+          "E",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "5s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "0m",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "6s",
+          "9s"
+        ]
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "7m",
+          "8m",
+          "9m",
+          "2p",
+          "4p",
+          "4p",
+          "4p",
+          "1s",
+          "3s",
+          "3s",
+          "4s",
+          "5s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "1p",
+          "0p",
+          "5p",
+          "3s",
+          "3s",
+          "4s",
+          "6s",
+          "8s",
+          "9s",
+          "E",
+          "F",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 4,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 1, 1 Riichi stick (Turn 9, 37 left). Player is Dealer at 25,000 (Shimocha at 24,000 declared Child Riichi on Turn 6) and draws 5p with Dora 5m.",
+      "Cutting 6m leaves a 6-live 1m/4m ryanmen (Dora 5m wait) with 0 Ron yaku (500-all Tsumo only in Dama; 2,000-7,700+ Ron in Chase Riichi).",
+      "As East 1 Dealer against a Child Riichi, should you declare Chase Riichi cutting 6m or stay Dama?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "DEALER E1 vs CHILD RIICHI · 6-LIVE 1m/4m · 0 RON YAKU"
+    },
+    "guided_hint": "Check why 0 Ron yaku Dama gives up Dealer Chase EV (+2,389 EV) on a 6-live ryanmen at Turn 9.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "6m",
+        "title": "Cut 6m & Declare Chase Riichi",
+        "subtitle": "1m/4m (6 live) · unlocks Ron & +2,389 Dealer Chase EV",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "6m",
+        "title": "Cut 6m & Stay Dama",
+        "subtitle": "0 Ron yaku (cuts 6m yet cannot score Ron on 1m/4m)",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 6m & Declare Chase Riichi",
+    "verdict_sub": "As East 1 Dealer holding a 6-live 1m/4m ryanmen, Chase Riichi reaches +2,389 EV in PF_H5 (vs +1,406 for Option B Dama), and Option B cannot even win by Ron on 1m or 4m after cutting 6m.",
+    "trap_label": "B (Stay Dama): cuts non-genbutsu 6m into Child Shimocha while giving up every 1m/4m Ron win",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "6m",
+        "title": "0 Ron Yaku Hurts Dama After Cutting 6m",
+        "body": "In 2m-3m-6m + 455667p + 678s + Hatsu pair, cutting 6m leaves 0 Ron yaku (Hatsu pair is not a triplet). Option B still cuts 6m while giving up every 1m/4m Ron."
+      },
+      {
+        "pin": 2,
+        "seat": "shimocha",
+        "pond_index": 5,
+        "title": "Dealer 1.5x Value + Renchan Beats Child Riichi (+2,389 EV)",
+        "body": "Against Turn 6 Child Shimocha Riichi (0m), PF_H5 (Dealer vs Child | GoodWait) gives Chase Riichi +2,389 EV (+983 over Dama and +3,857 over Fold)."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Dealer Player declared Chase Riichi cutting 6m on Turn 9 and immediately hit an Ippatsu Tsumo on 4m with Ura 1 on 8s (4 han 30 fu, 3,900-all = 11,700 + 2,000 sticks = 13,700 total).",
+    "stat_preview": {
+      "headline": "Houou Dealer Good Wait vs Child Riichi: +2,389 EV Chase vs +1,406 Dama",
+      "sub": "1.5x payout + renchan EV make Dealer ryanmen chases strongly positive across all 3 rooms"
+    }
+  },
+  "chart": {
+    "slide_title": "Dealer Good Wait vs Child Riichi: 1.5x Value + Renchan Raises Chase EV to +2,389",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "Riichi +2,389 vs Dama +1,406",
+        "delta": "Fold -1,468 EV (4th: Riichi 22% vs Dama 16.7% vs Fold 11.4%)",
+        "delta_good": true,
+        "sub": "Riichi n=47,042 · Dama n=51,217 · Fold n=6,471"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "Riichi +2,497 vs Dama +1,426",
+        "delta": "Fold -1,573 EV (4th: Riichi 21.6% vs Dama 16.7% vs Fold 11.8%)",
+        "delta_good": true,
+        "sub": "Riichi n=46,579 · Dama n=51,541 · Fold n=6,115"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "Riichi +2,280 vs Dama +1,398",
+        "delta": "Fold -1,563 non-final EV",
+        "delta_good": true,
+        "sub": "Riichi n=203,743 · Dama n=215,573 · Fold n=27,672"
+      }
+    ],
+    "svg": {
+      "title": "PF_H5 Dealer vs Child Riichi (Good Wait): Win Rate (%) & Round EV",
+      "x_max": 50,
+      "x_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Chase Riichi",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Dama / Fold",
+          "color": "#64748B"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (Dealer vs Child · 0_GoodWait)",
+          "subtitle": "Win rate vs round EV · 4th-place rate: Riichi 22% vs Dama 16.7% vs Fold 11.4%",
+          "rows": [
+            {
+              "label": "Chase Riichi",
+              "value": 41.1,
+              "display": "41.1% win (+2,389)",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "+2,389 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Stay Dama (safe exit)",
+              "value": 38.8,
+              "display": "38.8% win (+1,406)",
+              "color": "#94A3B8",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "Fold (betaori)",
+              "value": 4.3,
+              "display": "4.3% win (-1,468)",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (Dealer vs Child · 0_GoodWait)",
+          "subtitle": "Win rate vs round EV · 4th-place rate: Riichi 21.6% vs Dama 16.7% vs Fold 11.8%",
+          "rows": [
+            {
+              "label": "Chase Riichi",
+              "value": 41.4,
+              "display": "41.4% win (+2,497)",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "+2,497 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Stay Dama (safe exit)",
+              "value": 38.8,
+              "display": "38.8% win (+1,426)",
+              "color": "#94A3B8",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "Fold (betaori)",
+              "value": 4.3,
+              "display": "4.3% win (-1,573)",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (Dealer vs Child · 0_GoodWait)",
+          "subtitle": "Win rate vs round EV (non-final EV)",
+          "rows": [
+            {
+              "label": "Chase Riichi",
+              "value": 41.8,
+              "display": "41.8% win (+2,280)",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "+2,280 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Stay Dama (safe exit)",
+              "value": 39.1,
+              "display": "39.1% win (+1,398)",
+              "color": "#94A3B8",
+              "bold": false,
+              "highlight": false
+            },
+            {
+              "label": "Fold (betaori)",
+              "value": 4.7,
+              "display": "4.7% win (-1,563)",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
+            }
+          ]
+        }
+      ],
+      "footnote": "As Dealer facing Child Riichi with a good wait, Chase Riichi reaches +2,389 EV in Houou (+2,497 Throne) vs +1,406 safe Dama and -1,468 Fold."
+    },
+    "controls": "docs/new_discovery_2022_2026.json PF_H5 (Dealer vs Child Good Wait, 2022-2026): Dealer holding good-wait tenpai vs Child Riichi.",
+    "table_rule": "As Dealer in East or early South facing a Child Riichi with a ryanmen tenpai, declare Chase Riichi: 1.5x scores plus renchan EV give +2,389 EV (+983 over Dama).",
+    "caveat": "Dealer renchan advantage drops by Row 3 (Turn 12+) and ends with a narrow or large South 3/4 lead.",
+    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5) · 2022-2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "Dealer good wait vs Child Riichi (T1-12): Chase Riichi (+2,389 EV vs +1,406 Dama / -1,468 Fold).",
+    "metric": "+2,389 vs +1,406 EV (Houou)"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "6m",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        13700,
+        -3900,
+        -3900,
+        -3900
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "E",
+          "winner_role": "player",
+          "target_seat": 0,
+          "target_wind": "E",
+          "target_role": "player",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "4m",
+          "winning_turn": 10,
+          "winning_shape": "Ryanmen",
+          "han": 4,
+          "fu": 30,
+          "base_hand_points": 11700,
+          "actual_payment_received": 13700,
+          "yaku_names": [
+            "riichi",
+            "ippatsu",
+            "tsumo",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "7s"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Reach(S0)",
+        "D(S0:6m)",
+        "ReachAccepted(S0)",
+        "T(S1:7m)",
+        "D(S1:7m_)",
+        "T(S2:6m)",
+        "D(S2:2p)",
+        "T(S3:2m)",
+        "D(S3:C)",
+        "T(S0:4m)",
+        "Hora(S0<-S0:4m)"
+      ]
+    },
+    "legacy_id": "WWYD-848",
+    "legacy_file": "q848_rd_dealer_chase_vs_child_t9.json"
+  }
+}

@@ -1,0 +1,751 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "d19d73a2",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "Aka-Soba Reversal: Musuji 3 Over 1",
+    "category": "AKA 5 EVIDENCE · MUSUJI 3 VS 1",
+    "finding_ref": "Defense Family 8 (Twist 1)",
+    "stat_family": "aka5_musuji_3_vs_1",
+    "difficulty": "medium",
+    "difficulty_score": 56,
+    "difficulty_reason": "Counter-intuitive aka 5 inversion: after 0s tedashi rules out 45s ryanmen, musuji 3s (3.61%) beats terminal 1s (8.23%)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024031505gm-00a9-0000-c8dbe829",
+    "date": "2024-03-15",
+    "round_index": 8,
+    "event_index": 52,
+    "log_url": "https://tenhou.net/0/?log=2024031505gm-00a9-0000-c8dbe829"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 4,
+      "round_label": "South 4",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 3,
+      "player_seat": 0,
+      "turn": 7,
+      "live_wall_remaining": 46,
+      "dora_indicators": [
+        "9p"
+      ],
+      "dora_tiles": [
+        "1p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 18300,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "3m",
+          "7m",
+          "6p",
+          "7p",
+          "1s",
+          "3s"
+        ],
+        "drawn_tile": "7m",
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "P",
+              "P",
+              "P"
+            ],
+            "called_tile": "P",
+            "from_seat": 3
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "9s",
+              "9s",
+              "9s"
+            ],
+            "called_tile": "9s",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 39700,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "7m",
+          "7m",
+          "2p",
+          "3p",
+          "7p",
+          "8p",
+          "9p",
+          "2s",
+          "4s",
+          "6s",
+          "7s",
+          "S"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 13400,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 6,
+          "declaration_tile": "8m",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "6m",
+          "6m",
+          "6m",
+          "1p",
+          "1p",
+          "2p",
+          "3p",
+          "4p",
+          "2s",
+          "3s",
+          "8s",
+          "8s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "0s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "1s",
+          "4s"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 27600,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "0m",
+          "5m",
+          "6m",
+          "1p",
+          "2p",
+          "3p",
+          "4p",
+          "5p",
+          "6p",
+          "1s",
+          "2s",
+          "5s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 6,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 7,
+            "tile": "5s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 4 (All Last), 0 Honba, Turn 7 (46 left). Player (South, 3rd, 18,300, open Pon Wh & Pon 9s) has zero genbutsu and zero suji against Toimen (North, 4th, 13,400, Ippatsu live).",
+      "Toimen discarded aka 0s from hand on Turn 4 (the only Souzu tile in Toimen's pond) and declared Riichi with *8m on Turn 6.",
+      "Player holds both Souzu musuji tiles at equal visibility (shonpai, 3 live each): 3s vs. 1s, plus drawn 7m (adjacent to *8m). Dora is 1p."
+    ],
+    "guided_focus": {
+      "target": "toimen",
+      "tag": "0s TEDASHI (T4) -> COMPARE 3s VS 1s"
+    },
+    "guided_hint": "Every textbook ranks terminal 1s safer than musuji 3s. After an opponent discards aka 0s from hand, which shape is ruled out (45s) and which shape stays alive (23s)?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "7m",
+        "title": "Discard 7m",
+        "subtitle": "Adjacent to *8m Riichi tile, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "1s",
+        "title": "Discard 1s",
+        "subtitle": "Terminal 1 in aka 0s suit, shonpai (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Discard 3s",
+        "subtitle": "Musuji 3 in aka 0s suit, shonpai (3 live)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "C: Discard 3s",
+    "verdict_sub": "After aka 0s tedashi, musuji 3s (2.5%–3.6%) beats terminal 1s (8.2%–8.7%) by over 2×.",
+    "trap_label": "B (1s, terminal in aka 0s suit): deals into 1s–4s (5,200) · A (7m): *8m matagi (7.41% deal-in)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "toimen",
+        "pond_index": 3,
+        "title": "Aka 0s Tedashi Lowers 45s Ryanmen 29×",
+        "body": "Nobody discards aka 0s while keeping a normal 5s for 45s. So 3s ryanmen falls from 3.78% to 0.04%–0.13%, lowering musuji 3s to 2.54%–3.61%."
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "pond_index": 5,
+        "title": "Meanwhile 23s Ryanmen Needs No 5s",
+        "body": "Because Toimen couldn't hold 456s with the discarded 0s, remaining Souzu shapes skew toward 23s ryanmen, raising terminal 1s to 8.23%–8.67% (higher than normal 1s)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "3s",
+        "title": "Cut C (3s) Over Terminal B (1s) and Matagi A (7m)",
+        "body": "Cutting musuji C (3s, 2.54%–3.61%) over terminal B (1s, 8.23%–8.67%) feels backwards, yet 3s is 2.3×–3.3× safer than 1s across all 3 rooms and beats A (7m, matagi straddling tedashi *8m at 7.41% deal-in / 8.72% wait in 99,000 Balanced Games, even though 7m keeps 1-shanten)."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 2,
+        "role_tag": "TOIMEN · NORTH · RIICHI (IPPATSU)",
+        "wait_label": "RYANMEN WAIT",
+        "value_badge": "1s–4s Wait (1s deals in for 5,200; 3s passes)"
+      }
+    ],
+    "outcome_text": "Player avoided 1s (discarding 7m tsumogiri); Kamicha later dealt 1s into Toimen for 5,200 (Riichi + 2 Dora; 7,200 with sticks).",
+    "stat_preview": {
+      "headline": "After Aka 5 Tedashi: Musuji 3/7 3.61% vs. Terminal 1/9 8.23%",
+      "sub": "3/7 ryanmen falls to 0.04%–0.13%, while 1/9 rises above normal 1/9"
+    }
+  },
+  "chart": {
+    "slide_title": "After Aka 5 Tedashi, Musuji 3/7 Drops to 2.5%–3.6% While Terminal 1/9 Rises Above 8.2%",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "3/7: 3.61% vs 1/9: 8.23%",
+        "delta": "−4.62 pp (2.3× safer)",
+        "delta_good": true,
+        "sub": "3/7 n = 116,861 (base 9.26%) · 1/9 n = 19,815 (base 7.25%)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "3/7: 3.25% vs 1/9: 8.67%",
+        "delta": "−5.42 pp (2.7× safer)",
+        "delta_good": true,
+        "sub": "3/7 n = 94,008 (base 9.52%) · 1/9 n = 16,945 (base 7.11%)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "3/7: 2.54% vs 1/9: 8.32%",
+        "delta": "−5.78 pp (3.3× safer)",
+        "delta_good": true,
+        "sub": "3/7 n = 389,355 (base 9.63%) · 1/9 n = 67,688 (base 7.56%)"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Rate in the Aka 5 Suit: Musuji 3/7 vs. Musuji 1/9 (With Normal 3/7)",
+      "x_max": 11,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Aka 5 Suit Musuji 3/7 (No 45 Ryanmen)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Aka 5 Suit Musuji 1/9 (More 23 Ryanmen)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Normal-Suit Musuji 3/7",
+          "color": "#94A3B8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "2022–2026 BOARD EVIDENCE: AKA 5 SUIT COMPLETE RANK INVERSION",
+          "subtitle": "Musuji 3/7 drops ~6–7 pp while Musuji 1/9 rises +0.8 to +1.6 pp above normal 1/9",
+          "rows": [
+            {
+              "label": "Houou · Aka 5 Musuji 3/7 (3s)",
+              "value": 3.61,
+              "display": "3.61%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "2.3× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Houou · Aka 5 Musuji 1/9 (1s)",
+              "value": 8.23,
+              "display": "8.23%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+0.98 pp VS NORMAL",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "Houou · Normal Musuji 3/7",
+              "value": 9.26,
+              "display": "9.26%",
+              "color": "#94A3B8",
+              "bold": false
+            },
+            {
+              "label": "Throne · Aka 5 Musuji 3/7 (3s)",
+              "value": 3.25,
+              "display": "3.25%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "2.7× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Throne · Aka 5 Musuji 1/9 (1s)",
+              "value": 8.67,
+              "display": "8.67%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Jade · Aka 5 Musuji 3/7 (3s)",
+              "value": 2.54,
+              "display": "2.54%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "3.3× SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Jade · Aka 5 Musuji 1/9 (1s)",
+              "value": 8.32,
+              "display": "8.32%",
+              "color": "#F87171",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "footnote": "Exact wait breakdown (99,000 games): 0s → 3s true wait 3.38% (ryanmen 0.13%) vs 0s → 1s true wait 8.67% (23s ryanmen 7.07%)."
+    },
+    "controls": "2022–2026 boardEvidence.red (musuji-3/same-rank/all & musuji-1/same-rank/all), non-dora, non-genbutsu, no normal 5 cut in aka 5 suit.",
+    "table_rule": "In a suit where Riichi cut the aka 5 from hand, invert your terminal intuition: musuji 3/7 (2.5%–3.6%) beats musuji 1/9 (8.2%–8.7%).",
+    "caveat": "12 penchan still accounts for roughly half of 3/7's remaining 2.5%–3.6% risk; if 2 is also walled, 3 drops near 1%. Matagi-suji straddling a tedashi Riichi tile (like A: 7m next to *8m) averages 7.41% deal-in / 8.72% wait (99,000 Balanced Games pooled).",
+    "provenance": "Source: replay-census.json (boardEvidence.red) & mahjong_theories_report.md Sec 2c #6 · 2022–2026."
+  },
+  "cheatsheet": {
+    "rule": "After aka 5 tedashi, musuji 3/7 (2.5%–3.6%) beats terminal 1/9 (8.2%–8.7%).",
+    "metric": "3.61% vs 8.23% (2.3× safer)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "1s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "7m",
+        "tsumogiri": true
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        7200,
+        -5200
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 2,
+          "winner_wind": "N",
+          "winner_role": "toimen",
+          "target_seat": 3,
+          "target_wind": "E",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "1s",
+          "winning_turn": 13,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 40,
+          "base_hand_points": 5200,
+          "actual_payment_received": 7200,
+          "deal_in_payment": 5200,
+          "yaku_names": [
+            "riichi",
+            "dora"
+          ],
+          "ura_indicators": [
+            "6s"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:7m_)",
+        "T(S1:1p)",
+        "D(S1:7m)",
+        "T(S2:F)",
+        "D(S2:F_)",
+        "T(S3:F)",
+        "D(S3:F_)",
+        "T(S0:0p)",
+        "D(S0:3m)",
+        "T(S1:8m)",
+        "D(S1:7m)",
+        "T(S2:4m)"
+      ]
+    },
+    "legacy_id": "WWYD-23",
+    "legacy_file": "q23_aka5_musuji_3_vs_1.json"
+  }
+}

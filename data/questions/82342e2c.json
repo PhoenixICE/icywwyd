@@ -1,0 +1,937 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "82342e2c",
+  "meta": {
+    "section": "Push/Fold Judgement",
+    "title": "Fold Haku Over Pushing West",
+    "category": "PUSH / FOLD · 1-SHANTEN FOLD",
+    "finding_ref": "Sacrifice · 11-15 Ukeire Dora Split",
+    "stat_family": "pf_1shanten_mid_ukeire_dora_threshold",
+    "difficulty": "medium",
+    "difficulty_score": 46,
+    "difficulty_reason": "Weigh the 13-ukeire 1-shanten against Kamicha (Riichi T12, Ippatsu live) when safe Haku is available."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010123gm-00a9-0000-414d43b7",
+    "date": "2022-01-01",
+    "round_index": 2,
+    "event_index": 96,
+    "log_url": "https://tenhou.net/0/?log=2022010123gm-00a9-0000-414d43b7"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 1,
+      "player_seat": 0,
+      "turn": 12,
+      "live_wall_remaining": 22,
+      "dora_indicators": [
+        "N"
+      ],
+      "dora_tiles": [
+        "E"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 26300,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "2p",
+          "3p",
+          "4p",
+          "4s",
+          "6s",
+          "6s",
+          "8s",
+          "8s",
+          "8s",
+          "W",
+          "P",
+          "P"
+        ],
+        "drawn_tile": "6s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "6p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24400,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "2m",
+          "0m",
+          "5m",
+          "7m",
+          "9m",
+          "1p",
+          "7p",
+          "8p",
+          "9p",
+          "7s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "5m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 22000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "6m",
+          "8m",
+          "5p",
+          "6p",
+          "7p",
+          "4s",
+          "5s",
+          "5s",
+          "6s",
+          "7s",
+          "E",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 26300,
+        "rank": 2,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 12,
+          "declaration_tile": "3m",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4m",
+          "1p",
+          "2p",
+          "3p",
+          "4p",
+          "5p",
+          "6p",
+          "3s",
+          "4s",
+          "5s",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "E"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 2, 1 Kyotaku, Turn 12 (22 live tiles left). Facing Kamicha (Riichi T12, Ippatsu live).",
+      "You sit 1st at 26,300 (leading 1st) at 1-shanten (0 Dora).",
+      "Choose between A: Fold Haku, B: Push West."
+    ],
+    "guided_focus": {
+      "target": "kamicha",
+      "tag": "PUSH VS FOLD DECISION"
+    },
+    "guided_hint": "Weigh the 13-ukeire 1-shanten against Kamicha (Riichi T12, Ippatsu live) when safe Haku is available.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "P",
+        "title": "Fold Haku (2-shanten)",
+        "subtitle": "genbutsu vs Riichi · avoids live deal-in",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "W",
+        "title": "Push West (13 ukeire)",
+        "subtitle": "3 out (1 live) · risks deal-in for weak return",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Fold Haku (2-shanten)",
+    "verdict_sub": "Option A (Haku) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (West) pushes 3 out (1 live) for 1-shanten.",
+    "trap_label": "Option B (West): 3 out (1 live) · risks deal-in for weak return",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "kamicha",
+        "pond_index": 11,
+        "title": "Kamicha Declared Riichi on Turn 12",
+        "body": "Kamicha (Riichi T12, Ippatsu live) creates high deal-in risk against pushing."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "P",
+        "title": "Option A (Haku) Is the Recommended Line",
+        "body": "Option A (Haku) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "W",
+        "title": "Why Option B (West) Loses EV",
+        "body": "Option B (West) pushes 3 out (1 live) for 1-shanten."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "KAMICHA · W · RIICHI T12",
+        "wait_label": "RIICHI WAIT",
+        "value_badge": "Wait: E"
+      }
+    ],
+    "outcome_text": "In the real game, Player discarded West. Kamicha won by Ron off Toimen on East for 5,200 pts (8,200 with table sticks) (3 han 40 fu (Riichi, Dora)).",
+    "stat_preview": {
+      "headline": "PF_H1 Low-Value 1-Shanten (T9-12): 16.9% Deal-In vs 5.9% Fold (Houou)",
+      "sub": "Sacrifice 11-15 band adds +7.29 pp wins for +11.08 pp deal-ins in Houou; 0-1 Dora folds cleanly"
+    }
+  },
+  "chart": {
+    "slide_title": "Mid-Ukeire (11-15) 1-Shanten: Dora Value Decides Fold (0-1 Dora) vs Push (3+ Dora)",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou (7d-8d)",
+        "color": "#14B8A6",
+        "headline": "6.1% vs 16.9% Deal-In",
+        "delta": "-569 pts EV (-1,551 vs -982)",
+        "delta_good": false,
+        "sub": "n=33,724 vs 134,343 | deal-in 6.1% vs 16.9%"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "6.4% vs 17.6% Deal-In",
+        "delta": "-520 pts EV (-1,557 vs -1,037)",
+        "delta_good": false,
+        "sub": "n=30,733 vs 140,414 | deal-in 6.4% vs 17.6%"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "7.2% vs 18.2% Deal-In",
+        "delta": "-596 pts nf EV (-1,607 vs -1,010)",
+        "delta_good": false,
+        "sub": "n=135,875 vs 635,072 | deal-in 7.2% vs 18.2%"
+      }
+    ],
+    "svg": {
+      "title": "PF_H1 1-Shanten (Low Value 0-1 Dora): Win Rate (%) & Round EV",
+      "x_max": 30,
+      "x_ticks": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Fold Betaori",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Push Low-Value 1-Shanten",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (7d-8d · 2022-2026)",
+          "subtitle": "n = 33,724 vs 134,343 | deal-in 6.1% vs 16.9%",
+          "rows": [
+            {
+              "label": "Fold Betaori",
+              "value": 6.1,
+              "display": "6.1%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "all EV -1,551",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Push Low-Value 1-Shanten",
+              "value": 16.9,
+              "display": "16.9%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": false,
+              "tag": "all EV -982",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne (2022-2026)",
+          "subtitle": "n = 30,733 vs 140,414 | deal-in 6.4% vs 17.6%",
+          "rows": [
+            {
+              "label": "Fold Betaori",
+              "value": 6.4,
+              "display": "6.4%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "all EV -1,557",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Push Low-Value 1-Shanten",
+              "value": 17.6,
+              "display": "17.6%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": false,
+              "tag": "all EV -1,037",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade (2022-2026)",
+          "subtitle": "n = 135,875 vs 635,072 | deal-in 7.2% vs 18.2%",
+          "rows": [
+            {
+              "label": "Fold Betaori",
+              "value": 7.2,
+              "display": "7.2%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "nf EV -1,607",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Push Low-Value 1-Shanten",
+              "value": 18.2,
+              "display": "18.2%",
+              "color": "#F87171",
+              "bold": true,
+              "highlight": false,
+              "tag": "nf EV -1,010",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Without 2-3+ Dora, mid-ukeire 1-shanten cannot pay for its +11 pp extra deal-in rate."
+    },
+    "controls": "PF_H1 (2022-2026) 1-shanten split by value (High 3+ han vs Low) alongside 2024 Sacrifice mid band (11-15 ukeire: +7.29 pp wins vs +11.08 pp deal-in).",
+    "table_rule": "In the 11-15 ukeire mid band, 0-1 Dora hands win only +7.29 pp extra for +11.08 pp deal-in (Houou Sacrifice): fold genbutsu.",
+    "caveat": "11-15 ukeire is a Dora threshold band: 0-1 Dora folds cleanly, whereas 3+ Dora in early turns pushes.",
+    "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "11-15 ukeire 1-shanten is the Dora threshold band: fold 0-1 Dora, push 3+ Dora early.",
+    "metric": "+7.29 pp win vs +11.08 pp DI"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "3m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "shimocha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "kamicha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8s",
+        "public_visible": 1,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "W",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "P",
+        "public_visible": 2,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen",
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "W",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        -5200,
+        8200
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "W",
+          "winner_role": "kamicha",
+          "target_seat": 2,
+          "target_wind": "S",
+          "target_role": "toimen",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "E",
+          "winning_turn": 17,
+          "winning_shape": "Tanki",
+          "han": 3,
+          "fu": 40,
+          "base_hand_points": 5200,
+          "actual_payment_received": 8200,
+          "deal_in_payment": 5200,
+          "yaku_names": [
+            "riichi",
+            "dora"
+          ],
+          "ura_indicators": [
+            "7s"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:W)",
+        "T(S1:7m)",
+        "D(S1:9s)",
+        "T(S2:1m)",
+        "D(S2:1m_)",
+        "T(S3:4p)",
+        "D(S3:4p_)",
+        "T(S0:3s)",
+        "D(S0:P)",
+        "T(S1:5m)",
+        "D(S1:1p)",
+        "T(S2:3s)"
+      ]
+    },
+    "legacy_id": "WWYD-758",
+    "legacy_file": "q758_pf_mid_11_15_0dora_fold.json"
+  }
+}

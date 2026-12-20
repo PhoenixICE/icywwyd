@@ -1,0 +1,612 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "867ee5cf",
+  "meta": {
+    "section": "Calling & Kan",
+    "title": "South 2 Chasing (0 Riichi): Ankan Hatsu for +32 Fu & Rinshan",
+    "category": "KAN · 1-SHANTEN ANKAN",
+    "finding_ref": "0-Riichi 1-shanten Kan study (+827 vs +504 EV)",
+    "stat_family": "ck_ankan_1shanten_no_riichi",
+    "difficulty": "medium",
+    "difficulty_score": 48,
+    "difficulty_reason": "Trailing 1st (43,300) at 22,600 in South 2 with 0 opponent Riichi, declaring Ankan Hatsu on a 1-shanten holding (667m 23p 34068s) gives +32 fu, rinshan draw, and Hatsu + aka 5s + extra ura-dora upside."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010218gm-00a9-0000-6855291c",
+    "date": "2022-01-02",
+    "round_index": 8,
+    "event_index": 42,
+    "log_url": "https://tenhou.net/0/?log=2022010218gm-00a9-0000-6855291c"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 2,
+      "round_label": "South 2",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 1,
+      "player_seat": 2,
+      "turn": 6,
+      "live_wall_remaining": 48,
+      "dora_indicators": [
+        "1m"
+      ],
+      "dora_tiles": [
+        "2m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 16100,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "4m",
+          "5m",
+          "2p",
+          "3p",
+          "1s",
+          "2s",
+          "2s",
+          "3s",
+          "5s",
+          "5s",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 18000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "4m",
+          "5m",
+          "6m",
+          "7m",
+          "9m",
+          "2p",
+          "3p",
+          "4p",
+          "6p",
+          "4s",
+          "E",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 22600,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6m",
+          "6m",
+          "7m",
+          "2p",
+          "3p",
+          "3s",
+          "4s",
+          "0s",
+          "6s",
+          "8s",
+          "F",
+          "F",
+          "F",
+          "F"
+        ],
+        "drawn_tile": "0s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 43300,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "3m",
+          "3m",
+          "6m",
+          "8m",
+          "4p",
+          "5p",
+          "7p",
+          "8p",
+          "9p",
+          "3s",
+          "4s",
+          "W"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 2, Turn 6 (48 live tiles left). Player (South, 2nd, 22,600) trails Shimocha (1st, 43,300) by 20,700 pts with 667m 23p 34s 68s Hatsu-Hatsu-Hatsu-Hatsu and just drew aka 5s (0s).",
+      "With 0 opponent Riichi, Player sits at 1-shanten with Hatsu + aka 5s already locked. Declaring Ankan Hatsu adds +32 honor-Ankan fu, a rinshan draw, and kan/ura-dora.",
+      "Note vs 1 Riichi you would hold Hatsu at 1-shanten (+3.2-3.4 pp deal-in risk), but with 0 Riichi what is the play?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "0 RIICHI · ANKAN HATSU (+32 FU + RINSHAN)"
+    },
+    "guided_hint": "With 0 opponent Riichi in South 2 chasing a 43,300 leader, intact 1-shanten Ankan Hatsu gains +239 to +323 EV (0-Riichi 1-shanten Kan study) plus +32 fu.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Ankan",
+        "tile": "F",
+        "title": "Declare Ankan Hatsu (then cut 8s or 6s)",
+        "subtitle": "+32 fu + rinshan + kan/ura-dora at 0 Riichi (+239-323 EV)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "8s",
+        "title": "Skip Ankan & cut 8s (hold Hatsu quad)",
+        "subtitle": "Forfeits +32 fu, rinshan draw, and extra dora while chasing 43,300",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Declare Ankan Hatsu (0 Riichi +32 Fu + Rinshan)",
+    "verdict_sub": "At 1-shanten with 0 opponent Riichi, intact Ankan gains +239 to +323 pts EV (0-Riichi 1-shanten Kan study) and +32 honor-kan fu turns Hatsu + aka 5s into 5,200-8,000.",
+    "trap_label": "Option B (Skip Ankan): plays safely as if facing Riichi, giving up +32 fu and a free rinshan draw while trailing 1st by 20,700.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "F",
+        "title": "Concealed Honor Ankan = +32 Fu",
+        "body": "Ankan Hatsu rises base fu to 60-70 fu, moving Hatsu + aka 5s + Tsumo/Riichi fast toward Mangan."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "0s",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "3s"
+          },
+          {
+            "seat": "player",
+            "player_tile": "4s"
+          }
+        ],
+        "title": "34068s Waits on 2s/5s/7s Cleanly",
+        "body": "Cutting 8s (or 6s if cutting) leaves 667m + 23p + 340s at wide 1-shanten."
+      },
+      {
+        "pin": 3,
+        "seat": "shimocha",
+        "pond_index": 4,
+        "title": "0 Active Riichi & 43,300 Leader to Catch",
+        "body": "No opponent is in Riichi; wait-and-see applies ONLY when facing active Riichi (1-Riichi 1-shanten Kan study)."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "Player declared Ankan Hatsu cleanly, though Kamicha Dealer won a 3,900+3,000 Riichi off Player's 3s on Turn 12.",
+    "stat_preview": {
+      "headline": "1-Shanten Ankan: +323 EV (0R) vs +3.3 pp Deal-In (vs 1R)",
+      "sub": "0 opponent Riichi + chasing 43,300 = clear Ankan Hatsu"
+    }
+  },
+  "chart": {
+    "slide_title": "1-Shanten Intact Ankan Gains +239 to +323 EV at 0 Riichi, but Costs +3.2-3.4 pp Deal-In vs Riichi",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "+827 vs +504 EV (0R)",
+        "delta": "+3.29 pp deal vs Riichi",
+        "delta_good": true,
+        "sub": "0R (n = 72,189/81,398) vs 1R (13.98% vs 10.68% deal)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "+816 vs +557 EV (0R)",
+        "delta": "+3.19 pp deal vs Riichi",
+        "delta_good": true,
+        "sub": "0R (n = 76,379/86,967) vs 1R (n = 13,060/37,910; 14.73% vs 11.54%)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "+821 vs +582 EV (0R)",
+        "delta": "+3.35 pp deal vs Riichi",
+        "delta_good": true,
+        "sub": "0R (n = 338,237/375,846) vs 1R (n = 54,415/169,197; 16.00% vs 12.65%)"
+      }
+    ],
+    "svg": {
+      "title": "1-Shanten Intact Ankan EV (pts): 0 Opponent Riichi (2022-25)",
+      "x_max": 1000,
+      "x_ticks": [
+        0,
+        250,
+        500,
+        750,
+        1000
+      ],
+      "unit": " pts",
+      "legend": [
+        {
+          "label": "Ankan at 1-Shanten (0 Riichi)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Skip Ankan (0 Riichi)",
+          "color": "#94A3B8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou (n = 72,189 / 81,398)",
+          "subtitle": "Win 25.19% vs 23.74% (+1.45 pp), +323 EV; vs 1 Riichi deal-in rises +3.29 pp",
+          "rows": [
+            {
+              "label": "Ankan at 1-shanten (0 Riichi)",
+              "value": 827,
+              "display": "+827 pts",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "+323 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Skip Ankan (0 Riichi)",
+              "value": 504,
+              "display": "+504 pts",
+              "color": "#94A3B8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "Ankan +816 vs +557 EV (+259 EV); vs 1 Riichi deal-in +3.19 pp",
+          "rows": [
+            {
+              "label": "Ankan at 1-shanten (0 Riichi)",
+              "value": 816,
+              "display": "+816 pts",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "+259 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Skip Ankan (0 Riichi)",
+              "value": 557,
+              "display": "+557 pts",
+              "color": "#94A3B8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "Ankan +821 vs +582 EV (+239 EV); vs 1 Riichi deal-in +3.35 pp",
+          "rows": [
+            {
+              "label": "Ankan at 1-shanten (0 Riichi)",
+              "value": 821,
+              "display": "+821 pts",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "+239 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Skip Ankan (0 Riichi)",
+              "value": 582,
+              "display": "+582 pts",
+              "color": "#94A3B8"
+            }
+          ]
+        }
+      ],
+      "footnote": "Before any opponent declares Riichi, an intact 1-shanten Ankan helps reach tenpai via rinshan and lifts closed value; against Riichi, kan-dora and losing 4 safe tiles flip EV negative."
+    },
+    "controls": "Closed 1-shanten hands with an intact quad at 0 active Riichi vs 1 opponent Riichi.",
+    "table_rule": "Declare an intact 1-shanten Ankan when no opponent has declared Riichi (+239 to +323 pts EV), but hold 1-shanten Ankan against active Riichi (+3.2-3.4 pp deal-in).",
+    "caveat": "Hold even at 0 Riichi if you are 1st in late South protecting a big lead, or if the quad is your safest fold stock.",
+    "provenance": "Source: standard-theories.json (2022-25 1-shanten Ankan). Rooms strictly separate."
+  },
+  "cheatsheet": {
+    "rule": "At 1-shanten with 0 opponent Riichi, declare intact honor Ankan (+32 fu, +239-323 EV); only hold 1-shanten Ankan vs active Riichi.",
+    "metric": "+827 vs +504 EV"
+  },
+  "author_notes": {
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Ankan",
+        "tile": null,
+        "tsumogiri": null
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        6900,
+        -3900,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "E",
+          "winner_role": "kamicha",
+          "target_seat": 2,
+          "target_wind": "S",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "3s",
+          "winning_turn": 12,
+          "winning_shape": "Kanchan",
+          "han": 2,
+          "fu": 40,
+          "base_hand_points": 3900,
+          "actual_payment_received": 6900,
+          "deal_in_payment": 3900,
+          "yaku_names": [
+            "riichi",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "6p",
+            "7m"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Ankan(S2)",
+        "Dora(Sundefined:8p)",
+        "T(S2:2p)",
+        "D(S2:2p_)",
+        "T(S3:2s)",
+        "D(S3:W)",
+        "T(S0:5s)",
+        "D(S0:2s)",
+        "T(S1:8m)",
+        "D(S1:6p)",
+        "T(S2:5p)",
+        "D(S2:5p_)"
+      ]
+    },
+    "legacy_id": "WWYD-552",
+    "legacy_file": "q552_1shanten_0riichi_ankan_hatsu_for_32fu.json"
+  }
+}

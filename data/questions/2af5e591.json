@@ -1,0 +1,853 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "2af5e591",
+  "meta": {
+    "section": "Riichi Discard Reading",
+    "title": "The 0s Half-Suji Read (Aka-Soba)",
+    "category": "DEFENSE · AKA DORA",
+    "finding_ref": "Finding 3",
+    "stat_family": "aka5_half_suji",
+    "difficulty": "medium",
+    "difficulty_score": 52,
+    "difficulty_reason": "Counter-intuitive aka 5 inversion: half-suji 4s after *0s and 1s (1.00%) beats both earlier suji 7m (5.26%) and suji terminal 9m."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024011817gm-00a9-0000-3d6fa367",
+    "date": "2024-01-18",
+    "round_index": 7,
+    "event_index": 92,
+    "log_url": "https://tenhou.net/0/?log=2024011817gm-00a9-0000-3d6fa367"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 1,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 1,
+      "turn": 12,
+      "live_wall_remaining": 27,
+      "dora_indicators": [
+        "W"
+      ],
+      "dora_tiles": [
+        "N"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 34500,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "5m",
+          "6m",
+          "7m",
+          "8m",
+          "4p",
+          "8p",
+          "8p",
+          "6s",
+          "7s",
+          "8s",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 2,
+            "tile": "6p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 1
+          },
+          {
+            "turn": 5,
+            "tile": "5s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "4s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "9d",
+        "score": 22500,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "7m",
+          "9m",
+          "9m",
+          "5p",
+          "4s",
+          "7s",
+          "P"
+        ],
+        "drawn_tile": "5m",
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "S",
+              "S",
+              "S"
+            ],
+            "called_tile": "S",
+            "from_seat": 0
+          },
+          {
+            "type": "Chi",
+            "tiles": [
+              "2p",
+              "3p",
+              "4p"
+            ],
+            "called_tile": "3p",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "5s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 18300,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 7,
+          "declaration_tile": "0s",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "4m",
+          "5m",
+          "6m",
+          "8m",
+          "9m",
+          "6s",
+          "6s",
+          "N",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "0s",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "6m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 11,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "7m"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 23700,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "0m",
+          "0p",
+          "5p",
+          "7p",
+          "7p",
+          "7p",
+          "3s",
+          "5s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Chi",
+            "tiles": [
+              "6m",
+              "7m",
+              "8m"
+            ],
+            "called_tile": "6m",
+            "from_seat": 2
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "2s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, 1 Honba (Turn 12, 27 left). Player (South, 3rd, 22,500) has 2 open melds, 2-shanten, zero genbutsu.",
+      "Shimocha (West, 4th, 18,300) declared Riichi on Turn 7 with tedashi 0s right after 1s, plus earlier 4m (T5) & 6m (called) (T10).",
+      "Player holds earlier suji 7m, suji terminal 9m, half-suji 4s (7s unpassed), and shonpai Haku."
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "WATCH SHIMOCHA RIVER"
+    },
+    "guided_hint": "Notice Shimocha's sideways 0s tedashi right after 1s. Because players almost never cut an aka 5 (0s) while keeping another 5s, which ryanmen can still hit 4s?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "7m",
+        "title": "Discard 7m",
+        "subtitle": "Earlier suji from turn-5 4m, 2 out (2 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "9m",
+        "title": "Discard 9m",
+        "subtitle": "Suji terminal from turn-10 6m, shonpai pair (2 live)",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Discard 4s",
+        "subtitle": "Half-suji after 0s, 1s safe, 2 out (2 live)",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "P",
+        "title": "Discard Haku",
+        "subtitle": "Shonpai Haku (3 live)",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "C: Discard 4s",
+    "verdict_sub": "Aka 5 half-suji 4/6 beats suji 3/7, nakasuji & even suji 1/9",
+    "trap_label": "A (Suji 7m: deals into 12,300) / B (Suji 9m) / D (Shonpai Haku)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "title": "0s Removes 56s & 35s",
+        "body": "Players virtually never cut 0s while retaining another 5s in hand. Both 56s ryanmen and 35s kanchan become near-zero probability.",
+        "pond_index": 6
+      },
+      {
+        "pin": 2,
+        "seat": "shimocha",
+        "title": "1s Genbutsu Removes 23s: Beats B (9m) & D (Haku)",
+        "body": "Turn-6 1s eliminates the only remaining ryanmen (23s). Half-suji C (4s) drops to 0.38%–1.00%, beating B (suji terminal 9m, 2.70% Houou) and D (shonpai Haku, 3.22% deal-in / 4.32% wait in 99,000 Balanced Games) while keeping 2-shanten.",
+        "pond_index": 5
+      },
+      {
+        "pin": 3,
+        "seat": "shimocha",
+        "title": "Earlier Suji 7m Still Loses to Penchan",
+        "body": "Turn-5 4m only blocks 56m ryanmen, leaving 89m penchan, 68m kanchan, and 77m shanpon wide open (5.26% in Houou, over 5× riskier than 4s).",
+        "pond_index": 4
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 2,
+        "role_tag": "SHIMOCHA · WEST · RIICHI #1",
+        "wait_label": "PENCHAN WAIT",
+        "value_badge": "Riichi · Ittsu · Dora 3 (NNN) = 12,300 Haneman"
+      }
+    ],
+    "outcome_text": "9d Player made the aka-soba read and cut 4s, avoiding West's 12,300-pt 7m Haneman. Two turns later East dealt 4m into North's 3,900 open hand; Player lost 0 points.",
+    "stat_preview": {
+      "headline": "Houou Paired Risk: 1.00% (4s) vs. 5.26% (Suji 3/7)",
+      "sub": "−4.26 pp · beats Nakasuji (3.04%) & Suji 1/9 (2.70%)"
+    }
+  },
+  "chart": {
+    "slide_title": "Aka 5 Half-Suji 4/6 Beats Every Standard Suji Benchmark Across All 3 Rooms",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "1.00% vs 5.26%",
+        "delta": "−4.26 pp vs Suji 3/7",
+        "delta_good": true,
+        "sub": "n = 4,486 paired hands · 5.3× safer"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "0.67% vs 5.94%",
+        "delta": "−5.27 pp vs Suji 3/7",
+        "delta_good": true,
+        "sub": "n = 3,586 paired hands · 8.9× safer"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "0.38% vs 5.67%",
+        "delta": "−5.30 pp vs Suji 3/7",
+        "delta_good": true,
+        "sub": "n = 15,615 paired hands · 14.9× safer"
+      }
+    ],
+    "svg": {
+      "title": "Deal-In Risk (%): Aka 5 Half-Suji 4/6 vs. Three Standard Safe Cuts",
+      "x_max": 7,
+      "x_ticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Houou",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Throne",
+          "color": "#818CF8"
+        },
+        {
+          "label": "Jade",
+          "color": "#F59E0B"
+        },
+        {
+          "label": "Suji 3/7",
+          "color": "#F87171"
+        },
+        {
+          "label": "Nakasuji",
+          "color": "#FB923C"
+        },
+        {
+          "label": "Suji 1/9",
+          "color": "#94A3B8"
+        }
+      ],
+      "groups": [
+        {
+          "title": "vs. Suji 3/7 (e.g., 7m from early 4m)",
+          "subtitle": "Houou n=4,486 · Throne n=3,586 · Jade n=15,615",
+          "rows": [
+            {
+              "label": "Houou · Half-Suji 4/6 (Aka 5)",
+              "value": 1,
+              "display": "1.00%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−4.26 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Houou · Suji 3/7",
+              "value": 5.26,
+              "display": "5.26%",
+              "color": "#F87171",
+              "opacity": 0.85
+            },
+            {
+              "label": "Throne · Half-Suji 4/6 (Aka 5)",
+              "value": 0.67,
+              "display": "0.67%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−5.27 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Throne · Suji 3/7",
+              "value": 5.94,
+              "display": "5.94%",
+              "color": "#F87171",
+              "opacity": 0.85
+            },
+            {
+              "label": "Jade · Half-Suji 4/6 (Aka 5)",
+              "value": 0.38,
+              "display": "0.38%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−5.30 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Jade · Suji 3/7",
+              "value": 5.67,
+              "display": "5.67%",
+              "color": "#F87171",
+              "opacity": 0.85
+            }
+          ]
+        },
+        {
+          "title": "vs. Suji 1/9 Terminal (B: 9m from 6m)",
+          "subtitle": "Houou n=1,332 · Throne n=1,071 · Jade n=4,317",
+          "rows": [
+            {
+              "label": "Houou · Half-Suji 4/6 (Aka 5)",
+              "value": 1.13,
+              "display": "1.13%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−1.58 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Houou · Suji 1/9 Terminal",
+              "value": 2.7,
+              "display": "2.70%",
+              "color": "#94A3B8",
+              "opacity": 0.9
+            },
+            {
+              "label": "Throne · Half-Suji 4/6 (Aka 5)",
+              "value": 0.19,
+              "display": "0.19%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−3.55 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Throne · Suji 1/9 Terminal",
+              "value": 3.73,
+              "display": "3.73%",
+              "color": "#94A3B8",
+              "opacity": 0.9
+            },
+            {
+              "label": "Jade · Half-Suji 4/6 (Aka 5)",
+              "value": 0.3,
+              "display": "0.30%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−1.88 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Jade · Suji 1/9 Terminal",
+              "value": 2.18,
+              "display": "2.18%",
+              "color": "#94A3B8",
+              "opacity": 0.9
+            }
+          ]
+        },
+        {
+          "title": "Reference Benchmarks (D: Shonpai Honor & Full Nakasuji)",
+          "subtitle": "99,000 Balanced Games (pooled) & Houou n=2,437",
+          "rows": [
+            {
+              "label": "Shonpai 0-Gire Honor (D: Haku, 99k)",
+              "value": 3.22,
+              "display": "3.22%",
+              "color": "#FB923C",
+              "bold": true,
+              "tag": "3.2× > 4s",
+              "tag_color": "#FB923C"
+            },
+            {
+              "label": "Houou · Full Nakasuji (vs 4s 1.07%)",
+              "value": 3.04,
+              "display": "3.04%",
+              "color": "#94A3B8",
+              "opacity": 0.9
+            }
+          ]
+        }
+      ],
+      "footnote": "Every room shows the exact same hierarchy: aka 5 (0m/0p/0s) half-suji 4/6 (0.19%–1.13%) outperforms Suji 1/9, Full Nakasuji, and Suji 3/7."
+    },
+    "controls": "Same-hand deal-in risk (2022–2026) holding half-suji 4/6 (outer 1/9 genbutsu, inner 7/3 live) in Riichi's discarded aka 5 (0m/0p/0s) suit vs. safe cuts in another suit. Equal held & on-table copies, non-dora, non-genbutsu.",
+    "table_rule": "When a Riichi discards an aka 5 (0m/0p/0s) and the outer 1/9 is genbutsu, treat half-suji 4/6 as a top betaori tile: safer than suji 3/7, full nakasuji 4/5/6, and suji 1/9 terminals.",
+    "caveat": "Requires outer 1/9 genbutsu and aka 5 (0m/0p/0s). Full Nakasuji 4/5/6 also loses in Throne (3.39% vs 0.47%) and Jade (3.33% vs 0.41%); Shonpai 0-gire honor (3.22% deal-in / 4.32% wait) is from 99,000 Balanced Games (pooled).",
+    "provenance": "Source: replay-census.json (boardEvidence) · 2022–2026 · Rooms separate; Shonpai 0-gire honor from mahjong_theories_report.md (99,000 Balanced Games)."
+  },
+  "cheatsheet": {
+    "rule": "Aka 5 (0m/0p/0s) suit half-suji 4/6 (outer 1/9 safe) beats suji 3/7, nakasuji & 1/9.",
+    "metric": "1.00% vs 5.26% (−4.26 pp)"
+  },
+  "author_notes": {
+    "legacy_id": "WWYD-02",
+    "legacy_file": "q02_aka5_half_suji.json"
+  }
+}

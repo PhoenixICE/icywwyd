@@ -1,0 +1,920 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "2896538b",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "title": "The 4-Out Suited Tile Illusion",
+    "category": "DEFENSE · SEQUENCE TRAP",
+    "finding_ref": "Defense Catalog #15 (defenseShow.seq)",
+    "stat_family": "fourth_copy_sequence_trap",
+    "difficulty": "easy",
+    "difficulty_score": 22,
+    "difficulty_reason": "Basic defense check: seeing all 4 copies of 6s only removes pair waits (sequences stay 10.8% live), so cut 3-out North (<0.5%)."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2024070107gm-00a9-0000-ed05e42d",
+    "date": "2024-07-01",
+    "round_index": 5,
+    "event_index": 82,
+    "log_url": "https://tenhou.net/0/?log=2024070107gm-00a9-0000-ed05e42d"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 1,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 11,
+      "live_wall_remaining": 29,
+      "dora_indicators": [
+        "3p"
+      ],
+      "dora_tiles": [
+        "4p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 39000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "5m",
+          "7m",
+          "8m",
+          "9m",
+          "6p",
+          "6p",
+          "2s",
+          "3s",
+          "6s",
+          "6s",
+          "6s",
+          "N",
+          "N"
+        ],
+        "drawn_tile": "5m",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 28900,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "4m",
+          "5m",
+          "5m",
+          "6m",
+          "6m",
+          "4p",
+          "4p",
+          "5p",
+          "W",
+          "W",
+          "W",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "7s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 17800,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "1m",
+          "2m",
+          "3m",
+          "3m",
+          "2p",
+          "3p",
+          "4p",
+          "3s",
+          "5s",
+          "5s",
+          "9s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 13300,
+        "rank": 4,
+        "riichi": {
+          "declared": true,
+          "order": 1,
+          "turn": 10,
+          "declaration_tile": "P",
+          "declaration_tsumogiri": false,
+          "ippatsu_live": true
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "6m",
+          "7m",
+          "8m",
+          "7p",
+          "8p",
+          "9p",
+          "2s",
+          "2s",
+          "4s",
+          "0s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": true,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "3s",
+          "6s"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1 (Turn 11, 29 left). Player (East Dealer, 1st at 39,000) is 1-shanten with zero genbutsu and zero suji against Kamicha's Ippatsu Riichi (*Wh).",
+      "You hold a triplet of 6s, and Toimen already discarded the 4th 6s (Turn 8): all four 6s are out (0 live).",
+      "Do you trust the \"0 live\" 6s triplet, or cut 1-gire North (2 in hand + 1 on table, 1 live)?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "ALL 4 COPIES OF 6s OUT"
+    },
+    "guided_hint": "Seeing all four 6s eliminates shanpon and tanki, but check how many 4s, 5s, 7s, and 8s are still live. Can 6s still deal into a sequence wait?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "6s",
+        "title": "Discard 6s",
+        "subtitle": "4-out triplet (3 in hand + 1 on table = 0 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "N",
+        "title": "Discard North",
+        "subtitle": "3-out honor pair (2 in hand + 1 on table, 1-gire, 1 live)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Discard North",
+    "verdict_sub": "4-out simples still deal in 10.8%–11.4% when sequences stay live, over 20× riskier than North.",
+    "trap_label": "A (4-out 6s): deals into Kamicha's 8,000-pt 40s Ippatsu Mangan.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "6s",
+        "title": "Zero 6s Left ≠ Safe When 4s/5s Are Open",
+        "body": "Knowing all four 6s only removes shanpon and tanki. Because 4s, 5s, and 7s/8s still have live copies, 6s still deals into 45s/78s ryanmen and 57s kanchan 10.80%–11.38% of the time."
+      },
+      {
+        "pin": 2,
+        "seat": "toimen",
+        "pond_index": 7,
+        "title": "The 4th 6s in Toimen's Pond Is Misleading",
+        "body": "Spotting the 4th 6s on the table tempts defenders into feeling \"zero left = safe.\" In reality, 4-out simples only drop to 0.00% when their neighboring tiles are also walled (kabe)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "N",
+        "title": "North Pair Gives 2 Turns of <0.5% Defense",
+        "body": "3-out honor B (North: 2 in hand + 1 on table in Shimocha's pond, 1 live) has only ~0.48% tanki risk, over 22× safer than \"0-live\" A (6s).",
+        "extra_targets": [
+          {
+            "seat": "shimocha",
+            "pond_index": 0
+          }
+        ]
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 3,
+        "role_tag": "KAMICHA · NORTH · RIICHI #1",
+        "wait_label": "RYANMEN WAIT",
+        "value_badge": "Riichi · Ippatsu · Pinfu · 0s (40s = 8,000 Mangan)"
+      }
+    ],
+    "outcome_text": "Player ignored the 4-out 6s illusion and cut North, protecting the 39,000 lead. Two seats later Toimen cut 3s into Kamicha's 8,000 Ippatsu Mangan.",
+    "stat_preview": {
+      "headline": "Houou 4-Out Simple Risk: 10.80% (2+ Seq Tiles Live) vs. 0.00% (0 Live)",
+      "sub": "n = 833,773 (Houou) · 10.97% Throne · 11.38% Jade"
+    }
+  },
+  "chart": {
+    "slide_title": "Knowing All 4 Copies of a Suited Tile Still Deals In 10.8%–11.4% When Sequences Live",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "10.80% vs 0.00%",
+        "delta": "Still 10.80% if seq live",
+        "delta_good": false,
+        "sub": "n = 833,773 (2+ seq) · 0/60,434 (0 seq)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "10.97% vs 0.00%",
+        "delta": "Still 10.97% if seq live",
+        "delta_good": false,
+        "sub": "n = 745,646 (2+ seq) · 0/54,667 (0 seq)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "11.38% vs 0.00%",
+        "delta": "Still 11.38% if seq live",
+        "delta_good": false,
+        "sub": "n = 3,255,398 (2+ seq) · 0/237,541 (0 seq)"
+      }
+    ],
+    "svg": {
+      "title": "4-Out Held Suited Tile (0 Live) Deal-In Risk (%) by Remaining Neighboring Tiles",
+      "x_max": 13,
+      "x_ticks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "2+ copies left for sequences (Trap A: 6s)",
+          "color": "#F87171"
+        },
+        {
+          "label": "1 copy left for sequences",
+          "color": "#FB923C"
+        },
+        {
+          "label": "3-Out Honor 2+1 (Recommended B: North)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "0 copies left for sequences (true kabe)",
+          "color": "#64748B"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou: 4-Out Simple (6s) vs. 3-Out Honor 2+1 (B: North)",
+          "subtitle": "seq n = 833.8k (2+) · 220.6k (1) · 60.4k (0); owner 2+1 n = 56,532",
+          "rows": [
+            {
+              "label": "4-Out Simple (2+ Seq Live · A: 6s)",
+              "value": 10.8,
+              "display": "10.80%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "22.5× worse than North",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "4-Out Simple (1 Seq Copy Live)",
+              "value": 5.33,
+              "display": "5.33%",
+              "color": "#FB923C"
+            },
+            {
+              "label": "3-Out Honor 2+1 (Recommended B: North)",
+              "value": 0.48,
+              "display": "0.48%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "North: 22.5× safer",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "4-Out Simple (0 Seq Live / True Wall)",
+              "value": 0,
+              "display": "0.00%",
+              "color": "#64748B",
+              "tag": "0 / 60,434",
+              "tag_color": "#94A3B8"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne & Jade: 4-Out Simple vs. 3-Out Honor (B: North)",
+          "subtitle": "Throne owner n = 51,232 · Jade owner n = 210,719",
+          "rows": [
+            {
+              "label": "Throne · 4-Out Simple (2+ Seq Live)",
+              "value": 10.97,
+              "display": "10.97%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Throne · 3-Out Honor 2+1 (B: North)",
+              "value": 0.48,
+              "display": "0.48%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "22.9× safer",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Jade · 4-Out Simple (2+ Seq Live)",
+              "value": 11.38,
+              "display": "11.38%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "Jade · 3-Out Honor 2+1 (B: North)",
+              "value": 0.44,
+              "display": "0.44%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "25.9× safer",
+              "tag_color": "#34D399"
+            }
+          ]
+        },
+        {
+          "title": "4-Out Terminal (1/9): All 3 Rooms",
+          "subtitle": "2+ sequence copies live (23/78 ryanmen alive)",
+          "rows": [
+            {
+              "label": "Houou · 4-Out 1/9 (2+ seq)",
+              "value": 8.59,
+              "display": "8.59%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Throne · 4-Out 1/9 (2+ seq)",
+              "value": 8.66,
+              "display": "8.66%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "Jade · 4-Out 1/9 (2+ seq)",
+              "value": 8.86,
+              "display": "8.86%",
+              "color": "#94A3B8"
+            }
+          ]
+        }
+      ],
+      "footnote": "Across 5.87M 4-out tiles with 0 sequence tiles live, only 48 wins occurred across all 3 rooms: 100% of them Kokushi Musou on terminals."
+    },
+    "controls": "All held 4-out non-genbutsu suited tiles (0 live copies of the tile itself), split by remaining live copies of neighboring tiles that can form sequences.",
+    "table_rule": "Seeing all 4 copies of a suited tile only removes pair waits: never cut a 4-out simple (10.8%–11.4%) over a suji, sotogawa, or 1-gire honor unless its neighboring tiles are dead too.",
+    "caveat": "On honors (no sequences possible), 3-out is the max you can hold-and-cut (<0.5%); on suited tiles, always check the neighboring tiles.",
+    "provenance": "Source: replay-census.json (defenseShow.seq & defenseShow.owner) · 2022–2026 standard 4-player games."
+  },
+  "cheatsheet": {
+    "rule": "4-out simples still hit 10.8–11.4% if sequences live; only honors/kabe are dead.",
+    "metric": "10.80% vs 0.00% Houou"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "0m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9m",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": [
+          "kamicha"
+        ]
+      },
+      {
+        "tile": "6s",
+        "public_visible": 1,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "kamicha"
+        ]
+      },
+      {
+        "tile": "N",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "N",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        0,
+        -8000,
+        9000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "N",
+          "winner_role": "kamicha",
+          "target_seat": 2,
+          "target_wind": "W",
+          "target_role": "toimen",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "3s",
+          "winning_turn": 11,
+          "winning_shape": "Ryanmen",
+          "han": 5,
+          "fu": 30,
+          "base_hand_points": 8000,
+          "actual_payment_received": 9000,
+          "deal_in_payment": 8000,
+          "yaku_names": [
+            "riichi",
+            "ippatsu",
+            "pinfu",
+            "akadora",
+            "uradora"
+          ],
+          "ura_indicators": [
+            "2m"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:N)",
+        "T(S1:1s)",
+        "D(S1:1s_)",
+        "T(S2:9s)",
+        "D(S2:3s)",
+        "Hora(S3<-S2:3s)"
+      ]
+    },
+    "legacy_id": "WWYD-38",
+    "legacy_file": "q38_fourth_copy_sequence_trap.json"
+  }
+}

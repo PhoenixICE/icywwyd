@@ -1,0 +1,744 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "706db0dc",
+  "meta": {
+    "title": "Penchan Wait on 3m Beats Kanchan 5s (6-Block 1-Shanten)",
+    "category": "OFFENSE",
+    "finding_ref": "Discovery 2024-2026 [C2]",
+    "section": "Wait Selection & Shape",
+    "stat_family": "ws_penchan37_vs_kanchan5",
+    "difficulty": "easy"
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010115gm-00a9-0000-80c3392c",
+    "date": "2022-01-01",
+    "round_index": 7,
+    "event_index": 56,
+    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-80c3392c"
+  },
+  "board": {
+    "header": {
+      "round_wind": "S",
+      "round_number": 1,
+      "round_label": "South 1",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 0,
+      "player_seat": 0,
+      "turn": 8,
+      "live_wall_remaining": 41,
+      "dora_indicators": [
+        "5p"
+      ],
+      "dora_tiles": [
+        "6p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 19200,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "5m",
+          "6m",
+          "3p",
+          "4p",
+          "5p",
+          "7p",
+          "8p",
+          "9p",
+          "4s",
+          "6s",
+          "C",
+          "C"
+        ],
+        "drawn_tile": "3p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 55300,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "1p",
+          "1p",
+          "6p",
+          "1s",
+          "2s",
+          "5s",
+          "7s",
+          "8s",
+          "9s",
+          "P",
+          "F"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 11800,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "9m",
+          "9m",
+          "9m",
+          "6p",
+          "7p",
+          "6s",
+          "6s",
+          "7s",
+          "8s",
+          "9s",
+          "E"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 13700,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "0m",
+          "7m",
+          "8m",
+          "4p",
+          "0p",
+          "8p",
+          "8p",
+          "9p",
+          "9p",
+          "1s",
+          "0s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "South 1, Turn 8 (41 live left). Holding 1256m, 345789p, 46s, and Chun pair at 6-block 1-shanten.",
+      "Each cut breaks one weak block, leaving either 12m penchan or 46s kanchan.",
+      "Which weak block should you break?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "6-BLOCK 1-SHANTEN: PENCHAN VS KANCHAN"
+    },
+    "guided_hint": "Compare both 1-shanten ukeire and win rates of outer 3/7 penchan vs middle 5 kanchan.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Cut 4s (keep 12m)",
+        "subtitle": "Keeps 1256m + 345789p + Chun pair",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "1m",
+        "title": "Cut 1m (keep 46s)",
+        "subtitle": "Keeps 256m + 345789p + 46s + Chun pair",
+        "is_recommended": false,
+        "is_trap": true
+      }
+    ]
+  },
+  "reveal": {
+    "recommended_option": "A",
+    "verdict_headline": "A: Cut 4s/6s to keep 12m Penchan wait on 3m",
+    "verdict_sub": "Players often keep 46s for aka 5s draws, yet Option B drops 1 ukeire (11 vs 12) and locks into the worst middle wait when 56m hits first. Keeping 12m (Option A) keeps 12 ukeire and waits on 3m, which beats Kanchan 5 by +8.2 pp in T1-6 and +6.5 pp in T7-11 across 2.60M games.",
+    "trap_label": "Option B keeps central 46s even though Kanchan 5 trails Penchan 3/7 sharply",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "4s",
+        "title": "Cut 4s/6s to keep 12m Penchan wait on 3m",
+        "body": "Keeps 12 ukeire and plays for outer 3m rather than middle 5s."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "1m",
+        "title": "Option B traps into Kanchan 5s",
+        "body": "Cutting 12m leaves 46s Kanchan 5s (34.4% win T7-11 vs 40.9% for Penchan 3/7)."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the real game, Player discarded 2m. Round ended in exhaustive draw (S0:+3000, S1:-1000, S2:-1000, S3:-1000).",
+    "stat_preview": {
+      "headline": "52.7% vs 44.5% (+8.2 pp T1-6)",
+      "sub": "Pooled Houou+Jade+Throne 2024-2026 [C2]"
+    },
+    "speaker_notes": "Penchan 3/7 (4 live) wins +6.5 to +8.2 pp more often than Kanchan 5 (4 live) in 2.60M pooled games."
+  },
+  "chart": {
+    "slide_title": "Empirical Proof: Penchan Beats Kanchan (Standard Theories & Discovery [C2])",
+    "kpis": [
+      {
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "37.25% vs 34.01%",
+        "delta": "+3.24 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 179,971 vs 682,419"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "38.28% vs 34.82%",
+        "delta": "+3.46 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 183,384 vs 662,630"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "36.82% vs 34.29%",
+        "delta": "+2.53 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 793,690 vs 2,774,602"
+      }
+    ],
+    "svg": {
+      "title": "Riichi Win Rate: 4-Live Penchan 3/7 vs Kanchan 5 (% Pooled 2024-26 [C2])",
+      "x_max": 60,
+      "x_ticks": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Penchan 3/7 (4 live)",
+          "color": "#34D399"
+        },
+        {
+          "label": "Kanchan 5 (4 live)",
+          "color": "#F43F5E"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Turns 1-6 (Pooled 2024-26 [C2])",
+          "subtitle": "n = 2,604,187 games (EV +2,415 vs +2,181)",
+          "rows": [
+            {
+              "label": "Penchan 3/7",
+              "value": 52.7,
+              "display": "52.7%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+8.2 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Kanchan 5",
+              "value": 44.5,
+              "display": "44.5%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "Turns 7-11 (Pooled 2024-26 [C2])",
+          "subtitle": "n = 2,604,187 games (EV +1,444 vs +1,124)",
+          "rows": [
+            {
+              "label": "Penchan 3/7",
+              "value": 40.9,
+              "display": "40.9%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+6.5 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Kanchan 5",
+              "value": 34.4,
+              "display": "34.4%",
+              "color": "#F43F5E"
+            }
+          ]
+        }
+      ]
+    },
+    "controls": "2022-2025 Standard Theories Penchan vs Kanchan win rates by room plus 2024-2026 Discovery [C2] pooled 2,604,187-game 4-live comparison.",
+    "table_rule": "In 6-block cuts, keep Penchan 3/7 over Kanchan 5 when ukeire is equal or higher.",
+    "caveat": "Only keep 46 over 12/89 if keeping 46 gives a large ukeire lead or Tanyao/aka-5 han.",
+    "provenance": "Standard Theories (2022-2025) by room & Discovery [C2] (2024-2026 pooled 2.60M games)."
+  },
+  "cheatsheet": {
+    "rule": "In 6-block cuts, keep Penchan 3/7 over Kanchan 5 when ukeire is equal or better.",
+    "metric": "52.7% vs 44.5% T1-6 (+8.2 pp pooled)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "1m",
+        "public_visible": 2,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha",
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8p",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "6s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "C",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "2m",
+        "tsumogiri": false
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        3000,
+        -1000,
+        -1000,
+        -1000
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "D(S0:2m)",
+        "T(S1:9p)",
+        "D(S1:9p_)",
+        "T(S2:F)",
+        "D(S2:F_)",
+        "T(S3:3s)",
+        "D(S3:1s)",
+        "T(S0:7m)",
+        "Reach(S0)",
+        "D(S0:1m)",
+        "ReachAccepted(S0)",
+        "T(S1:8m)"
+      ]
+    },
+    "legacy_id": "WWYD-407",
+    "legacy_file": "q407_penchan3_12m_beats_kanchan5_46s.json"
+  }
+}

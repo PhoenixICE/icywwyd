@@ -1,0 +1,940 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "e7599418",
+  "meta": {
+    "section": "Wait Selection & Shape",
+    "title": "Late Terminal vs. Middle Tanki Inversion",
+    "category": "WAIT SELECTION · TANKI",
+    "finding_ref": "Catalog Offense #1 (C3)",
+    "stat_family": "late_honor_tanki",
+    "difficulty": "medium",
+    "difficulty_score": 48,
+    "difficulty_reason": "Late-game Chiitoi tanki inversion: 1-gire terminal 9s (2 live) beats shonpai middle 5s (3 live) by 4.4x EV."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2025010217gm-00a9-0000-fedabe16",
+    "date": "2025-01-02",
+    "round_index": 1,
+    "event_index": 92,
+    "log_url": "https://tenhou.net/0/?log=2025010217gm-00a9-0000-fedabe16"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 1,
+      "player_seat": 0,
+      "turn": 12,
+      "live_wall_remaining": 25,
+      "dora_indicators": [
+        "7m"
+      ],
+      "dora_tiles": [
+        "8m"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "player",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "0m",
+          "5m",
+          "9m",
+          "9m",
+          "1p",
+          "1p",
+          "7p",
+          "7p",
+          "3s",
+          "3s",
+          "5s",
+          "9s",
+          "C",
+          "C"
+        ],
+        "drawn_tile": "9s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "4p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "4s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "4m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 2
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "shimocha",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 25000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "7m",
+          "2p",
+          "2p",
+          "7p",
+          "8p",
+          "9p",
+          "0s",
+          "5s",
+          "7s",
+          "7s",
+          "9s",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "0p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 2
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "toimen",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24000,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2p",
+          "3p",
+          "4p",
+          "5p",
+          "6p",
+          "6s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Chi",
+            "tiles": [
+              "4p",
+              "0p",
+              "6p"
+            ],
+            "called_tile": "0p",
+            "from_seat": 1
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "4m",
+              "4m",
+              "4m"
+            ],
+            "called_tile": "4m",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "3m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "1p",
+          "4p",
+          "7p"
+        ]
+      },
+      {
+        "seat": 3,
+        "role": "kamicha",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 26000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "6m",
+          "6m",
+          "6p",
+          "6p",
+          "8p",
+          "3s",
+          "4s",
+          "6s",
+          "P",
+          "P"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "E",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "2p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "2m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 9,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 10,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 11,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 12,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 2, Turn 12 (25 left). Tied at 25,000, Player draws 9s for closed Chiitoi tenpai with aka 0m against Toimen's 2-meld open hand.",
+      "Choose between two non-dora suited tanki waits (identical han/yaku, no Tanyao on either): 1-gire terminal 9s (2 out, 2 live) vs. shonpai middle 5s (3 live).",
+      "Declaring Riichi for Mangan upside: do you wait on 3-live central 5s or 2-live 1-gire terminal 9s?"
+    ],
+    "guided_focus": {
+      "target": "shimocha",
+      "tag": "T12 TANKI: 1-GIRE 9s (2 LIVE) VS SHONPAI 5s (3 LIVE)"
+    },
+    "guided_hint": "Shimocha discarded 9s on Turn 4 (1-gire = 2 live), while 5s is still shonpai (3 live) on Turn 12. Which tile gets held inside opponent sequences vs. discarded against Riichi?",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "9s",
+        "title": "Cut 9s & Riichi on 5s",
+        "subtitle": "Shonpai middle 5s (3 live)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "5s",
+        "title": "Cut 5s & Riichi on 9s",
+        "subtitle": "1-gire terminal 9s (2 out, 2 live)",
+        "is_recommended": true,
+        "is_trap": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "B: Cut 5s & Riichi on 2-Live Terminal 9s",
+    "verdict_sub": "Turn 12+ 2-live terminal 1/9 wins 32.8% (+1,744 EV) vs. 18.4% (+398 EV) for 3-live middle 5.",
+    "trap_label": "A (Wait on shonpai 3-live 5s): 4.4× worse avg EV, and Dealer holds 0s + 5s.",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "shimocha",
+        "pond_index": 3,
+        "title": "1-Gire Terminal 9s Is Disposable Against Riichi",
+        "body": "Terminals sit on the outside edge of sequences and rarely fit Tanyao hands; once one 9s is already out (Shimocha T4), opponents readily discard another 9s when folding or pushing."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "5s",
+        "title": "Shonpai Middle 5s Is a Brick Wall Late",
+        "body": "Middle 5 tiles connect to 3–4–5–6–7 sequences and hold aka 5 value: opponents lock them inside melds and refuse to cut raw 5s against Riichi (18.4% win, +398 EV)."
+      },
+      {
+        "pin": 3,
+        "seat": "player",
+        "player_tile": "9s",
+        "title": "2-Live 9s Delivers 4.4× the Avg EV of 3-Live 5s",
+        "body": "In Turn 12+, a 2-live terminal 1/9 averages +1,744 EV (32.8% win) vs. just +398 EV (18.4% win) for a 3-live middle 5. With Toimen open for Tanyao, 9s stays completely discardable while 5s is locked up."
+      }
+    ],
+    "hidden_hands": [
+      {
+        "seat": 1,
+        "role_tag": "SHIMOCHA · EAST DEALER · HOLDING 0s 5s AND 9s",
+        "wait_label": "NOTEN · 2-SHANTEN",
+        "value_badge": "Holds 0s + 5s (locking 5s) and discards 9s into Player's Riichi"
+      },
+      {
+        "seat": 2,
+        "role_tag": "TOIMEN · SOUTH · OPEN ×2 TENPAI",
+        "wait_label": "3-SIDED WAIT",
+        "value_badge": "Open Tanyao tenpai: would never touch 5s anyway"
+      }
+    ],
+    "outcome_text": "Player cut shonpai 5s and declared Riichi on 1-gire terminal 9s. Shimocha (holding two 5s) opened up to push and discarded 9s into Player's 6,400-pt Ron (Riichi, Chiitoi, aka 0m).",
+    "stat_preview": {
+      "headline": "T12+ Tanki: 2-Live Terminal 32.8% (+1,744) vs. 3-Live Middle 5 18.4% (+398)",
+      "sub": "+14.4 pp win rate & 4.38× Net EV · 2.60M games"
+    }
+  },
+  "chart": {
+    "slide_title": "Turn 12+ Suited Tanki: 2-Live Terminal 1/9 Delivers 4.4× the Net EV of 3-Live Middle 5",
+    "kpis": [
+      {
+        "room": "T12+ · 2-LIVE TERMINAL 1/9",
+        "color": "#34D399",
+        "headline": "32.8% (+1,744)",
+        "delta": "+14.4 pp vs 3-Live 5",
+        "delta_good": true,
+        "sub": "1-gire terminal beats shonpai terminal & middle 5"
+      },
+      {
+        "room": "T12+ · 3-LIVE TERMINAL 1/9",
+        "color": "#F59E0B",
+        "headline": "26.3% (+1,049)",
+        "delta": "Still −6.5 pp behind 2-live",
+        "delta_good": false,
+        "sub": "Visibility inversion applies to terminals too"
+      },
+      {
+        "room": "T12+ · 3-LIVE MIDDLE 5",
+        "color": "#F87171",
+        "headline": "18.4% (+398)",
+        "delta": "4.38× lower Net EV",
+        "delta_good": false,
+        "sub": "Locked in opponent melds & feared vs Riichi"
+      }
+    ],
+    "svg": {
+      "title": "Late-Game (Turns 12+) Suited Tanki Win Rate (%) & Full Rank Ladder (2024–2026 · 20.27M Riichis)",
+      "x_max": 40,
+      "x_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "2-Live Terminal 1/9 (Best · 9s Here)",
+          "color": "#34D399"
+        },
+        {
+          "label": "Turn 12+ Rank Ladder (2/8 → 3/7 → 4/6)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Middle 5 Tanki (Trap · 5s Here)",
+          "color": "#F87171"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Direct Turn 12+ Matchup: 1-Gire 9s (2 Live) vs. Shonpai 5s (3 Live)",
+          "subtitle": "Combined across Houou (339k), Throne (311k) & Jade (1.95M games)",
+          "rows": [
+            {
+              "label": "Terminal 1/9 · 2 Live (1-gire 9s)",
+              "value": 32.8,
+              "display": "32.8%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "+1,744 EV (4.4×)",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Middle 5 · 3 Live (shonpai 5s)",
+              "value": 18.4,
+              "display": "18.4%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+398 EV",
+              "tag_color": "#F87171"
+            }
+          ]
+        },
+        {
+          "title": "Full Turn 12+ Suited Tanki Rank Ladder (1/9 → 5 · 2 Live / 1-Gire)",
+          "subtitle": "Win rate & EV fall smoothly at every step toward 5 (shonpai 3-live: 26.3% → 23.9% → 22.1% → 18.8% → 18.4%)",
+          "rows": [
+            {
+              "label": "Terminal 1/9 (2 live)",
+              "value": 32.8,
+              "display": "32.8%",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+1,744 EV",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Tile 2/8 (2 live)",
+              "value": 26,
+              "display": "26.0%",
+              "color": "#14B8A6",
+              "tag": "+1,032 EV",
+              "tag_color": "#14B8A6"
+            },
+            {
+              "label": "Tile 3/7 (2 live)",
+              "value": 21.3,
+              "display": "21.3%",
+              "color": "#38BDF8",
+              "tag": "+459 EV",
+              "tag_color": "#38BDF8"
+            },
+            {
+              "label": "Tile 4/6 (2 live)",
+              "value": 17.2,
+              "display": "17.2%",
+              "color": "#F59E0B",
+              "tag": "+215 EV",
+              "tag_color": "#F59E0B"
+            },
+            {
+              "label": "Middle 5 (2 live)",
+              "value": 16.2,
+              "display": "16.2%",
+              "color": "#F87171",
+              "tag": "+155 EV",
+              "tag_color": "#F87171"
+            }
+          ]
+        }
+      ],
+      "footnote": "Turn 12+ rank ladder holds at every live count: even shonpai 3-live drops 1/9 (26.3%, +1,049) → 2/8 (23.9%, +830) → 3/7 (22.1%, +575) → 4/6 (18.8%, +393) → 5 (18.4%, +398)."
+    },
+    "controls": "2024–2026 Riichi tanki study (2,604,187 games / 20,266,822 Riichis across Houou, Throne & Jade), split by turn range, tile rank, and live outs. Equal hand yaku (non-Tanyao Chiitoi).",
+    "table_rule": "On suited tanki waits from Turn 7+, always take an outer 1-gire terminal (1/9) over a shonpai middle 4/5/6, even with 1 fewer live out.",
+    "caveat": "Only pick a 4/5/6 tanki over a 1/9 terminal if it unlocks a decisive extra yaku (e.g., Tanyao) or it is a dora/aka 5 jump that shifts placement.",
+    "provenance": "Source: docs/discovery_full_2024_2026.txt (Part C [C3]) · 2024–2026 (2.60M games)."
+  },
+  "cheatsheet": {
+    "rule": "Turn 12+ suited tanki: 2-live terminal 1/9 beats 3-live middle 5 (4.4× EV).",
+    "metric": "32.8% (+1,744) vs 18.4% (+398)"
+  },
+  "author_notes": {
+    "candidate_tiles": [
+      {
+        "tile": "0m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9m",
+        "public_visible": 2,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha",
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "1p",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "7p",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "3s",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "toimen"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "9s"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "9s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "5s"
+        ],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "C",
+        "public_visible": 2,
+        "total_visible": 4,
+        "unseen": 0,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha",
+          "kamicha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "5s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        7400,
+        -6400,
+        0,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "N",
+          "winner_role": "player",
+          "target_seat": 1,
+          "target_wind": "E",
+          "target_role": "shimocha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "9s",
+          "winning_turn": 14,
+          "winning_shape": "Chiitoitsu",
+          "han": 4,
+          "fu": 25,
+          "base_hand_points": 6400,
+          "actual_payment_received": 7400,
+          "deal_in_payment": 6400,
+          "yaku_names": [
+            "riichi",
+            "chiitoitsu",
+            "akadora"
+          ],
+          "ura_indicators": [
+            "3p"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Reach(S0)",
+        "D(S0:5s)",
+        "ReachAccepted(S0)",
+        "T(S1:2s)",
+        "D(S1:P)",
+        "T(S2:5p)",
+        "D(S2:2p)",
+        "T(S3:F)",
+        "D(S3:F_)",
+        "T(S0:7s)",
+        "D(S0:7s_)",
+        "Pon(S1<-S0:7s)"
+      ]
+    },
+    "legacy_id": "WWYD-55",
+    "legacy_file": "q55_late_terminal_vs_middle_tanki.json"
+  }
+}
