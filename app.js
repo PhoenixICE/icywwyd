@@ -753,53 +753,61 @@ function renderBoard(q, {
   const ankanOpt = q.question.options.find((o) => o.action === 'Ankan');
 
   if (isCallOffer) {
-    const chiOpt = q.question.options.find((o) => o.action === 'Chi');
-    const ponOpt = q.question.options.find((o) => o.action === 'Pon');
+    const chiOpts = q.question.options.filter((o) => o.action === 'Chi');
+    const ponOpts = q.question.options.filter((o) => o.action === 'Pon');
     const passOpt = q.question.options.find((o) => o.action === 'Pass');
-    if (chiOpt) {
-      popupOptIds.add(chiOpt.id);
-      popupItems.push({ kind: 'chi', label: 'CHI', tile: chiOpt.tile, opt: chiOpt });
+    if (chiOpts.length) {
+      chiOpts.forEach((o) => popupOptIds.add(o.id));
+      popupItems.push({ kind: 'chi', label: 'CHI', tile: chiOpts[0].tile, opt: chiOpts.length === 1 ? chiOpts[0] : null, opts: chiOpts });
     }
-    if (ponOpt) {
-      popupOptIds.add(ponOpt.id);
-      popupItems.push({ kind: 'pon', label: 'PON', tile: ponOpt.tile, opt: ponOpt });
+    if (ponOpts.length) {
+      ponOpts.forEach((o) => popupOptIds.add(o.id));
+      popupItems.push({ kind: 'pon', label: 'PON', tile: ponOpts[0].tile, opt: ponOpts.length === 1 ? ponOpts[0] : null, opts: ponOpts });
     }
     if (passOpt) popupOptIds.add(passOpt.id);
-    popupItems.push({ kind: 'skip', label: 'SKIP', tile: null, opt: passOpt || null });
+    popupItems.push({ kind: 'skip', label: 'SKIP', tile: null, opt: passOpt || null, opts: passOpt ? [passOpt] : [] });
   } else if (ankanOpt) {
     popupOptIds.add(ankanOpt.id);
-    popupItems.push({ kind: 'kan', label: 'KAN', tile: ankanOpt.tile, opt: ankanOpt });
+    popupItems.push({ kind: 'kan', label: 'KAN', tile: ankanOpt.tile, opt: ankanOpt, opts: [ankanOpt] });
     const otherOpts = q.question.options.filter((o) => o.action !== 'Ankan');
     if (otherOpts.length === 1) {
       // 2-option Riichi Ankan vs Skip: map the single Skip option directly onto the SKIP button
       popupOptIds.add(otherOpts[0].id);
-      popupItems.push({ kind: 'skip', label: 'SKIP', tile: null, opt: otherOpts[0] });
+      popupItems.push({ kind: 'skip', label: 'SKIP', tile: null, opt: otherOpts[0], opts: [otherOpts[0]] });
     } else {
       // Multi-discard non-Ankan spot (e.g. q83): show authentic unbadged SKIP button while B/C/D sit on Player's hand tiles
-      popupItems.push({ kind: 'skip', label: 'SKIP', tile: null, opt: null });
+      popupItems.push({ kind: 'skip', label: 'SKIP', tile: null, opt: null, opts: [] });
     }
   }
 
   const popupTileW = isReveal ? 24 : 30;
   const popupTileH = isReveal ? 34 : 42;
   const popupTileIdx = isReveal ? 9 : 11;
+  const callOfferHintHtml = (!isReveal && isCallOffer)
+    ? '<div class="mjs-call-discard-hint" data-call-discard-hint></div>'
+    : '';
   const actionPopupHtml = popupItems.length
     ? `<div class="mjs-action-popup ${isReveal ? 'mjs-popup-reveal' : ''}">
+        ${callOfferHintHtml}
+        <div class="mjs-popup-btns">
         ${popupItems.map((it) => {
           const opt = it.opt;
-          const isRec = isReveal && opt?.is_recommended;
-          const isTrap = isReveal && opt && !opt.is_recommended && opt.is_trap;
+          const optsList = it.opts || (opt ? [opt] : []);
+          const isRec = isReveal && optsList.some((o) => o.is_recommended);
+          const isTrap = isReveal && !isRec && optsList.some((o) => o.is_trap);
           const stateCls = isRec ? 'mjs-btn-rec' : (isTrap ? 'mjs-btn-trap' : '');
           const pinCls = isReveal
             ? (isRec ? 'mjs-opt-pin pin-rec' : (isTrap ? 'mjs-opt-pin pin-trap' : 'mjs-opt-pin pin-neutral'))
             : 'mjs-opt-pin pin-neutral';
-          const badgeHtml = opt ? `<span class="${pinCls}">${esc(opt.id)}</span>` : '';
+          const badgeLabel = optsList.length ? optsList.map((o) => o.id).join('/') : '';
+          const badgeHtml = badgeLabel ? `<span class="${pinCls}">${esc(badgeLabel)}</span>` : '';
           const tileHtml = it.tile
             ? `<span class="mjs-btn-tile">${renderUprightTile(it.tile, { w: popupTileW, h: popupTileH, doraTiles, tileAssets, showIndex: true, indexSize: popupTileIdx })}</span>`
             : '';
           const tileIdxStr = it.tile ? (TILE_META[it.tile]?.idx || it.tile) : '';
+          const resolvedAction = (optsList[0]?.action) || (it.kind === 'skip' ? 'Pass' : (it.kind === 'chi' ? 'Chi' : it.kind === 'pon' ? 'Pon' : it.kind));
           const pickAttrs = !isReveal
-            ? ` data-pick-popup="1" data-pick-action="${esc(opt?.action || (it.kind === 'skip' ? 'Pass' : it.kind))}" data-pick-tile="${esc(it.tile || '')}" data-pick-opt-id="${esc(opt?.id || '')}" data-pick-label="${esc(it.label + (tileIdxStr ? ' ' + tileIdxStr : ''))}" role="button" tabindex="0"`
+            ? ` data-pick-popup="1" data-pick-action="${esc(resolvedAction)}" data-pick-tile="${esc(it.tile || '')}" data-pick-opt-id="${esc(opt?.id || '')}" data-pick-label="${esc(it.label + (tileIdxStr ? ' ' + tileIdxStr : ''))}" role="button" tabindex="0"`
             : '';
           return `
             <div class="mjs-btn mjs-btn-${it.kind} ${stateCls}"${pickAttrs}>
@@ -809,6 +817,7 @@ function renderBoard(q, {
             </div>
           `;
         }).join('')}
+        </div>
       </div>`
     : '';
 
@@ -819,18 +828,23 @@ function renderBoard(q, {
       if (!tileOptionMap.has(opt.tile)) tileOptionMap.set(opt.tile, []);
       tileOptionMap.get(opt.tile).push(opt);
     }
+  } else {
+    for (const opt of q.question.options) {
+      if ((opt.action === 'Chi' || opt.action === 'Pon') && opt.discard_tile) {
+        if (!tileOptionMap.has(opt.discard_tile)) tileOptionMap.set(opt.discard_tile, []);
+        tileOptionMap.get(opt.discard_tile).push(opt);
+      }
+    }
   }
 
   const assignedPins = new Map();
-  if (!isCallOffer) {
-    for (const [tileCode, opts] of tileOptionMap.entries()) {
-      if (drawn === tileCode && !standing.includes(tileCode)) {
-        assignedPins.set('drawn', opts);
-      } else {
-        const idx = standing.indexOf(tileCode);
-        if (idx >= 0) assignedPins.set(`s:${idx}`, opts);
-        else if (drawn === tileCode) assignedPins.set('drawn', opts);
-      }
+  for (const [tileCode, opts] of tileOptionMap.entries()) {
+    if (!isCallOffer && drawn === tileCode && !standing.includes(tileCode)) {
+      assignedPins.set('drawn', opts);
+    } else {
+      const idx = standing.indexOf(tileCode);
+      if (idx >= 0) assignedPins.set(`s:${idx}`, opts);
+      else if (!isCallOffer && drawn === tileCode) assignedPins.set('drawn', opts);
     }
   }
 
@@ -866,7 +880,7 @@ function renderBoard(q, {
       pinHtml = `<span class="${pinCls}">${esc(label)}</span>`;
     }
 
-    const canPickTile = !isReveal && !isCallOffer;
+    const canPickTile = !isReveal;
     const tileIdxLabel = TILE_META[code]?.idx || code;
     const pickTileAttrs = canPickTile
       ? ` data-pick-tile="${esc(code)}" data-pick-slot="${esc(slotKey)}" data-pick-label="${esc(tileIdxLabel)}" role="button" tabindex="0"`
@@ -876,7 +890,7 @@ function renderBoard(q, {
       <div class="hero-tile-col ${isDrawn ? 'is-drawn-col' : ''} ${canPickTile ? 'is-pickable-tile' : ''}"${pickTileAttrs}>
         ${isDrawn ? '<span class="drawn-tag">DRAWN</span>' : '<span class="drawn-spacer"></span>'}
         <div class="hero-tile-wrap ${sp ? 'hero-tile-spotlight cue-highlight' : ''}"${sp ? ` data-cue-pin="${esc(sp.pin)}"` : ''}>
-          ${canPickTile ? '<span class="pick-tag">YOUR PICK</span>' : ''}
+          ${canPickTile ? `<span class="pick-tag">${isCallOffer ? 'DISCARD' : 'YOUR PICK'}</span>` : ''}
           ${renderUprightTile(code, {
             w: heroTw,
             h: heroTh,
@@ -930,8 +944,15 @@ function renderBoard(q, {
     </div>
   `;
 
+  const callActionList = isCallOffer
+    ? [...new Set(q.question.options.filter((o) => o.action === 'Chi' || o.action === 'Pon').map((o) => o.action))]
+    : [];
+  const callOfferAttrs = isCallOffer
+    ? ` data-call-offer="1" data-call-actions="${esc(callActionList.join(','))}" data-offered-tile="${esc(bh.offered_tile || '')}"`
+    : '';
+
   return `
-    <div class="board-stage ${isReveal ? 'board-reveal' : 'board-question'}" style="width:${W}px;height:${H}px;">
+    <div class="board-stage ${isReveal ? 'board-reveal' : 'board-question'}"${callOfferAttrs} style="width:${W}px;height:${H}px;">
       ${topHudHtml}
       <div class="felt-arena">
         ${pondsHtml}
@@ -1294,7 +1315,7 @@ function buildQuestionSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) 
         : '<span class="opt-act act-dama">DAMA</span>';
     }
     return `
-      <div class="opt-card is-pickable-opt" data-pick-opt-id="${esc(opt.id)}" data-pick-tile="${esc(opt.tile)}" data-pick-action="${esc(opt.action || 'Dahai')}" data-pick-label="${esc(opt.id + ': ' + opt.title)}" role="button" tabindex="0">
+      <div class="opt-card is-pickable-opt" data-pick-opt-id="${esc(opt.id)}" data-pick-tile="${esc(opt.tile)}" data-pick-discard="${esc(opt.discard_tile || '')}" data-pick-action="${esc(opt.action || 'Dahai')}" data-pick-label="${esc(opt.id + ': ' + opt.title)}" role="button" tabindex="0">
         <span class="opt-letter">${esc(opt.id)}</span>
         <div class="opt-tile-mini">
           ${renderUprightTile(opt.tile, { w: 40, h: 56, doraTiles, tileAssets, showIndex: true, indexSize: 12 })}
@@ -1457,9 +1478,22 @@ function buildRevealSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) {
   const gwTargetSeat = isGuessWait ? byRole[q.question.guess_wait?.target_role] : null;
   const gwActualWaits = isGuessWait ? [...new Set((gwTargetSeat?.waits || []).map(gwBaseTile))] : [];
   const gwActualSuits = isGuessWait ? [...new Set(gwActualWaits.map(gwTileSuit))] : [];
+  const isCallWithDiscard = !isGuessWait && recOpt && (recOpt.action === 'Chi' || recOpt.action === 'Pon') && recOpt.discard_tile;
   const gwWaitTilesHtml = isGuessWait
     ? `<div class="verdict-wait-tiles">${gwActualWaits.slice(0, 3).map((wt) => renderUprightTile(wt, { w: gwActualWaits.length > 2 ? 40 : 48, h: gwActualWaits.length > 2 ? 56 : 67, doraTiles, tileAssets, showIndex: true, indexSize: 12, highlightColor: '#34D399' })).join('')}</div>`
-    : renderUprightTile(recOpt.tile, { w: 56, h: 78, doraTiles, tileAssets, showIndex: true, indexSize: 14, highlightColor: '#34D399' });
+    : isCallWithDiscard
+      ? `<div class="verdict-call-pair">
+           <div class="vcp-col">
+             <span class="vcp-tag vcp-call">${esc(recOpt.action.toUpperCase())}</span>
+             ${renderUprightTile(recOpt.tile, { w: 42, h: 58, doraTiles, tileAssets, showIndex: true, indexSize: 12, highlightColor: '#38BDF8' })}
+           </div>
+           <span class="vcp-arrow">→</span>
+           <div class="vcp-col">
+             <span class="vcp-tag vcp-cut">CUT</span>
+             ${renderUprightTile(recOpt.discard_tile, { w: 42, h: 58, doraTiles, tileAssets, showIndex: true, indexSize: 12, highlightColor: '#34D399' })}
+           </div>
+         </div>`
+      : renderUprightTile(recOpt.tile, { w: 56, h: 78, doraTiles, tileAssets, showIndex: true, indexSize: 14, highlightColor: '#34D399' });
 
   const isDual = hiddenHands.length > 1;
   const handTw = isDual ? 34 : 46;
@@ -1536,7 +1570,7 @@ function buildRevealSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) {
           <aside class="reveal-right-col">
             <div class="verdict-card" ${isGuessWait
               ? `data-gw-mode="1" data-gw-waits="${esc(gwActualWaits.join(','))}" data-gw-suits="${esc(gwActualSuits.join(','))}" data-gw-shape="${esc(q.question.guess_wait?.wait_shape || '')}"`
-              : `data-rec-tile="${esc(recOpt.tile)}" data-rec-action="${esc(recOpt.action || 'Dahai')}" data-rec-opt-id="${esc(recOpt.id)}"`}>
+              : `data-rec-tile="${esc(recOpt.tile)}" data-rec-discard="${esc(recOpt.discard_tile || '')}" data-rec-action="${esc(recOpt.action || 'Dahai')}" data-rec-opt-id="${esc(recOpt.id)}"`}>
               <div class="verdict-top">
                 <div class="verdict-tile">
                   ${gwWaitTilesHtml}
@@ -3219,10 +3253,20 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
   function applyPickVisuals(slideEl, pick) {
     if (!slideEl) return;
     slideEl.querySelectorAll('.is-user-picked').forEach((el) => el.classList.remove('is-user-picked'));
+    const callHint = slideEl.querySelector('[data-call-discard-hint]');
+    if (callHint) {
+      callHint.classList.remove('is-visible', 'is-complete');
+      callHint.textContent = '';
+    }
     if (!pick) return;
+    const isCallAct = pick.action === 'Chi' || pick.action === 'Pon';
     if (pick.slot) {
       const escSlot = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(pick.slot) : pick.slot.replace(/"/g, '\\"');
       const col = slideEl.querySelector('.hero-tile-col[data-pick-slot="' + escSlot + '"]');
+      if (col) col.classList.add('is-user-picked');
+    } else if (isCallAct && pick.discardTile) {
+      const escDisc = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(pick.discardTile) : pick.discardTile.replace(/"/g, '\\"');
+      const col = slideEl.querySelector('.hero-tile-col[data-pick-tile="' + escDisc + '"]');
       if (col) col.classList.add('is-user-picked');
     } else if (pick.tile && !pick.isPopup) {
       const escTile = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(pick.tile) : pick.tile.replace(/"/g, '\\"');
@@ -3232,13 +3276,23 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
     if (pick.optId) {
       const escId = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(pick.optId) : pick.optId.replace(/"/g, '\\"');
       slideEl.querySelectorAll('.opt-card[data-pick-opt-id="' + escId + '"], .mjs-btn[data-pick-opt-id="' + escId + '"]').forEach((el) => el.classList.add('is-user-picked'));
-    } else if (pick.isPopup && pick.action) {
+    }
+    if (pick.isPopup && pick.action) {
       const escAct = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(pick.action) : pick.action.replace(/"/g, '\\"');
       const btn = slideEl.querySelector('.mjs-btn[data-pick-action="' + escAct + '"]');
       if (btn) btn.classList.add('is-user-picked');
-    } else if (pick.tile) {
+    } else if (!pick.optId && pick.tile) {
       const escTile = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(pick.tile) : pick.tile.replace(/"/g, '\\"');
       slideEl.querySelectorAll('.opt-card[data-pick-tile="' + escTile + '"]').forEach((el) => el.classList.add('is-user-picked'));
+    }
+    if (callHint && isCallAct) {
+      callHint.classList.add('is-visible');
+      if (pick.discardTile) {
+        callHint.classList.add('is-complete');
+        callHint.textContent = 'Selected: ' + pick.label;
+      } else {
+        callHint.textContent = 'Now click a tile in your hand to discard after ' + pick.action.toUpperCase();
+      }
     }
   }
 
@@ -3283,8 +3337,28 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
     const pick = wNum ? userPicks[wNum] : null;
     if (!pick) return;
     const recTile = card.getAttribute('data-rec-tile') || '';
+    const recDiscard = card.getAttribute('data-rec-discard') || '';
     const recAct = card.getAttribute('data-rec-action') || 'Dahai';
     const recOptId = card.getAttribute('data-rec-opt-id') || '';
+    const fmtIdx = (c) => (TILE_META[c] && TILE_META[c].idx) ? TILE_META[c].idx : c;
+    if ((recAct === 'Chi' || recAct === 'Pon') && recDiscard) {
+      if (pick.action === recAct) {
+        if (pick.discardTile === recDiscard) {
+          banner.classList.add('is-visible', 'is-match');
+          banner.textContent = 'YOUR PICK: ' + pick.label + ' ✓ MATCH!';
+        } else if (pick.discardTile) {
+          banner.classList.add('is-visible', 'is-suit-hit');
+          banner.textContent = 'RIGHT CALL · Your pick: ' + pick.label + ' · Best discard: ' + fmtIdx(recDiscard);
+        } else {
+          banner.classList.add('is-visible', 'is-suit-hit');
+          banner.textContent = 'RIGHT CALL (' + pick.label + ', no discard picked) · Best discard: ' + fmtIdx(recDiscard);
+        }
+      } else {
+        banner.classList.add('is-visible', 'is-miss');
+        banner.textContent = 'YOUR PICK: ' + pick.label;
+      }
+      return;
+    }
     let isMatch = false;
     if (pick.optId && recOptId) {
       isMatch = pick.optId === recOptId;
@@ -3307,6 +3381,7 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
       prev.optId === nextPick.optId &&
       prev.action === nextPick.action &&
       prev.tile === nextPick.tile &&
+      (prev.discardTile || '') === (nextPick.discardTile || '') &&
       Boolean(prev.isPopup) === Boolean(nextPick.isPopup);
     if (isSame) {
       delete userPicks[wNum];
@@ -4063,19 +4138,48 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
       if (optEl && slides[current].contains(optEl)) {
         const oid = optEl.getAttribute('data-pick-opt-id');
         const otile = optEl.getAttribute('data-pick-tile') || '';
+        const odisc = optEl.getAttribute('data-pick-discard') || '';
         const oact = optEl.getAttribute('data-pick-action') || 'Dahai';
         const olabel = optEl.getAttribute('data-pick-label') || oid;
-        const isPop = Boolean(slides[current].querySelector('.mjs-btn[data-pick-opt-id="' + oid + '"]'));
-        handleUserPick(slides[current], { optId: oid, tile: otile, action: oact, label: olabel, slot: '', isPopup: isPop });
+        const isPop = oact === 'Chi' || oact === 'Pon' || oact === 'Pass' || oact === 'Ankan'
+          || Boolean(slides[current].querySelector('.mjs-btn[data-pick-opt-id="' + oid + '"]'));
+        handleUserPick(slides[current], { optId: oid, tile: otile, discardTile: odisc, action: oact, label: olabel, slot: '', isPopup: isPop });
         return;
       }
       const popEl = e.target && e.target.closest ? e.target.closest('.mjs-btn[data-pick-popup]') : null;
       if (popEl && slides[current].contains(popEl)) {
+        const pAct = popEl.getAttribute('data-pick-action') || 'Pass';
+        const pTile = popEl.getAttribute('data-pick-tile') || '';
+        const pLabel = popEl.getAttribute('data-pick-label') || 'Action';
+        const pOptId = popEl.getAttribute('data-pick-opt-id') || '';
+        const wNum = slides[current].getAttribute('data-wwyd-num');
+        const prev = wNum ? userPicks[wNum] : null;
+        if (pAct === 'Chi' || pAct === 'Pon') {
+          if (prev && prev.action === pAct) {
+            delete userPicks[wNum];
+            applyPickVisuals(slides[current], null);
+            persistSavedAnswers();
+            return;
+          }
+          userPicks[wNum] = {
+            optId: '',
+            tile: pTile,
+            discardTile: '',
+            action: pAct,
+            label: pLabel,
+            slot: '',
+            isPopup: true,
+          };
+          applyPickVisuals(slides[current], userPicks[wNum]);
+          persistSavedAnswers();
+          return;
+        }
         handleUserPick(slides[current], {
-          optId: popEl.getAttribute('data-pick-opt-id') || '',
-          tile: popEl.getAttribute('data-pick-tile') || '',
-          action: popEl.getAttribute('data-pick-action') || 'Pass',
-          label: popEl.getAttribute('data-pick-label') || 'Action',
+          optId: pOptId,
+          tile: pTile,
+          discardTile: '',
+          action: pAct,
+          label: pLabel,
           slot: '',
           isPopup: true,
         });
@@ -4086,11 +4190,39 @@ function buildProvenanceSlides(questions, startSlideNum, totalSlides) {
         const htile = handCol.getAttribute('data-pick-tile') || '';
         const hslot = handCol.getAttribute('data-pick-slot') || '';
         const hlabel = handCol.getAttribute('data-pick-label') || htile;
+        const boardStage = slides[current].querySelector('.board-stage[data-call-offer="1"]');
+        if (boardStage) {
+          const wNum = slides[current].getAttribute('data-wwyd-num');
+          const prev = wNum ? userPicks[wNum] : null;
+          const availActs = (boardStage.getAttribute('data-call-actions') || '').split(',').filter(Boolean);
+          const offTile = boardStage.getAttribute('data-offered-tile') || '';
+          const callAct = (prev && (prev.action === 'Chi' || prev.action === 'Pon'))
+            ? prev.action
+            : (availActs[0] || 'Pon');
+          const callTile = (prev && (prev.action === 'Chi' || prev.action === 'Pon') && prev.tile)
+            ? prev.tile
+            : offTile;
+          const callTileIdx = (TILE_META[callTile] && TILE_META[callTile].idx) ? TILE_META[callTile].idx : callTile;
+          const escAct = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(callAct) : callAct;
+          const escDisc = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(htile) : htile;
+          const matchOpt = slides[current].querySelector('.opt-card[data-pick-action="' + escAct + '"][data-pick-discard="' + escDisc + '"]');
+          handleUserPick(slides[current], {
+            optId: matchOpt ? (matchOpt.getAttribute('data-pick-opt-id') || '') : '',
+            tile: callTile,
+            discardTile: htile,
+            action: callAct,
+            label: callAct + ' ' + callTileIdx + ', Discard ' + hlabel,
+            slot: hslot,
+            isPopup: true,
+          });
+          return;
+        }
         const matchOpts = Array.from(slides[current].querySelectorAll('.opt-card[data-pick-tile="' + htile + '"]'));
         const singleOpt = matchOpts.length === 1 ? matchOpts[0] : null;
         handleUserPick(slides[current], {
           optId: singleOpt ? (singleOpt.getAttribute('data-pick-opt-id') || '') : '',
           tile: htile,
+          discardTile: '',
           action: singleOpt ? (singleOpt.getAttribute('data-pick-action') || 'Dahai') : 'Dahai',
           label: hlabel,
           slot: hslot,
