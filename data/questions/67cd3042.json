@@ -363,7 +363,7 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Check ukeire (22 draws), Dora (2), and safety across each cut before folding.",
+    "guided_hint": "Compare ukeire (22 draws), Dora (2), and safety across each candidate cut.",
     "options": [
       {
         "id": "A",
@@ -379,7 +379,7 @@
         "action": "Dahai",
         "tile": "4m",
         "title": "Break shape cutting 4m (2-shanten)",
-        "subtitle": "musuji · safe vs kamicha · gives up strong 1-shanten",
+        "subtitle": "genbutsu vs Kamicha · gives up strong 1-shanten",
         "is_recommended": false,
         "is_trap": true
       },
@@ -388,7 +388,7 @@
         "action": "Dahai",
         "tile": "9p",
         "title": "Break shape cutting 9p (2-shanten)",
-        "subtitle": "musuji · safe vs kamicha · drops to 2-shanten",
+        "subtitle": "genbutsu vs Kamicha · drops to 2-shanten",
         "is_recommended": false,
         "is_trap": false
       },
@@ -405,8 +405,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 8p (22 ukeire)",
-    "verdict_sub": "Option A (8p) keeps 22 ukeire (musuji) and protects winning speed for the 2-Dora hand. Option B (4m) drops 1-shanten to 2-shanten via musuji · safe vs kamicha; Option C (9p) drops 1-shanten to 2-shanten via musuji · safe vs kamicha; Option D (8m, musuji) changes ukeire to 11 (2 Dora).",
-    "trap_label": "Option B (4m): musuji · safe vs kamicha · gives up strong 1-shanten",
+    "verdict_sub": "Option A (8p) keeps 22 ukeire (musuji) and protects winning speed for the 2-Dora hand. Option B (4m) drops 1-shanten to 2-shanten via genbutsu vs Kamicha; Option C (9p) drops 1-shanten to 2-shanten via genbutsu vs Kamicha; Option D (8m, musuji) changes ukeire to 11 (2 Dora).",
+    "trap_label": "Option B (4m): genbutsu vs Kamicha · gives up strong 1-shanten",
     "spotlights": [
       {
         "pin": 1,
@@ -437,7 +437,7 @@
           }
         ],
         "title": "Why Option B (4m), Option C (9p), Option D (8m) Lose EV",
-        "body": "Option B (4m) drops 1-shanten to 2-shanten via musuji · safe vs kamicha; Option C (9p) drops 1-shanten to 2-shanten via musuji · safe vs kamicha; Option D (8m, musuji) changes ukeire to 11 (2 Dora)."
+        "body": "Option B (4m) drops 1-shanten to 2-shanten via genbutsu vs Kamicha; Option C (9p) drops 1-shanten to 2-shanten via genbutsu vs Kamicha; Option D (8m, musuji) changes ukeire to 11 (2 Dora)."
       }
     ],
     "hidden_hands": [],
@@ -594,7 +594,7 @@
     },
     "controls": "PF_H6 (2022-2026) first-response decisions vs 2+ meld open threat (0 active Riichis), split by visible Dora in open melds (0 vs 2+ Dora).",
     "table_rule": "Against a 0-Dora open hand (or 1-meld early threat), pushing strong 1-shanten (+306 EV Houou) or good tenpai (+1,399 EV) outperforms folding (-789 EV).",
-    "caveat": "Houou 0-Dora Fold_Betaori 4th rate is 22.14% (9.77% DI, -802 nf EV) vs Safe 25.35% / Push 25.59% (+307 nf EV); once 2+ Dora appear, 1-shanten push flips negative (-647 to -947 EV, 4th 27.97%-29.38% vs Fold 20.82%-22.95%).",
+    "caveat": "Houou 0-Dora Fold Betaori 4th rate is 22.14% (9.77% DI, -802 nf EV) vs Safe 25.35% / Push 25.59% (+307 nf EV); once 2+ Dora appear, 1-shanten push flips negative (-647 to -947 EV, 4th 27.97%-29.38% vs Fold 20.82%-22.95%).",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

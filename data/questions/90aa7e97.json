@@ -398,7 +398,7 @@
   },
   "question": {
     "brief": [
-      "East 3, 2 Honba, Turn 6 (47 live tiles left). Facing Shimocha (2 open melds).",
+      "East 3, 2 Honba, Turn 6 (47 live tiles left). Facing Shimocha (2 open melds) and Toimen (1 open meld).",
       "You sit 3rd at 23,500 at tenpai (0 Dora).",
       "Choose between A: Fold 3s, B: Push 4p, C: Push 2p."
     ],
@@ -406,14 +406,14 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Weigh the tenpai value and live outs against Shimocha (2 open melds) when safe 3s is available.",
+    "guided_hint": "Compare tenpai value, live outs, and safety across candidate cuts against Shimocha (2 open melds) and Toimen (1 open meld).",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "3s",
         "title": "Fold 3s (1-shanten)",
-        "subtitle": "musuji · safe vs shimocha/toimen · avoids live deal-in",
+        "subtitle": "genbutsu vs Shimocha & Toimen · avoids live deal-in",
         "is_recommended": true,
         "is_trap": false
       },
@@ -439,22 +439,22 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 3s (1-shanten)",
-    "verdict_sub": "Option A (3s) is musuji · safe vs shimocha/toimen, protecting score EV instead of paying deal-in risk. Option B (4p) pushes musuji for tenpai (3p); Option C (2p) pushes musuji for tenpai (3m-4p).",
+    "verdict_sub": "Option A (3s) is genbutsu vs Shimocha & Toimen, protecting score EV instead of paying deal-in risk. Option B (4p) pushes musuji for tenpai (3p); Option C (2p) pushes musuji for tenpai (3m-4p).",
     "trap_label": "Option B (4p): musuji · 4 live outs",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "meld_index": 0,
-        "title": "Shimocha Holds 2 Open Melds",
-        "body": "Shimocha (2 open melds) creates high deal-in risk against pushing."
+        "title": "Shimocha (2 Open Melds) & Toimen (1 Open Meld)",
+        "body": "Shimocha (2 open melds) and Toimen (1 open meld) create high deal-in risk against pushing."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "3s",
         "title": "Option A (3s) Is the Recommended Line",
-        "body": "Option A (3s) is musuji · safe vs shimocha/toimen, protecting score EV instead of paying deal-in risk."
+        "body": "Option A (3s) is genbutsu vs Shimocha & Toimen, protecting score EV instead of paying deal-in risk."
       },
       {
         "pin": 3,
@@ -632,11 +632,11 @@
           ]
         }
       ],
-      "footnote": "Against 2+ Dora threats, bad-wait Fold_Betaori keeps 4th rate at 21.95% (7.75% DI) vs 23.94% Push and 34.66% Chase Riichi."
+      "footnote": "Against 2+ Dora threats, bad-wait Fold Betaori keeps 4th rate at 21.95% (7.75% DI) vs 23.94% Push and 34.66% Chase Riichi."
     },
     "controls": "PF_H6 (2022-2026) bad-wait tenpai vs 2+ meld open threat with 2+ visible Dora when holding a safe tile.",
     "table_rule": "Against a 2+ meld 2+ Dora threat, cheap bad-wait tenpai turns negative (-106 EV, 13.7% deal-in): fold a safe tile.",
-    "caveat": "Houou Fold_Betaori 4th-place rate is 21.95% (7.75% DI, -1,101 nf EV) vs Safe 22.79% (+335) / Push 23.94% (-57) / Riichi 34.66% (+892); Throne Fold 4th is 21.85%. Jade reports non-final round EV (-1,151 Fold) rather than 4th-place rate.",
+    "caveat": "Houou Fold Betaori 4th-place rate is 21.95% (7.75% DI, -1,101 nf EV) vs Safe 22.79% (+335) / Push 23.94% (-57) / Riichi 34.66% (+892); Throne Fold 4th is 21.85%. Jade reports non-final round EV (-1,151 Fold) rather than 4th-place rate.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

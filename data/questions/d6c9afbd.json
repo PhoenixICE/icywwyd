@@ -432,22 +432,22 @@
   },
   "question": {
     "brief": [
-      "South 4 (Turn 9, 36 left). You are 3rd (15,200), +900 ahead of Toimen 4th Dealer (14,300).",
-      "Cutting 3s completes closed 4m/7m pinfu tenpai (1,000 pts Dama).",
-      "Do you stay Dama or declare Riichi on 3s?"
+      "South 4 (Turn 9, 36 left). You are 3rd (15,200), +900 ahead of Kamicha 4th Dealer (14,300).",
+      "Cutting 3s completes closed 4m/7m pinfu tenpai (1,000 pts Dama), whereas cutting 4s leaves a 222s triplet with no Pinfu yaku.",
+      "Do you stay Dama on 3s, declare Riichi on 3s, or cut 4s?"
     ],
     "guided_focus": {
       "target": "toimen",
       "tag": "+900 LEAD · 1,000 STICK FLIPS"
     },
-    "guided_hint": "Declaring Riichi pays 1,000 points and puts you below Toimen (14,200 vs. 14,300); stay Dama on genbutsu 3s.",
+    "guided_hint": "Check how a 1,000-pt Riichi stick changes your +900 lead over Kamicha 4th (14,300), and verify which discard keeps Pinfu as an active yaku.",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "3s",
         "title": "Dama (Discard 3s)",
-        "subtitle": "4m/7m pinfu tenpai; keeps +900 lead over 4th",
+        "subtitle": "4m/7m pinfu tenpai (1,000 pts); keeps +900 lead over 4th",
         "is_recommended": true,
         "is_trap": false
       },
@@ -465,16 +465,7 @@
         "action": "Dahai",
         "tile": "4s",
         "title": "Dama (Discard 4s)",
-        "subtitle": "Same 4m/7m pinfu wait, yet 3s is safe to 4th Dealer (genbutsu)",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "2s",
-        "title": "Discard 2s (Break Tenpai)",
-        "subtitle": "Breaks pinfu tenpai for no gain",
+        "subtitle": "Keeps 222s triplet on 4m/7m, losing Pinfu and leaving no ron yaku",
         "is_recommended": false,
         "is_trap": false
       }
@@ -483,7 +474,7 @@
   "reveal": {
     "verdict_headline": "A: Dama (Discard 3s)",
     "verdict_sub": "Houou South 4 3rd-place Riichi drops at 600–900 vs. 1,100–1,400 lead (-11.53 pp no-yaku; 18.99% yaku rate).",
-    "trap_label": "Option B (Riichi 3s): drops your score to 14,200 below 4th (14,300); C (4s) is less safe than genbutsu 3s; D (2s) breaks tenpai.",
+    "trap_label": "Option B (Riichi 3s): drops your score to 14,200 below Kamicha 4th (14,300); C (4s) drops Pinfu and has no ron yaku.",
     "spotlights": [
       {
         "pin": 1,
@@ -497,7 +488,7 @@
         "seat": "player",
         "player_tile": "3s",
         "title": "Recommended A: Dama (Discard 3s)",
-        "body": "Option A (Dama, cut 3s) wins on 4m/7m while holding genbutsu to Toimen and keeping your +900 lead. Option B (Riichi) drops you to 4th; Option C (4s) cuts a less safe tile; Option D (2s) breaks tenpai."
+        "body": "Option A (Dama, cut 3s) holds Pinfu on 4m/7m (1,000 pts Dama) while genbutsu to Toimen and keeping your +900 lead over Kamicha. Option B (Riichi) drops you to 4th; Option C (4s) drops Pinfu and has no ron yaku."
       }
     ],
     "hidden_hands": [],
@@ -506,7 +497,7 @@
       "headline": "-11.53 pp (Tenhou Houou)",
       "sub": "n = 1,261 vs. 1,271 | Throne -10.54 pp | Jade -6.85 pp"
     },
-    "speaker_notes": "Option A (Dama, cut 3s) wins on 4m/7m while holding genbutsu to Toimen and keeping your +900 lead. Option B (Riichi) drops you to 4th; Option C (4s) cuts a less safe tile; Option D (2s) breaks tenpai."
+    "speaker_notes": "Option A (Dama, cut 3s) holds Pinfu on 4m/7m (1,000 pts Dama) while genbutsu to Toimen and keeping your +900 lead over Kamicha. Option B (Riichi) drops you to 4th; Option C (4s) drops Pinfu and has no ron yaku."
   },
   "chart": {
     "slide_title": "Empirical Proof: 3rd Leading 4th by 600–900 Avoids 1,000-Pt Riichi Stick",

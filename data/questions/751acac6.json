@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "No-Genbutsu Mangan Tenpai: Push Raw Musuji Into Ippatsu",
     "category": "PUSH / FOLD · MANGAN TENPAI",
-    "finding_ref": "docs/new_discovery_2022_2026.json (PF_H5) & replay-census.json (pushShow)",
+    "finding_ref": "PF_H5 & 2024 Replay Census · Mangan Tenpai Push",
     "stat_family": "mangan_tenpai_musuji_push",
     "difficulty": "easy",
     "difficulty_score": 26,
@@ -407,15 +407,15 @@
   },
   "question": {
     "brief": [
-      "East 1, 1 Honba, 1 Riichi stick, Turn 8 (42 live tiles left). Leading 1st (37,700) as East Dealer with open 6p7p8p, Player draws 6s against Toimen's Ippatsu-live non-dealer Riichi (*Wh).",
-      "Player holds zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero honors in hand -- every possible discard is raw musuji.",
+      "East 1, 1 Honba, 1 Riichi stick, Turn 8 (42 live tiles left). Leading 1st (37,700) as East Dealer with open 6p7p8p, Player draws 6s against Toimen's Ippatsu-live non-dealer Riichi (*Haku).",
+      "Player holds zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero honors in hand; every possible discard is raw musuji.",
       "Cutting 6s holds an 11,600 Dealer Mangan (Tanyao, Dora 5s, aka 0m/0s) on a clean 8-live 2p-5p ryanmen. Do you push 6s or break tenpai onto 7s?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "ZERO DEFENCE OUTS · 11,600 8-LIVE RYANMEN"
     },
-    "guided_hint": "With zero genbutsu, suji, or safe honors to fall back on, breaking tenpai still cuts raw musuji while giving up an 8-live 11,600 Dealer Mangan.",
+    "guided_hint": "Compare pushing 6s to keep an 8-live 11,600 Dealer Mangan against breaking tenpai onto raw Souzu 7s.",
     "options": [
       {
         "id": "A",
@@ -447,7 +447,7 @@
         "seat": "player",
         "player_tile": "6s",
         "title": "8-Live 2p-5p Ryanmen for 11,600 Dealer Mangan (12,900 With Bonuses)",
-        "body": "Cutting A (6s) keeps Tanyao + Dora 5s (0s) + aka 0m + aka 0s = 4 han 11,600 (3s gives the identical 2p-5p tenpai). Even in PF_H5 when defenders do hold a safe tile, Dealer good-wait pushes beat folding by +2,364 pts all-round EV (+896 vs -1,468; non-dealer good-wait pushes gain +1,553 to +2,473 pts).",
+        "body": "Cutting 6s (option A) keeps Tanyao + Dora 5s (0s) + aka 0m + aka 0s = 4 han 11,600 (3s gives the identical 2p-5p tenpai). Even in PF_H5 when defenders do hold a safe tile, Dealer good-wait pushes beat folding by +2,364 pts all-round EV (+896 vs -1,468; non-dealer good-wait pushes gain +1,553 to +2,473 pts).",
         "extra_targets": [
           {
             "seat": "player",
@@ -471,7 +471,7 @@
         "seat": "player",
         "player_tile": "7s",
         "title": "B (7s) Gives Up Mangan and Deals Into 4s-7s Ippatsu",
-        "body": "Option B (cutting pair 7s) drops to 1-shanten while still cutting raw Souzu musuji -- and deals directly into Toimen's 4s-7s Ippatsu."
+        "body": "Option B (cutting pair 7s) drops to 1-shanten while still cutting raw Souzu musuji, and deals directly into Toimen's 4s-7s Ippatsu."
       }
     ],
     "hidden_hands": [
@@ -485,7 +485,7 @@
     "outcome_text": "7d Player pushed 6s (tsumogiri) into Toimen's Ippatsu, and on the next draw Toimen (10d) drew and discarded 2p into Player's 11,600-pt Dealer Mangan (+12,900 with 1 Honba and Riichi stick).",
     "stat_preview": {
       "headline": "Good-Wait Tenpai vs Non-Dealer Riichi (PF_H5): Win 37.7% vs 4.3% | +2,364 pts EV Swing",
-      "sub": "Houou_7d8d (n=86,465 vs 6,471): +896 vs -1,468 all-round EV | Non-dealer child good-wait: +426 (Push) / +1,346 (Riichi) vs -1,127 (Fold)"
+      "sub": "Houou (n=86,465 vs 6,471): +896 vs -1,468 all-round EV | Non-dealer child good-wait: +426 (Push) / +1,346 (Riichi) vs -1,127 (Fold)"
     }
   },
   "chart": {
@@ -497,7 +497,7 @@
         "headline": "37.7% vs 4.3% Win",
         "delta": "+2,364 pts EV (+896 vs -1,468)",
         "delta_good": true,
-        "sub": "DefDealer vs Child n=86,465 / 6,471 | Child vs Child: +1,346 Riichi / +426 Push vs -1,127 Fold"
+        "sub": "Dealer vs Child n=86,465 / 6,471 | Child vs Child: +1,346 Riichi / +426 Push vs -1,127 Fold"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -505,15 +505,15 @@
         "headline": "37.7% vs 4.3% Win",
         "delta": "+2,465 pts EV (+892 vs -1,573)",
         "delta_good": true,
-        "sub": "DefDealer vs Child n=86,567 / 6,115 | Child vs Child: +1,418 Riichi / +430 Push vs -1,140 Fold"
+        "sub": "Dealer vs Child n=86,567 / 6,115 | Child vs Child: +1,418 Riichi / +430 Push vs -1,140 Fold"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
         "headline": "37.8% vs 4.7% Win",
-        "delta": "+2,392 pts nf_ev (+829 vs -1,563)",
+        "delta": "+2,392 pts non-final EV (+829 vs -1,563)",
         "delta_good": true,
-        "sub": "DefDealer vs Child n=361,580 / 27,672 | Child vs Child nf_ev: +1,398 Riichi / +438 Push vs -1,191 Fold"
+        "sub": "Dealer vs Child n=361,580 / 27,672 | Child vs Child non-final EV: +1,398 Riichi / +438 Push vs -1,191 Fold"
       }
     ],
     "svg": {
@@ -540,8 +540,8 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou_7d8d · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=86,465 vs Fold n=6,471 | Child vs Child Push_DeclareRiichi (n=80,236): 41.6% win, +1,346 EV",
+          "title": "Tenhou / Houou · Dealer vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Push n=86,465 vs Fold n=6,471 | Child vs Child Declare Riichi (n=80,236): 41.6% win, +1,346 EV",
           "rows": [
             {
               "label": "Dealer Push Good-Wait Tenpai",
@@ -564,8 +564,8 @@
           ]
         },
         {
-          "title": "MahjongSoul / Throne · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=86,567 vs Fold n=6,115 | Child vs Child Push_Aggressive (n=138,467): 37.2% win, +430 EV",
+          "title": "MahjongSoul / Throne · Dealer vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Push n=86,567 vs Fold n=6,115 | Child vs Child Push Aggressive (n=138,467): 37.2% win, +430 EV",
           "rows": [
             {
               "label": "Dealer Push Good-Wait Tenpai",
@@ -588,8 +588,8 @@
           ]
         },
         {
-          "title": "MahjongSoul / Jade · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=361,580 vs Fold n=27,672 | Child vs Child Push_DeclareRiichi (n=348,915): 41.8% win, +1,398 nf_ev",
+          "title": "MahjongSoul / Jade · Dealer vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Push n=361,580 vs Fold n=27,672 | Child vs Child Declare Riichi (n=348,915): 41.8% win, +1,398 non-final EV",
           "rows": [
             {
               "label": "Dealer Push Good-Wait Tenpai",
@@ -598,7 +598,7 @@
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "nf_ev +829",
+              "tag": "non-final EV +829",
               "tag_color": "#34D399"
             },
             {
@@ -606,18 +606,18 @@
               "value": 4.7,
               "display": "4.7%",
               "color": "#F87171",
-              "tag": "nf_ev -1,563",
+              "tag": "non-final EV -1,563",
               "tag_color": "#F87171"
             }
           ]
         }
       ],
-      "footnote": "Even for <=2,000 open 1-4 out tenpai on unrestricted musuji (pushShow Houou 2024 n=3,397/3,224), pushing adds +19.40 pp wins vs +10.24 pp deal-ins (+218 pts). For 11,600 Mangan on 8 outs, pushing is automatic."
+      "footnote": "Even for <=2,000 open 1-4 out tenpai on unrestricted musuji (2024 Replay Census Houou n=3,397/3,224), pushing adds +19.40 pp wins vs +10.24 pp deal-ins (+218 pts). For 11,600 Mangan on 8 outs, pushing is automatic."
     },
-    "controls": "PF_H5 (2022–2026) first-response decisions vs 1 non-dealer Riichi with good-wait tenpai (conditional on holding a safe tile); pushShow Houou 2024 matched 17-32 draws left on <=2,000 open tenpai.",
+    "controls": "PF_H5 (2022–2026) first-response decisions vs 1 non-dealer Riichi with good-wait tenpai (conditional on holding a safe tile); 2024 Replay Census Houou matched 17-32 draws left on <=2,000 open tenpai.",
     "table_rule": "With Mangan good-wait tenpai against a non-dealer Riichi and zero genbutsu/suji/kabe, always push the raw musuji tenpai cut rather than breaking the hand onto another unguided musuji.",
     "caveat": "Unlike closed 4+ han good-wait tenpai where staying Dama beats Riichi EV (HE_2), an open Mangan has no Dama-vs-Riichi tradeoff; only fold in All-Last when a single Ron drops you below target placement.",
-    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5) & tools/BuildHtmlReport/replay-census.json (pushShow) · Rooms strictly separate."
+    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5) & tools/BuildHtmlReport/replay-census.json (2024 Replay Census) · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "Mangan good-wait tenpai vs non-dealer Riichi (no genbutsu): push raw musuji to keep tenpai.",

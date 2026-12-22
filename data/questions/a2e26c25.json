@@ -503,7 +503,7 @@
     "brief": [
       "South 1, Turn 11 (26 left). You sit 1st (28,700) on an uncontested table (zero opponent Riichis or melds).",
       "Cutting 9s reaches tenpai on 3s-6s (Tanyao, Aka 0s), but you discarded 3s on Turn 1 so the hand is furiten and Tsumo-only (1,000/2,000 Dama Tsumo vs 2,000/3,900+ Riichi Tsumo).",
-      "Do you declare Furiten Riichi on 9s, stay Dama on 9s for 1,000/2,000 Tsumo or wait shifts, or fold 8p?"
+      "Do you declare Furiten Riichi on 9s or stay Dama on 9s for 1,000/2,000 Tsumo and wait shifts?"
     ],
     "guided_focus": {
       "target": "player",
@@ -528,22 +528,13 @@
         "subtitle": "Tsumo only (1,000/2,000) · keeps wait-change & fold exit at Turn 11",
         "is_recommended": false,
         "is_trap": false
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "8p",
-        "title": "Break tenpai with 8p (1-shanten)",
-        "subtitle": "Gives up a 2-sided ryanmen on an uncontested board",
-        "is_recommended": false,
-        "is_trap": true
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Furiten Riichi on 9s (Convert Tsumo-Only Wait to 2,000/3,900+)",
-    "verdict_sub": "A turns a Tsumo-only furiten ryanmen into 2,000/3,900 (8,000+ with Ippatsu) and adds fold pressure; B leaves 1,000/2,000 (reasonable only for pure defense at T11), while C gives up tenpai with zero threats.",
-    "trap_label": "Option C breaks a 6-live ryanmen tenpai on an uncontested board when nobody has declared Riichi or opened a meld.",
+    "verdict_sub": "Option A turns a Tsumo-only furiten ryanmen into 2,000/3,900 (8,000+ with Ippatsu) and adds fold pressure, whereas Option B stays at 1,000/2,000 Tsumo (reasonable only for pure defense or wait-shift flexibility at T11).",
+    "trap_label": "B (Stay Dama): passes on doubling Tsumo value (1,000/2,000 -> 2,000/3,900+) when your furiten ryanmen already needs Tsumo",
     "spotlights": [
       {
         "pin": 1,
@@ -561,10 +552,9 @@
       },
       {
         "pin": 3,
-        "seat": "player",
-        "player_tile": "8p",
-        "title": "Option B Keeps Exit; Option C Gives Up Too Much EV",
-        "body": "At Turn 11 (36.78% T9-12 win rate; 28.42% overall Ryanmen (2) Furiten Riichi vs 22.33% Dama), Option B stays safe if chased, while Option C gives up tenpai with zero threats. In the replay, Shimocha chased and Kamicha won a 12,000 Dama Ron."
+        "seat": "center",
+        "title": "Option B Keeps Exit & Wait-Shift Flexibility",
+        "body": "At Turn 11 (36.78% T9-12 win rate; 28.42% overall Ryanmen (2) Furiten Riichi vs 22.33% Dama), Option B stays safe if chased and keeps 5s/7s wait shifts, while Option A secures full Riichi Tsumo payoff. In the replay, Shimocha chased and Kamicha won a 12,000 Dama Ron."
       }
     ],
     "hidden_hands": [],
@@ -603,7 +593,7 @@
       }
     ],
     "svg": {
-      "title": "Uncontested Furiten T9-12 & Ryanmen (2) Non-Final EV (pts): Furiten Riichi vs. Furiten Dama",
+      "title": "Uncontested Furiten EV (pts): Riichi vs. Dama (T9-12 & Ryanmen 2)",
       "x_max": 3800,
       "x_ticks": [
         0,
@@ -669,7 +659,7 @@
         },
         {
           "title": "MahjongSoul / Throne (T9-12 n=588/514 · Ryanmen (2) n=591/675)",
-          "subtitle": "T9-12 all_ev: +1,744 vs +612 · win 32.82% vs 27.82% (11.09% Dama Ron)",
+          "subtitle": "T9-12 all-round EV: +1,744 vs +612 · win 32.82% vs 27.82% (11.09% Dama Ron)",
           "rows": [
             {
               "label": "Furiten T9-12 · Riichi",
@@ -748,7 +738,7 @@
           ]
         }
       ],
-      "footnote": "Even though Dama stays unlocked and wins 8.02% by Ron after wait shifts in Houou T9-12 (vs 0.00% Ron for Furiten Riichi), Furiten Riichi lifts EV from +382 to +2,339 nf EV (and +403 to +1,181 on Ryanmen (2)), though still below Non-Furiten Control (+3,380)."
+      "footnote": "Dama retains 8.02% shift-Ron in Houou T9-12 (0.00% for Riichi), yet Furiten Riichi lifts EV from +382 to +2,339 nf EV (+403 to +1,181 on Ryanmen 2), vs +3,380 Control."
     },
     "controls": "Furiten Riichi vs Dama Study (docs, 2022-2026): uncontested closed discard-furiten T9-12 & Ryanmen (2) vs Non-Furiten Control (score>=1,000, live_wall>=4); Jade reports non-final EV only.",
     "table_rule": "When an uncontested furiten ryanmen needs Tsumo anyway, Riichi upgrades 1,000/2,000 Tsumo to 2,000/3,900+ and beats Dama EV across all 3 rooms; stay Dama mostly with a big South 3/4 cushion.",

@@ -9,7 +9,7 @@
     "stat_family": "ck_call_wide_ukeire_pass",
     "difficulty": "hard",
     "difficulty_score": 76,
-    "difficulty_reason": "Must weigh both Shimocha Riichi (7m is only 1-suji, 4m just cut on Riichi) AND Kamicha Dealer holding Double-East Pon when Chi 6s leaves 1,000-pt 1m-4m."
+    "difficulty_reason": "Must weigh both Shimocha Riichi (7m is suji only, non-genbutsu after 4m was cut on Riichi) AND Kamicha Dealer holding Double-East Pon when Chi 6s leaves 1,000-pt 1m-4m."
   },
   "source": {
     "platform": "Tenhou",
@@ -496,14 +496,14 @@
   "question": {
     "brief": [
       "East 2, Turn 11 (33 live tiles left, 1 Riichi stick). Player (South, 3rd, 25,000) holds open Pon Haku against Shimocha (West, 4th, 16,300) Riichi and Kamicha (East Dealer, 1st, 32,700, Double-East Pon).",
-      "Kamicha discarded 6s. Calling Chi 6s (4s5s) and cutting 7m enters 1,000-pt Haku tenpai on 1m-4m (though 7m is genbutsu to Toimen, it is only 1-suji 4m-7m to Shimocha and live to Dealer Double-East).",
-      "Notice Kamicha Pond 9 is 6s and Shimocha's pond 9 is 4m (4m-7m half-suji trap.). Call Chi 6s or Pass?"
+      "Kamicha discarded 6s. Calling Chi 6s (4s5s) and cutting 7m enters 1,000-pt Haku tenpai on 1m-4m (though 7m is genbutsu to Toimen, it is suji only and non-genbutsu to Shimocha's 4m and live to Dealer Double-East).",
+      "Notice Kamicha Pond 9 is 6s and Shimocha's pond 9 is 4m (4m-7m non-genbutsu trap). Call Chi 6s or Pass?"
     ],
     "guided_focus": {
       "target": "kamicha",
       "tag": "DEALER DOUBLE-EAST + SHIMOCHA RIICHI"
     },
-    "guided_hint": "Shimocha Riichi is dangerous on 1m-4m/7m and Kamicha Dealer has Double-East Pon + Turn 11 push for 11,600+.",
+    "guided_hint": "Check both threats: how safe is 7m against Shimocha's Riichi (with 4m passed) and Kamicha East Dealer's Double-East Pon?",
     "options": [
       {
         "id": "A",
@@ -553,7 +553,7 @@
         "seat": "shimocha",
         "pond_index": 9,
         "title": "Shimocha Riichi Has 4m Only",
-        "body": "Shimocha just discarded 4m after Riichi (making 7m only 1-suji, NOT genbutsu, against Shimocha)."
+        "body": "Shimocha just discarded 4m after Riichi (making 7m suji only, NOT genbutsu, against Shimocha)."
       },
       {
         "pin": 3,
@@ -645,7 +645,7 @@
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "-5.64 pp call lift",
+              "tag": "-5.64 pp lift",
               "tag_color": "#F87171"
             },
             {
@@ -669,7 +669,7 @@
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "-8.54 pp call lift",
+              "tag": "-8.54 pp lift",
               "tag_color": "#F87171"
             },
             {
@@ -693,7 +693,7 @@
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "-8.09 pp call lift",
+              "tag": "-8.09 pp lift",
               "tag_color": "#F87171"
             },
             {

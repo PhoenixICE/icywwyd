@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "5s Tenpai Push (4p-3s, 4 Live Outs)",
     "category": "PUSH / FOLD · NO DEFENCE THEORY TENPAI",
-    "finding_ref": "pushShow · Zero Safe Tiles Tenpai",
+    "finding_ref": "2024 Replay Census · Zero Safe Tiles Tenpai",
     "stat_family": "pf_no_defense_tenpai_preserve",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -359,7 +359,7 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Check your tenpai value (0 Dora, 4 live outs on 4p-3s) and threat safety before giving up a ready hand.",
+    "guided_hint": "Compare tenpai value (0 Dora, 4 live outs on 4p-3s) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -434,11 +434,11 @@
     "outcome_text": "In the real game, Player discarded 3s tsumogiri. Shimocha won by Ron off Player on 7p for 2,000 pts (3,000 with table sticks) (1 han 40 fu (Riichi)).",
     "stat_preview": {
       "headline": "No-Genbutsu Push Risk: Hard Block 1.58% / One-Chance+Sotogawa 2.99% vs Raw Musuji 4.79% (Houou)",
-      "sub": "pushShow 2024: Houou n=426,206 vs 2,457,615 | Throne 1.66% vs 4.85% | Jade 1.58% vs 4.8%"
+      "sub": "2024 Replay Census: Houou n=426,206 vs 2,457,615 | Throne 1.66% vs 4.85% | Jade 1.58% vs 4.8%"
     }
   },
   "chart": {
-    "slide_title": "Zero Safe Tiles at Tenpai: Hold Tenpai Over Breaking Onto Raw Musuji (pushShow)",
+    "slide_title": "Zero Safe Tiles at Tenpai: Hold Tenpai Over Breaking Onto Raw Musuji (2024 Route Safety)",
     "kpis": [
       {
         "room": "Tenhou / Houou",
@@ -535,13 +535,27 @@
               "display": "1.66%",
               "color": "#818CF8",
               "bold": true,
-              "highlight": true
+              "highlight": true,
+              "tag": "-3.19 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "One-Chance + Sotogawa",
+              "value": 2.97,
+              "display": "2.97%",
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "-1.88 pp",
+              "tag_color": "#34D399"
             },
             {
               "label": "No Intact Route (Raw)",
               "value": 4.85,
               "display": "4.85%",
-              "color": "#F87171"
+              "color": "#F87171",
+              "tag": "Highest immediate risk",
+              "tag_color": "#F87171"
             }
           ]
         },
@@ -555,23 +569,37 @@
               "display": "1.58%",
               "color": "#F59E0B",
               "bold": true,
-              "highlight": true
+              "highlight": true,
+              "tag": "-3.22 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "One-Chance + Sotogawa",
+              "value": 2.81,
+              "display": "2.81%",
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "-1.99 pp",
+              "tag_color": "#34D399"
             },
             {
               "label": "No Intact Route (Raw)",
               "value": 4.8,
               "display": "4.8%",
-              "color": "#F87171"
+              "color": "#F87171",
+              "tag": "Highest immediate risk",
+              "tag_color": "#F87171"
             }
           ]
         }
       ],
       "footnote": "When zero genbutsu are available, blocking ryanmen routes lowers immediate deal-in from ~4.8% down to 1.6%-3.0%; never break tenpai onto raw musuji."
     },
-    "controls": "pushShow (2024) immediate deal-in rates across non-genbutsu discards against 1 active Riichi, split by ryanmen route blocks.",
+    "controls": "2024 Replay Census immediate deal-in rates across non-genbutsu discards against 1 active Riichi, split by ryanmen route blocks.",
     "table_rule": "When holding zero genbutsu, suji, kabe, or safe honors at tenpai, keep tenpai cleanly rather than breaking to 1-shanten on another raw musuji.",
     "caveat": "Terminal hard blocks still carry ~1.6% tanki/shanpon/kokushi risk; check total visible copies and honors before cutting.",
-    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (pushShow) · 2024 · Rooms strictly separate."
+    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (2024 Replay Census) · 2024 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "With zero safe tiles at tenpai: hold tenpai rather than breaking onto another raw musuji.",

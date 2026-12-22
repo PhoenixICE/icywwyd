@@ -355,20 +355,20 @@
   "question": {
     "brief": [
       "East 1 (Turn 6, 47 left). Player sits 3rd at 25,000 and draws Chun to reach Mangan tenpai with Dora 7s.",
-      "Cutting Chun (genbutsu to Dealer Toimen) leaves an 8m tanki (3 live outs, 4 han 40 fu = 8,000 Dama; Tsumo/Ippatsu/Ura reaches 12,000-16,000), whereas cutting 8m leaves Chun with only 1 live copy.",
+      "Cutting Chun (genbutsu to Dealer Toimen) leaves an 8m tanki (3 unseen outs, 4 han 40 fu = 8,000 Dama; Tsumo/Ippatsu/Ura reaches 12,000-16,000), whereas cutting 8m leaves Chun with 2 unseen copies and 0 Dama yaku.",
       "Unlike a Mangan good wait, should you declare Riichi cutting Chun or stay Dama?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "T6 MANGAN TANKI · 3-LIVE 8m vs 1-LIVE CHUN"
     },
-    "guided_hint": "Check both why 3-live 8m beats 1-live Chun and why HE_2 BadWait | High at T5-8 favors Riichi over Dama.",
+    "guided_hint": "Compare 3-unseen 8m tanki (Tanyao + Dora 3 = 8,000 Dama) vs 2-unseen Chun tanki, and weigh Turn-6 BadWait | High Riichi vs Dama.",
     "options": [
       {
         "id": "A",
         "action": "Reach",
         "tile": "C",
-        "title": "Cut Rd & Declare Riichi",
+        "title": "Cut Chun & Declare Riichi",
         "subtitle": "8m tanki (3 live) · 8,000 -> 12,000-16,000 upside",
         "is_recommended": true,
         "is_trap": false
@@ -377,7 +377,7 @@
         "id": "B",
         "action": "Dahai",
         "tile": "C",
-        "title": "Cut Rd & Stay Dama",
+        "title": "Cut Chun & Stay Dama",
         "subtitle": "Silent 8,000 (Tanyao, Dora 3) on 8m",
         "is_recommended": false,
         "is_trap": true
@@ -387,15 +387,15 @@
         "action": "Reach",
         "tile": "8m",
         "title": "Cut 8m & Declare Riichi",
-        "subtitle": "Chun tanki (only 1 live copy remaining)",
+        "subtitle": "Chun tanki (2 unseen copies vs 3 on 8m, 0 Ron yaku)",
         "is_recommended": false,
         "is_trap": true
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Cut Rd & Declare Riichi",
-    "verdict_sub": "On BadWait | High at T5-8, Riichi beats Option B (Stay Dama) on EV (+3,741 vs +3,561 in Houou) via Haneman/Baiman upside, while Option C locks a 1-live Chun wait.",
+    "verdict_headline": "A: Cut Chun & Declare Riichi",
+    "verdict_sub": "On BadWait | High at T5-8, Riichi beats Option B (Stay Dama) on EV (+3,741 vs +3,561 in Houou) via Haneman/Baiman upside, while Option C locks a 2-unseen Chun wait with 0 Dama yaku.",
     "trap_label": "B (Stay Dama) misses Haneman/Baiman upside at T6; C (Cut 8m) takes 1-live Chun over 3-live 8m",
     "spotlights": [
       {

@@ -527,7 +527,7 @@
       "target": "player",
       "tag": "vs 2-MELD 2-DORA OPEN HAND · GENBUTSU 9s · 9.2% vs 19.4% DEAL-IN"
     },
-    "guided_hint": "Check PF_H6 (2+ Visible Dora Open Threat): locking a bad wait into Riichi doubles deal-ins (9.2% -> 19.4%) and raises 4th rate to 34.7%.",
+    "guided_hint": "Compare safe Dama (2,600 on Chun), non-genbutsu Dama, and locking a bad wait into Riichi against a 2-meld 2-Dora open threat.",
     "options": [
       {
         "id": "A",
@@ -580,8 +580,8 @@
     "hidden_hands": [],
     "outcome_text": "Player chose Option B (Reach cutting 9s) on Turn 11 and reached Exhaustive Draw after locking out defense against both open hands.",
     "stat_preview": {
-      "headline": "Houou 2+ Dora Open Threat (PF_H6 0_BadWait): Fold 21.95% / Safe Dama 22.79% vs Riichi 34.66% 4th Rate",
-      "sub": "Fold_Betaori (7.75% deal-in, -1,101 EV) & Safe Dama (9.15% deal-in, +335 EV) avoid Riichi 34.66% 4th risk"
+      "headline": "Houou 2+ Dora Open Threat (Bad-Wait Tenpai): Fold 21.95% / Safe Dama 22.79% vs Riichi 34.66% 4th Rate",
+      "sub": "Betaori fold (7.75% deal-in, -1,101 EV) & Safe Dama (9.15% deal-in, +335 EV) avoid Riichi 34.66% 4th risk"
     }
   },
   "chart": {
@@ -607,13 +607,13 @@
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
         "headline": "11.2% Fold · 10.2% Dama vs 18.4% Riichi",
-        "delta": "nf_ev: -1,151 Fold · +357 Safe Dama · -88 Push vs +700 Riichi",
+        "delta": "Non-final EV: -1,151 Fold · +357 Safe Dama · -88 Push vs +700 Riichi",
         "delta_good": true,
         "sub": "Fold n=10,000 · Safe Dama n=61,756 · Push n=105,311 · Riichi n=16,688 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "PF_H6 0_BadWait Tenpai vs 2+ Meld Open Threat (2+ Visible Dora): Deal-In & 4th Rate (%)",
+      "title": "Bad-Wait Tenpai vs 2+ Meld Open Threat (2+ Dora): Deal-In (%)",
       "x_max": 24,
       "x_ticks": [
         0,
@@ -625,7 +625,7 @@
       "unit": "%",
       "legend": [
         {
-          "label": "Fold_Betaori (Break Tenpai)",
+          "label": "Betaori Fold (Break Tenpai)",
           "color": "#64748B"
         },
         {
@@ -633,21 +633,21 @@
           "color": "#14B8A6"
         },
         {
-          "label": "Dama Push (Push_Aggressive)",
+          "label": "Dama Push",
           "color": "#F59E0B"
         },
         {
-          "label": "Declare Riichi (Push_DeclareRiichi)",
+          "label": "Declare Riichi (Locked)",
           "color": "#F87171"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (PF_H6 · 2+ Dora · 0_BadWait)",
+          "title": "Tenhou / Houou (PF_H6 · 2+ Dora · Bad-Wait Tenpai)",
           "subtitle": "4th rate: 21.95% Fold (-1,101 EV) · 22.79% Safe Dama (+335) · 23.94% Dama Push (-57) · 34.66% Riichi (+892)",
           "rows": [
             {
-              "label": "Fold_Betaori",
+              "label": "Betaori Fold",
               "value": 7.75,
               "display": "7.8%",
               "color": "#64748B",
@@ -665,7 +665,7 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "Push_Aggressive (Dama)",
+              "label": "Dama Push",
               "value": 13.67,
               "display": "13.7%",
               "color": "#F59E0B",
@@ -683,11 +683,11 @@
           ]
         },
         {
-          "title": "MahjongSoul / Throne (PF_H6 · 2+ Dora · 0_BadWait)",
+          "title": "MahjongSoul / Throne (PF_H6 · 2+ Dora · Bad-Wait Tenpai)",
           "subtitle": "4th rate: 21.85% Fold (-1,128 EV) · 22.82% Safe Dama (+378) · 23.67% Dama Push (-25) · 33.73% Riichi (+853)",
           "rows": [
             {
-              "label": "Fold_Betaori",
+              "label": "Betaori Fold",
               "value": 9.99,
               "display": "10.0%",
               "color": "#64748B",
@@ -705,7 +705,7 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "Push_Aggressive (Dama)",
+              "label": "Dama Push",
               "value": 14.61,
               "display": "14.6%",
               "color": "#F59E0B",
@@ -723,15 +723,15 @@
           ]
         },
         {
-          "title": "MahjongSoul / Jade (PF_H6 · 2+ Dora · 0_BadWait)",
+          "title": "MahjongSoul / Jade (PF_H6 · 2+ Dora · Bad-Wait Tenpai)",
           "subtitle": "Jade reports non-final EV rather than 4th rate: -1,151 Fold · +357 Safe Dama · -88 Dama Push · +700 Riichi",
           "rows": [
             {
-              "label": "Fold_Betaori",
+              "label": "Betaori Fold",
               "value": 11.15,
               "display": "11.2%",
               "color": "#64748B",
-              "tag": "nf_ev -1,151 (n=10,000)",
+              "tag": "nf EV -1,151 (n=10,000)",
               "tag_color": "#94A3B8"
             },
             {
@@ -741,15 +741,15 @@
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "nf_ev +357 (n=61,756)",
+              "tag": "nf EV +357 (n=61,756)",
               "tag_color": "#34D399"
             },
             {
-              "label": "Push_Aggressive (Dama)",
+              "label": "Dama Push",
               "value": 15.16,
               "display": "15.2%",
               "color": "#F59E0B",
-              "tag": "nf_ev -88 (n=105,311)",
+              "tag": "nf EV -88 (n=105,311)",
               "tag_color": "#F59E0B"
             },
             {
@@ -757,17 +757,17 @@
               "value": 18.42,
               "display": "18.4%",
               "color": "#F87171",
-              "tag": "nf_ev +700 (n=16,688)",
+              "tag": "nf EV +700 (n=16,688)",
               "tag_color": "#F87171"
             }
           ]
         }
       ],
-      "footnote": "Against a 2+ meld open hand showing 2+ visible Dora (0_BadWait) in Houou, Fold_Betaori keeps 4th rate lowest at 21.95% (7.75% deal-in, -1,101 EV) and Safe Dama holds 22.79% (+335 EV), whereas Riichi rises to 34.66% 4th (19.43% deal-in)."
+      "footnote": "Houou bad-wait tenpai vs 2+ meld 2+ Dora threat: Betaori fold holds 21.95% 4th (7.75% deal-in) and Safe Dama 22.79% (+335 EV) vs Riichi 34.66% (19.43%)."
     },
-    "controls": "docs/new_discovery_2022_2026.json PF_H6 (2+ Dora | Bad Wait, 2022-2026): 0_BadWait tenpai vs 2+ meld open hand showing 2+ Dora.",
+    "controls": "docs/new_discovery_2022_2026.json PF_H6 (2+ Dora | Bad Wait, 2022-2026): bad-wait tenpai vs 2+ meld open hand showing 2+ Dora.",
     "table_rule": "Against a 2+ meld open hand showing 2+ Dora, stay Dama rather than locking into Riichi: you preserve a fold exit if you draw the threat suit and avoid the Riichi 4th-place risk.",
-    "caveat": "Fold_Betaori yields the lowest 4th rate (21.95% Houou / 21.85% Throne, -1,101 / -1,128 EV) vs Safe Dama (22.79% / 22.82%, +335 / +378 EV) and Riichi (34.66% / 33.73%); Jade reports non-final round EV rather than 4th-place rate. Against a 0-Dora open hand, Riichi EV rises sharply.",
+    "caveat": "Betaori fold yields the lowest 4th rate (21.95% Houou / 21.85% Throne, -1,101 / -1,128 EV) vs Safe Dama (22.79% / 22.82%, +335 / +378 EV) and Riichi (34.66% / 33.73%); Jade reports non-final round EV rather than 4th-place rate. Against a 0-Dora open hand, Riichi EV rises sharply.",
     "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H6) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

@@ -517,14 +517,14 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Weigh the tenpai value and live outs against Shimocha (3 open melds) when safe 9m is available.",
+    "guided_hint": "Compare the tenpai value and live outs and safety across candidate cuts against Shimocha (3 open melds).",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "9m",
         "title": "Fold 9m (1-shanten)",
-        "subtitle": "one-chance · safe vs shimocha · avoids live deal-in",
+        "subtitle": "genbutsu vs Shimocha · avoids live deal-in",
         "is_recommended": true,
         "is_trap": false
       },
@@ -550,7 +550,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 9m (1-shanten)",
-    "verdict_sub": "Option A (9m) is one-chance · safe vs shimocha, protecting score EV instead of paying deal-in risk. Option B (4p) pushes one-chance for tenpai (6p-7p); Option C (6p) pushes musuji for tenpai (5p).",
+    "verdict_sub": "Option A (9m) is genbutsu vs Shimocha, protecting score EV instead of paying deal-in risk. Option B (4p) pushes one-chance for tenpai (6p-7p); Option C (6p) pushes musuji for tenpai (5p).",
     "trap_label": "Option B (4p): one-chance · 4 live outs",
     "spotlights": [
       {
@@ -565,7 +565,7 @@
         "seat": "player",
         "player_tile": "9m",
         "title": "Option A (9m) Is the Recommended Line",
-        "body": "Option A (9m) is one-chance · safe vs shimocha, protecting score EV instead of paying deal-in risk."
+        "body": "Option A (9m) is genbutsu vs Shimocha, protecting score EV instead of paying deal-in risk."
       },
       {
         "pin": 3,
@@ -743,11 +743,11 @@
           ]
         }
       ],
-      "footnote": "Against 2+ Dora threats, bad-wait Fold_Betaori keeps 4th rate at 21.95% (7.75% DI) vs 23.94% Push and 34.66% Chase Riichi."
+      "footnote": "Against 2+ Dora threats, bad-wait Fold Betaori keeps 4th rate at 21.95% (7.75% DI) vs 23.94% Push and 34.66% Chase Riichi."
     },
     "controls": "PF_H6 (2022-2026) bad-wait tenpai vs 2+ meld open threat with 2+ visible Dora when holding a safe tile.",
     "table_rule": "Against a 2+ meld 2+ Dora threat, cheap bad-wait tenpai turns negative (-106 EV, 13.7% deal-in): fold a safe tile.",
-    "caveat": "Houou Fold_Betaori 4th-place rate is 21.95% (7.75% DI, -1,101 nf EV) vs Safe 22.79% (+335) / Push 23.94% (-57) / Riichi 34.66% (+892); Throne Fold 4th is 21.85%. Jade reports non-final round EV (-1,151 Fold) rather than 4th-place rate.",
+    "caveat": "Houou Fold Betaori 4th-place rate is 21.95% (7.75% DI, -1,101 nf EV) vs Safe 22.79% (+335) / Push 23.94% (-57) / Riichi 34.66% (+892); Throne Fold 4th is 21.85%. Jade reports non-final round EV (-1,151 Fold) rather than 4th-place rate.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

@@ -462,7 +462,7 @@
       "target": "player",
       "tag": "4 HONBA + 1 STICK = +2,200 BONUS"
     },
-    "guided_hint": "4 honba + 1 stick add 2,200 bonus points, so 2,900 clears 2nd cleanly; cut genbutsu 3s to keep all 4s/7s outs (8 outs).",
+    "guided_hint": "Remember to add the 4 honba (+1,200) and 1 Riichi stick (+1,000) when checking what a 2,900 ron clears, then compare live out count and Toimen pond safety between the two tenpai cuts.",
     "options": [
       {
         "id": "A",
@@ -481,31 +481,13 @@
         "subtitle": "8 live outs + genbutsu vs. Toimen; 2,900 + 2,200 clears 2nd",
         "is_recommended": true,
         "is_trap": false
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "0s",
-        "title": "Discard 0s (Drops Aka-Dora)",
-        "subtitle": "Breaks tenpai and discards aka-dora",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "1m",
-        "title": "Discard 1m (Break Tenpai)",
-        "subtitle": "Breaks open Hatsu + aka 5s tenpai for no gain",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Discard 3s (4s/7s Ryanmen)",
-    "verdict_sub": "Houou South 4 push rate reaches 71.71% when target score is reached (n = 687 / 667).",
-    "trap_label": "Option A (6s): cuts away four live 7s outs and is not genbutsu to Toimen; C (0s) and D (1m) break tenpai.",
+    "verdict_sub": "Houou open tenpai with 5+ unseen outs is held at 87.41% vs. 65.18% with 1–2 outs (+22.23 pp, n = 212,556 / 53,060).",
+    "trap_label": "Option A (6s): cuts away four live 7s outs and is not genbutsu to Toimen.",
     "spotlights": [
       {
         "pin": 1,
@@ -519,138 +501,138 @@
         "seat": "player",
         "player_tile": "3s",
         "title": "Recommended B: Discard 3s (4s/7s Ryanmen)",
-        "body": "Option B (3s) keeps 8 live outs on 4s/7s, holds genbutsu to Toimen, and clears both 3rd and 2nd via 4 honba + 1 stick bonus. Option A (6s) cuts wait count in half; Options C/D break tenpai."
+        "body": "Option B (3s) keeps 8 live outs on 4s/7s, holds genbutsu to Toimen, and clears both 3rd and 2nd via 4 honba + 1 stick bonus. Option A (6s) cuts wait count in half."
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player discarded 3s (tsumogiri). Player (East) won by Ron on 4s from Toimen (West) (2 han / 30 fu, 2,900 pts [Hatsu, Aka-dora]).",
+    "outcome_text": "In the real game, Player discarded 3s (tsumogiri). Player (East) won by Ron on 4s from Toimen (West) (2 han / 30 fu, 2,900 pts [Hatsu, Aka dora]).",
     "stat_preview": {
-      "headline": "71.71% vs. 11.91% (Tenhou Houou)",
-      "sub": "n = 687 vs. 667 (4th place) | Throne 66.78% vs. 30.54% | Jade 71.32% vs. 36.90%"
+      "headline": "87.41% vs. 65.18% (Tenhou Houou)",
+      "sub": "5+ unseen vs. 1–2 unseen open tenpai (+22.23 pp) | Throne 87.49% vs. 68.14% | Jade 87.17% vs. 69.73%"
     },
-    "speaker_notes": "Option B (3s) keeps 8 live outs on 4s/7s, holds genbutsu to Toimen, and clears both 3rd and 2nd via 4 honba + 1 stick bonus. Option A (6s) cuts wait count in half; Options C/D break tenpai."
+    "speaker_notes": "Option B (3s) keeps 8 live outs on 4s/7s, holds genbutsu to Toimen, and clears both 3rd and 2nd via 4 honba + 1 stick bonus. Option A (6s) cuts wait count in half."
   },
   "chart": {
-    "slide_title": "Empirical Proof: South 4 Exact Target-Score Wait & Honba/Stick Selection",
+    "slide_title": "Empirical Proof: Open 4th-Place Tenpai Push & Wide-Wait Advantage (+22.23 pp)",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "71.71% vs. 11.91%",
-        "delta": "+59.80 pp Riichi when short on ron",
+        "headline": "87.41% vs. 65.18%",
+        "delta": "+22.23 pp open tenpai keep (5+ vs. 1–2 outs)",
         "delta_good": true,
-        "sub": "n = 687 vs. 667 (4th place)"
+        "sub": "n = 212,556 vs. 53,060"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "66.78% vs. 30.54%",
-        "delta": "+36.24 pp Riichi when short on ron",
+        "headline": "87.49% vs. 68.14%",
+        "delta": "+19.34 pp open tenpai keep (5+ vs. 1–2 outs)",
         "delta_good": true,
-        "sub": "n = 675 vs. 717 (4th place)"
+        "sub": "n = 210,793 vs. 55,602"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "71.32% vs. 36.90%",
-        "delta": "+34.42 pp Riichi when short on ron",
+        "headline": "87.17% vs. 69.73%",
+        "delta": "+17.44 pp open tenpai keep (5+ vs. 1–2 outs)",
         "delta_good": true,
-        "sub": "n = 2,945 vs. 2,878 (4th place)"
+        "sub": "n = 863,993 vs. 231,384"
       }
     ],
     "svg": {
-      "title": "South 4 Riichi rate when 100–500 short vs. ahead of target score threshold (%)",
-      "x_max": 85,
+      "title": "Open tenpai push rate by live winning outs: 5+ Unseen vs. 1–2 Unseen (%)",
+      "x_max": 100,
       "x_ticks": [
         0,
-        20,
-        40,
-        60,
-        80
+        25,
+        50,
+        75,
+        100
       ],
-      "unit": "% Riichi rate",
+      "unit": "%",
       "legend": [
         {
-          "label": "100–500 short of target (needs value/wait)",
+          "label": "5+ unseen scoring outs (wide open wait)",
           "color": "#34D399"
         },
         {
-          "label": "100–500 ahead of target (any win clears)",
+          "label": "1–2 unseen scoring outs (narrow open wait)",
           "color": "#38BDF8"
         }
       ],
       "groups": [
         {
           "title": "Tenhou Houou",
-          "subtitle": "n = 687 vs. 667",
+          "subtitle": "n = 212,556 vs. 53,060",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 71.71,
-              "display": "71.71%",
+              "label": "5+ unseen outs",
+              "value": 87.41,
+              "display": "87.41%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 11.91,
-              "display": "11.91%",
+              "label": "1–2 unseen outs",
+              "value": 65.18,
+              "display": "65.18%",
               "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 675 vs. 717",
+          "subtitle": "n = 210,793 vs. 55,602",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 66.78,
-              "display": "66.78%",
+              "label": "5+ unseen outs",
+              "value": 87.49,
+              "display": "87.49%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 30.54,
-              "display": "30.54%",
+              "label": "1–2 unseen outs",
+              "value": 68.14,
+              "display": "68.14%",
               "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 2,945 vs. 2,878",
+          "subtitle": "n = 863,993 vs. 231,384",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 71.32,
-              "display": "71.32%",
+              "label": "5+ unseen outs",
+              "value": 87.17,
+              "display": "87.17%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 36.9,
-              "display": "36.90%",
+              "label": "1–2 unseen outs",
+              "value": 69.73,
+              "display": "69.73%",
               "color": "#38BDF8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 4 target-score threshold study, 2022–2025)."
+      "footnote": "Source: Standard Theories (open tenpai live-out & South 4 4th-place target study, 2022–2025)."
     },
-    "controls": "South 4 trailing seats split 100–500 below vs. above the target score threshold.",
-    "table_rule": "Add honba (+300 each) and table Riichi sticks (+1,000 each) first, then choose the wait or value route that clears your exact gap.",
-    "caveat": "Once your Dama hand clears the next rank from any seat, choose live outs and safety over extra risk.",
+    "controls": "Open tenpai hands split by unseen scoring copies (5+ vs. 1–2) at identical hand value.",
+    "table_rule": "Add honba (+300 each) and table Riichi sticks (+1,000 each) first; once your open hand clears target from every seat, maximize live outs and safety.",
+    "caveat": "In South 4 4th place, open-hand call tenpai rates jump from 4.23% (0 payers clear, n = 4,567) to 76.42% (every seat clears target, n = 772) in Houou.",
     "provenance": "tools/BuildHtmlReport/standard-theories.json"
   },
   "cheatsheet": {
-    "rule": "Add honba + sticks first, then choose the wait with most live target outs.",
-    "metric": "+59.80 pp target shift (Houou)"
+    "rule": "Add honba + sticks first, then keep the open wait with the most live target outs.",
+    "metric": "+22.23 pp open wait edge (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [

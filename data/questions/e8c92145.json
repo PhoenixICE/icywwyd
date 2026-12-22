@@ -3,13 +3,13 @@
   "id": "e8c92145",
   "meta": {
     "section": "Push/Fold Judgement",
-    "title": "Push 5p (16 Ukeire, 3 Dora 1-Shanten)",
+    "title": "Push 1m (35 Ukeire, 3 Dora 1-Shanten)",
     "category": "PUSH / FOLD · NO DEFENCE THEORY 1-SHANTEN",
     "finding_ref": "PF_H5 & Sacrifice Study · Dealer Mangan 1-Shanten",
     "stat_family": "pf_no_genbutsu_dealer_mangan",
     "difficulty": "easy",
     "difficulty_score": 32,
-    "difficulty_reason": "Check ukeire (16 draws), Dora (3), and safety across each cut before folding."
+    "difficulty_reason": "Compare ukeire (35 vs 16 draws), Dora (3), and safety between terminal 1m and central 5p."
   },
   "source": {
     "platform": "Tenhou",
@@ -346,59 +346,59 @@
     "brief": [
       "South 3, 1 Kyotaku, Turn 6 (49 live tiles left). Facing Kamicha (Riichi T5, Ippatsu live).",
       "You sit East Dealer, 2nd at 28,800 at 1-shanten (3 Dora). You hold zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero safe honors.",
-      "Choose between A: Push 5p, B: Break shape cutting 6m."
+      "Choose between A: Push 1m, B: Cut 5p."
     ],
     "guided_focus": {
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Check ukeire (16 draws), Dora (3), and safety across each cut before folding.",
+    "guided_hint": "Compare ukeire (35 vs 16 draws), Dora (3), and tile safety between terminal 1m and central 5p.",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
-        "tile": "5p",
-        "title": "Push 5p (16 ukeire)",
-        "subtitle": "musuji · keeps 3-Dora 1-shanten",
+        "tile": "1m",
+        "title": "Push 1m (35 ukeire)",
+        "subtitle": "terminal 1/9 musuji · keeps 35-ukeire 3-Dora 1-shanten",
         "is_recommended": true,
         "is_trap": false
       },
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "6m",
-        "title": "Break shape cutting 6m (2-shanten)",
-        "subtitle": "half-suji · gives up strong 1-shanten",
+        "tile": "5p",
+        "title": "Cut 5p (16 ukeire)",
+        "subtitle": "central musuji · loses 19 ukeire vs cutting 1m",
         "is_recommended": false,
         "is_trap": true
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Push 5p (16 ukeire)",
-    "verdict_sub": "Option A (5p) keeps 16 ukeire (musuji) and protects winning speed for the 3-Dora hand. Option B (6m) drops 1-shanten to 2-shanten via half-suji.",
-    "trap_label": "Option B (6m): half-suji · gives up strong 1-shanten",
+    "verdict_headline": "A: Push 1m (35 ukeire)",
+    "verdict_sub": "Option A (1m) cuts an isolated terminal (safer than central 5p) while keeping 35 live ukeire for the 3-Dora Dealer hand. Option B (5p) cuts central musuji and forfeits 19 ukeire (down to 16).",
+    "trap_label": "Option B (5p): central musuji · loses 19 ukeire vs cutting 1m",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 4,
         "title": "Kamicha Declared Riichi on Turn 5",
-        "body": "Kamicha (Riichi T5, Ippatsu live) tests Player's 3-Dora 1-shanten (16 ukeire)."
+        "body": "Kamicha (Riichi T5, Ippatsu live) tests Player's 3-Dora 1-shanten (35 live ukeire)."
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "5p",
-        "title": "Option A (5p) Is the Recommended Line",
-        "body": "Option A (5p) keeps 16 ukeire (musuji) and protects winning speed for the 3-Dora hand."
+        "player_tile": "1m",
+        "title": "Option A (1m) Is the Recommended Line",
+        "body": "Option A (1m) cuts an isolated terminal musuji while keeping all 35 live ukeire and Pinfu/Tanyao speed for the 3-Dora hand."
       },
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "6m",
-        "title": "Why Option B (6m) Loses EV",
-        "body": "Option B (6m) drops 1-shanten to 2-shanten via half-suji."
+        "player_tile": "5p",
+        "title": "Why Option B (5p) Loses EV",
+        "body": "Option B (5p) discards central musuji and loses 19 ukeire (35 down to 16)."
       }
     ],
     "hidden_hands": [

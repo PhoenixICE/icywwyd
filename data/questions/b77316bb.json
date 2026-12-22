@@ -436,7 +436,7 @@
       "target": "shimocha",
       "tag": "+1,300 LEAD · DAMA RYANMEN"
     },
-    "guided_hint": "Stay Dama on 9m (genbutsu to Shimocha) to protect your +1,300 lead over 4th without paying a 1,000-pt stick.",
+    "guided_hint": "With a +1,300 lead over 4th and Pinfu + Tanyao already active on a two-sided wait, weigh declaring Riichi (costing 1,000 points) vs. Dama.",
     "options": [
       {
         "id": "A",
@@ -450,57 +450,39 @@
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "3m",
-        "title": "Discard 3m (5m Single Wait)",
-        "subtitle": "Cuts 2m out vs. 9m cut",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
         "tile": "9m",
         "title": "Dama (Discard 9m)",
         "subtitle": "2m/5m ryanmen (pinfu/tanyao); safe vs. Shimocha & holds +1,300",
         "is_recommended": true,
         "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "6m",
-        "title": "Discard 6m (Weaker Cut)",
-        "subtitle": "2m/5m wait, yet keeps 9m instead of pinfu-tanyao upgrade",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "C: Dama (Discard 9m)",
+    "verdict_headline": "B: Dama (Discard 9m)",
     "verdict_sub": "Houou Riichi vs. Dama (<3,000 lead, yaku): -5.37 pp win rate, +7.67 pp 4th risk (n = 3,072 / 8,670).",
-    "trap_label": "Option A (Riichi): drops lead to +300 and adds +7.67 pp 4th risk; B (3m) cuts to single wait; D (6m) keeps 9m.",
+    "trap_label": "Option A (Riichi): drops lead to +300 and adds +7.67 pp 4th risk.",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 7,
         "title": "+1,300 LEAD · DAMA RYANMEN",
-        "body": "Table cue at shimocha open 1 meld (#2) (25,900 pts vs. your 22,500 pts)."
+        "body": "Table cue at Shimocha open 1 meld (#2) (25,900 pts vs. your 22,500 pts)."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "9m",
-        "title": "Recommended C: Dama (Discard 9m)",
-        "body": "Option C (Dama, cut 9m) keeps 2m/5m ryanmen with pinfu/tanyao and protects +1,300 over 4th. Option A (Riichi) adds +7.67 pp 4th risk; Options B (3m) and D (6m) keep weaker shapes."
+        "title": "Recommended B: Dama (Discard 9m)",
+        "body": "Option B (Dama, cut 9m) keeps 2m/5m ryanmen with pinfu/tanyao, is genbutsu vs. Shimocha, and protects +1,300 over 4th. Option A (Riichi) adds +7.67 pp 4th risk."
       }
     ],
     "hidden_hands": [
       {
         "seat": 3,
         "role_tag": "DEALER · OPEN ×1",
-        "wait_label": "Waiting 7s",
+        "wait_label": "SINGLE WAIT",
         "value_badge": "Open 1 meld (1 dora)"
       }
     ],
@@ -509,7 +491,7 @@
       "headline": "+7.67 pp 4th (Tenhou Houou)",
       "sub": "n = 3,072 vs. 8,670 | Throne +5.39 pp 4th | Jade +4.45 pp 4th"
     },
-    "speaker_notes": "Option C (Dama, cut 9m) keeps 2m/5m ryanmen with pinfu/tanyao and protects +1,300 over 4th. Option A (Riichi) adds +7.67 pp 4th risk; Options B (3m) and D (6m) keep weaker shapes."
+    "speaker_notes": "Option B (Dama, cut 9m) keeps 2m/5m ryanmen with pinfu/tanyao, is genbutsu vs. Shimocha, and protects +1,300 over 4th. Option A (Riichi) adds +7.67 pp 4th risk."
   },
   "chart": {
     "slide_title": "Empirical Proof: South 4 3rd (<3,000 Lead) Dama Beats Riichi (-5.37 pp Win, +7.67 pp 4th)",

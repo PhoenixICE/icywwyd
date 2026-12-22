@@ -2,11 +2,11 @@
   "schema": "wwyd-question-v2",
   "id": "aafabdb6",
   "meta": {
-    "title": "3-Live Shanpon vs 4-Live Ryanmen (No Pinfu)",
+    "title": "4-Live Outer 6m-9m Ryanmen Beats 3-Live Middle Suited Shanpon",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories & Wait Selection",
+    "finding_ref": "Discovery 2024-2026 [C1] vs [C4]",
     "section": "Wait Selection & Shape",
-    "stat_family": "ws_shanpon_beats_ryanmen",
+    "stat_family": "ws_outer_ryanmen_vs_suited_shanpon",
     "difficulty": "hard"
   },
   "source": {
@@ -535,7 +535,7 @@
       "target": "player",
       "tag": "NO PINFU: SHANPON VS RYANMEN"
     },
-    "guided_hint": "With 444m blocking Pinfu, count unseen outs on 6m-9m vs 7m/4s.",
+    "guided_hint": "With no honors in either wait, compare 4-live outer 6m-9m ryanmen against 3-live middle 7m/4s shanpon at Turn 12.",
     "options": [
       {
         "id": "A",
@@ -543,8 +543,8 @@
         "tile": "7m",
         "title": "Cut 7m on 6m-9m",
         "subtitle": "6m-9m ryanmen + aka 5p (no Pinfu)",
-        "is_recommended": false,
-        "is_trap": true
+        "is_recommended": true,
+        "is_trap": false
       },
       {
         "id": "B",
@@ -552,166 +552,149 @@
         "tile": "8m",
         "title": "Cut 8m on 7m/4s shanpon",
         "subtitle": "7m/4s shanpon + aka 5p",
-        "is_recommended": true,
-        "is_trap": false
+        "is_recommended": false,
+        "is_trap": true
       }
     ]
   },
   "reveal": {
-    "recommended_option": "B",
-    "verdict_headline": "B: Cut 8m for 7m/4s shanpon",
-    "verdict_sub": "444m blocks Pinfu on Option A, leaving a depleted 6m-9m ryanmen with just 4 live copies. Cutting 8m (Option B) keeps 7m/4s shanpon: in Standard Theories (1-4 unseen), shanpon wins 43.81% vs 38.92% for ryanmen (+4.89 pp in Houou, +4.30 pp Throne, +3.38 pp Jade).",
-    "trap_label": "Option A keeps ryanmen even with 444m blocking Pinfu and a 4-out limit",
+    "recommended_option": "A",
+    "verdict_headline": "A: Cut 7m & Riichi for 4-live outer 6m-9m ryanmen",
+    "verdict_sub": "Even with 444m blocking Pinfu, Option A keeps a both-sides live outer 6m-9m ryanmen (4 live outs). Option B drops to a 3-live middle 3-7 suited shanpon (7m/4s), which trails sharply when holding zero honors: at Turn 12+ across 2.60M pooled games ([C1] vs [C4]), 4-live outer 1-4/6-9 ryanmen wins 38.1% (+1,757 EV) vs 23.9% (+546 EV) for 3-live 3-7 shanpon (+14.2 pp, +1,211 EV).",
+    "trap_label": "Option B gives up a 4-live outer 6m-9m ryanmen for a 3-live middle 7m/4s suited shanpon (-14.2 pp)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "player",
-        "player_tile": "8m",
-        "title": "Cut 8m for 7m/4s shanpon",
-        "body": "7m gets kabe-like protection from 444m and 4s is safer to cut for opponents than central 6m."
+        "player_tile": "7m",
+        "title": "Cut 7m & Riichi on 4-live 6m-9m",
+        "body": "Outer 6m-9m has both ends live (2x 6m, 2x 9m) and wins 38.1% (+1,757 EV) at Turn 12+."
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "7m",
-        "title": "Option A low-out ryanmen on 6m-9m",
-        "body": "Without Pinfu, a 4-out ryanmen trails shanpon at 1-4 unseen copies."
+        "player_tile": "8m",
+        "title": "Option B drops to 3-live 7m/4s shanpon",
+        "body": "Middle 3-7 suited shanpon at 3 live outs wins only 23.9% (+546 EV) at Turn 12+."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player declared Riichi discarding 7m. Round ended in exhaustive draw (S0:-1000, S1:-1000, S2:+3000, S3:-1000).",
     "stat_preview": {
-      "headline": "43.81% vs 38.92% (+4.89 pp Houou)",
-      "sub": "Standard Theories (1-4 unseen)"
+      "headline": "38.1% (+1,757 EV) vs 23.9% (+546 EV)",
+      "sub": "Pooled Houou+Jade+Throne 2024-2026 [C1] vs [C4] (T12+)"
     },
-    "speaker_notes": "When a triplet breaks Pinfu, 1-4 unseen shanpon catches more ron hits than depleted 1-4 unseen ryanmen."
+    "speaker_notes": "Outer 1-4/6-9 ryanmen with both ends live (4 outs) easily beats a 3-live middle suited shanpon at Turn 12+."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Shanpon Beats 1-4 Unseen Ryanmen (Standard Theories)",
+    "slide_title": "Empirical Proof: 4-Live Outer Ryanmen Beats 3-Live Suited Shanpon [C1]/[C4]",
     "kpis": [
       {
-        "room": "Tenhou Houou",
-        "color": "#38BDF8",
-        "headline": "43.81% vs 38.92%",
-        "delta": "+4.89 pp",
-        "delta_good": true,
-        "sub": "2022-25: n = 394,418 vs 88,864"
-      },
-      {
-        "room": "MahjongSoul Throne",
-        "color": "#A78BFA",
-        "headline": "44.87% vs 40.57%",
-        "delta": "+4.30 pp",
-        "delta_good": true,
-        "sub": "2022-25: n = 428,235 vs 97,300"
-      },
-      {
-        "room": "MahjongSoul Jade",
+        "room": "T12+ · OUTER 1-4/6-9 (4-5 LIVE)",
         "color": "#34D399",
-        "headline": "43.73% vs 40.35%",
-        "delta": "+3.38 pp",
+        "headline": "38.1% (+1,757)",
+        "delta": "+14.2 pp vs 3-live 3-7 shanpon",
         "delta_good": true,
-        "sub": "2022-25: n = 1,972,953 vs 461,928"
+        "sub": "Pooled [C1] 2.60M games · 4-live 6m-9m here"
+      },
+      {
+        "room": "T12+ · BOTH 3-7 SHANPON (4 LIVE)",
+        "color": "#F59E0B",
+        "headline": "27.8% (+1,011)",
+        "delta": "-10.3 pp vs outer ryanmen",
+        "delta_good": false,
+        "sub": "Pooled [C4] · Even 4-live suited 3-7 shanpon trails"
+      },
+      {
+        "room": "T12+ · BOTH 3-7 SHANPON (3 LIVE)",
+        "color": "#F43F5E",
+        "headline": "23.9% (+546)",
+        "delta": "-14.2 pp · -1,211 EV",
+        "delta_good": false,
+        "sub": "Pooled [C4] · 3-live 7m/4s shanpon here"
       }
     ],
     "svg": {
-      "title": "Hand Win Rate at Equal 1-4 Unseen Copies (%)",
-      "x_max": 55,
+      "title": "Late-Game (Turns 12+) Riichi Win Rate: Outer Ryanmen vs Middle Suited Shanpon (% Pooled [C1]/[C4])",
+      "x_max": 60,
       "x_ticks": [
         0,
         15,
         30,
         45,
-        55
+        60
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "Shanpon (1-4 unseen)",
+          "label": "Outer 1-4/6-9 ryanmen",
           "color": "#34D399"
         },
         {
-          "label": "Ryanmen (1-4 unseen)",
+          "label": "Both 3-7 suited shanpon",
           "color": "#F43F5E"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou Houou (2022-25)",
-          "subtitle": "n = 394,418 vs 88,864",
+          "title": "Turns 12+ (Pooled 2024-26 [C1]/[C4])",
+          "subtitle": "n = 2,604,187 games (20,266,822 Riichis)",
           "rows": [
             {
-              "label": "Shanpon",
-              "value": 43.81,
-              "display": "43.81%",
+              "label": "1-4/6-9 ryanmen (4-5 live)",
+              "value": 38.1,
+              "display": "38.1%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+4.89 pp",
+              "tag": "+14.2 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Ryanmen",
-              "value": 38.92,
-              "display": "38.92%",
+              "label": "Both 3-7 shanpon (4 live)",
+              "value": 27.8,
+              "display": "27.8%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "Both 3-7 shanpon (3 live)",
+              "value": 23.9,
+              "display": "23.9%",
               "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "MahjongSoul Throne (2022-25)",
-          "subtitle": "n = 428,235 vs 97,300",
+          "title": "Turns 7-11 (Pooled 2024-26 [C1]/[C4])",
+          "subtitle": "Mid-game comparison with suited-only pairs",
           "rows": [
             {
-              "label": "Shanpon",
-              "value": 44.87,
-              "display": "44.87%",
+              "label": "1-4/6-9 ryanmen (4-5 live)",
+              "value": 50.8,
+              "display": "50.8%",
               "color": "#34D399",
-              "highlight": true,
               "bold": true,
-              "tag": "+4.30 pp",
+              "tag": "+14.7 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Ryanmen",
-              "value": 40.57,
-              "display": "40.57%",
-              "color": "#F43F5E"
-            }
-          ]
-        },
-        {
-          "title": "MahjongSoul Jade (2022-25)",
-          "subtitle": "n = 1,972,953 vs 461,928",
-          "rows": [
-            {
-              "label": "Shanpon",
-              "value": 43.73,
-              "display": "43.73%",
-              "color": "#34D399",
-              "highlight": true,
-              "bold": true,
-              "tag": "+3.38 pp",
-              "tag_color": "#34D399"
-            },
-            {
-              "label": "Ryanmen",
-              "value": 40.35,
-              "display": "40.35%",
+              "label": "Both 3-7 shanpon (3 live)",
+              "value": 36.1,
+              "display": "36.1%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "Matched exact 1-4 unseen winning copies, turn, wall remaining, seat, rank, dora, and open opponents across 2022-2025.",
-    "table_rule": "When a ryanmen drops to 4 or fewer outs and Pinfu is blocked, prefer a 3-4 out shanpon wait.",
-    "caveat": "If the ryanmen adds Pinfu (+1 han), the extra han can outweigh the win-rate gap.",
-    "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
+    "controls": "2024-2026 Discovery [C1] and [C4] pooled 2,604,187-game comparison across Houou, Throne, and Jade.",
+    "table_rule": "Keep a 4-live both-ends-live outer 1-4/6-9 ryanmen over a 3-live middle 3-7 suited shanpon even when Pinfu is blocked.",
+    "caveat": "Only prefer shanpon over a 4-out ryanmen when holding a live honor pair or when one end of the ryanmen is dead.",
+    "provenance": "Discovery [C1] & [C4] (2024-2026 pooled 2.60M games across Houou, Throne, and Jade)."
   },
   "cheatsheet": {
-    "rule": "When ryanmen drops to 4 outs with no Pinfu bonus, shanpon wins more often.",
-    "metric": "43.81% vs 38.92% Houou (+4.89 pp)"
+    "rule": "Keep a 4-live outer 1-4/6-9 ryanmen over a 3-live middle 3-7 suited shanpon.",
+    "metric": "38.1% (+1,757) vs 23.9% (+546) T12+ (pooled)"
   },
   "author_notes": {
     "candidate_tiles": [

@@ -496,139 +496,140 @@
     "outcome_text": "In the real game, Player pushed Chase Riichi on 4p and dealt straight into Toimen's 8,000 Ippatsu Ron (Riichi, Ippatsu, Pinfu, Aka 2).",
     "stat_preview": {
       "headline": "1 Riichi + 2-Meld Open Threat Equals ~1.7 Riichis (PF_H5)",
-      "sub": "Raw central 4/5/6 musuji into Ippatsu + 2-meld pressure turns 6-out 5,200 tenpai negative when safe 7m is available"
+      "sub": "PF_H5 Child vs Child Good Wait: Chase Riichi hits 21.4% deal-in before Ippatsu + 2-Pon multi-threat pressure (PF_H8 2-Riichi: 24.5% DI)"
     }
   },
   "chart": {
-    "slide_title": "Multi-Threat Pressure: Push vs Fold EV Against Riichi (PF_H5)",
+    "slide_title": "Multi-Threat Pressure: Child vs Child 6-Out Chase Riichi vs Fold (PF_H5 & PF_H8)",
     "kpis": [
       {
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "37.7% vs 4.3% Win",
-        "delta": "+2,364 pts EV (+896 vs -1,468)",
-        "delta_good": true,
-        "sub": "DefDealer vs Child n=86,465 / 6,471 | Child vs Child: +1,346 Riichi / +426 Push vs -1,127 Fold"
+        "headline": "6.5% vs 21.4% Deal-In",
+        "delta": "+14.9 pp deal-in risk",
+        "delta_good": false,
+        "sub": "Child vs Child Good Wait Fold n=15,277 vs Chase Riichi n=80,236 | PF_H8 2-Riichi: 24.5% DI"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "37.7% vs 4.3% Win",
-        "delta": "+2,465 pts EV (+892 vs -1,573)",
-        "delta_good": true,
-        "sub": "DefDealer vs Child n=86,567 / 6,115 | Child vs Child: +1,418 Riichi / +430 Push vs -1,140 Fold"
+        "headline": "7.0% vs 21.0% Deal-In",
+        "delta": "+14.0 pp deal-in risk",
+        "delta_good": false,
+        "sub": "Child vs Child Good Wait Fold n=14,904 vs Chase Riichi n=81,103 | PF_H8 2-Riichi: 23.8% DI"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "37.8% vs 4.7% Win",
-        "delta": "+2,392 pts nf_ev (+829 vs -1,563)",
-        "delta_good": true,
-        "sub": "DefDealer vs Child n=361,580 / 27,672 | Child vs Child nf_ev: +1,398 Riichi / +438 Push vs -1,191 Fold"
+        "headline": "8.2% vs 20.9% Deal-In",
+        "delta": "+12.7 pp deal-in risk",
+        "delta_good": false,
+        "sub": "Child vs Child Good Wait Fold n=64,845 vs Chase Riichi n=348,915 | PF_H8 2-Riichi: 24.7% DI"
       }
     ],
     "svg": {
-      "title": "PF_H5 Good-Wait Tenpai vs Non-Dealer Riichi: Win Rate (%) & Round EV (2022–2026)",
-      "x_max": 52,
+      "title": "PF_H5 Child vs Child Good-Wait Tenpai: Chase vs Fold Deal-In (%)",
+      "x_max": 30,
       "x_ticks": [
         0,
+        5,
         10,
+        15,
         20,
-        30,
-        40,
-        50
+        25,
+        30
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "Push Good-Wait Tenpai (Dealer / Child)",
+          "label": "Child Fold Betaori (Genbutsu Safe Cut)",
           "color": "#14B8A6"
         },
         {
-          "label": "Fold Betaori (Reference Even With Safe Tile)",
+          "label": "Child Chase Riichi (Good-Wait Tenpai)",
           "color": "#F87171"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou_7d8d · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=86,465 vs Fold n=6,471 | Child vs Child Push_DeclareRiichi (n=80,236): 41.6% win, +1,346 EV",
+          "title": "Tenhou / Houou · Child vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Fold n=15,277 vs Chase Riichi n=80,236 | PF_H8 2-Riichi Chase: 24.5% DI",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait Tenpai",
-              "value": 37.7,
-              "display": "37.7%",
+              "label": "Child Fold Betaori",
+              "value": 6.5,
+              "display": "6.5%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "EV +896 (nf +816)",
+              "tag": "EV -1,127 (nf -1,134)",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dealer Fold Betaori",
-              "value": 4.3,
-              "display": "4.3%",
+              "label": "Child Chase Riichi",
+              "value": 21.4,
+              "display": "21.4%",
               "color": "#F87171",
-              "tag": "EV -1,468 (nf -1,512)",
+              "tag": "EV +1,346 (41.6% win)",
               "tag_color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=86,567 vs Fold n=6,115 | Child vs Child Push_Aggressive (n=138,467): 37.2% win, +430 EV",
+          "title": "MahjongSoul / Throne · Child vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Fold n=14,904 vs Chase Riichi n=81,103 | PF_H8 2-Riichi Chase: 23.8% DI",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait Tenpai",
-              "value": 37.7,
-              "display": "37.7%",
+              "label": "Child Fold Betaori",
+              "value": 7,
+              "display": "7.0%",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "EV +892 (nf +817)",
+              "tag": "EV -1,140 (nf -1,139)",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dealer Fold Betaori",
-              "value": 4.3,
-              "display": "4.3%",
+              "label": "Child Chase Riichi",
+              "value": 21,
+              "display": "21.0%",
               "color": "#F87171",
-              "tag": "EV -1,573 (nf -1,625)",
+              "tag": "EV +1,418 (42.2% win)",
               "tag_color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=361,580 vs Fold n=27,672 | Child vs Child Push_DeclareRiichi (n=348,915): 41.8% win, +1,398 nf_ev",
+          "title": "MahjongSoul / Jade · Child vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Fold n=64,845 vs Chase Riichi n=348,915 | PF_H8 2-Riichi Chase: 24.7% DI",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait Tenpai",
-              "value": 37.8,
-              "display": "37.8%",
+              "label": "Child Fold Betaori",
+              "value": 8.2,
+              "display": "8.2%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "nf_ev +829",
+              "tag": "non-final EV -1,191",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dealer Fold Betaori",
-              "value": 4.7,
-              "display": "4.7%",
+              "label": "Child Chase Riichi",
+              "value": 20.9,
+              "display": "20.9%",
               "color": "#F87171",
-              "tag": "nf_ev -1,563",
+              "tag": "non-final EV +1,398 (41.8% win)",
               "tag_color": "#F87171"
             }
           ]
         }
       ],
-      "footnote": "Even for <=2,000 open 1-4 out tenpai on unrestricted musuji (pushShow Houou 2024 n=3,397/3,224), pushing adds +19.40 pp wins vs +10.24 pp deal-ins (+218 pts). For 11,600 Mangan on 8 outs, pushing is automatic."
+      "footnote": "Against 1 non-dealer Riichi (PF_H5 Good Wait), Chase Riichi averages 21.4% deal-in (Houou), rising to 24.5% vs 2 Riichis (PF_H8). Here, cutting raw central 4p into Ippatsu + a 2-Pon seat on a 3s/6s shanpon faces high multi-threat deal-in risk."
     },
-    "controls": "PF_H5 (2022–2026) first-response decisions vs 1 non-dealer Riichi with good-wait tenpai (conditional on holding a safe tile); pushShow Houou 2024 matched 17-32 draws left on <=2,000 open tenpai.",
-    "table_rule": "When facing an Ippatsu Riichi plus a 2-meld open opponent (~1.7 Riichis), fold a safe genbutsu tile rather than pushing central musuji on a 6-out wait.",
-    "caveat": "Unlike closed 4+ han good-wait tenpai where staying Dama beats Riichi EV (HE_2), an open Mangan has no Dama-vs-Riichi tradeoff; only fold in All-Last when a single Ron drops you below target placement.",
-    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5) & tools/BuildHtmlReport/replay-census.json (pushShow) · Rooms strictly separate."
+    "controls": "PF_H5 (2022–2026) Child vs Child Good-Wait Tenpai first-response decisions vs 1 non-dealer Riichi (conditional on holding a safe tile); PF_H8 Good-Wait Tenpai vs 2 active Riichis.",
+    "table_rule": "When facing an Ippatsu Riichi plus a 2-meld open opponent (~1.7 Riichis), fold a safe genbutsu tile rather than pushing central musuji on a 6-out shanpon wait.",
+    "caveat": "On a true 8-out ryanmen against 1 Riichi, Chase Riichi gains +1,346 EV in Houou; a 3s/6s shanpon pushing raw central 4p into Ippatsu plus an active 2-Pon seat faces far higher multi-threat risk than a clean ryanmen.",
+    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5 & PF_H8) · 2022–2026 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "One Riichi plus a 2-meld open opponent equals ~1.7 Riichis: take safe genbutsu over pushing raw central musuji on a 6-out wait.",

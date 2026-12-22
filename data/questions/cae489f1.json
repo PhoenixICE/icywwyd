@@ -5,7 +5,7 @@
     "title": "Smaller Push: Trade 2 Ukeire to Halve Deal-In Risk",
     "category": "1-SHANTEN · SMALLER PUSH",
     "section": "Push/Fold Judgement",
-    "finding_ref": "Catalog Offense #8 (smallerPush.route)",
+    "finding_ref": "Catalog Offense #8 (2022–2026 Route-Safe Census)",
     "stat_family": "smaller_push_1shanten",
     "difficulty": "medium",
     "difficulty_score": 55,
@@ -387,7 +387,7 @@
       "target": "kamicha",
       "tag": "KAMICHA POND HAS 1p AND 7p → 4p IS 100% SUJI"
     },
-    "guided_hint": "Giving up just 2 ukeire (14 → 12) swaps a raw musuji (7m) for a double-suji (4p, zero unrestricted ryanmen). How much does that lower deal-in risk vs. win rate?",
+    "guided_hint": "Compare giving up 2 ukeire on double-suji 4p (zero unrestricted ryanmen) against keeping full ukeire on 7m or folding 7p.",
     "options": [
       {
         "id": "A",
@@ -441,7 +441,7 @@
         "seat": "player",
         "player_tile": "4p",
         "title": "Only 2 Draws Lost (1× 4p, 1× 1s): Avg Wait Even Rises",
-        "body": "Cutting 4p keeps the full 3p–6p ryanmen + 2m kanchan (12 ukeire, avg projected wait rises 5.14 → 5.33), costing less than 2 pp of wins (−1.79 pp Houou) while saving −5.05 pp in actual deal-ins. Meanwhile, B (Fold genbutsu 7p) drops a 2-aka-dora (0p, 0s) 12-ukeire 1-shanten to 2-shanten on Turn 6 (46 left), giving up EV when C (4p) already halves the risk."
+        "body": "Cutting 4p keeps the full 3p–6p ryanmen + 2m kanchan (12 ukeire, avg projected wait rises 5.14 → 5.33), costing less than 2 pp of wins (−1.79 pp Houou) while saving −5.05 pp in actual deal-ins. Meanwhile, B (Fold genbutsu 7p) drops a 2 aka dora (0p, 0s) 12-ukeire 1-shanten to 2-shanten on Turn 6 (46 left), giving up EV when C (4p) already halves the risk."
       },
       {
         "pin": 3,
@@ -459,7 +459,7 @@
         "value_badge": "Suji 4p passes cleanly. Max-ukeire 7m deals into Ippatsu."
       }
     ],
-    "outcome_text": "8d Player took the Smaller Push 4p (100% suji vs Kamicha and genbutsu vs Dealer), avoiding Kamicha's 4m–7m Ippatsu. (When Player drew 2m next turn for tenpai and then cut 7m, Kamicha won by Ron on 7m, so 4p had avoided a Turn-6 Ippatsu deal-in.)",
+    "outcome_text": "8d Player took the Smaller Push 4p (100% suji vs Kamicha and genbutsu vs Dealer), avoiding Kamicha's 4m–7m Ippatsu. When Player drew 2m next turn for tenpai and then cut 7m, Kamicha won by Ron on 7m, so 4p had avoided a Turn-6 Ippatsu deal-in.",
     "stat_preview": {
       "headline": "Trade 1–3 Ukeire for Ryanmen Safety: Deal-In 11.38% → 5.63% (−5.75 pp Houou)",
       "sub": "Matched play: deal-ins drop −5.05 to −7.08 pp while wins drop only −1.79 to −2.99 pp"
@@ -510,7 +510,7 @@
           "color": "#F87171"
         },
         {
-          "label": "Smaller Push (−1..3 · Suji/Kabe/One-Chance)",
+          "label": "Smaller Push (−1 to 3 · Suji/Kabe/One-Chance)",
           "color": "#34D399"
         }
       ],
@@ -590,7 +590,7 @@
     "controls": "Closed 1-shanten on first draw vs 1 Riichi (not tenpai, all genbutsu drop to 2-shanten); widest cut vs alternative keeping 1-shanten with 1–3 fewer ukeire, no closer to 5, no dora lost.",
     "table_rule": "When pushing a valuable closed 1-shanten, give up 1–3 ukeire if the alternative cut gains real ryanmen protection (suji, kabe, or one-chance).",
     "caveat": "Never make this trade if the smaller cut has the same unrestricted ryanmen directions and only gives +1/+2 extra self-copies.",
-    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (smallerPush) · 2022–2026 · Rooms strictly separate."
+    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (2022–2026 Replay Census) · 2022–2026 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "1-shanten push: give up 1–3 ukeire for suji/kabe/one-chance (halves deal-in).",

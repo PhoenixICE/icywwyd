@@ -981,8 +981,44 @@ function renderBoard(q, {
  * (zero per-question hardcoded data or switch statements).
  */
 
+function estChartMonoW(str, fontSize) {
+  return String(str ?? '').length * (fontSize * 0.65);
+}
+
+function estChartSansW(str, fontSize) {
+  const s = String(str ?? '');
+  let units = 0;
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if ('MW@#%&mw'.includes(ch)) units += 0.80;
+    else if ((ch >= 'A' && ch <= 'Z') || (ch >= '0' && ch <= '9') || '→\u2014–+=/×%'.includes(ch)) units += 0.63;
+    else if ("iljtfrI1.,:;|!()[]'\" ".includes(ch)) units += 0.37;
+    else units += 0.56;
+  }
+  return units * fontSize * 1.04;
+}
+
+function wrapChartLines(text, maxW, fontSize, estFn) {
+  const s = String(text ?? '').trim();
+  if (!s || estFn(s, fontSize) <= maxW) return [s];
+  const words = s.split(/\s+/);
+  if (words.length < 2) return [s];
+  let bestIdx = 1;
+  let bestMax = Infinity;
+  for (let i = 1; i < words.length; i++) {
+    const l1 = words.slice(0, i).join(' ');
+    const l2 = words.slice(i).join(' ');
+    const m = Math.max(estFn(l1, fontSize), estFn(l2, fontSize));
+    if (m < bestMax) {
+      bestMax = m;
+      bestIdx = i;
+    }
+  }
+  return [words.slice(0, bestIdx).join(' '), words.slice(bestIdx).join(' ')];
+}
+
 /**
- * Render a stream-readable grouped horizontal bar chart SVG (1200 x 686)
+ * Render a stream-readable grouped horizontal bar chart SVG (1200 x 686+)
  * from a declarative `chart.svg` spec:
  *   { title, x_max, x_ticks, unit, legend: [{label, color, opacity?}],
  *     groups: [{ title, subtitle, rows: [{ label, value, display, color, bold?, highlight?, opacity?, tag?, tag_color? }] }],
@@ -1000,12 +1036,61 @@ function renderChartSvg(spec) {
   } = spec;
 
   const W = 1200;
-  const H = 686;
+  const maxTextW = W - 28;
   const padL = 330;
-  const padR = 176;
-  const padT = 82;
-  const padB = footnote ? 58 : 40;
-  const plotW = W - padL - padR;
+
+  // Title layout (word-wrap onto 2 lines when > ~105 chars or wider than W - 28 at 15.5px)
+  let titleLines = [title];
+  let titleFont = 20;
+  let titleLineStep = 0;
+  let titleExtraH = 0;
+  const estT20 = estChartSansW(title, 20);
+  if (title.length > 105 || estT20 > maxTextW) {
+    const singleScale = Math.floor((20 * maxTextW / Math.max(1, estT20)) * 10) / 10;
+    if (title.length <= 105 && singleScale >= 15.5) {
+      titleFont = singleScale;
+    } else {
+      titleLines = wrapChartLines(title, maxTextW, 17.5, estChartSansW);
+      if (titleLines.length > 1) {
+        const maxTW = Math.max(...titleLines.map((ln) => estChartSansW(ln, 17.5)));
+        titleFont = maxTW > maxTextW ? Math.max(11, Math.floor((17.5 * maxTextW / maxTW) * 10) / 10) : 17.5;
+        titleLineStep = Math.round(titleFont * 1.2);
+        titleExtraH = titleLineStep;
+      } else {
+        titleFont = Math.max(11, singleScale);
+      }
+    }
+  }
+
+  // Footnote layout (word-wrap cleanly onto 2 lines when wider than W - 28, scale down to 9.5+ if still wide)
+  let footLines = footnote ? [footnote] : [];
+  let footFont = 14;
+  let footLineStep = 0;
+  let footExtraH = 0;
+  if (footnote) {
+    const estF14 = estChartSansW(footnote, 14);
+    if (estF14 > maxTextW) {
+      if (estChartSansW(footnote, 12) <= maxTextW) {
+        footFont = Math.floor((14 * maxTextW / estF14) * 10) / 10;
+      } else {
+        footLines = wrapChartLines(footnote, maxTextW, 12.5, estChartSansW);
+        const maxFW = Math.max(...footLines.map((ln) => estChartSansW(ln, 12.5)));
+        footFont = maxFW > maxTextW ? Math.max(9.5, Math.floor((12.5 * maxTextW / maxFW) * 10) / 10) : 12.5;
+        const maxFW2 = Math.max(...footLines.map((ln) => estChartSansW(ln, footFont)));
+        if (maxFW2 > maxTextW) {
+          footFont = Math.max(7.5, Math.floor((footFont * maxTextW / maxFW2) * 10) / 10);
+        }
+        if (footLines.length > 1) {
+          footLineStep = Math.round(footFont * 1.32);
+          footExtraH = footLineStep;
+        }
+      }
+    }
+  }
+
+  const H = 686 + titleExtraH + footExtraH;
+  const padT = 82 + titleExtraH;
+  const padB = (footnote ? 58 : 40) + footExtraH;
   const plotH = H - padT - padB;
 
   const allRowValues = groups.flatMap((g) =>
@@ -1017,17 +1102,15 @@ function renderChartSvg(spec) {
     : Math.min(0, ...tickValues, ...allRowValues);
   const xMaxEff = Math.max(xMax, ...tickValues, ...allRowValues, xMin + 1e-9);
   const span = Math.max(1e-9, xMaxEff - xMin);
-  const scaleX = (v) => padL + Math.max(0, Math.min(1, (v - xMin) / span)) * plotW;
-  const xZero = scaleX(0);
 
   const totalRows = groups.reduce((acc, g) => acc + (g.rows ? g.rows.length : 0), 0);
   const groupGaps = Math.max(0, groups.length - 1);
-  // Stack group subtitle cleanly onto a 2nd line whenever title + subtitle would approach collision
   const groupLayout = groups.map((g) => {
-    const titleW = (g.title || '').length * 9.4;
-    const subW = (g.subtitle || '').length * 8.2;
-    const stackSub = Boolean(g.subtitle) && (titleW + subW + 36 > W - 28);
-    return { g, stackSub, headerH: stackSub ? 44 : 30 };
+    const gTitleW = estChartSansW(g.title || '', 17);
+    const gTitleFont = gTitleW > maxTextW ? Math.max(10, Math.floor((17 * maxTextW / gTitleW) * 10) / 10) : 17;
+    const gSubW = estChartMonoW(g.subtitle || '', 13.5);
+    const stackSub = Boolean(g.subtitle) && (estChartSansW(g.title || '', gTitleFont) + gSubW + 32 > maxTextW);
+    return { g, gTitleFont, stackSub, headerH: stackSub ? 44 : 30 };
   });
   const totalHeaderH = groupLayout.reduce((acc, gl) => acc + gl.headerH, 0);
   const availH = plotH - totalHeaderH - groupGaps * 14;
@@ -1037,23 +1120,48 @@ function renderChartSvg(spec) {
   const valFont = totalRows >= 16 ? 15.5 : 17.5;
   const tagFont = totalRows >= 16 ? 13.5 : 15;
 
+  // Dynamic right padding so long bar values + right-side tags get clean room inside W - 14
+  let maxReqPadR = 176;
+  for (const grp of groups) {
+    for (const r of grp.rows || []) {
+      const rv = Number.isFinite(Number(r.value)) ? Number(r.value) : 0;
+      const frac = rv < 0
+        ? Math.max(0, Math.min(1, (0 - xMin) / span))
+        : Math.max(0, Math.min(1, (rv - xMin) / span));
+      if (frac <= 0.05 || frac >= 0.99) continue;
+      const valText = r.display || `${r.value}${unit}`;
+      const rightW = 10 + estChartMonoW(valText, valFont) + (r.tag ? (10 + estChartMonoW(r.tag, tagFont)) : 0);
+      const maxPlotWForRow = (W - 14 - padL - rightW) / frac;
+      const reqPadR = (W - padL) - maxPlotWForRow;
+      if (reqPadR > maxReqPadR) maxReqPadR = reqPadR;
+    }
+  }
+  const padR = Math.min(280, Math.max(176, Math.ceil(maxReqPadR)));
+  const plotW = W - padL - padR;
+
+  const scaleX = (v) => padL + Math.max(0, Math.min(1, (v - xMin) / span)) * plotW;
+  const xZero = scaleX(0);
+
   let svg = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg" class="chart-svg">`;
 
-  // Row 1: Chart title (auto-scales smoothly if extra long so it never clips at right edge)
-  const estTitleW = title.length * 10.6;
-  const titleFont = estTitleW > W - 32 ? Math.max(15, Math.floor((20 * (W - 36) / estTitleW) * 10) / 10) : 20;
-  svg += `<text x="14" y="26" fill="#F8FAFC" font-size="${titleFont}" font-weight="800" font-family="'Segoe UI', Inter, sans-serif">${esc(title)}</text>`;
+  // Row 1: Chart title (1 or 2 lines, never clips at right edge)
+  if (titleLines.length === 1) {
+    svg += `<text x="14" y="26" fill="#F8FAFC" font-size="${titleFont}" font-weight="800" font-family="'Segoe UI', Inter, sans-serif">${esc(titleLines[0])}</text>`;
+  } else {
+    svg += `<text x="14" y="22" fill="#F8FAFC" font-size="${titleFont}" font-weight="800" font-family="'Segoe UI', Inter, sans-serif">${esc(titleLines[0])}</text>`;
+    svg += `<text x="14" y="${22 + titleLineStep}" fill="#F8FAFC" font-size="${titleFont}" font-weight="800" font-family="'Segoe UI', Inter, sans-serif">${esc(titleLines[1])}</text>`;
+  }
 
   // Row 2: Legend cleanly below title (auto-scales if wide so right-most legend item never clips)
   if (legend.length) {
-    const rawLegW = legend.reduce((acc, it) => acc + it.label.length * 8.4 + 38, 0);
-    const legScale = rawLegW > W - 32 ? Math.max(0.76, (W - 36) / rawLegW) : 1;
+    const rawLegW = legend.reduce((acc, it) => acc + estChartSansW(it.label || '', 14.5) + 36, 0);
+    const legScale = rawLegW > maxTextW ? Math.max(0.65, (W - 32) / rawLegW) : 1;
     const legFont = Math.floor(14.5 * legScale * 10) / 10;
     let lx = 14;
     for (const it of legend) {
-      svg += `<rect x="${Math.round(lx)}" y="42" width="14" height="14" rx="3" fill="${esc(it.color)}" opacity="${it.opacity ?? 1}"/>`;
-      svg += `<text x="${Math.round(lx + 20)}" y="54" fill="#E2E8F0" font-size="${legFont}" font-weight="700" font-family="'Segoe UI', Inter, sans-serif">${esc(it.label)}</text>`;
-      lx += it.label.length * (legFont * 0.56) + 34 * legScale;
+      svg += `<rect x="${Math.round(lx)}" y="${42 + titleExtraH}" width="14" height="14" rx="3" fill="${esc(it.color)}" opacity="${it.opacity ?? 1}"/>`;
+      svg += `<text x="${Math.round(lx + 20)}" y="${54 + titleExtraH}" fill="#E2E8F0" font-size="${legFont}" font-weight="700" font-family="'Segoe UI', Inter, sans-serif">${esc(it.label)}</text>`;
+      lx += estChartSansW(it.label || '', legFont) + 34 * legScale;
     }
   }
 
@@ -1071,13 +1179,11 @@ function renderChartSvg(spec) {
 
   // Groups and bars
   let y = padT;
-  for (const { g: grp, stackSub, headerH } of groupLayout) {
-    const estGrpTitleW = (grp.title || '').length * 9.4;
-    const grpTitleFont = estGrpTitleW > W - 32 ? Math.max(14, Math.floor((17 * (W - 36) / estGrpTitleW) * 10) / 10) : 17;
-    svg += `<text x="14" y="${y + 18}" fill="#F8FAFC" font-size="${grpTitleFont}" font-weight="800" font-family="'Segoe UI', Inter, sans-serif">${esc(grp.title)}</text>`;
+  for (const { g: grp, gTitleFont, stackSub, headerH } of groupLayout) {
+    svg += `<text x="14" y="${y + 18}" fill="#F8FAFC" font-size="${gTitleFont}" font-weight="800" font-family="'Segoe UI', Inter, sans-serif">${esc(grp.title)}</text>`;
     if (grp.subtitle) {
-      const estSubW = grp.subtitle.length * 8.1;
-      const subFont = estSubW > W - 32 ? Math.max(11.5, Math.floor((13.5 * (W - 36) / estSubW) * 10) / 10) : 13.5;
+      const estSubW = estChartMonoW(grp.subtitle, 13.5);
+      const subFont = estSubW > maxTextW ? Math.max(9.5, Math.floor((13.5 * maxTextW / estSubW) * 10) / 10) : 13.5;
       if (stackSub) {
         svg += `<text x="14" y="${y + 36}" fill="#94A3B8" font-size="${subFont}" font-weight="600" font-family="'Cascadia Mono', Consolas, monospace">${esc(grp.subtitle)}</text>`;
       } else {
@@ -1098,9 +1204,9 @@ function renderChartSvg(spec) {
       const cy = y + Math.floor(rowPitch / 2) + 5;
 
       const maxLabelW = padL - 22;
-      const estLabelW = (r.label || '').length * (labelFont * 0.56);
+      const estLabelW = estChartSansW(r.label || '', labelFont);
       const rLabelFont = estLabelW > maxLabelW
-        ? Math.max(12, Math.floor((labelFont * maxLabelW / estLabelW) * 10) / 10)
+        ? Math.max(10, Math.floor((labelFont * maxLabelW / estLabelW) * 10) / 10)
         : labelFont;
 
       svg += `<rect x="${padL}" y="${by}" width="${plotW}" height="${barH}" rx="5" fill="#0F172A" opacity="0.72"/>`;
@@ -1113,15 +1219,38 @@ function renderChartSvg(spec) {
 
       const valText = r.display || `${r.value}${unit}`;
       const valX = isNeg ? (xZero + 10) : (bx + bw + 10);
-      svg += `<text x="${valX}" y="${cy}" fill="${r.bold ? '#FFFFFF' : '#F1F5F9'}" font-size="${valFont}" font-weight="800" font-family="'Cascadia Mono', Consolas, monospace">${esc(valText)}</text>`;
+      const rightLimit = W - 14;
+      const availTotal = Math.max(40, rightLimit - valX);
+      const estValW = estChartMonoW(valText, valFont);
+
+      let rValFont = valFont;
       if (r.tag) {
-        const tagX = valX + valText.length * (valFont * 0.62) + 10;
-        const maxTagW = W - 14 - tagX;
-        const estTagW = r.tag.length * (tagFont * 0.62);
-        const rTagFont = estTagW > maxTagW && maxTagW > 60
-          ? Math.max(11, Math.floor((tagFont * maxTagW / estTagW) * 10) / 10)
-          : tagFont;
+        const estTagW = estChartMonoW(r.tag, tagFont);
+        let gap = 10;
+        let rTagFont = tagFont;
+        if (estValW + gap + estTagW > availTotal) {
+          gap = 8;
+          const remForTag = availTotal - estValW - gap;
+          if (remForTag >= estChartMonoW(r.tag, 9.5)) {
+            rTagFont = Math.floor((tagFont * remForTag / estTagW) * 10) / 10;
+          } else {
+            const scale = availTotal / Math.max(1, estValW + gap + estTagW);
+            rValFont = Math.max(9, Math.floor(valFont * scale * 10) / 10);
+            const remAfterVal = Math.max(20, availTotal - estChartMonoW(valText, rValFont) - gap);
+            rTagFont = Math.max(8, Math.floor((tagFont * remAfterVal / estTagW) * 10) / 10);
+          }
+        }
+        const tagX = Math.min(
+          W - 12 - estChartMonoW(r.tag, rTagFont),
+          valX + estChartMonoW(valText, rValFont) + gap
+        );
+        svg += `<text x="${valX}" y="${cy}" fill="${r.bold ? '#FFFFFF' : '#F1F5F9'}" font-size="${rValFont}" font-weight="800" font-family="'Cascadia Mono', Consolas, monospace">${esc(valText)}</text>`;
         svg += `<text x="${tagX}" y="${cy}" fill="${esc(r.tag_color || '#34D399')}" font-size="${rTagFont}" font-weight="800" font-family="'Cascadia Mono', Consolas, monospace">${esc(r.tag)}</text>`;
+      } else {
+        if (estValW > availTotal) {
+          rValFont = Math.max(9.5, Math.floor((valFont * availTotal / estValW) * 10) / 10);
+        }
+        svg += `<text x="${valX}" y="${cy}" fill="${r.bold ? '#FFFFFF' : '#F1F5F9'}" font-size="${rValFont}" font-weight="800" font-family="'Cascadia Mono', Consolas, monospace">${esc(valText)}</text>`;
       }
 
       y += rowPitch;
@@ -1129,10 +1258,11 @@ function renderChartSvg(spec) {
     y += 14;
   }
 
-  if (footnote) {
-    const estFootW = footnote.length * 7.6;
-    const footFont = estFootW > W - 32 ? Math.max(11.5, Math.floor((14 * (W - 36) / estFootW) * 10) / 10) : 14;
-    svg += `<text x="14" y="${H - 8}" fill="#CBD5E1" font-size="${footFont}" font-weight="600" font-family="'Segoe UI', Inter, sans-serif">${esc(footnote)}</text>`;
+  if (footLines.length === 1) {
+    svg += `<text x="14" y="${H - 8}" fill="#CBD5E1" font-size="${footFont}" font-weight="600" font-family="'Segoe UI', Inter, sans-serif">${esc(footLines[0])}</text>`;
+  } else if (footLines.length > 1) {
+    svg += `<text x="14" y="${H - 8 - footLineStep}" fill="#CBD5E1" font-size="${footFont}" font-weight="600" font-family="'Segoe UI', Inter, sans-serif">${esc(footLines[0])}</text>`;
+    svg += `<text x="14" y="${H - 8}" fill="#CBD5E1" font-size="${footFont}" font-weight="600" font-family="'Segoe UI', Inter, sans-serif">${esc(footLines[1])}</text>`;
   }
 
   svg += '</svg>';
@@ -1142,6 +1272,126 @@ function renderChartSvg(spec) {
 const SECTION_SPECS = [{"key":"discard-reading","title":"Riichi Discard Reading","shortLabel":"Discard Reading","badge":"DISCARD READING"},{"key":"defense-reading","title":"Defense & Threat Reading","shortLabel":"Defense & Threats","badge":"DEFENSE & THREATS"},{"key":"wait-shape","title":"Wait Selection & Shape","shortLabel":"Waits & Shape","badge":"WAITS & SHAPE"},{"key":"calling-kan","title":"Calling & Kan","shortLabel":"Calling & Kan","badge":"CALLING & KAN"},{"key":"endgame-placement","title":"Endgame & Placement","shortLabel":"Endgame","badge":"ENDGAME & PLACEMENT"},{"key":"push-fold","title":"Push/Fold Judgement","shortLabel":"Push/Fold","badge":"PUSH/FOLD JUDGEMENT"},{"key":"riichi-dama","title":"Riichi vs Dama","shortLabel":"Riichi vs Dama","badge":"RIICHI VS DAMA"},{"key":"guess-wait","title":"Guess the Wait","shortLabel":"Guess the Wait","badge":"GUESS THE WAIT"}];
 const RISK_REF_FAMILIES = new Set(["cheap_open_tenpai_push","smaller_push_1shanten","one_shanten_ukeire_threshold","last_wall_tenpai_discipline","only_genbutsu_depletion"]);
 const RISK_REF_TEXT_RE = /<\s*8%|8[–-]<?16%|≥\s*16%|open ryanmen/i;
+const SHANTEN_CANONICAL_34 = ["1m","2m","3m","4m","5m","6m","7m","8m","9m","1p","2p","3p","4p","5p","6p","7p","8p","9p","1s","2s","3s","4s","5s","6s","7s","8s","9s","E","S","W","N","P","F","C"];
+const SHANTEN_CODE_TO_IDX = new Map(SHANTEN_CANONICAL_34.map((c, i) => [c, i]));
+const SHANTEN_ORPHAN_IDX = [0,8,9,17,18,26,27,28,29,30,31,32,33];
+function shantenBaseTile(t) {
+  if (t === '0m' || t === '5mr') return '5m';
+  if (t === '0p' || t === '5pr') return '5p';
+  if (t === '0s' || t === '5sr') return '5s';
+  return t;
+}
+function calcStandardShanten(counts, fixedMelds) {
+  let best = 8;
+  function dfs(idx, melds, pairs, taatsu) {
+    while (idx < 34 && counts[idx] === 0) idx++;
+    if (idx >= 34) {
+      const totalMelds = melds + fixedMelds;
+      const hasPair = pairs > 0 ? 1 : 0;
+      const maxTaatsu = Math.max(0, 4 - totalMelds);
+      const usedTaatsu = Math.min(taatsu + Math.max(0, pairs - 1), maxTaatsu);
+      const sh = 8 - 2 * totalMelds - usedTaatsu - hasPair;
+      if (sh < best) best = sh;
+      return;
+    }
+    let rem = 0;
+    for (let k = idx; k < 34; k++) rem += counts[k];
+    const maxTotalMelds = Math.min(4, melds + fixedMelds + Math.floor(rem / 3));
+    if (3 - maxTotalMelds >= best) return;
+
+    const c = counts[idx];
+    const isSuit = idx < 27;
+    const pos = idx % 9;
+
+    if (c >= 3) {
+      counts[idx] -= 3;
+      dfs(idx, melds + 1, pairs, taatsu);
+      counts[idx] += 3;
+    }
+    if (isSuit && pos <= 6 && counts[idx + 1] > 0 && counts[idx + 2] > 0) {
+      counts[idx]--; counts[idx + 1]--; counts[idx + 2]--;
+      dfs(idx, melds + 1, pairs, taatsu);
+      counts[idx]++; counts[idx + 1]++; counts[idx + 2]++;
+    }
+    if (c >= 2) {
+      counts[idx] -= 2;
+      dfs(idx, melds, pairs + 1, taatsu);
+      counts[idx] += 2;
+    }
+    if (isSuit && pos <= 7 && counts[idx + 1] > 0) {
+      counts[idx]--; counts[idx + 1]--;
+      dfs(idx, melds, pairs, taatsu + 1);
+      counts[idx]++; counts[idx + 1]++;
+    }
+    if (isSuit && pos <= 6 && counts[idx + 2] > 0) {
+      counts[idx]--; counts[idx + 2]--;
+      dfs(idx, melds, pairs, taatsu + 1);
+      counts[idx]++; counts[idx + 2]++;
+    }
+    counts[idx] -= c;
+    dfs(idx + 1, melds, pairs, taatsu);
+    counts[idx] += c;
+  }
+  dfs(0, 0, 0, 0);
+  return best;
+}
+function calcChiitoiShanten(counts, fixedMelds) {
+  if (fixedMelds > 0) return 99;
+  let pairs = 0;
+  let unique = 0;
+  for (let i = 0; i < 34; i++) {
+    if (counts[i] >= 2) pairs++;
+    if (counts[i] >= 1) unique++;
+  }
+  let sh = 6 - pairs;
+  if (unique < 7) sh += (7 - unique);
+  return sh;
+}
+function calcKokushiShanten(counts, fixedMelds) {
+  if (fixedMelds > 0) return 99;
+  let uniq = 0;
+  let hasPair = false;
+  for (const i of SHANTEN_ORPHAN_IDX) {
+    if (counts[i] >= 1) uniq++;
+    if (counts[i] >= 2) hasPair = true;
+  }
+  return 13 - uniq - (hasPair ? 1 : 0);
+}
+function calcHandShanten(concealedRaw, openMeldCount) {
+  const counts = new Int32Array(34);
+  for (const raw of concealedRaw) {
+    const idx = SHANTEN_CODE_TO_IDX.get(shantenBaseTile(raw));
+    if (idx === undefined) return 99;
+    counts[idx]++;
+  }
+  return Math.min(
+    calcStandardShanten(counts, openMeldCount),
+    calcChiitoiShanten(counts, openMeldCount),
+    calcKokushiShanten(counts, openMeldCount),
+  );
+}
+function computeFoldTiles(q) {
+  const opts = q?.question?.options || [];
+  if (!opts.some((o) => o.action === 'Reach')) return null;
+  const seats = q?.board?.seats || [];
+  const pSeat = seats.find((s) => s.is_player) || seats.find((s) => s.role === 'player');
+  const hand = pSeat?.concealed_hand || [];
+  const meldCount = (pSeat?.melds || []).length;
+  if (!hand.length) return null;
+  const foldTiles = [];
+  for (const opt of opts) {
+    if (opt.action !== 'Dahai') continue;
+    let idx = hand.indexOf(opt.tile);
+    if (idx < 0) idx = hand.findIndex((t) => shantenBaseTile(t) === shantenBaseTile(opt.tile));
+    if (idx < 0) return null;
+    const rem = hand.slice(0, idx).concat(hand.slice(idx + 1));
+    const postSh = calcHandShanten(rem, meldCount);
+    if (postSh > 0 && !foldTiles.includes(opt.tile)) {
+      foldTiles.push(opt.tile);
+    }
+  }
+  return foldTiles;
+}
 function resolveSectionSpec(q) {
   const raw = q?.meta?.section ? String(q.meta.section).trim() : 'Riichi Discard Reading';
   return SECTION_SPECS.find((s) => s.title === raw) || SECTION_SPECS[0];
@@ -1291,16 +1541,13 @@ function buildQuestionSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) 
   const gw = isGuessWait ? (q.question.guess_wait || {}) : null;
 
   const hasReachOption = q.question.options.some((o) => o.action === 'Reach');
-  const foldTileSet = Array.isArray(q._fold_tiles) ? new Set(q._fold_tiles) : null;
-  const candMap = foldTileSet ? null : new Map((q.author_notes?.candidate_tiles || []).map((c) => [c.tile, c]));
+  const foldTiles = Array.isArray(q._fold_tiles) ? q._fold_tiles : computeFoldTiles(q);
+  const foldTileSet = Array.isArray(foldTiles) ? new Set(foldTiles) : null;
   const isFoldOption = (opt) => {
     if (foldTileSet) return foldTileSet.has(opt.tile);
-    const cand = candMap.get(opt.tile);
-    if (cand && typeof cand.post_discard_shanten === 'number') {
-      return cand.post_discard_shanten > 0;
-    }
-    if (/^\s*fold\b/i.test(opt.title || '')) return true;
-    return /\bbreak\s+tenpai\b|\babandon\b/i.test(`${opt.title || ''} ${opt.subtitle || ''}`);
+    const title = String(opt.title || '');
+    if (/\bstay\s+dama\b/i.test(title)) return false;
+    return /\bfold\b|\bbreak\s+tenpai\b|\babandon\b/i.test(`${title} ${opt.subtitle || ''}`);
   };
   const optionsHtml = q.question.options.map((opt) => {
     let actionBadge = '';

@@ -10,7 +10,7 @@
     "stat_family": "eg_south4_yakuhai_pon_3rd_lead",
     "difficulty": "medium",
     "difficulty_score": 40,
-    "difficulty_reason": "With +700 over 4th in South 3, calling double-South (2 han) Pon locks a fast 2,000+ hand and cuts 4th risk (-3.74 pp Houou)."
+    "difficulty_reason": "With +700 over 4th in South 3, calling double-South (2 han) Pon locks immediate 2,000+ tenpai and cuts 4th risk (-3.74 pp Houou)."
   },
   "source": {
     "platform": "Tenhou",
@@ -491,15 +491,15 @@
   },
   "question": {
     "brief": [
-      "South 3 (Turn 11, 31 left). You are South seat in 3rd (18,400), only +700 above Toimen 4th (17,700).",
-      "Toimen just discarded South, which is BOTH round wind and seat wind (double-South = 2 han).",
-      "Do you Pass South to try for Riichi or Pon South right away?"
+      "South 3 (Turn 11, 31 left). You are South seat in 3rd (18,400), only +700 above Shimocha 4th (17,700).",
+      "Toimen 1st just discarded South, which is BOTH round wind and seat wind (double-South = 2 han).",
+      "Do you Pass South to stay concealed or Pon South into immediate tenpai?"
     ],
     "guided_focus": {
       "target": "toimen",
       "tag": "DOUBLE-SOUTH 2 HAN · +700 LEAD"
     },
-    "guided_hint": "Double-South already gives 2 han and immediate 1-shanten; Pon South to lock speed and protect 3rd.",
+    "guided_hint": "With Kamicha Dealer already open and 4th only 700 behind, compare staying concealed at 1-shanten against locking 2-han double-South tenpai and picking the stronger wait.",
     "options": [
       {
         "id": "A",
@@ -514,18 +514,28 @@
         "id": "B",
         "action": "Pon",
         "tile": "S",
-        "title": "Pon South, discard 5m (2-Han Double Wind)",
-        "subtitle": "1-shanten right away; -3.74 pp 4th rate (Houou)",
+        "title": "Pon South, Discard 6m (4m/7m Tenpai)",
+        "subtitle": "2-han double-South ryanmen (6 live outs, 6m safe vs. Dealer)",
         "is_recommended": true,
+        "is_trap": false,
+        "discard_tile": "6m"
+      },
+      {
+        "id": "C",
+        "action": "Pon",
+        "tile": "S",
+        "title": "Pon South, Discard 5m (6m/Hatsu Shanpon)",
+        "subtitle": "Immediate tenpai too, yet cuts wait to 3 live outs",
+        "is_recommended": false,
         "is_trap": false,
         "discard_tile": "5m"
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "B: Pon South, Discard 5m (2-Han Double Wind)",
+    "verdict_headline": "B: Pon South, Discard 6m (4m/7m Tenpai)",
     "verdict_sub": "Houou South 3rd (0–3,000 lead) Yakuhai Pon: +15.89 pp win rate, -3.74 pp 4th (-7.34 pp Jade; n = 77,536).",
-    "trap_label": "Option A (Pass South): risks losing the round to Kamicha 2nd Dealer (1 meld) while sitting only +700 above 4th.",
+    "trap_label": "Option A (Pass South): stays 1-shanten against Kamicha Dealer (1 meld) while sitting only +700 above 4th; Option C (cut 5m) shrinks tenpai from 6 outs to 3.",
     "spotlights": [
       {
         "pin": 1,
@@ -538,8 +548,8 @@
         "pin": 2,
         "seat": "player",
         "player_tile": "S",
-        "title": "Recommended B: Pon South (2-Han Double Wind)",
-        "body": "Option B (Pon South) locks 2-han double-South and fast 1-shanten in a +700 South 3 race. Option A (Pass) drops key speed."
+        "title": "Recommended B: Pon South, Discard 6m (4m/7m Tenpai)",
+        "body": "Option B (Pon South, cut genbutsu 6m vs. Kamicha Dealer) locks 2-han double-South and immediate 4m/7m ryanmen tenpai (6 live outs) in a +700 South 3 race. Option C (cut 5m, actual replay) leaves a 3-out 6m/Hatsu shanpon; Option A (Pass) drops immediate tenpai."
       }
     ],
     "hidden_hands": [],
@@ -548,7 +558,7 @@
       "headline": "-3.74 pp 4th (Tenhou Houou)",
       "sub": "n = 77,536 vs. 8,918 | Throne -3.86 pp 4th | Jade -7.34 pp 4th"
     },
-    "speaker_notes": "Option B (Pon South) locks 2-han double-South and fast 1-shanten in a +700 South 3 race. Option A (Pass) drops key speed."
+    "speaker_notes": "Option B (Pon South, cut genbutsu 6m vs. Kamicha Dealer) locks 2-han double-South and immediate 4m/7m ryanmen tenpai (6 live outs) in a +700 South 3 race. Option C (cut 5m, actual replay) leaves a 3-out 6m/Hatsu shanpon; Option A (Pass) drops immediate tenpai."
   },
   "chart": {
     "slide_title": "Empirical Proof: South 3rd (0–3,000 Lead) Yakuhai Pon Cuts 4th Risk -3.74 to -7.34 pp",

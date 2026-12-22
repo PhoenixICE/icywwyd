@@ -637,7 +637,7 @@
       "target": "player",
       "tag": "7,900 MANGAN RYANMEN · TURN 15"
     },
-    "guided_hint": "Check PF_H5 for 3+ Dora ryanmen tenpai (0_GoodWait): Mangan ryanmen stays strongly positive EV even against Ippatsu Riichi.",
+    "guided_hint": "Compare pushing a 3+ Dora Mangan ryanmen tenpai against breaking tenpai onto a safer tile vs. Shimocha's Riichi.",
     "options": [
       {
         "id": "A",
@@ -701,7 +701,7 @@
         "seat": "player",
         "player_tile": "4s",
         "title": "Options C (4s) and D (3m) Fold a Strongly +EV Mangan Tenpai",
-        "body": "Both 4s and 3m are genbutsu vs Shimocha, but in PF_H5 0_GoodWait with 3+ Dora gains over +2,000 EV pushing vs folding against non-dealer Riichi.",
+        "body": "Both 4s and 3m are genbutsu vs Shimocha, but in PF_H5 Good Wait with 3+ Dora gains over +2,000 EV pushing vs folding against non-dealer Riichi.",
         "extra_targets": [
           {
             "seat": "player",
@@ -727,39 +727,39 @@
     "outcome_text": "Player pushed 4p and won by Tsumo on 3p two turns later for 7,900 + 1,000 Kyotaku (8,900 total), jumping straight into 2nd place.",
     "stat_preview": {
       "headline": "PF_H5 Mangan Ryanmen (3+ Dora): Push Strongly Outperforms Fold Across 3 Rooms",
-      "sub": "Good-wait 3+ Dora tenpai keeps strong positive push EV even in late turns against non-dealer Riichi"
+      "sub": "Child vs Child good-wait push: +426 EV (open) / +1,346 EV (Riichi) vs -1,127 fold (Houou 7d-8d)"
     }
   },
   "chart": {
-    "slide_title": "Mangan Ryanmen Tenpai vs Non-Dealer Riichi: Push vs Fold EV (PF_H5)",
+    "slide_title": "Mangan Ryanmen Tenpai vs Non-Dealer Riichi: Child vs Child EV (PF_H5)",
     "kpis": [
       {
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "37.7% vs 4.3% Win",
-        "delta": "+2,364 pts EV (+896 vs -1,468)",
+        "headline": "37.4% vs 3.9% Win",
+        "delta": "+1,553 pts EV (+426 vs -1,127)",
         "delta_good": true,
-        "sub": "DefDealer vs Child n=86,465 / 6,471 | Child vs Child: +1,346 Riichi / +426 Push vs -1,127 Fold"
+        "sub": "Child vs Child open push n=146,125 / 15,277 | Riichi n=80,236: 41.6% win, +1,346 EV"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "37.7% vs 4.3% Win",
-        "delta": "+2,465 pts EV (+892 vs -1,573)",
+        "headline": "37.2% vs 4.1% Win",
+        "delta": "+1,570 pts EV (+430 vs -1,140)",
         "delta_good": true,
-        "sub": "DefDealer vs Child n=86,567 / 6,115 | Child vs Child: +1,418 Riichi / +430 Push vs -1,140 Fold"
+        "sub": "Child vs Child open push n=138,467 / 14,904 | Riichi n=81,103: 42.2% win, +1,418 EV"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "37.8% vs 4.7% Win",
-        "delta": "+2,392 pts nf_ev (+829 vs -1,563)",
+        "headline": "37.3% vs 4.4% Win",
+        "delta": "+1,629 pts non-final EV (+438 vs -1,191)",
         "delta_good": true,
-        "sub": "DefDealer vs Child n=361,580 / 27,672 | Child vs Child nf_ev: +1,398 Riichi / +438 Push vs -1,191 Fold"
+        "sub": "Child vs Child open push n=565,602 / 64,845 | Riichi n=348,915: 41.8% win, +1,398 non-final EV"
       }
     ],
     "svg": {
-      "title": "PF_H5 Good-Wait Tenpai vs Non-Dealer Riichi: Win Rate (%) & Round EV (2022–2026)",
+      "title": "PF_H5 Child vs Non-Dealer Riichi (Good-Wait Tenpai): Win Rate (%) & Round EV (2022–2026)",
       "x_max": 52,
       "x_ticks": [
         0,
@@ -772,7 +772,7 @@
       "unit": "%",
       "legend": [
         {
-          "label": "Push Good-Wait Tenpai (Dealer / Child)",
+          "label": "Child Push Good-Wait Tenpai (Aggressive)",
           "color": "#14B8A6"
         },
         {
@@ -782,84 +782,84 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou_7d8d · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=86,465 vs Fold n=6,471 | Child vs Child Push_DeclareRiichi (n=80,236): 41.6% win, +1,346 EV",
+          "title": "Tenhou / Houou · Child vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Open Push n=146,125 vs Fold n=15,277 | Closed Declare Riichi (n=80,236): 41.6% win, +1,346 EV",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait Tenpai",
-              "value": 37.7,
-              "display": "37.7%",
+              "label": "Child Push Good-Wait (Open)",
+              "value": 37.4,
+              "display": "37.4%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "EV +896 (nf +816)",
+              "tag": "EV +426 (nf +405)",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dealer Fold Betaori",
-              "value": 4.3,
-              "display": "4.3%",
+              "label": "Child Fold Betaori",
+              "value": 3.9,
+              "display": "3.9%",
               "color": "#F87171",
-              "tag": "EV -1,468 (nf -1,512)",
+              "tag": "EV -1,127 (nf -1,134)",
               "tag_color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=86,567 vs Fold n=6,115 | Child vs Child Push_Aggressive (n=138,467): 37.2% win, +430 EV",
+          "title": "MahjongSoul / Throne · Child vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Open Push n=138,467 vs Fold n=14,904 | Closed Declare Riichi (n=81,103): 42.2% win, +1,418 EV",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait Tenpai",
-              "value": 37.7,
-              "display": "37.7%",
+              "label": "Child Push Good-Wait (Open)",
+              "value": 37.2,
+              "display": "37.2%",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "EV +892 (nf +817)",
+              "tag": "EV +430 (nf +411)",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dealer Fold Betaori",
-              "value": 4.3,
-              "display": "4.3%",
+              "label": "Child Fold Betaori",
+              "value": 4.1,
+              "display": "4.1%",
               "color": "#F87171",
-              "tag": "EV -1,573 (nf -1,625)",
+              "tag": "EV -1,140 (nf -1,139)",
               "tag_color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade · DefDealer vs Child (PF_H5 · 0_GoodWait)",
-          "subtitle": "Push n=361,580 vs Fold n=27,672 | Child vs Child Push_DeclareRiichi (n=348,915): 41.8% win, +1,398 nf_ev",
+          "title": "MahjongSoul / Jade · Child vs Child (PF_H5 · Good Wait)",
+          "subtitle": "Open Push n=565,602 vs Fold n=64,845 | Closed Declare Riichi (n=348,915): 41.8% win, +1,398 non-final EV",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait Tenpai",
-              "value": 37.8,
-              "display": "37.8%",
+              "label": "Child Push Good-Wait (Open)",
+              "value": 37.3,
+              "display": "37.3%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "nf_ev +829",
+              "tag": "non-final EV +438",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dealer Fold Betaori",
-              "value": 4.7,
-              "display": "4.7%",
+              "label": "Child Fold Betaori",
+              "value": 4.4,
+              "display": "4.4%",
               "color": "#F87171",
-              "tag": "nf_ev -1,563",
+              "tag": "non-final EV -1,191",
               "tag_color": "#F87171"
             }
           ]
         }
       ],
-      "footnote": "Even for <=2,000 open 1-4 out tenpai on unrestricted musuji (pushShow Houou 2024 n=3,397/3,224), pushing adds +19.40 pp wins vs +10.24 pp deal-ins (+218 pts). For 11,600 Mangan on 8 outs, pushing is automatic."
+      "footnote": "Even for <=2,000 open 1-4 out tenpai on unrestricted musuji (2024 Replay Census Houou n=3,397/3,224), pushing adds +19.40 pp wins vs +10.24 pp deal-ins (+218 pts). For 7,700/7,900+ Mangan on 8 outs, pushing is automatic."
     },
-    "controls": "PF_H5 (2022–2026) first-response decisions vs 1 non-dealer Riichi with good-wait tenpai (conditional on holding a safe tile); pushShow Houou 2024 matched 17-32 draws left on <=2,000 open tenpai.",
+    "controls": "PF_H5 (2022–2026) first-response decisions vs 1 non-dealer Riichi with good-wait tenpai (conditional on holding a safe tile); 2024 Replay Census matched 17-32 draws left on <=2,000 open tenpai.",
     "table_rule": "Push a 3+ Dora Mangan ryanmen tenpai against non-dealer Riichi: pushing beats folding even in Row 3.",
     "caveat": "Unlike closed 4+ han good-wait tenpai where staying Dama beats Riichi EV (HE_2), an open Mangan has no Dama-vs-Riichi tradeoff; only fold in All-Last when a single Ron drops you below target placement.",
-    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5) & tools/BuildHtmlReport/replay-census.json (pushShow) · Rooms strictly separate."
+    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5) & tools/BuildHtmlReport/replay-census.json (2024 Replay Census) · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "A 3+ Dora Mangan ryanmen tenpai (7,700/7,900+) stays strongly +EV pushing against non-dealer Riichi even at Turn 15.",

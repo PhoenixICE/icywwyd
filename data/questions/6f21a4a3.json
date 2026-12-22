@@ -9,7 +9,7 @@
     "stat_family": "rd_aka5_dama_upgrade_keep",
     "difficulty": "medium",
     "difficulty_score": 52,
-    "difficulty_reason": "East 3 Turn 5 Dealer (31,900) cutting genbutsu 9p for 6s kanchan (3,900 Tanyao Aka 5s): keeping Tanyao + Aka 5s in Dama at Turn 5 keeps shifts on 7s/9s/6p/9p toward +4,132 EV GoodWait."
+    "difficulty_reason": "East 3 Turn 5 Dealer (31,900) cutting genbutsu 9p for 6s kanchan (3,900 Tanyao Aka 5s): keeping Tanyao + Aka 5s in Dama at Turn 5 keeps shifts on 4s/5s toward +4,132 EV GoodWait."
   },
   "source": {
     "platform": "Tenhou",
@@ -313,14 +313,14 @@
   "question": {
     "brief": [
       "East 3 (Turn 5, 53 left). Player is Dealer leading at 31,900 and draws 4p with Dora 5m.",
-      "Cutting 9p (genbutsu to Shimocha) keeps Tanyao + Aka 5s for a 4-live 6s kanchan worth 3,900 (2,600-all Tsumo) in Dama with upgrades on 7s/9s/6p, whereas cutting 6p breaks Tanyao and leaves 0 Ron yaku.",
+      "Cutting 9p (genbutsu to Shimocha) keeps Tanyao + Aka 5s for a 4-live 6s kanchan worth 3,900 (2,600-all Tsumo) in Dama with upgrades on 4s (3s-6s ryanmen) and 5s (5s/8s shanpon or 6s-9s), whereas cutting 6p breaks Tanyao and leaves 0 Ron yaku.",
       "At Turn 5 as Dealer with clean wait upgrades, what is the best play?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "DEALER T5 · KEEP TANYAO + AKA 5s · 3,900 DAMA + UPGRADES"
     },
-    "guided_hint": "First keep Tanyao by cutting 9p (not 6p), then compare locking 6s kanchan at Turn 5 vs keeping 7s/9s ryanmen/shanpon upgrades in Dama.",
+    "guided_hint": "Compare cutting 9p (keeping Tanyao + Aka 5s) vs 6p, and weigh locking a 6s kanchan into Riichi at Turn 5 against staying Dama to draw 4s or 5s.",
     "options": [
       {
         "id": "A",
@@ -336,7 +336,7 @@
         "action": "Reach",
         "tile": "9p",
         "title": "Cut 9p & Declare Riichi",
-        "subtitle": "Locks into 6s kanchan at T5 (gives up shifts on 7s/9s/6p)",
+        "subtitle": "Locks into 6s kanchan at T5 (gives up shifts on 4s/5s)",
         "is_recommended": false,
         "is_trap": true
       },
@@ -353,7 +353,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 9p & Stay Dama",
-    "verdict_sub": "Cutting 9p keeps Tanyao + Aka 5s (3,900 Ron / 2,600-all Tsumo, unlike Option C cutting 6p which loses Tanyao), and staying Dama at Turn 5 keeps 7s/9s/5s upgrades toward a GoodWait (+4,132 EV vs Option B lock-in).",
+    "verdict_sub": "Cutting 9p keeps Tanyao + Aka 5s (3,900 Ron / 2,600-all Tsumo, unlike Option C cutting 6p which loses Tanyao), and staying Dama at Turn 5 keeps clean 4s/5s upgrades toward a GoodWait (+4,132 EV vs Option B lock-in).",
     "trap_label": "B (Declare Riichi on 9p) locks into a 6s kanchan at Turn 5; C (Cut 6p) breaks Tanyao unnecessarily",
     "spotlights": [
       {
@@ -367,7 +367,7 @@
         "pin": 2,
         "seat": "center",
         "title": "Turn 5 Dama Keeps +2,498 EV GoodWait Upgrade Route",
-        "body": "With 53 tiles left at Turn 5, 7s or 9s turns 0s-7s-8s-8s into a 6s/9s ryanmen or 4p/8s shanpon, jumping from BadWait | Mid (+2,214 Riichi) to GoodWait | Mid (+4,132 EV)."
+        "body": "With 53 tiles left at Turn 5, drawing 4s lets you cut 7s for a 3s-6s ryanmen keeping Tanyao + Aka 5s, while drawing 5s makes a 5s/8s shanpon (cut 7s for Tanyao) or a 6s-9s ryanmen (cut 8s, 9s drops Tanyao) from 0s-7s-8s-8s, jumping toward GoodWait | Mid (+4,132 EV)."
       }
     ],
     "hidden_hands": [],
@@ -407,12 +407,13 @@
     ],
     "svg": {
       "title": "Uncontested BadWait | Mid (T5-8) vs GoodWait | Mid (T5-8) EV (pts)",
-      "x_max": 3000,
+      "x_max": 4800,
       "x_ticks": [
         0,
         1000,
         2000,
-        3000
+        3000,
+        4000
       ],
       "unit": " pts",
       "legend": [
@@ -445,6 +446,15 @@
               "value": 2214,
               "display": "+2,214",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T5-8)",
+              "value": 4132,
+              "display": "+4,132",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,498 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         },
@@ -467,6 +477,15 @@
               "value": 2292,
               "display": "+2,292",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T5-8)",
+              "value": 4202,
+              "display": "+4,202",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,549 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         },
@@ -489,6 +508,15 @@
               "value": 2416,
               "display": "+2,416",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T5-8)",
+              "value": 4280,
+              "display": "+4,280",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,673 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         }

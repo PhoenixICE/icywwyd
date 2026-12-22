@@ -387,7 +387,7 @@
       "target": "player",
       "tag": "DEALER T7 CHIITOI · KEEP AKA 5p (4,800) · WAIT FOR UPGRADES"
     },
-    "guided_hint": "Always keep aka 5p over normal 6p (3 live vs 2 live, 4,800 vs 2,400) and check whether 4/5/6 Chiitoi stays Dama at Turn 7.",
+    "guided_hint": "Compare keeping aka 5p vs 6p (unseen copies and 4,800 vs 2,400 value), and weigh Dama flexibility vs Riichi on a middle 4/5/6 Chiitoi wait.",
     "options": [
       {
         "id": "A",
@@ -474,12 +474,13 @@
     ],
     "svg": {
       "title": "Uncontested BadWait | Mid (T5-8) vs GoodWait | Mid (T5-8) EV (pts)",
-      "x_max": 3000,
+      "x_max": 4800,
       "x_ticks": [
         0,
         1000,
         2000,
-        3000
+        3000,
+        4000
       ],
       "unit": " pts",
       "legend": [
@@ -512,6 +513,15 @@
               "value": 2214,
               "display": "+2,214",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T5-8)",
+              "value": 4132,
+              "display": "+4,132",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,498 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         },
@@ -534,6 +544,15 @@
               "value": 2292,
               "display": "+2,292",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T5-8)",
+              "value": 4202,
+              "display": "+4,202",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,549 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         },
@@ -556,6 +575,15 @@
               "value": 2416,
               "display": "+2,416",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T5-8)",
+              "value": 4280,
+              "display": "+4,280",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,673 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         }

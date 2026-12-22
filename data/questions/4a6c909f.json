@@ -3,13 +3,13 @@
   "id": "4a6c909f",
   "meta": {
     "section": "Defense & Threat Reading",
-    "title": "Nakasuji 4m Beats Half-Suji 6m",
+    "title": "Nakasuji 5p Beats Half-Suji 6m",
     "category": "DEFENSE · NAKASUJI VS HALF-SUJI",
     "finding_ref": "standard-theories.json (Nakasuji vs Half-Suji) · 2022–2025 · Rooms reported strictly separately.",
     "stat_family": "def_nakasuji_vs_half_suji",
     "difficulty": "easy",
     "difficulty_score": 22,
-    "difficulty_reason": "Nakasuji 4m blocks both ryanmen routes (2.31%–2.81%), beating half-suji (6m, 7.54%–9.14%) by 5 pp."
+    "difficulty_reason": "Nakasuji 5p blocks both ryanmen routes (2.31%–2.81%), beating half-suji (6m, 7.54%–9.14%) by 5 pp."
   },
   "source": {
     "platform": "Tenhou",
@@ -513,7 +513,7 @@
     "brief": [
       "East 4, 0 Honba (Turn 12, 25 left). Player (East Dealer, rank 1, 27,200) is 2-shanten with dora 1p.",
       "Shimocha (South) declared Riichi (Turn 6, *7m), and Player holds no genbutsu.",
-      "Comparing 4m, 5p, 6m, 0s, which discard gives the lowest deal-in risk here?"
+      "Comparing 5p, 4m, 6m, 0s, which discard gives the lowest deal-in risk here?"
     ],
     "guided_focus": {
       "target": "shimocha",
@@ -524,20 +524,20 @@
       {
         "id": "A",
         "action": "Dahai",
-        "tile": "4m",
-        "title": "Discard 4m",
-        "subtitle": "nakasuji",
+        "tile": "5p",
+        "title": "Discard 5p",
+        "subtitle": "nakasuji, one-chance",
         "is_recommended": true,
         "is_trap": false
       },
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "5p",
-        "title": "Discard 5p",
-        "subtitle": "nakasuji, one-chance",
+        "tile": "4m",
+        "title": "Discard 4m",
+        "subtitle": "nakasuji (7m Riichi tile)",
         "is_recommended": false,
-        "is_trap": true
+        "is_trap": false
       },
       {
         "id": "C",
@@ -546,7 +546,7 @@
         "title": "Discard 6m",
         "subtitle": "half-suji (9 genbutsu)",
         "is_recommended": false,
-        "is_trap": false
+        "is_trap": true
       },
       {
         "id": "D",
@@ -560,30 +560,30 @@
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Discard 4m",
-    "verdict_sub": "Nakasuji 4m blocks both ryanmen routes (2.31%–2.81%), beating half-suji (6m, 7.54%–9.14%) by 5 pp.",
-    "trap_label": "B (5p): higher-risk choice compared with A (4m).",
+    "verdict_headline": "A: Discard 5p",
+    "verdict_sub": "Nakasuji 5p blocks both ryanmen routes (2.31%–2.81%, plus 7p one-chance), beating Option B (4m) and half-suji C (6m, 7.54%–9.14%) and D (0s).",
+    "trap_label": "C (6m): half-suji carries 5+ pp higher deal-in risk than nakasuji A (5p).",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 5,
         "title": "Shimocha's Riichi Board & Pond Clues",
-        "body": "Nakasuji 4m blocks both ryanmen routes (2.31%–2.81%), beating half-suji (6m, 7.54%–9.14%) by 5 pp."
+        "body": "Nakasuji 5p blocks both ryanmen routes via 2p and 8p (2.31%–2.81%), beating half-suji (6m, 7.54%–9.14%) by 5 pp."
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "4m",
-        "title": "A (4m) Is the Lowest-Risk Cut",
-        "body": "A (4m) is the recommended cut here, beating Option B (5p: nakasuji, one-chance), Option C (6m: half-suji (9 genbutsu)), Option D (0s: half-suji (one end safe), 2 in hand)."
+        "player_tile": "5p",
+        "title": "A (5p) Is the Lowest-Risk Cut",
+        "body": "A (5p: nakasuji with 7p one-chance) is the recommended cut here, beating Option B (4m: nakasuji with 7m Riichi tile), Option C (6m: half-suji via 9m), and Option D (0s: half-suji, 2 in hand, aka dora)."
       },
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "5p",
-        "title": "Why B (5p) Loses to A",
-        "body": "Cutting B (5p) carries higher risk (nakasuji, one-chance) compared with A (4m)."
+        "player_tile": "6m",
+        "title": "Why C (6m) Loses to A",
+        "body": "Cutting C (6m: half-suji with 3m unpassed) leaves 45m ryanmen open and carries higher risk compared with A (5p)."
       }
     ],
     "hidden_hands": [
@@ -743,7 +743,7 @@
           ]
         }
       ],
-      "footnote": "Source: standard-theories.json (Nakasuji vs Half-Suji & Musuji), 2022–2025."
+      "footnote": "Source: 2022–2025 Standard Theories Study (Nakasuji vs Half-Suji & Musuji)."
     },
     "controls": "Matched visible counts on every tile needed for either ryanmen (<= 2 out each), non-dora, not genbutsu.",
     "table_rule": "Nakasuji blocks both ryanmen routes on 4/5/6 and beats half-suji (which leaves one full ryanmen open) by 4.9–6.8 pp.",

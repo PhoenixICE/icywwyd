@@ -10,7 +10,7 @@
     "stat_family": "eg_south4_chiiten_3rd_close",
     "difficulty": "medium",
     "difficulty_score": 52,
-    "difficulty_reason": "Leading 4th by only +500 even against Kamicha Riichi, calling Chi 7p into 3m/6m tenpai cuts 4th rate -7.60 pp in Houou."
+    "difficulty_reason": "Leading 4th by only +500 even against Kamicha Riichi, calling Chi 7p and cutting half-suji 5m into 3m/6m tenpai cuts 4th rate -7.60 pp in Houou."
   },
   "source": {
     "platform": "Tenhou",
@@ -527,14 +527,14 @@
   "question": {
     "brief": [
       "South 3 (Turn 11, 30 left). You are Dealer 3rd (20,900), only +500 above Shimocha 4th (20,400).",
-      "Kamicha 1st declared Riichi and Kamicha just discarded 7p (which makes 789p, leaving 3m/6m or 4m/7m tenpai).",
+      "Kamicha 1st declared Riichi (8m Riichi tile) and just discarded 7p; calling Chi 7p with 5p6p lets you keep 789p and cut half-suji 5m for 3m/6m tenpai.",
       "Do you Pass 7p to respect Riichi or Chi 7p into tenpai?"
     ],
     "guided_focus": {
       "target": "kamicha",
       "tag": "+500 LEAD · CHI INTO TENPAI"
     },
-    "guided_hint": "Even against 1st Riichi, a +500 lead over 4th calls for Chi into tenpai (-7.60 pp 4th rate in Houou).",
+    "guided_hint": "You lead 4th by only +500 while 1st already declared Riichi; weigh staying 1-shanten safely against calling into immediate tenpai with a half-suji cut.",
     "options": [
       {
         "id": "A",
@@ -549,16 +549,16 @@
         "id": "B",
         "action": "Chi",
         "tile": "7p",
-        "title": "Chi 7p (Discard 9p -> 3m/6m Tenpai)",
-        "subtitle": "Tanyao + aka-dora tenpai (-7.60 pp 4th in Houou)",
+        "title": "Chi 7p (5p6p, Discard 5m -> 3m/6m Tenpai)",
+        "subtitle": "Aka 2 3m/6m wait on half-suji 5m (-7.60 pp 4th in Houou)",
         "is_recommended": true,
         "is_trap": false,
-        "discard_tile": "9p"
+        "discard_tile": "5m"
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "B: Chi 7p, Discard 9p (3m/6m Tenpai)",
+    "verdict_headline": "B: Chi 7p (5p6p, Discard 5m -> 3m/6m Tenpai)",
     "verdict_sub": "Houou Chi into tenpai (3rd, 0–3,000 lead): 59.94% vs. 37.37% win, -7.60 pp 4th (n = 4,113 / 4,050).",
     "trap_label": "Option A (Pass): passing leaves you 1-shanten with a +500 buffer over 4th (+7.60 pp extra 4th risk).",
     "spotlights": [
@@ -573,8 +573,8 @@
         "pin": 2,
         "seat": "player",
         "player_tile": "7p",
-        "title": "Recommended B: Chi 7p (Discard 9p -> 3m/6m Tenpai)",
-        "body": "Option B (Chi 7p, cut 9p) enters fast tanyao + aka-dora tenpai and cuts 4th rate by -7.60 pp in Houou. Option A (Pass) drops immediate tenpai."
+        "title": "Recommended B: Chi 7p (5p6p, Discard 5m -> 3m/6m Tenpai)",
+        "body": "Option B (Chi 7p with 5p6p, cut half-suji 5m) keeps 789p and aka 0m for immediate 3m/6m tenpai (2,900 Dealer, -7.60 pp 4th in Houou). In the actual replay, Player cut 9p instead and stayed 1-shanten. Option A (Pass) drops immediate tenpai."
       }
     ],
     "hidden_hands": [
@@ -590,7 +590,7 @@
       "headline": "-7.60 pp 4th (Tenhou Houou)",
       "sub": "n = 4,113 vs. 4,050 | Throne -6.34 pp 4th | Jade -8.00 pp 4th"
     },
-    "speaker_notes": "Option B (Chi 7p, cut 9p) enters fast tanyao + aka-dora tenpai and cuts 4th rate by -7.60 pp in Houou. Option A (Pass) drops immediate tenpai."
+    "speaker_notes": "Option B (Chi 7p with 5p6p, cut half-suji 5m) keeps 789p and aka 0m for immediate 3m/6m tenpai (2,900 Dealer, -7.60 pp 4th in Houou). In the actual replay, Player cut 9p instead and stayed 1-shanten. Option A (Pass) drops immediate tenpai."
   },
   "chart": {
     "slide_title": "Empirical Proof: Calling Chi into Tenpai When 3rd Leads 4th by 0–3,000",

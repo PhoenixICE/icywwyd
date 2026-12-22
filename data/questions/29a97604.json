@@ -524,38 +524,37 @@
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "20.5% vs 6.3%",
+        "headline": "20.5% vs 39.2%",
         "delta": "Only 20.5% win rate vs 39.2% on 5+ live",
         "delta_good": true,
-        "sub": "n=12,561 vs 10,733 (matched 5,438 vs 5,920)"
+        "sub": "1-2 unseen n=12,561 · 5+ unseen n=104,795 (Fold noten: 6.3%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "21.2% vs 6.2%",
+        "headline": "21.2% vs 39.4%",
         "delta": "Only 21.2% win rate vs 39.4% on 5+ live",
         "delta_good": true,
-        "sub": "n=14,810 vs 10,708 (matched 7,238 vs 7,071)"
+        "sub": "1-2 unseen n=14,810 · 5+ unseen n=111,047 (Fold noten: 6.2%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "20.0% vs 6.0%",
+        "headline": "20.0% vs 39.9%",
         "delta": "Only 20.0% win rate vs 39.9% on 5+ live",
         "delta_good": true,
-        "sub": "n=72,205 vs 47,577 (matched 52,205 vs 41,728)"
+        "sub": "1-2 unseen n=72,205 · 5+ unseen n=464,076 (Fold noten: 6.0%)"
       }
     ],
     "svg": {
       "title": "Closed Tenpai With 1-2 Unseen Copies vs 5+ Unseen Copies: Hand Win Rate (%)",
-      "x_max": 25,
+      "x_max": 45,
       "x_ticks": [
         0,
-        5,
         10,
-        15,
         20,
-        25
+        30,
+        40
       ],
       "unit": "%",
       "legend": [
@@ -570,74 +569,74 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n=12,561 vs 10,733)",
-          "subtitle": "Matched 5,438 vs 5,920 hands",
+          "title": "Tenhou / Houou (1-2 unseen n=12,561 · 5+ unseen n=104,795)",
+          "subtitle": "Matched 5,438 vs 22,314 tenpai hands (Fold to noten: 6.3%)",
           "rows": [
             {
               "label": "1-2 Unseen Copies (Low-Out Wait)",
               "value": 20.51,
               "display": "20.5%",
               "color": "#F87171",
-              "bold": false,
-              "highlight": false
+              "bold": true,
+              "highlight": true,
+              "tag": "-18.7 pp vs 5+ live",
+              "tag_color": "#F87171"
             },
             {
               "label": "5+ Unseen Copies (Wide Wait)",
-              "value": 6.31,
-              "display": "6.3%",
+              "value": 39.23,
+              "display": "39.2%",
               "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "-14.2 pp",
-              "tag_color": "#34D399"
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n=14,810 vs 10,708)",
-          "subtitle": "Matched 7,238 vs 7,071 hands",
+          "title": "MahjongSoul / Throne (1-2 unseen n=14,810 · 5+ unseen n=111,047)",
+          "subtitle": "Matched 7,238 vs 27,443 tenpai hands (Fold to noten: 6.2%)",
           "rows": [
             {
               "label": "1-2 Unseen Copies (Low-Out Wait)",
               "value": 21.22,
               "display": "21.2%",
               "color": "#F87171",
-              "bold": false,
-              "highlight": false
+              "bold": true,
+              "highlight": true,
+              "tag": "-18.2 pp vs 5+ live",
+              "tag_color": "#F87171"
             },
             {
               "label": "5+ Unseen Copies (Wide Wait)",
-              "value": 6.19,
-              "display": "6.2%",
+              "value": 39.35,
+              "display": "39.4%",
               "color": "#818CF8",
-              "bold": true,
-              "highlight": true,
-              "tag": "-15.0 pp",
-              "tag_color": "#34D399"
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=72,205 vs 47,577)",
-          "subtitle": "Matched 52,205 vs 41,728 hands",
+          "title": "MahjongSoul / Jade (1-2 unseen n=72,205 · 5+ unseen n=464,076)",
+          "subtitle": "Matched 52,205 vs 206,204 tenpai hands (Fold to noten: 6.0%)",
           "rows": [
             {
               "label": "1-2 Unseen Copies (Low-Out Wait)",
               "value": 20.04,
               "display": "20.0%",
               "color": "#F87171",
-              "bold": false,
-              "highlight": false
+              "bold": true,
+              "highlight": true,
+              "tag": "-19.9 pp vs 5+ live",
+              "tag_color": "#F87171"
             },
             {
               "label": "5+ Unseen Copies (Wide Wait)",
-              "value": 6.01,
-              "display": "6.0%",
+              "value": 39.93,
+              "display": "39.9%",
               "color": "#F59E0B",
-              "bold": true,
-              "highlight": true,
-              "tag": "-14.0 pp",
-              "tag_color": "#34D399"
+              "bold": false,
+              "highlight": false
             }
           ]
         }

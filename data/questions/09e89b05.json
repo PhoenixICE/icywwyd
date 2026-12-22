@@ -520,7 +520,7 @@
       "target": "player",
       "tag": "2 STICKS · 3 LIVE 6M VS. 1 LIVE 4M"
     },
-    "guided_hint": "Both 3m and 7m are suji to Toimen Dealer, yet 6m has 3 live outs vs. only 1 live 4m; declare Riichi on 3m.",
+    "guided_hint": "With 2 sticks + 1 honba (2,300 bonus) and dora 5s + aka 5s, check whether Dama has a yaku, then count live outs on 6m vs. 4m.",
     "options": [
       {
         "id": "A",
@@ -548,22 +548,13 @@
         "subtitle": "No yaku on 6m kanchan; cannot pass 2nd/1st",
         "is_recommended": false,
         "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "N",
-        "title": "Discard North (Fold Early)",
-        "subtitle": "Breaks tenpai at Turn 11 with 0 Riichis on board",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Riichi (Discard 3m -> 6m Wait)",
-    "verdict_sub": "Houou South 4 fight rate hits 71.71% when hand reaches target rank (n = 687 / 667).",
-    "trap_label": "Option B (Riichi 7m): takes a 1-live 4m wait instead of 3-live 6m; C (Dama, cut 3m) has no yaku; D (North) folds early.",
+    "verdict_sub": "Houou wide Riichi waits win 57.55% vs. 41.15% on narrow waits (+16.40 pp, n = 1,619,639 / 862,390).",
+    "trap_label": "Option B (Riichi 7m): takes a 1-live 4m wait instead of 3-live 6m; C (Dama, cut 3m) has no yaku.",
     "spotlights": [
       {
         "pin": 1,
@@ -577,138 +568,137 @@
         "seat": "player",
         "player_tile": "3m",
         "title": "Recommended A: Riichi (Discard 3m -> 6m Wait)",
-        "body": "Option A (Riichi 3m) takes 3 live 6m outs with Riichi + Dora + Aka-dora + 2 sticks + 1 honba to clear 2nd/1st (8,000 + 2,300 = 10,300). Option B (7m) has 1 live tile; Options C/D miss the win."
+        "body": "Option A (Riichi 3m) takes 3 live 6m outs with Riichi + Dora + Aka dora + 2 sticks + 1 honba to clear 2nd/1st (8,000 + 2,300 = 10,300). Option B (7m) has 1 live tile; Option C (Dama) has no yaku."
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player declared Riichi discarding 3m. Player (West) won by Ron on 6m from Toimen (East) (4 han / 40 fu, 8,000 pts [Riichi, Dora, Aka-dora, Ura-dora]).",
+    "outcome_text": "In the real game, Player declared Riichi discarding 3m. Player (West) won by Ron on 6m from Toimen (East) (4 han / 40 fu, 8,000 pts [Riichi, Dora, Aka dora, Ura-dora]).",
     "stat_preview": {
-      "headline": "71.71% vs. 11.91% (Tenhou Houou)",
-      "sub": "n = 687 vs. 667 (4th place) | Throne 66.78% vs. 30.54% | Jade 71.32% vs. 36.90%"
+      "headline": "57.55% vs. 41.15% Win Rate (Tenhou Houou)",
+      "sub": "Wide vs. narrow wait (+16.40 pp, n = 1.62M / 862k) | Throne +16.64 pp | Jade +17.61 pp"
     },
-    "speaker_notes": "Option A (Riichi 3m) takes 3 live 6m outs with Riichi + Dora + Aka-dora + 2 sticks + 1 honba to clear 2nd/1st (8,000 + 2,300 = 10,300). Option B (7m) has 1 live tile; Options C/D miss the win."
+    "speaker_notes": "Option A (Riichi 3m) takes 3 live 6m outs with Riichi + Dora + Aka dora + 2 sticks + 1 honba to clear 2nd/1st (8,000 + 2,300 = 10,300). Option B (7m) has 1 live tile; Option C (Dama) has no yaku."
   },
   "chart": {
-    "slide_title": "Empirical Proof: South 4 Exact Target-Score Wait & Honba/Stick Selection",
+    "slide_title": "Empirical Proof: Wide Waits Lift Riichi Win Rate +16.40 to +17.61 pp",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "71.71% vs. 11.91%",
-        "delta": "+59.80 pp Riichi when short on ron",
+        "headline": "+16.40 pp",
+        "delta": "Win rate: 57.55% wide vs. 41.15% narrow",
         "delta_good": true,
-        "sub": "n = 687 vs. 667 (4th place)"
+        "sub": "n = 1,619,639 vs. 862,390"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "66.78% vs. 30.54%",
-        "delta": "+36.24 pp Riichi when short on ron",
+        "headline": "+16.64 pp",
+        "delta": "Win rate: 58.26% wide vs. 41.62% narrow",
         "delta_good": true,
-        "sub": "n = 675 vs. 717 (4th place)"
+        "sub": "n = 1,682,091 vs. 846,014"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "71.32% vs. 36.90%",
-        "delta": "+34.42 pp Riichi when short on ron",
+        "headline": "+17.61 pp",
+        "delta": "Win rate: 59.48% wide vs. 41.88% narrow",
         "delta_good": true,
-        "sub": "n = 2,945 vs. 2,878 (4th place)"
+        "sub": "n = 7,275,201 vs. 3,500,993"
       }
     ],
     "svg": {
-      "title": "South 4 Riichi rate when 100–500 short vs. ahead of target score threshold (%)",
-      "x_max": 85,
+      "title": "Riichi hand win rate by wait count: Wide Ryanmen vs. Narrow Kanchan/Penchan (%)",
+      "x_max": 70,
       "x_ticks": [
         0,
         20,
         40,
-        60,
-        80
+        60
       ],
-      "unit": "% Riichi rate",
+      "unit": "% Hand win",
       "legend": [
         {
-          "label": "100–500 short of target (needs value/wait)",
+          "label": "Wide wait (higher live copies)",
           "color": "#34D399"
         },
         {
-          "label": "100–500 ahead of target (any win clears)",
+          "label": "Narrow single-tile wait (kanchan/penchan)",
           "color": "#38BDF8"
         }
       ],
       "groups": [
         {
           "title": "Tenhou Houou",
-          "subtitle": "n = 687 vs. 667",
+          "subtitle": "n = 1,619,639 vs. 862,390",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 71.71,
-              "display": "71.71%",
+              "label": "Wide wait",
+              "value": 57.55,
+              "display": "57.55%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 11.91,
-              "display": "11.91%",
+              "label": "Narrow single-tile wait",
+              "value": 41.15,
+              "display": "41.15%",
               "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 675 vs. 717",
+          "subtitle": "n = 1,682,091 vs. 846,014",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 66.78,
-              "display": "66.78%",
+              "label": "Wide wait",
+              "value": 58.26,
+              "display": "58.26%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 30.54,
-              "display": "30.54%",
+              "label": "Narrow single-tile wait",
+              "value": 41.62,
+              "display": "41.62%",
               "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 2,945 vs. 2,878",
+          "subtitle": "n = 7,275,201 vs. 3,500,993",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 71.32,
-              "display": "71.32%",
+              "label": "Wide wait",
+              "value": 59.48,
+              "display": "59.48%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 36.9,
-              "display": "36.90%",
+              "label": "Narrow single-tile wait",
+              "value": 41.88,
+              "display": "41.88%",
               "color": "#38BDF8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 4 target-score threshold study, 2022–2025)."
+      "footnote": "Source: Standard Theories (in wait live-copy & shape win-rate study, 2022–2025)."
     },
-    "controls": "South 4 trailing seats split 100–500 below vs. above the target score threshold.",
-    "table_rule": "Add honba (+300 each) and table Riichi sticks (+1,000 each) first, then choose the wait or value route that clears your exact gap.",
-    "caveat": "Once your Dama hand clears the next rank from any seat, choose live outs and safety over extra risk.",
+    "controls": "First paid Riichis with clean waits matched by turn, wall, rank, dealer, dora, and open opponents.",
+    "table_rule": "Add honba (+300 each) and table Riichi sticks (+1,000 each) first, then pick the wait with more live winning copies when both clear your target.",
+    "caveat": "Here both 3m and 7m leave suji kanchan waits of equal value, so picking 3-live 6m over 1-live 4m holds 3x the winning outs.",
     "provenance": "tools/BuildHtmlReport/standard-theories.json"
   },
   "cheatsheet": {
-    "rule": "Add honba + sticks first, then choose the wait with most live target outs.",
-    "metric": "+59.80 pp target shift (Houou)"
+    "rule": "Add honba + sticks first, then choose the wait with more live target outs.",
+    "metric": "+16.40 pp win edge (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [

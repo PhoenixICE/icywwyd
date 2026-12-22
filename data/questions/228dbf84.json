@@ -432,7 +432,7 @@
   "question": {
     "brief": [
       "East 2 (Turn 9, 36 left). Player sits 4th at 24,000 (Dealer Kamicha 1st at 26,000) and draws 2s with Dora 4s.",
-      "Cutting 4m leaves a 3-live 3s kanchan worth 5,200 (Tanyao, Dora 1, Aka 5p; 2,000/4,000 Tsumo) in Dama vs 8,000 Mangan on Riichi, while drawing 3p, 5p, 7p, or 4s shifts into an 8,000+ good wait.",
+      "Cutting 4m leaves a 3-live 3s kanchan worth 5,200 (Tanyao, Dora 1, Aka 5p; 2,000/4,000 Tsumo) in Dama vs 8,000 Mangan on Riichi, while drawing 5s shifts into a 3s-6s ryanmen and 2s/4s shifts to an 8p shanpon.",
       "With live good-wait upgrades at Turn 9 and 5,200 already silent, should you stay Dama cutting 4m or declare Riichi?"
     ],
     "guided_focus": {
@@ -455,7 +455,7 @@
         "action": "Reach",
         "tile": "4m",
         "title": "Cut 4m & Declare Riichi",
-        "subtitle": "Locks 3-live 3s kanchan (gives up shifts on 3p/5p/7p/4s)",
+        "subtitle": "Locks 3-live 3s kanchan (gives up shifts on 5s/4s/2s)",
         "is_recommended": false,
         "is_trap": true
       }
@@ -463,15 +463,15 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 4m & Stay Dama",
-    "verdict_sub": "With 5,200 (2,000/4,000 Tsumo) already silent on a 3-live 3s kanchan, staying Dama preserves +2,295 EV good-wait shifts (on 3p, 5p, 7p, 4s) and defense instead of locking 3 outs into Option B.",
+    "verdict_sub": "With 5,200 (2,000/4,000 Tsumo) already silent on a 3-live 3s kanchan, staying Dama preserves +2,295 EV good-wait shifts (on 5s, plus 2s/4s shanpon) and defense instead of locking 3 outs into Option B.",
     "trap_label": "B (Declare Riichi): locks a 3-live 3s kanchan at Turn 9 and gives up multi-tile ryanmen upgrades",
     "spotlights": [
       {
         "pin": 1,
         "seat": "player",
         "player_tile": "0p",
-        "title": "4p-0p-6p + 2s-4s Keeps Two-Suit Upgrade Routes",
-        "body": "You already have Tanyao + Dora 4s + Aka 5p = 5,200 Ron / 8,000 Tsumo. Staying Dama keeps 3p, 5p, 7p, or 4s draws live to shift this 3-live kanchan into a ryanmen."
+        "title": "2s-4s + 8p-8p Keeps Ryanmen & Shanpon Upgrade Routes",
+        "body": "You already have Tanyao + Dora 4s + Aka 5p = 5,200 Ron / 8,000 Tsumo. Staying Dama keeps 5s (3s-6s ryanmen) and 2s/4s (8p shanpon with Dora 4s) live rather than locking a 3-live kanchan."
       },
       {
         "pin": 2,
@@ -517,13 +517,12 @@
     ],
     "svg": {
       "title": "Uncontested BadWait | Mid (T9-12) vs GoodWait | Mid (T9-12) EV (pts)",
-      "x_max": 2000,
+      "x_max": 3800,
       "x_ticks": [
         0,
-        500,
         1000,
-        1500,
-        2000
+        2000,
+        3000
       ],
       "unit": " pts",
       "legend": [
@@ -556,6 +555,15 @@
               "value": 1501,
               "display": "+1,501",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T9-12)",
+              "value": 3244,
+              "display": "+3,244",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,295 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         },
@@ -578,6 +586,15 @@
               "value": 1524,
               "display": "+1,524",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T9-12)",
+              "value": 3322,
+              "display": "+3,322",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,324 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         },
@@ -600,6 +617,15 @@
               "value": 1684,
               "display": "+1,684",
               "color": "#F87171"
+            },
+            {
+              "label": "Riichi (GoodWait | Mid | T9-12)",
+              "value": 3452,
+              "display": "+3,452",
+              "color": "#34D399",
+              "bold": true,
+              "tag": "+2,528 vs Bad Dama",
+              "tag_color": "#34D399"
             }
           ]
         }

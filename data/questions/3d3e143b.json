@@ -458,14 +458,14 @@
   "question": {
     "brief": [
       "East 2, Turn 10 (34 live tiles left, 1 honba, 2 Riichi sticks). Player (East Dealer, 3rd, 22,200) holds 12599m 334p 23456s (2-shanten, 0 dora) facing Shimocha (4th, 16,200) Riichi with live Ippatsu.",
-      "Kamicha discarded 6s. Some players call Chi 6s (4s5s) just to erase Shimocha Ippatsu -- EXCEPT Player remains 2-shanten with 0 dora (12599m 334p 23s) and loses 3 safe fold tiles (4p is risky? Here 6s was Shimocha Riichi tile, genbutsu.).",
+      "Kamicha discarded 6s. Calling Chi 6s (4s5s) just to erase Shimocha Ippatsu leaves a 2-shanten 0-dora holding (12599m 334p 23s) and loses 3 safe fold tiles, even though 6s itself was Shimocha's Riichi tile.",
       "Even with 2 Riichi sticks + 1 honba on the table, should you call Chi 6s to break Ippatsu or Pass?"
     ],
     "guided_focus": {
       "target": "shimocha",
       "tag": "IPPATSU LIVE · 2-SHANTEN 0 DORA TRAP"
     },
-    "guided_hint": "Calling Chi 6s leaves a 2-shanten 0-dora holding (12599m 334p 23s) with 3 fewer safe fold tiles and gives Shimocha extra tsumo draws.",
+    "guided_hint": "Check your own shanten and dora count if you Chi 6s: does erasing Ippatsu outweigh losing 3 safe fold tiles against active Riichi?",
     "options": [
       {
         "id": "A",
@@ -623,9 +623,9 @@
               "tag_color": "#F87171"
             },
             {
-              "label": "0-dora EV",
-              "value": 2.23,
-              "display": "-223 EV",
+              "label": "0-dora deal-in",
+              "value": 2.96,
+              "display": "+2.96 pp deal",
               "color": "#F59E0B"
             }
           ]
@@ -645,9 +645,9 @@
               "tag_color": "#F87171"
             },
             {
-              "label": "0-dora EV",
-              "value": 1.81,
-              "display": "-181 EV",
+              "label": "0-dora deal-in",
+              "value": 2.79,
+              "display": "+2.79 pp deal",
               "color": "#F59E0B"
             }
           ]

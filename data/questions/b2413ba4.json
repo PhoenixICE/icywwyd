@@ -335,7 +335,7 @@
       "target": "toimen",
       "tag": "28,500 -> 30,500 (>=30K FINISH)"
     },
-    "guided_hint": "Dama 2,000 (Pinfu + Dora 6p) moves you from 28,500 to 30,500 (>=30,000), ending the game immediately in 1st; stay Dama on 3s.",
+    "guided_hint": "Check both the 100-pt gap to 1st and the 30,000-pt West threshold: compare what a 2,000-pt Dama ron scores against paying a 1,000-pt Riichi stick.",
     "options": [
       {
         "id": "A",
@@ -354,31 +354,13 @@
         "subtitle": "Drops to 27,500 (-1,100) and warns Toimen 1st Dealer",
         "is_recommended": false,
         "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "2s",
-        "title": "Discard 2s (Break Tenpai)",
-        "subtitle": "Genbutsu to Kamicha, yet breaks 6m/9m game-ending tenpai at Turn 5",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "3p",
-        "title": "Discard 3p (Break Tenpai)",
-        "subtitle": "Drops Pinfu + Dora 6p game-ending tenpai",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Dama (Discard 3s -> 6m/9m)",
-    "verdict_sub": "Houou 2nd-place Riichi drops -7.08 pp (21.73% vs. 28.80%, n = 435 / 22,992) near the West boundary.",
-    "trap_label": "Option B (Riichi 3s): drops you to 27,500 and warns Toimen 1st Dealer; C (2s) and D (3p) break tenpai at Turn 5.",
+    "verdict_sub": "Houou 2nd-place Riichi drops -32.99 pp once any-seat Dama overtakes 1st (5.17% vs. 38.16%, n = 709 / 645), and -7.08 pp near West (n = 435 / 22,992).",
+    "trap_label": "Option B (Riichi 3s): drops you to 27,500 and warns Toimen 1st Dealer when Dama already hits 30,500 and ends in 1st.",
     "spotlights": [
       {
         "pin": 1,
@@ -392,137 +374,137 @@
         "seat": "player",
         "player_tile": "3s",
         "title": "Recommended A: Dama (Discard 3s -> 6m/9m)",
-        "body": "Option A (Dama, cut 3s) scores 2,000 pts (Pinfu + Dora 6p) on 6m/9m to hit 30,500 and end the game in 1st without going to West. Option B (Riichi) triggers table defense; Options C (2s) and D (3p) break tenpai."
+        "body": "Option A (Dama, cut 3s) scores 2,000 pts (Pinfu + Dora 6p) on 6m/9m to hit 30,500 and end the game in 1st without going to West. Option B (Riichi) triggers table defense."
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player discarded 3s. Shimocha (North) won by Ron on 2s from Kamicha (South) (4 han / 30 fu, 7,700 pts [Pinfu, Dora, Aka-dora]).",
+    "outcome_text": "In the real game, Player discarded 3s. Shimocha (North) won by Ron on 2s from Kamicha (South) (4 han / 30 fu, 7,700 pts [Pinfu, Dora, Aka dora]).",
     "stat_preview": {
-      "headline": "+8.13 pp / +7.80 pp (Tenhou Houou)",
-      "sub": "n = 575 (3rd) / 1,055 (4th) | Throne +16.51 pp / +9.89 pp | Jade +11.13 pp / +4.72 pp"
+      "headline": "5.17% vs. 38.16% Riichi (Tenhou Houou)",
+      "sub": "Any-seat overtake drops Riichi -32.99 pp (n = 709 / 645) | Throne -37.93 pp | Jade -28.47 pp"
     },
-    "speaker_notes": "Option A (Dama, cut 3s) scores 2,000 pts (Pinfu + Dora 6p) on 6m/9m to hit 30,500 and end the game in 1st without going to West. Option B (Riichi) triggers table defense; Options C (2s) and D (3p) break tenpai."
+    "speaker_notes": "Option A (Dama, cut 3s) scores 2,000 pts (Pinfu + Dora 6p) on 6m/9m to hit 30,500 and end the game in 1st without going to West. Option B (Riichi) triggers table defense."
   },
   "chart": {
-    "slide_title": "Empirical Proof: South 4 <30,000 West Threshold Lifts Riichi (+7.80 to +16.51 pp)",
+    "slide_title": "Empirical Proof: South 4 2nd Place Stays Dama Once Any-Seat Ron Clears 1st & 30,000",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "+8.13 pp / +7.80 pp",
-        "delta": "Extra Riichi when win enters West (3rd / 4th)",
+        "headline": "-32.99 pp",
+        "delta": "Riichi rate: 5.17% when ahead vs. 38.16% short",
         "delta_good": true,
-        "sub": "n = 575 (3rd) / 1,055 (4th)"
+        "sub": "n = 709 vs. 645 (2nd place)"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "+16.51 pp / +9.89 pp",
-        "delta": "Extra Riichi when win enters West (3rd / 4th)",
+        "headline": "-37.93 pp",
+        "delta": "Riichi rate: 7.56% when ahead vs. 45.49% short",
         "delta_good": true,
-        "sub": "n = 613 (3rd) / 1,021 (4th)"
+        "sub": "n = 727 vs. 647 (2nd place)"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "+11.13 pp / +4.72 pp",
-        "delta": "Extra Riichi when win enters West (3rd / 4th)",
+        "headline": "-28.47 pp",
+        "delta": "Riichi rate: 16.79% when ahead vs. 45.26% short",
         "delta_good": true,
-        "sub": "n = 2,578 (3rd) / 4,278 (4th)"
+        "sub": "n = 3,310 vs. 2,935 (2nd place)"
       }
     ],
     "svg": {
-      "title": "South 4 Riichi rate (4th place): Win Enters West vs. Ends Game (%)",
-      "x_max": 75,
+      "title": "South 4 2nd-place Riichi rate: 100–500 Ahead vs. Short of Any-Seat 1st Overtake (%)",
+      "x_max": 55,
       "x_ticks": [
         0,
-        25,
-        50,
-        75
+        15,
+        30,
+        45
       ],
       "unit": "% Riichi rate",
       "legend": [
         {
-          "label": "At least one win enters West (<30,000)",
+          "label": "100–500 ahead (any-seat Dama overtakes 1st)",
           "color": "#34D399"
         },
         {
-          "label": "All wins end the game",
-          "color": "#38BDF8"
+          "label": "100–500 short (needs direct hit or Riichi)",
+          "color": "#F59E0B"
         }
       ],
       "groups": [
         {
           "title": "Tenhou Houou",
-          "subtitle": "n = 1,055 vs. 18,868",
+          "subtitle": "n = 709 vs. 645",
           "rows": [
             {
-              "label": "Win leads to West",
-              "value": 54.39,
-              "display": "54.39%",
+              "label": "Any-seat Dama clears 1st",
+              "value": 5.17,
+              "display": "5.17%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "All wins end game",
-              "value": 46.59,
-              "display": "46.59%",
-              "color": "#38BDF8"
+              "label": "100–500 short of any-seat 1st",
+              "value": 38.16,
+              "display": "38.16%",
+              "color": "#F59E0B"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 1,021 vs. 19,529",
+          "subtitle": "n = 727 vs. 647",
           "rows": [
             {
-              "label": "Win leads to West",
-              "value": 64.98,
-              "display": "64.98%",
+              "label": "Any-seat Dama clears 1st",
+              "value": 7.56,
+              "display": "7.56%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "All wins end game",
-              "value": 55.08,
-              "display": "55.08%",
-              "color": "#38BDF8"
+              "label": "100–500 short of any-seat 1st",
+              "value": 45.49,
+              "display": "45.49%",
+              "color": "#F59E0B"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 4,278 vs. 81,382",
+          "subtitle": "n = 3,310 vs. 2,935",
           "rows": [
             {
-              "label": "Win leads to West",
-              "value": 63.51,
-              "display": "63.51%",
+              "label": "Any-seat Dama clears 1st",
+              "value": 16.79,
+              "display": "16.79%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "All wins end game",
-              "value": 58.79,
-              "display": "58.79%",
-              "color": "#38BDF8"
+              "label": "100–500 short of any-seat 1st",
+              "value": 45.26,
+              "display": "45.26%",
+              "color": "#F59E0B"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 4 West 30,000 threshold study, 2022–2025)."
+      "footnote": "Source: Standard Theories (in South 4 2nd-place any-seat ron & West boundary study, 2022–2025)."
     },
-    "controls": "South 4 non-dealer hands near the 30,000-pt West limit.",
-    "table_rule": "Check the 30,000 threshold in South 4: clear 30,000 as 1st to end immediately, or push to West when behind.",
-    "caveat": "For 2nd place, avoid cheap Dama wins that leave 1st under 30,000 and push to West when you want 2nd locked.",
+    "controls": "South 4 non-dealer 2nd-place hands within 100–500 points of an any-seat 1st-place Dama ron.",
+    "table_rule": "When 2nd in South 4 already clears both 1st and 30,000 from any seat in Dama, stay Dama rather than warning the table with Riichi.",
+    "caveat": "In South 4 2nd-place spots where a ron from 1st would enter West vs. end the game, Houou 2nd Riichi also drops -7.08 pp (21.73% vs. 28.80%, n = 435 vs. 22,992).",
     "provenance": "tools/BuildHtmlReport/standard-theories.json"
   },
   "cheatsheet": {
-    "rule": "Check 30,000-pt West rule: finish 1st >=30,000 or push to West from behind.",
-    "metric": "+7.80 pp Riichi (Houou)"
+    "rule": "As 2nd, stay Dama when any-seat ron clears 1st and 30,000.",
+    "metric": "-32.99 pp Riichi (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [

@@ -9,7 +9,7 @@
     "stat_family": "pf_two_shanten_early_fold",
     "difficulty": "easy",
     "difficulty_score": 22,
-    "difficulty_reason": "Weigh the 0-ukeire 1-shanten against Shimocha (East Dealer) (Riichi T10, Ippatsu live) when safe 0s is available."
+    "difficulty_reason": "Compare 2-shanten progress (49 live ukeire to 1-shanten) and tile safety against Shimocha (East Dealer) (Riichi T10, Ippatsu live)."
   },
   "source": {
     "platform": "Tenhou",
@@ -492,7 +492,7 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Weigh the 0-ukeire 1-shanten against Shimocha (East Dealer) (Riichi T10, Ippatsu live) when safe 0s is available.",
+    "guided_hint": "Compare your 2-shanten progress and safety across candidate cuts against Shimocha (East Dealer) (Riichi T10, Ippatsu live).",
     "options": [
       {
         "id": "A",
@@ -507,8 +507,8 @@
         "id": "B",
         "action": "Dahai",
         "tile": "2m",
-        "title": "Push 2m (0 ukeire)",
-        "subtitle": "musuji · risks deal-in for weak return",
+        "title": "Push 2m (2-shanten, 49 live ukeire)",
+        "subtitle": "musuji · risks deal-in from 2-shanten",
         "is_recommended": false,
         "is_trap": true
       }
@@ -516,8 +516,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 0s (3-shanten)",
-    "verdict_sub": "Option A (0s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji for 1-shanten.",
-    "trap_label": "Option B (2m): musuji · risks deal-in for weak return",
+    "verdict_sub": "Option A (0s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji from 2-shanten (49 live ukeire to 1-shanten).",
+    "trap_label": "Option B (2m): musuji · risks deal-in from 2-shanten",
     "spotlights": [
       {
         "pin": 1,
@@ -538,7 +538,7 @@
         "seat": "player",
         "player_tile": "2m",
         "title": "Why Option B (2m) Loses EV",
-        "body": "Option B (2m) pushes musuji for 1-shanten."
+        "body": "Option B (2m) pushes raw musuji from 2-shanten (needing 1-shanten draws first before tenpai)."
       }
     ],
     "hidden_hands": [

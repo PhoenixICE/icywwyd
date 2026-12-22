@@ -258,7 +258,7 @@
   },
   "question": {
     "brief": [
-      "East 1, Turn 3 (62 live tiles left). Player (East Dealer, 25,000) holds 066m 12p 2399s East-East North-North (2-shanten, holding Double-East + aka 5m).",
+      "East 1, Turn 3 (62 live tiles left). Player (East Dealer, 1st, 25,000) holds 066m 12p 2399s East-East North-North (2-shanten, holding Double-East + aka 5m).",
       "Kamicha discarded East. Calling Pon East locks 2 han (Double-East) + aka 5m = 5,800 Dealer value despite still being 2-shanten.",
       "Many players hesitate to open a 2-shanten hand with 12p / 23s / 99s shapes; should you Pon East or Pass?"
     ],
@@ -266,7 +266,7 @@
       "target": "player",
       "tag": "DOUBLE-EAST + AKA 5m = 5,800 · PON"
     },
-    "guided_hint": "Double-East (2 han) + aka 5m (1 han) removes the 2+ dora/3-han threshold: 2+ dora study gains +970 to +1,038 EV across all rooms.",
+    "guided_hint": "Check how many han Double-East (2 han) plus aka 5m (1 han) already guarantees, and compare 2+ shanten yakuhai EV with 2+ dora vs 0 dora.",
     "options": [
       {
         "id": "A",
@@ -317,9 +317,9 @@
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "1p",
+        "player_tile": "2p",
         "title": "Cut 12p Penchan First",
-        "body": "Cutting 1p cuts the edge penchan while keeping aka 5m, 66m, 23s, 99s, and North-North live."
+        "body": "Cutting 2p breaks the 12p penchan (holding safer terminal 1p) while keeping aka 5m, 66m, 23s, 99s, and North-North live."
       }
     ],
     "hidden_hands": [],

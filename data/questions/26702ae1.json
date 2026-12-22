@@ -569,7 +569,7 @@
       "target": "player",
       "tag": "TWO RIICHIS T13 · DOUBLE-GENBUTSU 4p · ~19% MUSUJI RISK"
     },
-    "guided_hint": "Check 2024 Two-Riichi deal-in rates on raw middle musuji (~10.9% + 8.5%) vs folding double-genbutsu 4p (0% deal-in).",
+    "guided_hint": "Compare pushing live 5p against two active Riichis for a 0-Ron-yaku shanpon against folding double-genbutsu.",
     "options": [
       {
         "id": "A",
@@ -585,7 +585,7 @@
         "action": "Reach",
         "tile": "5p",
         "title": "Cut 5p & Declare Chase Riichi",
-        "subtitle": "4m/5m (0 Ron yaku) · cuts live 5p (4p 1-chance, ~19% risk)",
+        "subtitle": "4m/5m (0 Ron yaku) · cuts live 5p (4p one-chance, ~19% risk)",
         "is_recommended": false,
         "is_trap": true
       },
@@ -616,7 +616,7 @@
         "pin": 2,
         "seat": "center",
         "title": "Options B and C Face ~19% Combined Musuji Deal-In Risk",
-        "body": "In Replay Census (twoRiichi 2024), raw musuji loses 10.9% (1st Riichi) + 8.5% (2nd Riichi) per cut (~19.4% combined) in Houou. Never pay that EV cost for a 4-live 0-Ron-yaku shanpon."
+        "body": "In the 2024 Two-Riichi Study, raw musuji loses 10.9% (1st Riichi) + 8.5% (2nd Riichi) per cut (~19.4% combined) in Houou. Never pay that EV cost for a 4-live 0-Ron-yaku shanpon."
       }
     ],
     "hidden_hands": [],
@@ -728,6 +728,14 @@
               "value": 11.3,
               "display": "11.3%",
               "color": "#F87171"
+            },
+            {
+              "label": "Musuji vs 2nd Riichi",
+              "value": 7.6,
+              "display": "7.6%",
+              "color": "#FB7185",
+              "tag": "Suji 3.5% / Nakasuji 1.6%",
+              "tag_color": "#F87171"
             }
           ]
         },
@@ -748,16 +756,24 @@
               "value": 10.62,
               "display": "10.6%",
               "color": "#F87171"
+            },
+            {
+              "label": "Musuji vs 2nd Riichi",
+              "value": 8.5,
+              "display": "8.5%",
+              "color": "#FB7185",
+              "tag": "Suji 2.6% / Nakasuji 2.1%",
+              "tag_color": "#F87171"
             }
           ]
         }
       ],
       "footnote": "Against 2 Riichis, pushing raw musuji faces ~9-11% immediate deal-in to each live seat (~19% combined if open) and loses all fold protection if chasing."
     },
-    "controls": "replay-census.json twoRiichi (2024): first natural discard after two Riichis when no common genbutsu exists vs double-genbutsu baseline.",
+    "controls": "2024 Two-Riichi Study: first natural discard after two Riichis when no common genbutsu exists vs double-genbutsu baseline.",
     "table_rule": "Against 2 active Riichis, fold double-genbutsu with cheap/bad-wait hands; if your tenpai discard is itself double-genbutsu, stay Dama rather than declaring a 3rd Riichi on a no-yaku or low-out hand.",
     "caveat": "Only a 4+ han Mangan good wait with a safe/double-genbutsu discard justifies staying in or chasing 2 Riichis.",
-    "provenance": "Source: tools/BuildHtmlReport/replay-census.json (twoRiichi 2024) · Rooms strictly separate."
+    "provenance": "Source: 2024 Two-Riichi Study · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "Against 2 Riichis: fold double-genbutsu with cheap/bad waits; keep Dama if your tenpai cut is double-genbutsu.",

@@ -3,13 +3,13 @@
   "id": "84a63c12",
   "meta": {
     "section": "Push/Fold Judgement",
-    "title": "6s Tenpai Push (5s-Rd, 4 Live Outs)",
+    "title": "Stay Dama Cutting 6s (5s-Rd Mangan, 4 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H1 · Closed 3+ Han Bad-Wait Tenpai",
+    "finding_ref": "PF_H1 & PF_H7 · Closed 3+ Han Bad-Wait Tenpai",
     "stat_family": "pf_closed_bad_wait_high_tenpai",
     "difficulty": "hard",
     "difficulty_score": 72,
-    "difficulty_reason": "Check your tenpai value (3 Dora, 4 live outs on 5s-Rd) and threat safety before giving up a ready hand."
+    "difficulty_reason": "When a Mangan bad wait already has a legal yaku (Ittsu + Dora 3), compare Stay Dama Push EV against locking into Chase Riichi or folding."
   },
   "source": {
     "platform": "Tenhou",
@@ -590,20 +590,20 @@
     "brief": [
       "East 3, 1 Kyotaku, Turn 14 (14 live tiles left). Facing Toimen (Riichi T13).",
       "You sit 1st at 27,100 (leading 1st) at tenpai (3 Dora).",
-      "Choose between A: Chase Riichi cutting 6s, B: Fold 2m, C: Fold 8m."
+      "Choose between A: Stay Dama cutting 6s, B: Fold 2m, C: Fold 8m, D: Chase Riichi cutting 6s."
     ],
     "guided_focus": {
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Check your tenpai value (3 Dora, 4 live outs on 5s-Rd) and threat safety before giving up a ready hand.",
+    "guided_hint": "When a Mangan bad wait already has a legal yaku, compare Stay Dama Push EV against locking into Chase Riichi or folding.",
     "options": [
       {
         "id": "A",
-        "action": "Reach",
+        "action": "Dahai",
         "tile": "6s",
-        "title": "Chase Riichi cutting 6s (5s-Rd)",
-        "subtitle": "suji vs Riichi · 4 live outs, 3 Dora",
+        "title": "Stay Dama cutting 6s (5s-Rd)",
+        "subtitle": "suji vs Riichi · 4 live outs, 5-han Mangan Dama",
         "is_recommended": true,
         "is_trap": false
       },
@@ -624,12 +624,21 @@
         "subtitle": "genbutsu vs Riichi · drops tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Reach",
+        "tile": "6s",
+        "title": "Chase Riichi cutting 6s (5s-Rd)",
+        "subtitle": "suji vs Riichi · cuts EV & raises deal-in risk",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Chase Riichi cutting 6s (5s-Rd)",
-    "verdict_sub": "Option A (6s) keeps 5s-Rd (4 live outs, 3 Dora), matching the positive EV push profile in the empirical data. Option B (2m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (8m) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_headline": "A: Stay Dama cutting 6s (5s-Rd Mangan)",
+    "verdict_sub": "Option A (cutting 6s Dama) keeps an 8,000 Mangan (Ittsu + Dora 3) on 5s-Rd without paying the Riichi stick or locking your hand; in PF_H7 late high-value bad waits, staying Dama (+655 EV, 14.8% DI) outperforms Chase Riichi (+253 EV, 23.9% DI) and folding (-1,260 EV). Options B (2m) and C (8m) drop tenpai.",
     "trap_label": "Option B (2m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
@@ -637,14 +646,14 @@
         "seat": "toimen",
         "pond_index": 12,
         "title": "Toimen Declared Riichi on Turn 13",
-        "body": "Toimen (Riichi T13) tests Player's 4-live 5s-Rd tenpai."
+        "body": "Toimen (Riichi T13) tests Player's 4-live 5s-Rd Mangan tenpai from 1st place."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "6s",
-        "title": "Option A (6s) Is the Recommended Line",
-        "body": "Option A (6s) keeps 5s-Rd (4 live outs, 3 Dora), matching the positive EV push profile in the empirical data."
+        "title": "Option A (6s, Dama) Is the Recommended Line",
+        "body": "Option A (cutting 6s Dama) preserves the 8,000 Ittsu + Dora 3 Mangan without locking into Riichi; PF_H7 late high-value bad waits give +655 EV (14.8% DI) Dama vs +253 EV (23.9% DI) Chase Riichi."
       },
       {
         "pin": 3,
@@ -656,8 +665,8 @@
             "player_tile": "8m"
           }
         ],
-        "title": "Why Option B (2m), Option C (8m) Lose EV",
-        "body": "Option B (2m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (8m) drops tenpai to 1-shanten via genbutsu vs Riichi."
+        "title": "Why Option B (2m), Option C (8m), and Chase Riichi Lose EV",
+        "body": "Option B (2m) and Option C (8m) drop a +EV Mangan tenpai to 1-shanten via genbutsu; Option D (Chase Riichi) pays +9.1 pp more deal-in risk at Turn 14 when already 1st with Mangan Dama."
       }
     ],
     "hidden_hands": [
@@ -671,7 +680,7 @@
     "outcome_text": "In the real game, Player discarded 6s tsumogiri. Toimen won by Ron off Player on 4p for 7,700 pts (8,700 with table sticks) (4 han 30 fu (Riichi, Pinfu, Tanyao, Dora)).",
     "stat_preview": {
       "headline": "PF_H1 Late High-Value Bad-Wait (T13+): 20.4% Win & +1,259 EV vs -1,307 Fold (Houou)",
-      "sub": "Houou +1,259 vs -1,307 EV (n=47,755 vs 9,569) | Throne +1,269 vs -1,341 | Jade +1,103 vs -1,375 nf EV"
+      "sub": "Houou +1,259 vs -1,307 EV (n=47,755 vs 9,569) | Throne +1,299 vs -1,359 | Jade +1,158 vs -1,382 nf EV"
     }
   },
   "chart": {
@@ -809,7 +818,7 @@
     },
     "controls": "PF_H1 (2022-2026) High-value (3+ han / Mangan+) bad-wait tenpai in T13+ vs 1 Riichi.",
     "table_rule": "Even on a kanchan, penchan, or shanpon wait, a 3+ han Mangan closed tenpai strongly outperforms folding across all turn bands.",
-    "caveat": "In PF_H1 High 0_BadWait, even raw musuji push gains +1,890 EV (T1-8) and +686 EV (T13+) in Houou; check PF_H7 for Dama vs Chase Riichi.",
+    "caveat": "In PF_H1 High Bad Wait, even raw musuji push gains +1,890 EV (T1-8) and +686 EV (T13+) in Houou; check PF_H7 for Dama vs Chase Riichi.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

@@ -2,11 +2,11 @@
   "schema": "wwyd-question-v2",
   "id": "8119a703",
   "meta": {
-    "title": "Equal 4-Out Inversion: Suited Shanpon Beats Ryanmen",
+    "title": "Suited Ryanmen 3p-6p Beats Middle Suited Shanpon 5p/4s",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories & Wait Selection",
+    "finding_ref": "Standard Theories (Two Suited Pairs vs Ryanmen) & Discovery [C1]/[C4]",
     "section": "Wait Selection & Shape",
-    "stat_family": "ws_shanpon_beats_ryanmen",
+    "stat_family": "ws_ryanmen_vs_suited_shanpon",
     "difficulty": "medium"
   },
   "source": {
@@ -545,7 +545,7 @@
       "target": "player",
       "tag": "TENPAI: SHANPON VS RYANMEN"
     },
-    "guided_hint": "Check whether Pinfu is still open, then count unseen outs on 3p-6p vs 5p/4s.",
+    "guided_hint": "With no honors in either wait, compare 3p-6p ryanmen against 5p/4s suited shanpon at Turn 13.",
     "options": [
       {
         "id": "A",
@@ -553,8 +553,8 @@
         "tile": "2p",
         "title": "Cut 2p on 3p-6p",
         "subtitle": "Ryanmen 3p-6p + Round Wind S (no Pinfu)",
-        "is_recommended": false,
-        "is_trap": true
+        "is_recommended": true,
+        "is_trap": false
       },
       {
         "id": "B",
@@ -562,166 +562,167 @@
         "tile": "4p",
         "title": "Cut 4p on 5p/4s shanpon",
         "subtitle": "Shanpon 5p/4s + Round Wind S",
-        "is_recommended": true,
-        "is_trap": false
+        "is_recommended": false,
+        "is_trap": true
       }
     ]
   },
   "reveal": {
-    "recommended_option": "B",
-    "verdict_headline": "B: Cut 4p for 4-live 5p/4s shanpon",
-    "verdict_sub": "With 444m and SSS already breaking Pinfu, Option A gets no extra yaku from ryanmen and stays stuck on 4 outs (only one 3p left). Cutting 4p (Option B) takes the 4-live 5p/4s shanpon: at equal 1-4 unseen copies, shanpon beats ryanmen by +4.89 pp in Houou across all three rooms.",
-    "trap_label": "Option A keeps ryanmen even when outs are down to 4",
+    "recommended_option": "A",
+    "verdict_headline": "A: Cut 2p for 4-live 3p-6p ryanmen",
+    "verdict_sub": "Honor shanpons beat depleted ryanmen, yet pure suited shanpons do not. In Standard Theories (Two Suited Pairs vs Ryanmen), two suited pairs lose across all 3 rooms (40.31% vs 40.37% Houou, 41.45% vs 42.14% Throne, 41.46% vs 43.82% Jade). At Turn 12+ ([C1] vs [C4]), 4-live 3-6 ryanmen (31.3%, +1,292 EV) also beats 4-live 3-7 suited shanpon (27.8%, +1,011 EV). Cutting 2p (Option A) keeps 3p-6p cleanly.",
+    "trap_label": "Option B cuts 4p and breaks 3p-6p ryanmen for a middle 5p/4s suited shanpon that trails at Turn 12+",
     "spotlights": [
       {
         "pin": 1,
         "seat": "player",
-        "player_tile": "4p",
-        "title": "Cut 4p for 4-live 5p/4s shanpon",
-        "body": "Matched at 4 live outs and identical Round Wind yaku, shanpon beats ryanmen by +4.89 pp."
+        "player_tile": "2p",
+        "title": "Cut 2p for 4-live 3p-6p ryanmen",
+        "body": "With suited-only pairs, 4-live 3-6 ryanmen beats 4-live middle suited shanpon at Turn 12+ (31.3% vs 27.8%) and across all 3 rooms in Standard Theories."
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "2p",
-        "title": "Option A depleted 3p-6p ryanmen",
-        "body": "With 3p nearly gone, a 4-out ryanmen loses to a 4-out shanpon."
+        "player_tile": "4p",
+        "title": "Option B takes middle 5p/4s suited shanpon",
+        "body": "Central 5p/4s pairs get held inside opponent sequences and lose EV compared with 3p-6p."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 2p (tsumogiri). Player (East) won by Ron on 6p from Toimen (West) (1 han / 50 fu, 2,400 pts [yakuhai_round_s]).",
     "stat_preview": {
-      "headline": "43.81% vs 38.92% (+4.89 pp Houou)",
-      "sub": "Standard Theories (1-4 unseen)"
+      "headline": "40.37% vs 40.31% Houou (43.82% vs 41.46% Jade)",
+      "sub": "Standard Theories (Ryanmen vs Two Suited Pairs, 1-4 unseen)"
     },
-    "speaker_notes": "Shanpon wins more often than ryanmen once both are matched at 1-4 unseen copies."
+    "speaker_notes": "Pure suited shanpon does not have the honor-shanpon edge over a 4-out ryanmen, especially at Turn 12+."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Shanpon Beats 1-4 Unseen Ryanmen (Standard Theories)",
+    "slide_title": "Empirical Proof: Ryanmen Beats Two Suited Pairs Without Honors (Standard Theories)",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "43.81% vs 38.92%",
-        "delta": "+4.89 pp",
+        "headline": "40.37% vs 40.31%",
+        "delta": "+0.06 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 394,418 vs 88,864"
+        "sub": "2022-25: n = 41,469 vs 214,709 (T12+ [C1]/[C4]: 31.3% vs 27.8%)"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "44.87% vs 40.57%",
-        "delta": "+4.30 pp",
+        "headline": "42.14% vs 41.45%",
+        "delta": "+0.69 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 428,235 vs 97,300"
+        "sub": "2022-25: n = 44,786 vs 224,726"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "43.73% vs 40.35%",
-        "delta": "+3.38 pp",
+        "headline": "43.82% vs 41.46%",
+        "delta": "+2.36 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 1,972,953 vs 461,928"
+        "sub": "2022-25: n = 199,011 vs 1,022,421"
       }
     ],
     "svg": {
-      "title": "Hand Win Rate at Equal 1-4 Unseen Copies (%)",
-      "x_max": 55,
+      "title": "Hand Win Rate Without Honors at Equal 1-4 Unseen Copies (%)",
+      "x_max": 50,
       "x_ticks": [
         0,
-        15,
+        10,
+        20,
         30,
-        45,
-        55
+        40,
+        50
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "Shanpon (1-4 unseen)",
+          "label": "Ryanmen (1-4 unseen)",
           "color": "#34D399"
         },
         {
-          "label": "Ryanmen (1-4 unseen)",
+          "label": "Two suited pairs shanpon (1-4 unseen)",
           "color": "#F43F5E"
         }
       ],
       "groups": [
         {
           "title": "Tenhou Houou (2022-25)",
-          "subtitle": "n = 394,418 vs 88,864",
+          "subtitle": "n = 41,469 vs 214,709",
           "rows": [
             {
-              "label": "Shanpon",
-              "value": 43.81,
-              "display": "43.81%",
+              "label": "Ryanmen",
+              "value": 40.37,
+              "display": "40.37%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+4.89 pp",
+              "tag": "+0.06 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Ryanmen",
-              "value": 38.92,
-              "display": "38.92%",
+              "label": "Two suited pairs",
+              "value": 40.31,
+              "display": "40.31%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne (2022-25)",
-          "subtitle": "n = 428,235 vs 97,300",
+          "subtitle": "n = 44,786 vs 224,726",
           "rows": [
             {
-              "label": "Shanpon",
-              "value": 44.87,
-              "display": "44.87%",
+              "label": "Ryanmen",
+              "value": 42.14,
+              "display": "42.14%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+4.30 pp",
+              "tag": "+0.69 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Ryanmen",
-              "value": 40.57,
-              "display": "40.57%",
+              "label": "Two suited pairs",
+              "value": 41.45,
+              "display": "41.45%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade (2022-25)",
-          "subtitle": "n = 1,972,953 vs 461,928",
+          "subtitle": "n = 199,011 vs 1,022,421",
           "rows": [
             {
-              "label": "Shanpon",
-              "value": 43.73,
-              "display": "43.73%",
+              "label": "Ryanmen",
+              "value": 43.82,
+              "display": "43.82%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+3.38 pp",
+              "tag": "+2.36 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Ryanmen",
-              "value": 40.35,
-              "display": "40.35%",
+              "label": "Two suited pairs",
+              "value": 41.46,
+              "display": "41.46%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "Matched exact 1-4 unseen winning copies, turn, wall remaining, seat, rank, dora, and open opponents across 2022-2025.",
-    "table_rule": "When a ryanmen drops to 4 or fewer outs and Pinfu is blocked, prefer a 3-4 out shanpon wait.",
-    "caveat": "If the ryanmen adds Pinfu (+1 han), the extra han can outweigh the win-rate gap.",
-    "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
+    "controls": "Matched exact unseen copies at each end (1-4 unseen), turn, wall remaining, seat, rank, dora, and open opponents across 2022-2025 (with suited-only shanpon).",
+    "table_rule": "Do not give up a live 4-out ryanmen for a pure suited shanpon with no honor pair (especially 3-7 pairs late).",
+    "caveat": "Shanpon only beats a 1-4 out ryanmen when holding a live honor pair or when the ryanmen has one dead end.",
+    "provenance": "Standard Theories (2022-2025 Two Suited Pairs vs Ryanmen) & Discovery [C1]/[C4]."
   },
   "cheatsheet": {
-    "rule": "At equal 1-4 live outs (with no Pinfu loss), shanpon beats ryanmen.",
-    "metric": "43.81% vs 38.92% Houou (+4.89 pp)"
+    "rule": "With suited-only pairs, keep a 4-out live ryanmen over a middle suited shanpon.",
+    "metric": "43.82% vs 41.46% Jade (+2.36 pp; T12+ 31.3% vs 27.8%)"
   },
   "author_notes": {
     "candidate_tiles": [

@@ -9,7 +9,7 @@
     "stat_family": "ck_honba_kyotaku_call_flip",
     "difficulty": "hard",
     "difficulty_score": 85,
-    "difficulty_reason": "Facing Toimen Riichi in South 1 with 3 honba + 2 Riichi sticks (+2,900 bonus bonus.), Player (2nd, 34,600) is 3,700 behind 1st (38,300). Pon 3p + cut 1-suji 4p reaches Hatsu tenpai (4,400 total bonus) to jump into 1st."
+    "difficulty_reason": "Facing Toimen Riichi in South 1 with 3 honba + 2 Riichi sticks (+2,900 bonus), Player (2nd, 34,600) is 3,700 behind 1st (38,300). Pon 3p + cut half-suji 4p reaches Hatsu tenpai (4,400 total bonus) to jump into 1st."
   },
   "source": {
     "platform": "Tenhou",
@@ -514,22 +514,22 @@
   },
   "question": {
     "brief": [
-      "South 1, Turn 12 (30 live tiles left, 3 honba, 2 Riichi sticks = +2,900 bonus.). Player (East Dealer, 2nd, 34,600) holds Chi 456m + Chi 123m with 334p 22s Hatsu-Hatsu facing Toimen (3rd, 17,900) Riichi.",
-      "Shimocha (1st, 38,300) discarded 3p. Calling Pon 3p and cutting 4p (1-suji via Toimen's pond 1p; Kamicha genbutsu) enters tenpai on 2s/Hatsu (4 live outs, Hatsu wins 1,500 + 2,900 bonus = 4,400, overtaking 1st.).",
-      "Here 2s has no yaku (katagari), yet Hatsu + Keiten + +2,900 bonus bonus makes Turn 12 decisive. Pon 3p or Pass?"
+      "South 1, Turn 12 (30 live tiles left, 3 honba, 2 Riichi sticks = +2,900 bonus). Player (East Dealer, 2nd, 34,600) holds Chi 456m + Chi 123m with 334p 22s Hatsu-Hatsu facing Toimen (3rd, 17,900) Riichi.",
+      "Shimocha (1st, 38,300) discarded 3p. Calling Pon 3p and cutting 4p (half-suji via Toimen's pond 1p; Kamicha genbutsu) enters tenpai on 2s/Hatsu (4 live outs, Hatsu wins 1,500 + 2,900 bonus = 4,400, overtaking 1st).",
+      "Here 2s has no yaku (katagari), yet Hatsu + Keiten + +2,900 bonus makes Turn 12 decisive. Pon 3p or Pass?"
     ],
     "guided_focus": {
       "target": "shimocha",
       "tag": "3 HONBA + 2 STICKS (+2,900 BONUS) · CATCH 1ST"
     },
-    "guided_hint": "With 3 honba + 2 Riichi sticks (+2,900) and Toimen while discarded 1p (making 4p 1-suji), Pon 3p puts Player in 4,400-pt tenpai to overtake 1st.",
+    "guided_hint": "With 3 honba + 2 Riichi sticks (+2,900) on the table, check Toimen's pond safety and compare how calling Pon 3p vs passing changes your 3,700 gap behind 1st.",
     "options": [
       {
         "id": "A",
         "action": "Pon",
         "tile": "3p",
         "title": "Pon 3p (cut 4p -> 2s/Hatsu)",
-        "subtitle": "Hatsu + 2,900 bonus = 4,400 (overtakes 1st) + Keiten · 4p 1-suji",
+        "subtitle": "Hatsu + 2,900 bonus = 4,400 (overtakes 1st) + Keiten · 4p half-suji",
         "is_recommended": true,
         "is_trap": false,
         "discard_tile": "4p"
@@ -571,7 +571,7 @@
         "pin": 2,
         "seat": "toimen",
         "pond_index": 2,
-        "title": "1p In Toimen Pond Makes 4p 1-Suji",
+        "title": "1p In Toimen Pond Makes 4p Half-Suji",
         "body": "Toimen discarded 1p on turn 3 and 6p on Riichi (pond 8), leaving 4p protected by 1p suji and 3p already visible x3."
       },
       {
@@ -721,7 +721,7 @@
     "provenance": "Source: standard-theories.json (2022-25 Riichi stick bonus). Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "With 3 honba + 2 Riichi sticks (+2,900) and 4p 1-suji, Pon 3p into Hatsu + Keiten tenpai.",
+    "rule": "With 3 honba + 2 Riichi sticks (+2,900) and 4p half-suji, Pon 3p into Hatsu + Keiten tenpai.",
     "metric": "91.5% call rate"
   },
   "author_notes": {

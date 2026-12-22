@@ -405,14 +405,14 @@
   "question": {
     "brief": [
       "East 3, Turn 8 (42 live tiles left). Player (South, 4th, 19,600) just drew 1m to make 12367m 789p 111177s (6-out 5m-8m tenpai, 0 opponent Riichi).",
-      "1s is a completely intact terminal triplet (4 copies) with zero sequence loss. Declaring Ankan 1s adds +32 fu (making Riichi alone 2,000-4,500+ before ura-dora.), a free rinshan draw, and extra ura-dora.",
+      "1s is a completely intact terminal triplet (4 copies) with zero sequence loss. Declaring Ankan 1s adds +32 fu (making Riichi alone 2,000-4,500+ before ura-dora), a free rinshan draw, and extra ura-dora.",
       "Should you declare Ankan 1s before declaring Riichi, or keep 1s closed / cut 1s?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "TENPAI (0 RIICHI) · ANKAN 1s +32 FU + URA"
     },
-    "guided_hint": "At tenpai in 4th place with 0 opponent Riichi, intact terminal Ankan 1s adds +32 fu, rinshan draw, kan-dora, and extra ura-dora (0-Riichi tenpai Kan study: +2,622 vs +2,153 EV; +3,501 in Riichi).",
+    "guided_hint": "You are at tenpai in 4th place with 0 opponent Riichi and an intact terminal quad; check how +32 fu, rinshan, and extra ura-dora affect tenpai Ankan EV.",
     "options": [
       {
         "id": "A",
@@ -443,8 +443,8 @@
         "pin": 1,
         "seat": "player",
         "player_tile": "1s",
-        "title": "Intact Terminal Ankan (+32 Fu.)",
-        "body": "A concealed terminal Ankan adds +32 fu (70 fu total with Riichi Ron.), lifting base value even before dora."
+        "title": "Intact Terminal Ankan (+32 Fu)",
+        "body": "A concealed terminal Ankan adds +32 fu (70 fu total with Riichi Ron), lifting base value even before dora."
       },
       {
         "pin": 2,
@@ -621,7 +621,7 @@
       ],
       "footnote": "Intact tenpai Ankan adds +16/+32 fu, a free rinshan draw, and extra ura-dora on Riichi; against 1 Riichi you stay +403 to +529 EV ahead."
     },
-    "controls": "Closed tenpai hands with an intact quad, grouped by 0 active opponent Riichi vs 1 opponent Riichi.",
+    "controls": "Closed tenpai hands with an intact quad, grouped by 0 active opponent Riichi (such as this East 3 board) vs 1 active opponent Riichi (contrast).",
     "table_rule": "At tenpai with an intact quad and a live wait, declare Ankan (both at 0 Riichi and when already pushing tenpai vs 1 Riichi): rinshan draw + fu + kan-dora win.",
     "caveat": "Skip if holding a safe All-Last 1st-place lead (avoid handing kan-dora/ura-dora variance to trailing rivals) or folding.",
     "provenance": "Source: standard-theories.json (2022-25) & docs/mahjong_theories_report.md (99,000 games)."

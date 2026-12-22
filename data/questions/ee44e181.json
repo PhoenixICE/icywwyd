@@ -486,7 +486,7 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Check your tenpai value (2 Dora, 7 live outs on 5m-8m) and threat safety before giving up a ready hand.",
+    "guided_hint": "Compare tenpai value (2 Dora, 7 live outs on 5m-8m) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -502,7 +502,7 @@
         "action": "Dahai",
         "tile": "3s",
         "title": "Break tenpai with 3s (1-shanten)",
-        "subtitle": "one-chance · safe vs shimocha · gives up +EV tenpai",
+        "subtitle": "genbutsu vs Shimocha · gives up +EV tenpai",
         "is_recommended": false,
         "is_trap": true
       },
@@ -511,7 +511,7 @@
         "action": "Dahai",
         "tile": "0s",
         "title": "Break tenpai with 0s (1-shanten)",
-        "subtitle": "kabe block · safe vs shimocha · drops tenpai",
+        "subtitle": "genbutsu vs Shimocha · drops tenpai",
         "is_recommended": false,
         "is_trap": false
       }
@@ -519,8 +519,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 2m (5m-8m)",
-    "verdict_sub": "Option A (2m) keeps 5m-8m (7 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (3s) drops tenpai to 1-shanten via one-chance · safe vs shimocha; Option C (0s) drops tenpai to 1-shanten via kabe block · safe vs shimocha.",
-    "trap_label": "Option B (3s): one-chance · safe vs shimocha · gives up +EV tenpai",
+    "verdict_sub": "Option A (2m) keeps 5m-8m (7 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (3s) drops tenpai to 1-shanten via genbutsu vs Shimocha; Option C (0s) drops tenpai to 1-shanten via genbutsu vs Shimocha.",
+    "trap_label": "Option B (3s): genbutsu vs Shimocha · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
@@ -547,7 +547,7 @@
           }
         ],
         "title": "Why Option B (3s), Option C (0s) Lose EV",
-        "body": "Option B (3s) drops tenpai to 1-shanten via one-chance · safe vs shimocha; Option C (0s) drops tenpai to 1-shanten via kabe block · safe vs shimocha."
+        "body": "Option B (3s) drops tenpai to 1-shanten via genbutsu vs Shimocha; Option C (0s) drops tenpai to 1-shanten via genbutsu vs Shimocha."
       }
     ],
     "hidden_hands": [
@@ -723,7 +723,7 @@
     },
     "controls": "PF_H6 (2022-2026) good-wait tenpai vs 2+ meld open threat holding 2+ visible Dora (0 active Riichis).",
     "table_rule": "Against a 2+ meld Pon Dora 3+ threat, a clean good-wait tenpai still pushes strongly (+420 vs -1,231 EV Houou), while 1-shanten folds.",
-    "caveat": "Houou Fold_Betaori 4th-place rate is 19.75% (8.90% DI, -1,139 nf EV) vs Safe 20.04% / Push 20.98% / Riichi 27.44%; Throne Fold 4th is 18.05%. Jade reports non-final round EV (-1,028 Fold) rather than 4th-place rate.",
+    "caveat": "Houou Fold Betaori 4th-place rate is 19.75% (8.90% DI, -1,139 nf EV) vs Safe 20.04% / Push 20.98% / Riichi 27.44%; Throne Fold 4th is 18.05%. Jade reports non-final round EV (-1,028 Fold) rather than 4th-place rate.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

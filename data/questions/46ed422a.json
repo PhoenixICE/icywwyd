@@ -9,7 +9,7 @@
     "stat_family": "ck_chiiten_exhausted_ryanmen",
     "difficulty": "medium",
     "difficulty_score": 54,
-    "difficulty_reason": "Must count all four 2s visible (1 in hand, 1 in Shimocha's pond, 1 in Kamicha Pon 2s, 1 in Shimocha? No: 1 in hand + 3 in Kamicha Pon 2s = 4.). So 3s4s is a 1-sided wait on 5s."
+    "difficulty_reason": "Must count all four 2s visible (1 in Player's hand + 3 in Kamicha's Pon 2s = 4), turning 3s4s into a 1-sided wait on 5s."
   },
   "source": {
     "platform": "Tenhou",
@@ -525,7 +525,7 @@
       "target": "kamicha",
       "tag": "ALL FOUR 2s ACCOUNTED FOR · 5s ONLY"
     },
-    "guided_hint": "Count the 2s: Kamicha has an open Pon of 2s (3 copies) and Player holds the 4th 2s. Calling 5s locks in 5p-8p (6 outs) immediately.",
+    "guided_hint": "Count all visible 2s across Kamicha's Pon 2s and your own hand to see how many copies remain for 3s4s.",
     "options": [
       {
         "id": "A",
@@ -568,7 +568,7 @@
         "seat": "kamicha",
         "meld_index": 0,
         "title": "Kamicha Pon 2s + Tile 2s = 4/4 Dead",
-        "body": "Kamicha has three 2s open and Player holds the 4th 2s: zero 2s remain in the wall, turning 3s4s into a 1-side wait on 5s wait."
+        "body": "Kamicha has three 2s open and Player holds the 4th 2s: zero 2s remain in the wall, turning 3s4s into a 1-sided wait on 5s."
       },
       {
         "pin": 2,
@@ -599,7 +599,7 @@
         "value_badge": "Open Pon Hatsu tenpai"
       }
     ],
-    "outcome_text": "Player actually passed 5s and drew into drawing 5s next turn for a 9,000 Riichi win; despite the good draw, calling 5s when 2s is 4/4 dead is +42.5 pp win rate.",
+    "outcome_text": "Player actually passed 5s and drew 5s next turn for a 9,000 Riichi win; despite the good draw, calling 5s when 2s is 4/4 dead is +42.5 pp win rate.",
     "stat_preview": {
       "headline": "Opposite-End Dead Ryanmen: 62.5% vs 20.0% Win",
       "sub": "Houou +42.5 pp · Throne +39.7 pp · Jade +25.8 pp"

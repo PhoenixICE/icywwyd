@@ -3,7 +3,7 @@
   "id": "c674f404",
   "meta": {
     "section": "Endgame & Placement",
-    "title": "All-Last 3rd (+3,600 Over 4th Riichi): Push Double-Suji 2p",
+    "title": "All-Last 3rd (+3,600 Over 4th Riichi): Push Half-Suji 2p",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
     "finding_ref": "Endgame Census (last-wall 3,100–3,900 gap)",
@@ -750,13 +750,13 @@
     "brief": [
       "South 4 (Turn 18, 0 left). You are 3rd (19,400), +3,600 ahead of Kamicha 4th (15,800).",
       "Kamicha declared Riichi and Shimocha 2nd holds 2 open melds.",
-      "Do you fold genbutsu 4p or push double-suji 2p to protect 3rd?"
+      "Do you fold genbutsu 4p or push 2p (half-suji vs. Kamicha, suji vs. Shimocha) to protect 3rd?"
     ],
     "guided_focus": {
       "target": "kamicha",
       "tag": "+3,600 VS. 4TH RIICHI"
     },
-    "guided_hint": "If only Kamicha is tenpai, folding 4p loses a 4,000-pt bappu swing (18,400 vs. 18,800); push double-suji 2p to hold 3rd.",
+    "guided_hint": "With a +3,600 lead over 4th Riichi on the final discard, calculate the score change from a 1-vs-3 draw bappu swing and compare pond safety across your discards.",
     "options": [
       {
         "id": "A",
@@ -771,8 +771,8 @@
         "id": "B",
         "action": "Dahai",
         "tile": "2p",
-        "title": "Discard 2p (Push Double-Suji Tenpai)",
-        "subtitle": "3s wait; suji to both Kamicha Riichi and Shimocha open hand",
+        "title": "Discard 2p (Push Half-Suji Tenpai)",
+        "subtitle": "3s wait; half-suji vs. Kamicha Riichi (8p) and suji vs. Shimocha (5p cut)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -781,14 +781,14 @@
         "action": "Dahai",
         "tile": "3s",
         "title": "Discard 3s (Furiten Non-Genbutsu)",
-        "subtitle": "2p/5p furiten wait and 1-chance non-genbutsu vs. Kamicha Riichi",
+        "subtitle": "2p/5p furiten wait and one-chance non-genbutsu vs. Kamicha Riichi",
         "is_recommended": false,
         "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "B: Discard 2p (Push Double-Suji Tenpai)",
+    "verdict_headline": "B: Discard 2p (Push Half-Suji Tenpai)",
     "verdict_sub": "Houou 3rd (+3,100–3,900 over 4th) pushing vs. 4th Riichi cuts 4th rate by -62.50 pp (n = 152).",
     "trap_label": "Option A (4p): folding loses 3rd whenever Shimocha open hand is noten (18,400 vs. 18,800); C (3s) is furiten.",
     "spotlights": [
@@ -803,8 +803,8 @@
         "pin": 2,
         "seat": "player",
         "player_tile": "2p",
-        "title": "Recommended B: Discard 2p (Push Double-Suji Tenpai)",
-        "body": "Option B (2p) is suji to both Kamicha Riichi and Shimocha 2-meld open hand, locking 3rd. Option A (4p) loses -62.50 pp extra 4th finishes across Houou; Option C (3s) is furiten."
+        "title": "Recommended B: Discard 2p (Push Half-Suji Tenpai)",
+        "body": "Option B (2p) is half-suji vs. Kamicha Riichi (8p in pond, no 5p) and full suji vs. Shimocha 2-meld seat (via 5p), locking 3rd. Option A (4p) loses -62.50 pp extra 4th finishes across Houou; Option C (3s) is furiten."
       }
     ],
     "hidden_hands": [
@@ -826,7 +826,7 @@
       "headline": "-62.50 pp (Tenhou Houou)",
       "sub": "n = 152 direct / 147 other | Throne -66.02 pp | Jade -59.26 pp"
     },
-    "speaker_notes": "Option B (2p) is suji to both Kamicha Riichi and Shimocha 2-meld open hand, locking 3rd. Option A (4p) loses -62.50 pp extra 4th finishes across Houou; Option C (3s) is furiten."
+    "speaker_notes": "Option B (2p) is half-suji vs. Kamicha Riichi (8p in pond, no 5p) and full suji vs. Shimocha 2-meld seat (via 5p), locking 3rd. Option A (4p) loses -62.50 pp extra 4th finishes across Houou; Option C (3s) is furiten."
   },
   "chart": {
     "slide_title": "Empirical Proof: The 3,100–3,900 Haitei Bappu Cliff (Direct vs. Other)",

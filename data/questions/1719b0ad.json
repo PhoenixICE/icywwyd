@@ -490,7 +490,7 @@
   },
   "reveal": {
     "recommended_option": "A",
-    "verdict_headline": "A: Cut 5m for 3-live Kanchan 8m",
+    "verdict_headline": "A: Cut 5m & Riichi for 3-live Kanchan 8m",
     "verdict_sub": "Most players count raw outs and pick Option B (4 live on 6m vs 3 live on 8m). Yet opponents hold 6m inside central ryanmen shapes, whereas 8m gets discarded early. Across 2.60M pooled games at Turn 7-11, 3-live Kanchan 2/8 wins 42.7% vs 36.3% for 4-live Kanchan 4/6.",
     "trap_label": "Option B takes 4-live central 6m over 3-live outer 8m",
     "spotlights": [
@@ -518,31 +518,31 @@
     "speaker_notes": "Terminal-adjacent Kanchan 2/8 beats central Kanchan 4/6 and 5 even down 1 live copy."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Outer vs Central Rank & Low-Out Kanchan 2/8",
+    "slide_title": "Empirical Proof: Low-Out Kanchan 2/8 vs 4-Live Central Kanchan [C2]",
     "kpis": [
       {
-        "room": "Tenhou Houou",
-        "color": "#38BDF8",
-        "headline": "61.47% vs 54.91%",
-        "delta": "+6.56 pp",
-        "delta_good": true,
-        "sub": "2022-25 (1-4/6-9 vs 3-6/4-7): n = 534,163 vs 526,460"
-      },
-      {
-        "room": "MahjongSoul Throne",
-        "color": "#A78BFA",
-        "headline": "62.66% vs 55.67%",
-        "delta": "+7.00 pp",
-        "delta_good": true,
-        "sub": "2022-25 (1-4/6-9 vs 3-6/4-7): n = 551,095 vs 551,585"
-      },
-      {
-        "room": "MahjongSoul Jade",
+        "room": "T7–11 · 3-LIVE KANCHAN 2/8",
         "color": "#34D399",
-        "headline": "63.02% vs 55.35%",
-        "delta": "+7.67 pp",
+        "headline": "42.7% (+1,550)",
+        "delta": "+6.4 pp vs 4-live K4/6",
         "delta_good": true,
-        "sub": "2022-25 (1-4/6-9 vs 3-6/4-7): n = 2,406,225 vs 2,464,787"
+        "sub": "Pooled [C2] 2.60M games · 4-live K4/6: 36.3% (+1,370)"
+      },
+      {
+        "room": "T7–11 · 2-LIVE KANCHAN 2/8",
+        "color": "#38BDF8",
+        "headline": "36.1% (+1,007)",
+        "delta": "+1.7 pp vs 4-live K5",
+        "delta_good": true,
+        "sub": "Even 2-live K2/8 beats 4-live K5: 34.4% (+1,124)"
+      },
+      {
+        "room": "T12+ · 2-LIVE KANCHAN 2/8",
+        "color": "#A78BFA",
+        "headline": "26.6% (+620)",
+        "delta": "+2.2 pp vs 4-live K4/6",
+        "delta_good": true,
+        "sub": "4-live K4/6: 24.4% (+615) · 4-live K5: 23.1% (+420)"
       }
     ],
     "svg": {
@@ -570,7 +570,7 @@
       "groups": [
         {
           "title": "Turns 7-11 (Pooled 2024-26 [C2])",
-          "subtitle": "n = 2,604,187 games (3-live K2/8 vs 4-live K5)",
+          "subtitle": "n = 2,604,187 games (3-live & 2-live K2/8 vs 4-live K4/6 & K5)",
           "rows": [
             {
               "label": "3-live K2/8",
@@ -579,7 +579,7 @@
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+8.3 pp",
+              "tag": "+6.4 pp",
               "tag_color": "#34D399"
             },
             {
@@ -587,6 +587,12 @@
               "value": 36.1,
               "display": "36.1%",
               "color": "#38BDF8"
+            },
+            {
+              "label": "4-live K4/6",
+              "value": 36.3,
+              "display": "36.3%",
+              "color": "#F59E0B"
             },
             {
               "label": "4-live K5",
@@ -626,10 +632,10 @@
         }
       ]
     },
-    "controls": "2022-2025 Standard Theories outer vs central wait rank by room plus 2024-2026 Discovery [C2] pooled 2,604,187-game Kanchan turn/out comparison.",
+    "controls": "2024-2026 Discovery [C2] pooled 2,604,187-game (20,266,822 Riichis) Kanchan turn and live-out comparison across Houou, Throne, and Jade.",
     "table_rule": "Prefer 3-live (or late 2-live) Kanchan 2/8 over 4-live central Kanchan 4/6 and 5 when yaku are equal.",
     "caveat": "Only prefer 4-live Kanchan 4/6 if the 4/6 wait adds Tanyao, Dora, or aka 5.",
-    "provenance": "Standard Theories (2022-2025) by room & Discovery [C2] (2024-2026 pooled 2.60M games)."
+    "provenance": "Discovery [C2] (2024-2026 pooled 2.60M games across Houou, Throne, and Jade)."
   },
   "cheatsheet": {
     "rule": "At Turn 7-11, 3-live Kanchan 2/8 beats 4-live Kanchan 4/6 and 5.",

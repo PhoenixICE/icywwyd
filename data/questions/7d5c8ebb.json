@@ -10,7 +10,7 @@
     "stat_family": "eg_south4_wait_for_target_score",
     "difficulty": "hard",
     "difficulty_score": 72,
-    "difficulty_reason": "With +200 over 3rd and -7,800 behind 1st, both 5s and 2s leave 6m tenpai, yet 5s is genbutsu to both Shimocha 3rd and Toimen."
+    "difficulty_reason": "With +200 over 3rd and -7,800 behind 1st, both 5s and 2s leave 6m tenpai, yet 5s is genbutsu to both Shimocha 1st and Toimen."
   },
   "source": {
     "platform": "Tenhou",
@@ -454,7 +454,7 @@
   },
   "question": {
     "brief": [
-      "South 4 (Turn 10, 35 left). You are Dealer 2nd (24,000), +200 ahead of Shimocha 3rd (23,800) and -7,800 behind 1st (31,800).",
+      "South 4 (Turn 10, 35 left). You are Dealer 2nd (24,000), +200 ahead of Kamicha 3rd (23,800) and -7,800 behind Shimocha 1st (31,800).",
       "Both 5s and 2s leave 3-live 6m kanchan tenpai (no yaku), while Toimen holds 1 open meld.",
       "Do you declare Riichi on 2s, stay Dama, or declare Riichi on genbutsu 5s?"
     ],
@@ -462,7 +462,7 @@
       "target": "shimocha",
       "tag": "GENBUTSU RIICHI DECLARATION 5S"
     },
-    "guided_hint": "Both 2s and 5s keep identical 6m outs, so always declare Riichi on 5s because it is genbutsu to both Shimocha and Toimen.",
+    "guided_hint": "Since you are chasing 1st without a yaku, compare Dama against declaring Riichi and check which declaration tile is safest against Shimocha and Toimen.",
     "options": [
       {
         "id": "A",
@@ -487,25 +487,16 @@
         "action": "Reach",
         "tile": "5s",
         "title": "Riichi (Discard 5s -> 6m)",
-        "subtitle": "Genbutsu declaration tile vs. both Shimocha 3rd and Toimen",
+        "subtitle": "Genbutsu declaration tile vs. both Shimocha 1st and Toimen",
         "is_recommended": true,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "5m",
-        "title": "Discard 5m (Break Tenpai)",
-        "subtitle": "Drops Dealer tenpai despite 3 live 6m outs",
-        "is_recommended": false,
         "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "C: Riichi (Discard 5s -> 6m)",
-    "verdict_sub": "Houou South 4 fight rate hits 71.71% when chasing target score (n = 687 / 667).",
-    "trap_label": "Option A (Riichi 2s): takes unnecessary ron risk on the declaration tile vs. safe 5s; B (Dama) has no yaku; D (5m) breaks tenpai.",
+    "verdict_sub": "Houou 2nd-place Riichi rises +32.99 pp when short of overtaking 1st on Dama (38.16% vs. 5.17%, n = 645 / 709).",
+    "trap_label": "Option A (Riichi 2s): takes unnecessary ron risk on the declaration tile vs. safe 5s; B (Dama) has no yaku.",
     "spotlights": [
       {
         "pin": 1,
@@ -519,138 +510,137 @@
         "seat": "player",
         "player_tile": "5s",
         "title": "Recommended C: Riichi (Discard 5s -> 6m)",
-        "body": "Option C (Riichi 5s) avoids dealing in on the Riichi declaration tile while pushing 3-live 6m for Dealer Mangan+ (won 12,000 Tsumo in replay). Option A (2s) is riskier; Options B/D lose."
+        "body": "Option C (Riichi 5s) avoids dealing in on the Riichi declaration tile while pushing 3-live 6m for Dealer Mangan+ (won 12,000 Tsumo in replay). Option A (2s) is riskier; Option B (Dama) has no yaku."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 5s. Player (East) won by Tsumo on 6m (5 han / 40 fu, 12,000 pts [Riichi, Tsumo, Dora, Ura-dora]).",
     "stat_preview": {
-      "headline": "71.71% vs. 11.91% (Tenhou Houou)",
-      "sub": "n = 687 vs. 667 (4th place) | Throne 66.78% vs. 30.54% | Jade 71.32% vs. 36.90%"
+      "headline": "38.16% vs. 5.17% Riichi (Tenhou Houou)",
+      "sub": "2nd short of 1st (+32.99 pp, n = 645 / 709) | Throne +37.93 pp | Jade +28.47 pp"
     },
-    "speaker_notes": "Option C (Riichi 5s) avoids dealing in on the Riichi declaration tile while pushing 3-live 6m for Dealer Mangan+ (won 12,000 Tsumo in replay). Option A (2s) is riskier; Options B/D lose."
+    "speaker_notes": "Option C (Riichi 5s) avoids dealing in on the Riichi declaration tile while pushing 3-live 6m for Dealer Mangan+ (won 12,000 Tsumo in replay). Option A (2s) is riskier; Option B (Dama) has no yaku."
   },
   "chart": {
-    "slide_title": "Empirical Proof: South 4 Exact Target-Score Wait & Honba/Stick Selection",
+    "slide_title": "Empirical Proof: South 4 2nd Place Pushes Riichi When Short of Overtaking 1st (+32.99 pp)",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "71.71% vs. 11.91%",
-        "delta": "+59.80 pp Riichi when short on ron",
+        "headline": "+32.99 pp",
+        "delta": "Riichi rate: 38.16% short vs. 5.17% ahead",
         "delta_good": true,
-        "sub": "n = 687 vs. 667 (4th place)"
+        "sub": "n = 645 vs. 709 (2nd place)"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "66.78% vs. 30.54%",
-        "delta": "+36.24 pp Riichi when short on ron",
+        "headline": "+37.93 pp",
+        "delta": "Riichi rate: 45.49% short vs. 7.56% ahead",
         "delta_good": true,
-        "sub": "n = 675 vs. 717 (4th place)"
+        "sub": "n = 647 vs. 727 (2nd place)"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "71.32% vs. 36.90%",
-        "delta": "+34.42 pp Riichi when short on ron",
+        "headline": "+28.47 pp",
+        "delta": "Riichi rate: 45.26% short vs. 16.79% ahead",
         "delta_good": true,
-        "sub": "n = 2,945 vs. 2,878 (4th place)"
+        "sub": "n = 2,935 vs. 3,310 (2nd place)"
       }
     ],
     "svg": {
-      "title": "South 4 Riichi rate when 100–500 short vs. ahead of target score threshold (%)",
-      "x_max": 85,
+      "title": "South 4 2nd-place Riichi rate: 100–500 Short vs. Ahead of Any-Seat 1st Overtake (%)",
+      "x_max": 55,
       "x_ticks": [
         0,
-        20,
-        40,
-        60,
-        80
+        15,
+        30,
+        45
       ],
       "unit": "% Riichi rate",
       "legend": [
         {
-          "label": "100–500 short of target (needs value/wait)",
+          "label": "100–500 short of overtaking 1st (needs Riichi/value)",
           "color": "#34D399"
         },
         {
-          "label": "100–500 ahead of target (any win clears)",
+          "label": "100–500 ahead (any-seat Dama overtakes 1st)",
           "color": "#38BDF8"
         }
       ],
       "groups": [
         {
           "title": "Tenhou Houou",
-          "subtitle": "n = 687 vs. 667",
+          "subtitle": "n = 645 vs. 709",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 71.71,
-              "display": "71.71%",
+              "label": "Short of overtaking 1st",
+              "value": 38.16,
+              "display": "38.16%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 11.91,
-              "display": "11.91%",
+              "label": "Already clears 1st",
+              "value": 5.17,
+              "display": "5.17%",
               "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 675 vs. 717",
+          "subtitle": "n = 647 vs. 727",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 66.78,
-              "display": "66.78%",
+              "label": "Short of overtaking 1st",
+              "value": 45.49,
+              "display": "45.49%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 30.54,
-              "display": "30.54%",
+              "label": "Already clears 1st",
+              "value": 7.56,
+              "display": "7.56%",
               "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 2,945 vs. 2,878",
+          "subtitle": "n = 2,935 vs. 3,310",
           "rows": [
             {
-              "label": "100–500 short of target",
-              "value": 71.32,
-              "display": "71.32%",
+              "label": "Short of overtaking 1st",
+              "value": 45.26,
+              "display": "45.26%",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "100–500 ahead of target",
-              "value": 36.9,
-              "display": "36.90%",
+              "label": "Already clears 1st",
+              "value": 16.79,
+              "display": "16.79%",
               "color": "#38BDF8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 4 target-score threshold study, 2022–2025)."
+      "footnote": "Source: Standard Theories (in South 4 2nd-place any-seat ron study, 2022–2025)."
     },
-    "controls": "South 4 trailing seats split 100–500 below vs. above the target score threshold.",
-    "table_rule": "Add honba (+300 each) and table Riichi sticks (+1,000 each) first, then choose the wait or value route that clears your exact gap.",
-    "caveat": "Once your Dama hand clears the next rank from any seat, choose live outs and safety over extra risk.",
+    "controls": "South 4 2nd-place hands within 100–500 points of an any-seat 1st-place overtake.",
+    "table_rule": "When 2nd in South 4 lacks a yaku or enough Dama points to catch 1st, declare Riichi on your genbutsu declaration tile.",
+    "caveat": "If two discards give the exact same wait, pick the declaration tile that is genbutsu against active opponents.",
     "provenance": "tools/BuildHtmlReport/standard-theories.json"
   },
   "cheatsheet": {
-    "rule": "Add honba + sticks first, then choose the wait with most live target outs.",
-    "metric": "+59.80 pp target shift (Houou)"
+    "rule": "When 2nd needs Riichi for value/yaku, declare it on the genbutsu tile.",
+    "metric": "+32.99 pp 2nd Riichi shift (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [

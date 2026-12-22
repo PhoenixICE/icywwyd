@@ -458,14 +458,14 @@
   "question": {
     "brief": [
       "East 3, Turn 10 (36 live tiles left). Player (West, 1st, 31,000) holds open Pon West and faces Toimen (East Dealer, 3rd, 22,000) Riichi.",
-      "Toimen just declared Riichi by discarding Haku. Calling Pon Haku forces discarding 7p (only 1-suji, non-genbutsu, zero 7p in ponds) for a 1,000-pt 2s-5s hand.",
+      "Toimen just declared Riichi by discarding Haku. Calling Pon Haku forces discarding 7p (suji to Toimen's 4p, yet non-genbutsu with zero 7p in ponds) for a 1,000-pt 2s-5s hand.",
       "Notice Player has 13+ natural ukeire (2s, 5s, Haku, 9p, 6p) and holds safe 9m (genbutsu) plus 7m. Call Pon Haku or Pass?"
     ],
     "guided_focus": {
       "target": "toimen",
       "tag": "DEALER RIICHI · 7p NON-GENBUTSU"
     },
-    "guided_hint": "Player is in 1st place (31,000) against a Dealer Riichi: is paying raw 7p deal-in risk worth 1,000 pts when 9m is genbutsu?",
+    "guided_hint": "Compare your 1st-place cushion (31,000) and safe 9m fold option against the value and risk of cutting non-genbutsu 7p into Dealer Riichi.",
     "options": [
       {
         "id": "A",
@@ -515,7 +515,7 @@
         "seat": "player",
         "player_tile": "7p",
         "title": "7p Is Non-Genbutsu & Live",
-        "body": "Zero 7p appear in ponds; only 4p (early turn 5) makes 7p 1-suji, still vulnerable to Dealer kanchan/shanpon/1p-4p-7p traps."
+        "body": "Zero 7p appear in ponds; 4p (turn 6) makes 7p suji against 56p ryanmen, yet non-genbutsu 7p stays open to Dealer kanchan, shanpon, or 89p penchan."
       },
       {
         "pin": 3,
@@ -601,7 +601,7 @@
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "-5.64 pp call lift",
+              "tag": "-5.64 pp lift",
               "tag_color": "#F87171"
             },
             {
@@ -625,7 +625,7 @@
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "-8.54 pp call lift",
+              "tag": "-8.54 pp lift",
               "tag_color": "#F87171"
             },
             {
@@ -649,7 +649,7 @@
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "-8.09 pp call lift",
+              "tag": "-8.09 pp lift",
               "tag_color": "#F87171"
             },
             {

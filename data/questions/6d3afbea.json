@@ -362,15 +362,15 @@
   },
   "question": {
     "brief": [
-      "South 4 (Turn 6, 46 left, 1 honba, Dora 4m). You are 4th with only 800 points, trailing Toimen 3rd Dealer (4,500) by 3,700.",
-      "Because you hold under 1,000 points, you cannot declare Riichi; cutting 5m leaves 4p Chiitoi + dora2 (6,400 Dama).",
-      "Do you cut 5m (4p wait), cut 4p (5m wait), or break Chiitoi?"
+      "South 4 (Turn 6, 46 left, 1 honba, Dora 4m). You are 4th with only 800 points, trailing Shimocha 3rd Dealer (4,500) by 3,700.",
+      "Because you hold under 1,000 points, you cannot declare Riichi; cutting 5m or 4p both leave Chiitoi + dora2 (6,400 Dama).",
+      "Do you cut 5m (4p wait) or cut 4p (5m wait next to dora 4m)?"
     ],
     "guided_focus": {
       "target": "toimen",
       "tag": "800 PTS (<1,000 NO RIICHI) · -3,700"
     },
-    "guided_hint": "With 800 points you cannot Riichi, and Chiitoi + dora2 already scores 6,400 Dama; cut 5m (next to dora 4m) to wait on 4p.",
+    "guided_hint": "Since you cannot Riichi below 1,000 points and Chiitoi + dora2 already clears 3rd, compare which tanki wait sits safer away from the dora indicator.",
     "options": [
       {
         "id": "A",
@@ -389,31 +389,13 @@
         "subtitle": "Under 1,000 pts cannot Riichi; 6,400 Dama passes 3rd (4,500)",
         "is_recommended": true,
         "is_trap": false
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "4m",
-        "title": "Discard 4m (Drop Dora)",
-        "subtitle": "Breaks Chiitoi tenpai and cuts dora 4m",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "1m",
-        "title": "Discard 1m (Break Tenpai)",
-        "subtitle": "Breaks Chiitoi tenpai despite trailing 3rd by 3,700",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Dama (Discard 5m -> 4p Chiitoi)",
-    "verdict_sub": "Houou 4th-place pushes at 71.71% when hand hits target score (n = 687 / 667); 6,400 Dama clears 3rd.",
-    "trap_label": "Option A (4p): waits on 5m next to dora 4m instead of safer 4p; C (4m) drops dora; D (1m) breaks Chiitoi tenpai.",
+    "verdict_sub": "Houou 4th-place Riichi push rate reaches 71.71% when >=1,000 and needing target value (n = 687 / 667); here <1,000 pushes 6,400 Dama on 4p.",
+    "trap_label": "Option A (4p): waits on 5m next to dora 4m instead of the safer 4p wait.",
     "spotlights": [
       {
         "pin": 1,
@@ -427,16 +409,16 @@
         "seat": "player",
         "player_tile": "5m",
         "title": "Recommended B: Dama (Discard 5m -> 4p Chiitoi)",
-        "body": "Option B (Dama, cut 5m) keeps 3-live 4p Chiitoi + dora2 (6,400+ pts Dama, beating 3rd 4,500 without needing Riichi, since <1,000 pts cannot declare Riichi). Option A keeps single 5m wait; Options C/D break tenpai."
+        "body": "Option B (Dama, cut 5m) keeps 3-live 4p Chiitoi + dora2 (6,400+ pts Dama, beating 3rd 4,500 without needing Riichi, since <1,000 pts cannot declare Riichi). Option A keeps single 5m wait next to dora 4m."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 5m. Player (North) won by Ron on F from Toimen (South) (4 han / 25 fu, 6,400 pts [Chiitoi, Dora]).",
     "stat_preview": {
       "headline": "71.71% vs. 11.91% (Tenhou Houou)",
-      "sub": "n = 687 vs. 667 | Throne 66.78% vs. 30.54% | Jade 71.32% vs. 36.90%"
+      "sub": "n = 687 vs. 667 (>=1,000 4th target) | Throne 66.78% vs. 30.54% | Jade 71.32% vs. 36.90%"
     },
-    "speaker_notes": "Option B (Dama, cut 5m) keeps 3-live 4p Chiitoi + dora2 (6,400+ pts Dama, beating 3rd 4,500 without needing Riichi, since <1,000 pts cannot declare Riichi). Option A keeps single 5m wait; Options C/D break tenpai."
+    "speaker_notes": "Option B (Dama, cut 5m) keeps 3-live 4p Chiitoi + dora2 (6,400+ pts Dama, beating 3rd 4,500 without needing Riichi, since <1,000 pts cannot declare Riichi). Option A keeps single 5m wait next to dora 4m."
   },
   "chart": {
     "slide_title": "Empirical Proof: South 4 Under-1,000 & Zero-Score Survival Boundary",
@@ -467,7 +449,7 @@
       }
     ],
     "svg": {
-      "title": "South 4 4th-place push rate when target clears rank (%)",
+      "title": "South 4 4th-place Riichi push rate when >=1,000 pts: Needs Target vs. Clears (%)",
       "x_max": 85,
       "x_ticks": [
         0,
@@ -476,7 +458,7 @@
         60,
         80
       ],
-      "unit": "% Riichi rate",
+      "unit": "%",
       "legend": [
         {
           "label": "4th pushing to clear target / survive",

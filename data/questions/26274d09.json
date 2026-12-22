@@ -385,7 +385,7 @@
       "target": "kamicha",
       "tag": "ROW 1: BOTH 2p + 3p VS SINGLE 8s"
     },
-    "guided_hint": "Intuition says \"two sotogawa clues (2p and 3p) = double safety on 1p.\" In real games, what happens when a Riichi hand cuts both adjacent inside tiles in Row 1?",
+    "guided_hint": "Compare 1p and 8p (outside Dealer's adjacent 2p -> 3p Row-1 tedashi) against 9s (outside single Row-1 8s): does cutting two adjacent inside tiles reduce or raise sotogawa safety?",
     "options": [
       {
         "id": "A",
@@ -589,7 +589,7 @@
     "controls": "2022–2026 first response vs 1 paid Riichi on held musuji 1–3/7–9, non-dora, non-genbutsu, with <=2 copies visible of each adjacent inside tile.",
     "table_rule": "Do not stack sotogawa clues: one Row-1 inside tedashi is safe (3.3%); two adjacent inside tedashi (like 2p+3p) raise risk to 5.6%–7.2%.",
     "caveat": "Applies when both adjacent inside tiles are tedashi with <=2 copies out; if 3–4 copies are out, one-chance or kabe takes over.",
-    "provenance": "Source: replay-census.json (inwardStudy) · 2022–2026 · Both n = 14,341 / 12,915 / 61,456."
+    "provenance": "Source: replay-census.json (double inward-tedashi study) · 2022–2026 · Both n = 14,341 / 12,915 / 61,456."
   },
   "cheatsheet": {
     "rule": "Two adjacent Row-1 inside cuts (like 2+3) are >2x riskier than one clean sotogawa cut.",

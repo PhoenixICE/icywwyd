@@ -358,7 +358,7 @@
       "target": "kamicha",
       "tag": "CHECK ORDER: 2m (T3) -> *5m (T5)"
     },
-    "guided_hint": "Do not blindly memorize \"cut 4/6 over 1/9\". Verify which tile came first: 2m (Turn 3) then *5m (Turn 5) is normal order, not reverse order.",
+    "guided_hint": "Compare 1m and 4m against Toimen's Manzu tedashi (2m on Turn 3 vs. *5m on Turn 5): does normal order 2m -> *5m flip 1/9 vs. 4/6 safety the way reverse order (5m -> *2m) does?",
     "options": [
       {
         "id": "A",
@@ -545,7 +545,7 @@
     "controls": "2022–2026 normal discard order (2→5 or 8→5, both tedashi) comparing terminal 1/9 vs. central 4/6 on the same hand (equal copies, non-dora, non-genbutsu).",
     "table_rule": "Never read ponds as an unordered set of tiles: 2→5 makes 1 a strong sotogawa (2.4%), while 5→2 makes 1 an 18% risk.",
     "caveat": "Both tiles must be tedashi for the full signal: 1/9 risk rises from 2.16% (both tedashi) to 2.69% (2 tsumogiri), 3.79% (5 tsumogiri), and 4.80% (both tsumogiri) in Houou (Throne 2.18%→5.53%, Jade 2.27%→4.45%: over 2× riskier). Raw non-suji 1/9 (like B: 1p) averages 5.84% deal-in / 6.67% wait (99,000 Balanced Games pooled).",
-    "provenance": "Source: replay-census.json (reverseOrder.choose · pair52 & reverseOrder.raw · order/1/25/*) · 2022–2026 · n = 10,335 / 8,688 / 38,154."
+    "provenance": "Source: replay-census.json (discard-order & normal-order suji study) · 2022–2026 · n = 10,335 / 8,688 / 38,154."
   },
   "cheatsheet": {
     "rule": "Always check 2→5 vs 5→2 order: normal 2→5 makes terminal 1/9 beat 4/6 (2.4% vs 4.6%).",

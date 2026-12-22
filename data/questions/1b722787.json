@@ -9,7 +9,7 @@
     "stat_family": "pf_two_shanten_early_fold",
     "difficulty": "medium",
     "difficulty_score": 44,
-    "difficulty_reason": "Weigh the 0-ukeire 1-shanten against Toimen (East Dealer) (Riichi T5) when safe 5s is available."
+    "difficulty_reason": "Compare 2-shanten progress (20 live ukeire to 1-shanten) and tile safety against Toimen (East Dealer) (Riichi T5)."
   },
   "source": {
     "platform": "Tenhou",
@@ -364,7 +364,7 @@
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Weigh the 0-ukeire 1-shanten against Toimen (East Dealer) (Riichi T5) when safe 5s is available.",
+    "guided_hint": "Compare your 2-shanten progress and safety across candidate cuts against Toimen (East Dealer) (Riichi T5).",
     "options": [
       {
         "id": "A",
@@ -379,8 +379,8 @@
         "id": "B",
         "action": "Dahai",
         "tile": "7m",
-        "title": "Push 7m (0 ukeire)",
-        "subtitle": "musuji · risks deal-in for weak return",
+        "title": "Push 7m (2-shanten, 20 live ukeire)",
+        "subtitle": "musuji · risks deal-in from 2-shanten",
         "is_recommended": false,
         "is_trap": true
       }
@@ -388,8 +388,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 5s (3-shanten)",
-    "verdict_sub": "Option A (5s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (7m) pushes musuji for 1-shanten.",
-    "trap_label": "Option B (7m): musuji · risks deal-in for weak return",
+    "verdict_sub": "Option A (5s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (7m) pushes musuji from 2-shanten (20 live ukeire to 1-shanten).",
+    "trap_label": "Option B (7m): musuji · risks deal-in from 2-shanten",
     "spotlights": [
       {
         "pin": 1,
@@ -410,7 +410,7 @@
         "seat": "player",
         "player_tile": "7m",
         "title": "Why Option B (7m) Loses EV",
-        "body": "Option B (7m) pushes musuji for 1-shanten."
+        "body": "Option B (7m) pushes raw musuji from 2-shanten (needing 1-shanten draws first before tenpai)."
       }
     ],
     "hidden_hands": [

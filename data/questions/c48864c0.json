@@ -414,7 +414,7 @@
       "target": "player",
       "tag": "ALL 4 WITHIN 2,300 PTS · 20 LIVE UKEIRE (16+ BAND)"
     },
-    "guided_hint": "Check the ukeire jump (9-12 live vs 20 live in the 16+ band), the 2 aka dora value, and whether narrowing/breaking onto central 6s/0p or raw 9m actually buys safety.",
+    "guided_hint": "Check the ukeire gap (9, 12, or 20 live), the 2 aka dora value, and tile risk across 8s, 6s, 0p, and 9m against Dealer Ippatsu.",
     "options": [
       {
         "id": "A",
@@ -464,7 +464,7 @@
         "seat": "player",
         "player_tile": "8s",
         "title": "23 Raw (20 Live) Ukeire + 2 aka dora in a 2,300-Pt South 3 Deadlock",
-        "body": "Cutting A (8s) keeps 4m, 4p, 7p, 1s, 3s, 4s, 7s (20 live outs, 16+ band) plus 0p + 0s for a 3,900-8,000+ Pinfu hand. In Houou 2024 sacrifice (n=342,164), 16+ ukeire yields 13.34% raw win rate (+10.42 pp extra wins vs +14.51 pp extra deal-ins over genbutsu), more than double 1-10 ukeire (+3.90 pp).",
+        "body": "Cutting 8s (option A) keeps 4m, 4p, 7p, 1s, 3s, 4s, 7s (20 live outs, 16+ band) plus 0p + 0s for a 3,900-8,000+ Pinfu hand. In Houou 2024 sacrifice (n=342,164), 16+ ukeire yields 13.34% raw win rate (+10.42 pp extra wins vs +14.51 pp extra deal-ins over genbutsu), more than double 1-10 ukeire (+3.90 pp).",
         "extra_targets": [
           {
             "seat": "player",
@@ -477,14 +477,14 @@
         "seat": "kamicha",
         "pond_index": 7,
         "title": "Dealer Ippatsu Nearly Doubles the 1-Shanten Loss, But Score & Value Tip Push",
-        "body": "Kamicha's Dealer Riichi lowers a generic good-shape 1-shanten push from −749 EV (vs a non-dealer) to −1,402 EV (vs the Dealer, Houou 7d–8d). Yet with 0 genbutsu, D (9m) still cuts a raw terminal musuji while breaking a 2-aka-dora 20-live hand at 25,500 vs 23,300–25,600."
+        "body": "Kamicha's Dealer Riichi lowers a generic good-shape 1-shanten push from −749 EV (vs a non-dealer) to −1,402 EV (vs the Dealer, Houou 7d–8d). Yet with 0 genbutsu, D (9m) still cuts a raw terminal musuji while breaking a 2 aka dora 20-live hand to 2-shanten at 25,500 vs 23,300–25,600."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "6s",
-        "title": "B (6s) & C (0p) Pay More Risk for Worse Ukeire",
-        "body": "Both B (6s, 15 raw / 12 live, mid band) and C (0p, 11 raw / 9 live, low band) discard central 4/5/6 musuji -- strictly worse risk and far fewer winning outs than outer 2/8 A (8s).",
+        "title": "B (6s) & C (0p) Pay More Risk for Worse Ukeire; D (9m) Drops Shanten",
+        "body": "Both B (6s, 15 raw / 12 live, mid band) and C (0p, 11 raw / 9 live, low band) discard central 4/5/6 musuji, which carry strictly worse risk and far fewer winning outs than outer 2/8 A (8s); D (9m) drops to 2-shanten on raw 1/9 musuji with zero genbutsu.",
         "extra_targets": [
           {
             "seat": "player",
@@ -508,11 +508,11 @@
     "outcome_text": "8d Player pushed outer 8s cleanly into Dealer's Ippatsu, drew 0m next turn to reach Pinfu 4p-7p tenpai with 3 aka dora, and won a 7,700-pt Ron on 7p off Shimocha (8,700 with Riichi stick).",
     "stat_preview": {
       "headline": "1-Shanten Ukeire Ladder (Houou 2024): 16+ = +10.42 pp Wins vs 1-10 = +3.90 pp",
-      "sub": "sacrifice (n=342,164): 16+ raw win 13.34% (vs 2.92% fold) | PF_H5 AtkDealer 1_Good1Shanten EV -1,402 vs AtkChild -749"
+      "sub": "2024 Sacrifice Study (n=342,164): 16+ raw win 13.34% (vs 2.92% fold) | PF_H5 vs Dealer Good 1-Shanten EV -1,402 vs Child -749"
     }
   },
   "chart": {
-    "slide_title": "1-Shanten Ukeire Bands (sacrifice) & Dealer Asymmetry (PF_H5) Across All 3 Rooms",
+    "slide_title": "1-Shanten Ukeire Bands (Sacrifice Study) & Dealer Asymmetry (PF_H5) Across All 3 Rooms",
     "kpis": [
       {
         "room": "Tenhou / Houou",
@@ -520,7 +520,7 @@
         "headline": "+10.42 pp vs +3.90 pp Wins",
         "delta": "16+ raw win 13.34% (+14.51 pp deal-in)",
         "delta_good": true,
-        "sub": "2024 n=342,164 (16+ n=[16,682, 34,594]) | PF_H5 AtkDealer -1,402 vs AtkChild -749"
+        "sub": "2024 n=342,164 (16+ n=[16,682, 34,594]) | PF_H5 vs Dealer -1,402 vs Child -749"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -528,7 +528,7 @@
         "headline": "+10.68 pp vs +4.27 pp Wins",
         "delta": "16+ raw win 13.39% (+13.58 pp deal-in)",
         "delta_good": true,
-        "sub": "2024 n=530,639 (16+ n=[21,950, 54,513]) | PF_H5 AtkDealer -1,508 vs AtkChild -858"
+        "sub": "2024 n=530,639 (16+ n=[21,950, 54,513]) | PF_H5 vs Dealer -1,508 vs Child -858"
       },
       {
         "room": "MahjongSoul / Jade",
@@ -536,7 +536,7 @@
         "headline": "+10.56 pp vs +3.87 pp Wins",
         "delta": "16+ raw win 13.25% (+14.27 pp deal-in)",
         "delta_good": true,
-        "sub": "2024 n=1,722,370 (16+ n=[73,102, 165,304]) | PF_H5 AtkDealer nf -1,453 vs AtkChild -857"
+        "sub": "2024 n=1,722,370 (16+ n=[73,102, 165,304]) | PF_H5 vs Dealer nf -1,453 vs Child -857"
       }
     ],
     "svg": {
@@ -658,7 +658,7 @@
     },
     "controls": "sacrifice (2024) matches exact ukeire, draw, turn, Riichi turn, calls, dora, wait, tile risk, round, place & score gaps on closed 1-shanten vs 1 paid Riichi where every genbutsu drops to 2-shanten; PF_H5 (2022–2026) splits Dealer vs Non-Dealer Riichi.",
     "table_rule": "When holding zero genbutsu against Dealer Riichi in a tight South game, push the max-ukeire outer musuji (16+ ukeire + 2+ Dora) rather than giving up ukeire on central tiles or breaking into a blind 2-shanten musuji.",
-    "caveat": "sacrifice measures push-minus-genbutsu pp deltas across ukeire bands (16+ vs 1-10). Against Dealer Riichi (PF_H5 EV -1,402 vs -749), low-ukeire (<=10) 0-Dora hands should still avoid central musuji if any safer cut or 1st-place cushion exists.",
+    "caveat": "The 2024 Sacrifice Study measures push-minus-genbutsu pp deltas across ukeire bands (16+ vs 1-10). Against Dealer Riichi (PF_H5 EV -1,402 vs -749), low-ukeire (<=10) 0-Dora hands should still avoid central musuji if any safer cut or 1st-place cushion exists.",
     "provenance": "Source: tools/BuildHtmlReport/replay-census.json (sacrifice) & docs/new_discovery_2022_2026.json (PF_H5) · Rooms strictly separate."
   },
   "cheatsheet": {

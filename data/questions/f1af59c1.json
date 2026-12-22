@@ -506,13 +506,13 @@
       "target": "player",
       "tag": "DEALER 2,400 CHIITOI · 3-LIVE HATSU (53.2%) · RIICHI FOR VALUE"
     },
-    "guided_hint": "Compare 6,400-8,000 Chiitoi (stays Dama) with 0-dora 2,400 Dealer Chiitoi on a 3-live honor: Riichi doubles 2,400 -> 4,800 and unlocks Ura-2 = 9,600+.",
+    "guided_hint": "Compare 0-dora 2,400 Dealer Chiitoi on a 3-live honor in Dama (silent Ron) vs Riichi (doubles to 4,800 + Ura upside), and compare Haku vs Hatsu safety/outs.",
     "options": [
       {
         "id": "A",
         "action": "Reach",
         "tile": "P",
-        "title": "Cut Wh & Declare Riichi",
+        "title": "Cut Haku & Declare Riichi",
         "subtitle": "Hatsu (3 live, 53.2% honor win) · 2,400 -> 4,800-9,600+",
         "is_recommended": true,
         "is_trap": false
@@ -521,7 +521,7 @@
         "id": "B",
         "action": "Dahai",
         "tile": "P",
-        "title": "Cut Wh & Stay Dama",
+        "title": "Cut Haku & Stay Dama",
         "subtitle": "Settles for 2,400 Dealer Chiitoi on 3-live Hatsu",
         "is_recommended": false,
         "is_trap": true
@@ -530,7 +530,7 @@
         "id": "C",
         "action": "Reach",
         "tile": "F",
-        "title": "Cut Gr & Declare Riichi",
+        "title": "Cut Hatsu & Declare Riichi",
         "subtitle": "Haku tanki (only 1 live copy vs 3 live on Hatsu)",
         "is_recommended": false,
         "is_trap": true
@@ -538,7 +538,7 @@
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Cut Wh & Declare Riichi",
+    "verdict_headline": "A: Cut Haku & Declare Riichi",
     "verdict_sub": "Unlike 6,400-8,000 Chiitoi, a 0-dora 2,400 Dealer Chiitoi on 3-live Hatsu (53.2% honor win rate, safe Haku cut) gains high EV from Option A Riichi (4,800 Ron, 1,600-all -> 3,200-all/9,600+ Ura) over Option B (2,400) and Option C (1-live Haku).",
     "trap_label": "B (Stay Dama) keeps 2,400 with 0 Dora upside; C (Cut Gr) keeps 1-live Haku instead of 3-live Hatsu",
     "spotlights": [
@@ -621,7 +621,7 @@
           "subtitle": "Matched 63,835 vs 97,513 hands",
           "rows": [
             {
-              "label": "Honor Tanki (53.2%)",
+              "label": "Honor Tanki",
               "value": 53.25,
               "display": "53.2%",
               "color": "#14B8A6",
@@ -631,7 +631,7 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "Suited Tanki (44.2%)",
+              "label": "Suited Tanki",
               "value": 44.21,
               "display": "44.2%",
               "color": "#64748B",
@@ -645,7 +645,7 @@
           "subtitle": "Matched 69,617 vs 104,165 hands",
           "rows": [
             {
-              "label": "Honor Tanki (53.2%)",
+              "label": "Honor Tanki",
               "value": 53.82,
               "display": "53.8%",
               "color": "#818CF8",
@@ -655,7 +655,7 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "Suited Tanki (44.2%)",
+              "label": "Suited Tanki",
               "value": 44.99,
               "display": "45.0%",
               "color": "#64748B",
@@ -669,7 +669,7 @@
           "subtitle": "Matched 297,301 vs 470,620 hands",
           "rows": [
             {
-              "label": "Honor Tanki (53.2%)",
+              "label": "Honor Tanki",
               "value": 54.17,
               "display": "54.2%",
               "color": "#F59E0B",
@@ -679,7 +679,7 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "Suited Tanki (44.2%)",
+              "label": "Suited Tanki",
               "value": 43.86,
               "display": "43.9%",
               "color": "#64748B",

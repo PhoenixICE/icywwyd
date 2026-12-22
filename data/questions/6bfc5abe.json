@@ -3,13 +3,13 @@
   "id": "6bfc5abe",
   "meta": {
     "section": "Calling & Kan",
-    "title": "12 Tiles Left vs Riichi: Chi 5s & Cut 7s (Not 7p Suji Trap)",
+    "title": "12 Tiles Left vs Riichi: Chi 5s & Cut Suji 7p",
     "category": "CALLING · LATE WALL MATH",
     "finding_ref": "Late-Wall EV (+623 EV)",
     "stat_family": "ck_late_wall_call_math",
     "difficulty": "medium",
     "difficulty_score": 59,
-    "difficulty_reason": "With 12 live tiles left facing Shimocha Riichi and Toimen tenpai, Chi 5s gains +441 to +623 EV (draw transfer +965-1,116) -- AND cutting 7s (not Shimocha's suji 7p.) avoids Shimocha's 7p Ron."
+    "difficulty_reason": "With 12 live tiles left facing Shimocha Riichi and Toimen tenpai, Chi 5s gains +441 to +623 EV (+965 to +1,116 draw transfer) as trailing Dealer, and cutting suji 7p (to Shimocha's 4p) avoids pushing non-suji 7s."
   },
   "source": {
     "platform": "Tenhou",
@@ -628,34 +628,34 @@
   "question": {
     "brief": [
       "South 1, Turn 16 (12 live tiles left, 1 Riichi stick). Player (East Dealer, 4th, 16,500) holds open Pon Hatsu with 444m 1237p 347s facing Shimocha (1st, 37,300) Riichi.",
-      "Kamicha discarded 5s. Calling Chi 5s (3s4s) gives two tenpai cuts: 7s (waiting on three 7p; here 7p is 1-suji to Shimocha's 4p) or 7p (waiting on three 7s; here 4p was discarded right after Shimocha Riichi.).",
-      "With 12 tiles left (+965-1,116 draw transfer), should you Pass or Call Chi 5s -- and which tile should you cut?"
+      "Kamicha discarded 5s. Calling Chi 5s (3s4s) gives two tenpai cuts: suji 7p (Shimocha discarded 4p after Riichi) or non-suji 7s (4s is not passed, leaving 56s ryanmen live).",
+      "With 12 tiles left (+965 to +1,116 draw transfer), should you Call Chi 5s or Pass, and which tile is safer to cut?"
     ],
     "guided_focus": {
       "target": "shimocha",
-      "tag": "12 TILES LEFT · CUT 7s (NOT 7p SUJI TRAP)"
+      "tag": "12 TILES LEFT · LATE-WALL KEITEN"
     },
-    "guided_hint": "Late-wall calls (1-16 left) gain +441 to +623 EV via Keiten draw transfer (+965+). Compare 7s vs 7p: Shimocha cut 4p after Riichi (making 7p suji, while 7s has ZERO 4s suji? Wait: Shimocha cut 3s. Both 7s and 7p are 1-suji -- wait 4m is Toimen Ron, 7p IS Shimocha Shimocha's 7p wait.).",
+    "guided_hint": "With 12 live tiles left, calling into tenpai earns +965 to +1,116 draw transfer; compare 7p and 7s against Shimocha's pond after Riichi (4p vs no 4s).",
     "options": [
       {
         "id": "A",
         "action": "Chi",
         "tile": "5s",
-        "title": "Chi 5s (3s4s, cut 7s -> 7p wait)",
-        "subtitle": "1,500 Hatsu + 1k stick + Keiten · 3 live 7p · avoids Shimocha's 7p wait",
+        "title": "Chi 5s (3s4s, cut suji 7p -> 7s wait)",
+        "subtitle": "1,500 Hatsu + 1k stick + Keiten · cuts suji 7p (4p passed)",
         "is_recommended": true,
         "is_trap": false,
-        "discard_tile": "7s"
+        "discard_tile": "7p"
       },
       {
         "id": "B",
         "action": "Chi",
         "tile": "5s",
-        "title": "Chi 5s (3s4s, cut 7p -> 7s wait)",
-        "subtitle": "7p deals directly into Shimocha Riichi wait",
+        "title": "Chi 5s (3s4s, cut non-suji 7s -> 7p wait)",
+        "subtitle": "Cuts non-suji 7s with 4s not passed (56s ryanmen open)",
         "is_recommended": false,
         "is_trap": true,
-        "discard_tile": "7p"
+        "discard_tile": "7s"
       },
       {
         "id": "C",
@@ -669,9 +669,9 @@
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Chi 5s, Discard 7s (Late-Wall Tenpai)",
-    "verdict_sub": "With 12 live tiles left, calling into tenpai gains +441 to +623 pts EV (+965 to +1,116 draw transfer) and cutting 7s keeps Dealer Keiten alive.",
-    "trap_label": "Options B/C: Option B cuts 7p directly into Shimocha wait (7p is only 1-suji to 4p, and 3 copies of 7p remain unseen); Option C forfeits +623 late-wall EV.",
+    "verdict_headline": "A: Chi 5s, Discard 7p (Late-Wall Tenpai)",
+    "verdict_sub": "With 12 live tiles left, calling into tenpai gains +441 to +623 pts EV (+965 to +1,116 draw transfer); cutting suji 7p (after Shimocha's Turn 12 4p) is safer in theory than non-suji 7s.",
+    "trap_label": "Options B/C: Option B pushes non-suji 7s (56s ryanmen still open) instead of suji 7p; Option C forfeits +441 to +623 late-wall EV and Dealer Keiten.",
     "spotlights": [
       {
         "pin": 1,
@@ -682,25 +682,25 @@
       },
       {
         "pin": 2,
-        "seat": "player",
-        "player_tile": "7s",
-        "title": "Cut 7s Rather Than 7p",
-        "body": "Shimocha discarded 3s at turn 14 and has no 7p visible; cutting 7s keeps three 7p outs and avoids 7p."
+        "seat": "shimocha",
+        "pond_index": 11,
+        "title": "Turn 12 4p Makes 7p Suji",
+        "body": "Shimocha discarded 4p right after Riichi, ruling out a 56p ryanmen wait on 7p, whereas 4s is unpassed for 7s."
       },
       {
         "pin": 3,
-        "seat": "shimocha",
-        "pond_index": 11,
-        "title": "Shimocha's 4p Wait Trap on 7p",
-        "body": "Shimocha actually holds a 7p wait via 4p; cutting 7s avoids Ron and secures Dealer Keiten."
+        "seat": "player",
+        "player_tile": "7p",
+        "title": "Process Over Results on 7p vs 7s",
+        "body": "Although Shimocha happened to hold a 68p kanchan wait on 7p here, cutting suji 7p is stronger in theory than pushing non-suji 7s."
       }
     ],
     "hidden_hands": [
       {
         "seat": 1,
         "role_tag": "SHIMOCHA · SOUTH (1ST, 37,300) · RIICHI #1",
-        "wait_label": "7p TANKI / KANCHAN",
-        "value_badge": "Waiting directly on 7p"
+        "wait_label": "68p KANCHAN (7p)",
+        "value_badge": "Holding 68p kanchan wait on 7p"
       },
       {
         "seat": 2,
@@ -709,38 +709,38 @@
         "value_badge": "Holding 4m Ron wait"
       }
     ],
-    "outcome_text": "Player called Chi 5s and cut 7s safely, holding tenpai through the final 3 turns to collect +1,500 Dealer Keiten.",
+    "outcome_text": "In the actual replay, Player called Chi 5s and cut non-suji 7s, avoiding Shimocha's 68p kanchan wait on 7p and reaching Exhaustive Draw for +1,500 Dealer Keiten. In theory, cutting suji 7p is the higher-EV play.",
     "stat_preview": {
       "headline": "Late Wall (1-16 Left) Call EV: +623 / +444 / +441 pts",
       "sub": "Exhaustive-draw transfer (+965 to +1,116 pts) dominates late decisions"
     }
   },
   "chart": {
-    "slide_title": "Late-Wall (1-16 Left) 1-2 Out Calls Still Gain +441 to +623 EV and +17.5 to +21.9 pp 1st (Close 2nd)",
+    "slide_title": "Late-Wall (1-16 Left) 1-2 Out Calls Gain +441 to +623 EV via +965 to +1,116 Draw Tenpai Transfer",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
         "headline": "+623 pts EV",
-        "delta": "+17.5 pp 1st (South 2nd <3k)",
+        "delta": "+965 pts draw transfer",
         "delta_good": true,
-        "sub": "2024 1-16 left (+965 draw transfer); South 2nd <3k n = 392/825"
+        "sub": "2024 1-16 left, 1-2 outs vs 1 Riichi; n = 514/331"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
         "headline": "+444 pts EV",
-        "delta": "+20.0 pp 1st (South 2nd <3k)",
+        "delta": "+1,116 pts draw transfer",
         "delta_good": true,
-        "sub": "2024 1-16 left (+1,116 draw); South 2nd <3k n = 543/1,619"
+        "sub": "2024 1-16 left, 1-2 outs vs 1 Riichi; n = 782/531"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
         "headline": "+441 pts EV",
-        "delta": "+21.5 pp 1st (South 2nd <3k)",
+        "delta": "+1,062 pts draw transfer",
         "delta_good": true,
-        "sub": "2024 1-16 left (+1,062 draw); South 2nd <3k n = 1,861/5,260"
+        "sub": "2024 1-16 left, 1-2 outs vs 1 Riichi; n = 2,680/1,418"
       }
     ],
     "svg": {
@@ -766,7 +766,7 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (South 2nd <3k: +17.5 pp 1st)",
+          "title": "Tenhou / Houou (+965 draw transfer)",
           "subtitle": "Exhaustive-draw tenpai swing (+965) covers late non-genbutsu risk",
           "rows": [
             {
@@ -776,7 +776,7 @@
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+17.5 pp 1st",
+              "tag": "+623 pts EV",
               "tag_color": "#34D399"
             },
             {
@@ -788,7 +788,7 @@
           ]
         },
         {
-          "title": "MahjongSoul / Throne (South 2nd <3k: +20.0 pp 1st)",
+          "title": "MahjongSoul / Throne (+1,116 draw transfer)",
           "subtitle": "Draw transfer +1,116 pts",
           "rows": [
             {
@@ -798,7 +798,7 @@
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+20.0 pp 1st",
+              "tag": "+444 pts EV",
               "tag_color": "#34D399"
             },
             {
@@ -810,7 +810,7 @@
           ]
         },
         {
-          "title": "MahjongSoul / Jade (South 2nd <3k: +21.1-21.9 pp 1st)",
+          "title": "MahjongSoul / Jade (+1,062 draw transfer)",
           "subtitle": "Draw transfer +1,062 pts",
           "rows": [
             {
@@ -820,7 +820,7 @@
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+21.5 pp 1st",
+              "tag": "+441 pts EV",
               "tag_color": "#34D399"
             },
             {
@@ -835,12 +835,12 @@
       "footnote": "With <=16 live tiles left, fewer draws remain for rivals to win while exhaustive-draw Keiten payments (+1,500 to +3,000 swing) become large."
     },
     "controls": "Late-wall (1-16 live tiles left) call offers vs 1 Riichi matched across room & year (2024).",
-    "table_rule": "In late wall (1-16 tiles left), call into tenpai fast -- especially as South 2nd within 3,000 of 1st (+17.5 to +21.9 pp 1st) -- because draw transfer dominates.",
+    "table_rule": "In late wall (1-16 tiles left), call into tenpai fast even with 1-2 outs (+441 to +623 EV) because draw transfer (+965 to +1,116 pts) dominates.",
     "caveat": "Still pass if the only post-call cut is a raw live dora or musuji against a dangerous Dealer Riichi when you can fold 100% safely.",
     "provenance": "Source: replay-census.json (2024 late-wall call study). Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "With <=16 tiles left, call into tenpai for +441 to +623 EV (+965-1,116 draw transfer); compare 7s vs 7p safety carefully.",
+    "rule": "With <=16 tiles left, call into tenpai for +441 to +623 EV (+965-1,116 draw transfer); prefer suji 7p over non-suji 7s.",
     "metric": "+623 EV · +965 draw"
   },
   "author_notes": {

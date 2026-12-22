@@ -3,13 +3,13 @@
   "id": "f5b09f2d",
   "meta": {
     "section": "Push/Fold Judgement",
-    "title": "Fold 4p Over Pushing 5s",
+    "title": "Fold 7s Over Pushing 5s",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
     "finding_ref": "PF_H5 · Multi-Threat 1 Riichi + 2 Melds",
     "stat_family": "pf_crossfire_1riichi_2meld_open",
     "difficulty": "medium",
     "difficulty_score": 58,
-    "difficulty_reason": "Weigh the 12-ukeire 1-shanten against Shimocha (East Dealer) (Riichi T9) when safe 4p is available."
+    "difficulty_reason": "Compare the 12-ukeire 1-shanten and safety across candidate cuts against Shimocha (East Dealer) (Riichi T9) and Toimen (3 open melds)."
   },
   "source": {
     "platform": "Tenhou",
@@ -503,20 +503,20 @@
     "brief": [
       "East 3, 1 Honba, 1 Kyotaku, Turn 9 (33 live tiles left). Facing Shimocha (East Dealer) (Riichi T9). Toimen also holds 3 open melds.",
       "You sit 4th at 19,200 at 1-shanten (2 Dora).",
-      "Choose between A: Fold 4p, B: Push 5s, C: Fold 7s, D: Push 5m."
+      "Choose between A: Fold 7s, B: Push 5s, C: Fold 4p, D: Push 5m."
     ],
     "guided_focus": {
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Weigh the 12-ukeire 1-shanten against Shimocha (East Dealer) (Riichi T9) when safe 4p is available.",
+    "guided_hint": "Compare your 12-ukeire 1-shanten and safety across candidate cuts against Shimocha (East Dealer) (Riichi T9) and Toimen (3 open melds).",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
-        "tile": "4p",
-        "title": "Fold 4p (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · safe vs toimen · avoids live deal-in",
+        "tile": "7s",
+        "title": "Fold 7s (2-shanten)",
+        "subtitle": "genbutsu vs Dealer Riichi · avoids live deal-in",
         "is_recommended": true,
         "is_trap": false
       },
@@ -532,9 +532,9 @@
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "7s",
-        "title": "Fold 7s (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · alternative safe fold",
+        "tile": "4p",
+        "title": "Fold 4p (2-shanten)",
+        "subtitle": "half-suji vs Dealer Riichi · genbutsu vs Toimen",
         "is_recommended": false,
         "is_trap": false
       },
@@ -550,8 +550,8 @@
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Fold 4p (2-shanten)",
-    "verdict_sub": "Option A (4p) is genbutsu vs Riichi · safe vs toimen, protecting score EV instead of paying deal-in risk. Option B (5s) pushes musuji for 1-shanten; Option C (7s, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (5m) pushes half-suji for 1-shanten (7 ukeire) into live 5m-8m.",
+    "verdict_headline": "A: Fold 7s (2-shanten)",
+    "verdict_sub": "Option A (7s) is genbutsu vs Shimocha's East Dealer Riichi, protecting score EV instead of paying Dealer deal-in risk. Option B (5s) pushes musuji for 1-shanten; Option C (4p, 2-shanten) is only half-suji vs Shimocha's Dealer Riichi (1p cut, 4p-7p live) though genbutsu vs Toimen; Option D (5m) pushes half-suji for 1-shanten (7 ukeire) into live 5m-8m.",
     "trap_label": "Option B (5s): musuji · risks deal-in for weak return",
     "spotlights": [
       {
@@ -564,9 +564,9 @@
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "4p",
-        "title": "Option A (4p) Is the Recommended Line",
-        "body": "Option A (4p) is genbutsu vs Riichi · safe vs toimen, protecting score EV instead of paying deal-in risk."
+        "player_tile": "7s",
+        "title": "Option A (7s) Is the Recommended Line",
+        "body": "Option A (7s) is genbutsu vs Shimocha's East Dealer Riichi (cut on Turn 8 before Toimen called it), eliminating Dealer Riichi deal-in risk."
       },
       {
         "pin": 3,
@@ -575,15 +575,15 @@
         "extra_targets": [
           {
             "seat": "player",
-            "player_tile": "7s"
+            "player_tile": "4p"
           },
           {
             "seat": "player",
             "player_tile": "5m"
           }
         ],
-        "title": "Why Option B (5s), Option C (7s), Option D (5m) Lose EV",
-        "body": "Option B (5s) pushes musuji for 1-shanten; Option C (7s, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (5m) pushes half-suji for 1-shanten (7 ukeire) into live 5m-8m."
+        "title": "Why Option B (5s), Option C (4p), Option D (5m) Lose EV",
+        "body": "Option B (5s) pushes musuji for 1-shanten; Option C (4p, 2-shanten) is only half-suji vs Shimocha's Dealer Riichi (genbutsu vs open Toimen only); Option D (5m) pushes half-suji for 1-shanten (7 ukeire) into live 5m-8m."
       }
     ],
     "hidden_hands": [

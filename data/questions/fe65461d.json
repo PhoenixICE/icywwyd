@@ -569,7 +569,7 @@
   },
   "question": {
     "brief": [
-      "East 2, Turn 12 (27 live tiles left). Facing Shimocha (2 open melds).",
+      "East 2, Turn 12 (27 live tiles left). Facing Shimocha (2 open melds) and Kamicha (3 open melds).",
       "You sit 3rd at 25,000 at 1-shanten (0 Dora).",
       "Choose between A: Fold 4s, B: Push 7m, C: Push 6p."
     ],
@@ -577,14 +577,14 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Weigh the 14-ukeire 1-shanten against Shimocha (2 open melds) when safe 4s is available.",
+    "guided_hint": "Compare your 14-ukeire 1-shanten and safety across candidate cuts against Shimocha (2 open melds) and Kamicha (3 open melds).",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "4s",
         "title": "Fold 4s (2-shanten)",
-        "subtitle": "kabe block · safe vs shimocha/kamicha · avoids live deal-in",
+        "subtitle": "genbutsu vs Shimocha & Kamicha · avoids live deal-in",
         "is_recommended": true,
         "is_trap": false
       },
@@ -610,22 +610,22 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 4s (2-shanten)",
-    "verdict_sub": "Option A (4s) is kabe block · safe vs shimocha/kamicha, protecting score EV instead of paying deal-in risk. Option B (7m) pushes musuji for 14-ukeire 1-shanten; Option C (6p) pushes musuji for 10-ukeire 1-shanten.",
+    "verdict_sub": "Option A (4s) is genbutsu vs Shimocha & Kamicha, protecting score EV instead of paying deal-in risk. Option B (7m) pushes musuji for 14-ukeire 1-shanten; Option C (6p) pushes musuji for 10-ukeire 1-shanten.",
     "trap_label": "Option B (7m): musuji · risks deal-in for weak return",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "meld_index": 0,
-        "title": "Shimocha Holds 2 Open Melds",
-        "body": "Shimocha (2 open melds) creates high deal-in risk against pushing."
+        "title": "Shimocha (2 Open Melds) & Kamicha (3 Open Melds)",
+        "body": "Shimocha (2 open melds) and Kamicha (3 open melds) create high deal-in risk against pushing."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "4s",
         "title": "Option A (4s) Is the Recommended Line",
-        "body": "Option A (4s) is kabe block · safe vs shimocha/kamicha, protecting score EV instead of paying deal-in risk."
+        "body": "Option A (4s) is genbutsu vs Shimocha & Kamicha, protecting score EV instead of paying deal-in risk."
       },
       {
         "pin": 3,
@@ -802,7 +802,7 @@
     },
     "controls": "PF_H6 (2022-2026) first-response decisions vs 2+ meld open threat with 2+ visible Dora when holding a safe tile.",
     "table_rule": "When an open opponent shows 2+ visible Dora (or Pon Dora 3+), fold low-value 1-shanten and weak bad-wait tenpai rather than cutting live musuji.",
-    "caveat": "Houou Std 1-shanten Fold_Betaori 4th rate is 22.95% (7.01% DI, -1,421 nf EV) vs Safe 27.25% (-918) / Push 29.38% (-857); Good 1-shanten Fold 4th is 20.82% vs Safe 26.39% / Push 27.97% (Throne Std 21.53%, Good 19.50%). Jade reports non-final EV (-1,412) rather than 4th-place rate.",
+    "caveat": "Houou Std 1-shanten Fold Betaori 4th rate is 22.95% (7.01% DI, -1,421 nf EV) vs Safe 27.25% (-918) / Push 29.38% (-857); Good 1-shanten Fold 4th is 20.82% vs Safe 26.39% / Push 27.97% (Throne Std 21.53%, Good 19.50%). Jade reports non-final EV (-1,412) rather than 4th-place rate.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

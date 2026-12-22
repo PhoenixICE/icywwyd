@@ -435,14 +435,14 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Weigh the 13-ukeire 1-shanten against Kamicha (2 open melds) when safe 6s is available.",
+    "guided_hint": "Compare the 13-ukeire 1-shanten and safety across candidate cuts against Kamicha (2 open melds).",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "6s",
         "title": "Fold 6s (2-shanten)",
-        "subtitle": "musuji · safe vs kamicha · avoids live deal-in",
+        "subtitle": "genbutsu vs Kamicha · avoids live deal-in",
         "is_recommended": true,
         "is_trap": false
       },
@@ -459,7 +459,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 6s (2-shanten)",
-    "verdict_sub": "Option A (6s) is musuji · safe vs kamicha, protecting score EV instead of paying deal-in risk. Option B (6p) pushes musuji for 13-ukeire 1-shanten.",
+    "verdict_sub": "Option A (6s) is genbutsu vs Kamicha, protecting score EV instead of paying deal-in risk. Option B (6p) pushes musuji for 13-ukeire 1-shanten.",
     "trap_label": "Option B (6p): musuji · risks deal-in for weak return",
     "spotlights": [
       {
@@ -474,7 +474,7 @@
         "seat": "player",
         "player_tile": "6s",
         "title": "Option A (6s) Is the Recommended Line",
-        "body": "Option A (6s) is musuji · safe vs kamicha, protecting score EV instead of paying deal-in risk."
+        "body": "Option A (6s) is genbutsu vs Kamicha, protecting score EV instead of paying deal-in risk."
       },
       {
         "pin": 3,
@@ -645,7 +645,7 @@
     },
     "controls": "PF_H6 (2022-2026) first-response decisions vs 2+ meld open threat with 2+ visible Dora when holding a safe tile.",
     "table_rule": "When an open opponent shows 2+ visible Dora (or Pon Dora 3+), fold low-value 1-shanten and weak bad-wait tenpai rather than cutting live musuji.",
-    "caveat": "Houou Std 1-shanten Fold_Betaori 4th rate is 22.95% (7.01% DI, -1,421 nf EV) vs Safe 27.25% (-918) / Push 29.38% (-857); Good 1-shanten Fold 4th is 20.82% vs Safe 26.39% / Push 27.97% (Throne Std 21.53%, Good 19.50%). Jade reports non-final EV (-1,412) rather than 4th-place rate.",
+    "caveat": "Houou Std 1-shanten Fold Betaori 4th rate is 22.95% (7.01% DI, -1,421 nf EV) vs Safe 27.25% (-918) / Push 29.38% (-857); Good 1-shanten Fold 4th is 20.82% vs Safe 26.39% / Push 27.97% (Throne Std 21.53%, Good 19.50%). Jade reports non-final EV (-1,412) rather than 4th-place rate.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {

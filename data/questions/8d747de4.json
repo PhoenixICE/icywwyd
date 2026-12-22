@@ -724,7 +724,7 @@
       "target": "shimocha",
       "tag": "3,400 GAP + DEALER RIICHI"
     },
-    "guided_hint": "At 3,100–3,900 behind 1st, pushing suji 7p overtakes 1st on a 1-vs-3 draw and gains +19.50 pp 1st rate in Houou.",
+    "guided_hint": "Notice which seat declared Riichi (4th, not 1st) and how large your gap to 1st is (-3,400): what does a 1-vs-3 noten bappu swing do to 1st place?",
     "options": [
       {
         "id": "A",
@@ -782,41 +782,41 @@
     ],
     "outcome_text": "In the real game, Player discarded 7p. Round ended in an exhaustive draw (S0:-1500, S1:+1500, S2:+1500, S3:-1500).",
     "stat_preview": {
-      "headline": "-62.50 pp (Tenhou Houou)",
-      "sub": "n = 152 direct / 147 other | Throne -66.02 pp | Jade -59.26 pp"
+      "headline": "+19.50 pp 1st (Tenhou Houou)",
+      "sub": "n = 159 vs. 4th/3rd Riichi | Throne +18.58 pp (n=113) | Jade +20.22 pp (n=450)"
     },
     "speaker_notes": "Option A (7p) is suji to Shimocha Dealer Riichi and genbutsu to Kamicha, winning 1-vs-3 bappu if others fold. Option B (8s) yields 1st into South 4."
   },
   "chart": {
-    "slide_title": "Empirical Proof: The 3,100–3,900 Haitei Bappu Cliff (Direct vs. Other)",
+    "slide_title": "Empirical Proof: The 3,100–3,900 Haitei Bappu Cliff (2nd vs. Other & 3rd vs. 4th)",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "-62.50 pp",
-        "delta": "4th-place drop vs. +11.56 pp when other",
+        "headline": "+19.50 pp 1st",
+        "delta": "2nd vs. 3rd/4th Riichi (vs. -62.50 pp 4th 3rd vs. 4th)",
         "delta_good": true,
-        "sub": "n = 152 direct / 147 other"
+        "sub": "n = 159 (2nd) / 152 (3rd)"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "-66.02 pp",
-        "delta": "4th-place drop vs. +6.90 pp when other",
+        "headline": "+18.58 pp 1st",
+        "delta": "2nd vs. 3rd/4th Riichi (vs. -66.02 pp 4th 3rd vs. 4th)",
         "delta_good": true,
-        "sub": "n = 103 direct / 116 other"
+        "sub": "n = 113 (2nd) / 103 (3rd)"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "-59.26 pp",
-        "delta": "4th-place drop vs. +7.97 pp when other",
+        "headline": "+20.22 pp 1st",
+        "delta": "2nd vs. 3rd/4th Riichi (vs. -59.26 pp 4th 3rd vs. 4th)",
         "delta_good": true,
-        "sub": "n = 405 direct / 602 other"
+        "sub": "n = 450 (2nd) / 405 (3rd)"
       }
     ],
     "svg": {
-      "title": "Haitei push effect at 3,100–3,900 gap: Direct 4th Riichi vs. Other Riichi (pp)",
+      "title": "Haitei push effect at 3,100–3,900 gap: 2nd vs. Other Riichi & 3rd vs. 4th Riichi (pp)",
       "x_max": 70,
       "x_ticks": [
         0,
@@ -827,72 +827,72 @@
       "unit": " pp",
       "legend": [
         {
-          "label": "4th-place drop pushing vs. 4th Riichi (direct)",
-          "color": "#34D399"
-        },
-        {
           "label": "1st-place gain pushing as 2nd vs. other Riichi",
           "color": "#38BDF8"
+        },
+        {
+          "label": "4th-place drop pushing as 3rd vs. 4th Riichi",
+          "color": "#34D399"
         }
       ],
       "groups": [
         {
           "title": "Tenhou Houou",
-          "subtitle": "n = 152 vs. 159",
+          "subtitle": "n = 159 vs. 152",
           "rows": [
-            {
-              "label": "3rd vs. 4th Riichi (4th saved)",
-              "value": 62.5,
-              "display": "-62.50 pp 4th",
-              "color": "#34D399",
-              "bold": true,
-              "highlight": true
-            },
             {
               "label": "2nd vs. other Riichi (1st gain)",
               "value": 19.5,
               "display": "+19.50 pp 1st",
-              "color": "#38BDF8"
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "3rd vs. 4th Riichi (4th saved)",
+              "value": 62.5,
+              "display": "-62.50 pp 4th",
+              "color": "#34D399"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 103 vs. 113",
+          "subtitle": "n = 113 vs. 103",
           "rows": [
-            {
-              "label": "3rd vs. 4th Riichi (4th saved)",
-              "value": 66.02,
-              "display": "-66.02 pp 4th",
-              "color": "#34D399",
-              "bold": true,
-              "highlight": true
-            },
             {
               "label": "2nd vs. other Riichi (1st gain)",
               "value": 18.58,
               "display": "+18.58 pp 1st",
-              "color": "#38BDF8"
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "3rd vs. 4th Riichi (4th saved)",
+              "value": 66.02,
+              "display": "-66.02 pp 4th",
+              "color": "#34D399"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 405 vs. 450",
+          "subtitle": "n = 450 vs. 405",
           "rows": [
-            {
-              "label": "3rd vs. 4th Riichi (4th saved)",
-              "value": 59.26,
-              "display": "-59.26 pp 4th",
-              "color": "#34D399",
-              "bold": true,
-              "highlight": true
-            },
             {
               "label": "2nd vs. other Riichi (1st gain)",
               "value": 20.22,
               "display": "+20.22 pp 1st",
-              "color": "#38BDF8"
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true
+            },
+            {
+              "label": "3rd vs. 4th Riichi (4th saved)",
+              "value": 59.26,
+              "display": "-59.26 pp 4th",
+              "color": "#34D399"
             }
           ]
         }
@@ -900,13 +900,13 @@
       "footnote": "Source: Endgame Census (last-wall 3,100–3,900 gap direct vs. other Riichi, 2022–2026)."
     },
     "controls": "South 3/4 Haitei with an exact 3,100–3,900 rank gap and single-tenpai 4,000-pt bappu swing.",
-    "table_rule": "A 1-vs-3 noten bappu swings 4,000 points: at 3,100–3,900 gap against 4th Riichi or behind 1st, push tenpai.",
-    "caveat": "When 3rd leads 4th by 3,100–3,900 and another seat is Riichi, pushing adds +11.56 pp 4th risk in Houou.",
+    "table_rule": "A 1-vs-3 noten bappu swings 4,000 points: at 3,100–3,900 gap against 4th Riichi or behind 1st (vs. 3rd/4th Riichi), push tenpai.",
+    "caveat": "When 1st itself declared Riichi, pushing from 2nd at -3,100 to -3,900 gains 0.00 pp 1st rate (0 / 135 across all three rooms) because 1st is guaranteed tenpai.",
     "provenance": "tools/BuildHtmlReport/replay-census.json"
   },
   "cheatsheet": {
-    "rule": "3,100–3,900 flips on 1-vs-3 bappu (4,000 swing); push vs. 4th Riichi.",
-    "metric": "-62.50 pp 4th (Houou)"
+    "rule": "3,100–3,900 flips on 1-vs-3 bappu (4,000 swing); push vs. 4th Riichi when behind 1st.",
+    "metric": "+19.50 pp 1st (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [
