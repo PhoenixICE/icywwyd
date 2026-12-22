@@ -541,7 +541,7 @@
     "brief": [
       "East 1, 2 Kyotaku sticks, 1 Honba, Turn 12 (26 live tiles left). Facing Kamicha (East Dealer) (Riichi T12) and Shimocha (Riichi T9). Toimen also holds 2 open melds.",
       "You sit 2nd at 25,000 at tenpai (2 Dora).",
-      "Choose between A: Chase Riichi cutting 7p, B: Fold 3m, C: Fold 6m."
+      "Choose between A: Chase Riichi cutting 7p, B: Fold 3m, C: Fold 6m, D: Fold North."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -575,12 +575,21 @@
         "subtitle": "kabe block · safe vs toimen · drops tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "N",
+        "title": "Fold North (1-shanten)",
+        "subtitle": "3-out honor vs both Riichis · not safe vs open Toimen",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 7p (2m-5m)",
-    "verdict_sub": "Option A (7p) keeps 2m-5m (4 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) drops tenpai to 1-shanten via kabe block.",
+    "verdict_sub": "Option A (7p) keeps 2m-5m (4 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) drops tenpai to 1-shanten via kabe block; Option D (North) cuts a 3-out honor vs both Riichis that breaks the triplet and is not safe vs open Toimen.",
     "trap_label": "Option B (3m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
@@ -605,10 +614,14 @@
           {
             "seat": "player",
             "player_tile": "6m"
+          },
+          {
+            "seat": "player",
+            "player_tile": "N"
           }
         ],
-        "title": "Why Option B (3m), Option C (6m) Lose EV",
-        "body": "Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) drops tenpai to 1-shanten via kabe block."
+        "title": "Why Option B (3m), Option C (6m), Option D (North) Lose EV",
+        "body": "Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) drops tenpai to 1-shanten via kabe block; Option D (North) cuts a 3-out honor vs both Riichis while dropping tenpai and remaining not safe vs Toimen's 2-meld open hand."
       }
     ],
     "hidden_hands": [

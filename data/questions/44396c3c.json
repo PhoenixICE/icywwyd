@@ -444,7 +444,7 @@
     "brief": [
       "East 4, 0 Honba (Turn 9, 37 left). Player (West, rank 3, 22,800) is 1-shanten with dora 9m.",
       "Toimen (East Dealer) declared Riichi (Turn 9, *6m, Ippatsu live), and Player holds no genbutsu.",
-      "Comparing Chun, South, 0p, which discard gives the lowest deal-in risk here?"
+      "Comparing Chun, South, Hatsu, which discard gives the lowest deal-in risk here?"
     ],
     "guided_focus": {
       "target": "toimen",
@@ -473,9 +473,9 @@
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "0p",
-        "title": "Discard 0p",
-        "subtitle": "half-suji (one end safe)",
+        "tile": "F",
+        "title": "Discard Hatsu",
+        "subtitle": "1-gire yakuhai",
         "is_recommended": false,
         "is_trap": false
       }
@@ -483,29 +483,29 @@
   },
   "reveal": {
     "verdict_headline": "B: Discard South",
-    "verdict_sub": "1-gire guest wind South (1.05%–1.12%) cuts risk in half vs shonpai winds (2.25%–2.43%) and avoids yakuhai pon and ron danger.",
-    "trap_label": "A (Chun): higher-risk choice compared with B (South).",
+    "verdict_sub": "1-gire guest wind South (1.05%–1.12%) cuts risk in half vs shonpai Chun (2.25%–2.43%) and avoids the extra yakuhai pon and han risk of 1-gire Hatsu.",
+    "trap_label": "A (Chun): higher-risk shonpai yakuhai compared with B (South).",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 8,
         "title": "Toimen's Riichi Board & Pond Clues",
-        "body": "1-gire guest wind South (1.05%–1.12%) cuts risk in half vs shonpai winds (2.25%–2.43%) and avoids yakuhai pon and ron danger."
+        "body": "1-gire guest wind South (1.05%–1.12%) cuts risk in half vs shonpai honors (2.25%–2.43%) and avoids yakuhai pon and ron danger on Chun or Hatsu."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "S",
         "title": "B (South) Is the Lowest-Risk Cut",
-        "body": "B (South) is the recommended cut here, beating Option A (Chun: shonpai honor), Option C (0p: half-suji (one end safe))."
+        "body": "B (South) is the recommended cut here, beating Option A (Chun: shonpai yakuhai) and Option C (Hatsu: 1-gire yakuhai, +0.17 to +0.27 pp extra pon and han risk)."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "C",
         "title": "Why A (Chun) Loses to B",
-        "body": "Cutting A (Chun) carries higher risk (shonpai honor) compared with B (South)."
+        "body": "Cutting A (Chun) carries higher risk (shonpai yakuhai) compared with B (South), while Option C (Hatsu) also carries yakuhai danger."
       }
     ],
     "hidden_hands": [

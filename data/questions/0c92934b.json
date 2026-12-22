@@ -449,7 +449,7 @@
     "brief": [
       "East 3, 1 Honba, 1 Kyotaku, Turn 9 (34 live tiles left). Facing Kamicha (Riichi T7).",
       "You sit 4th at 11,900 at 1-shanten (2 Dora).",
-      "Choose between A: Push 7m, B: Fold 4p, C: Cut 0m, D: Break shape cutting 3m."
+      "Choose between A: Push 7m, B: Fold 4p, C: Cut 0m, D: Cut suji 2m."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -487,9 +487,9 @@
       {
         "id": "D",
         "action": "Dahai",
-        "tile": "3m",
-        "title": "Break shape cutting 3m (2-shanten)",
-        "subtitle": "musuji · weaker alternative",
+        "tile": "2m",
+        "title": "Cut suji 2m (13 ukeire)",
+        "subtitle": "suji vs Riichi · keeps 1-shanten with 4 fewer ukeire than 7m",
         "is_recommended": false,
         "is_trap": false
       }
@@ -497,7 +497,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 7m (17 ukeire)",
-    "verdict_sub": "Option A (7m) keeps 17 ukeire (musuji) and preserves maximum winning speed for the 2-Dora hand. Option B (4p) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (0m, genbutsu vs Riichi) changes ukeire or risk vs 7m; Option D (3m) drops 1-shanten to 2-shanten via musuji.",
+    "verdict_sub": "Option A (7m) keeps 17 ukeire (musuji) and preserves maximum winning speed for the 2-Dora hand. Option B (4p) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (0m, genbutsu vs Riichi) cuts down to 9 ukeire; Option D (2m, suji vs Riichi) keeps 1-shanten at only 13 ukeire (4 fewer than 7m).",
     "trap_label": "Option B (4p): genbutsu vs Riichi · gives up strong 1-shanten",
     "spotlights": [
       {
@@ -525,11 +525,11 @@
           },
           {
             "seat": "player",
-            "player_tile": "3m"
+            "player_tile": "2m"
           }
         ],
-        "title": "Why Option B (4p), Option C (0m), Option D (3m) Lose EV",
-        "body": "Option B (4p) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (0m, genbutsu vs Riichi) changes ukeire or risk vs 7m; Option D (3m) drops 1-shanten to 2-shanten via musuji."
+        "title": "Why Option B (4p), Option C (0m), Option D (2m) Lose EV",
+        "body": "Option B (4p) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (0m, genbutsu vs Riichi) cuts down to 9 ukeire; Option D (2m, suji vs Riichi) keeps 1-shanten with only 13 ukeire vs 17 on 7m."
       }
     ],
     "hidden_hands": [

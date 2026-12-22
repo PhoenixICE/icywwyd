@@ -576,7 +576,7 @@
     "brief": [
       "East 4, 2 Honba (Turn 14, 16 left). Player (South, rank 2, 23,000) is 2-shanten with dora 5p.",
       "Kamicha (East Dealer) declared Riichi (Turn 4, *7p), and Player holds no genbutsu.",
-      "Comparing North, 6s, which discard gives the lowest deal-in risk here?"
+      "Comparing North, 6s, 9s, 3s, which discard gives the lowest deal-in risk here?"
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -601,12 +601,30 @@
         "subtitle": "double-kabe, 3 in hand",
         "is_recommended": true,
         "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "9s",
+        "title": "Discard 9s",
+        "subtitle": "kabe via four 8s, 3 live",
+        "is_recommended": false,
+        "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Discard 3s",
+        "subtitle": "kabe via four 5s, 12s penchan, 3 live",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Discard 6s",
-    "verdict_sub": "Double-kabe simple 6s (0 sequences possible) deals in only 0.21%–0.33%, beating a 3-out honor (North, 0.67%–0.90%).",
+    "verdict_sub": "Double-kabe simple 6s (3 in hand, 1 live, 0 sequence, 0 shanpon) deals in only 0.21%–0.33%, beating 3-out North (0.67%–0.90%), kabe 9s (3 live), and kabe 3s (12s penchan, 3 live).",
     "trap_label": "A (North): higher-risk choice compared with B (6s).",
     "spotlights": [
       {
@@ -614,14 +632,14 @@
         "seat": "kamicha",
         "pond_index": 3,
         "title": "Kamicha's Riichi Board & Pond Clues",
-        "body": "Double-kabe simple 6s (0 sequences possible) deals in only 0.21%–0.33%, beating a 3-out honor (North, 0.67%–0.90%)."
+        "body": "Double-kabe simple 6s (0 sequences possible, 0 shanpon possible) deals in only 0.21%–0.33%, beating 3-out honor North (0.67%–0.90%) as well as kabe 9s and 3s (3 live each)."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "6s",
         "title": "B (6s) Is the Lowest-Risk Cut",
-        "body": "B (6s) is the recommended cut here, beating Option A (North: 1-gire honor, 2 in hand)."
+        "body": "B (6s) holds 3 copies in hand (1 live, 0 sequence, 0 shanpon), beating Option A (North: 1-gire honor, 2 in hand), Option C (9s: kabe via four 8s, 3 live), and Option D (3s: kabe via four 5s, 12s penchan, 3 live)."
       },
       {
         "pin": 3,

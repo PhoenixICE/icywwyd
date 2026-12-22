@@ -3,13 +3,13 @@
   "id": "77873d25",
   "meta": {
     "section": "Push/Fold Judgement",
-    "title": "3m Tenpai Push (5m, 4 Live Outs)",
+    "title": "6m Tenpai Push (2m-5m, 6 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
     "finding_ref": "PF_H5 · Dealer Renchan Push Edge",
     "stat_family": "pf_dealer_vs_child_renchan_push",
     "difficulty": "medium",
     "difficulty_score": 56,
-    "difficulty_reason": "Check your tenpai value (1 Dora, 4 live outs on 5m) and threat safety before giving up a ready hand."
+    "difficulty_reason": "Check your tenpai value (Pinfu + 1 Dora, 6 live outs on 2m-5m) and threat safety before giving up a good-wait Dealer hand."
   },
   "source": {
     "platform": "Tenhou",
@@ -459,20 +459,20 @@
     "brief": [
       "East 3, 5 Honba, 3 Kyotaku sticks, Turn 10 (33 live tiles left). Facing Shimocha (Riichi T4).",
       "You sit East Dealer, 2nd at 25,800 at tenpai (1 Dora).",
-      "Choose between A: Chase Riichi cutting 3m, B: Fold 3p, C: Stay Dama cutting 6m, D: Fold 6s."
+      "Choose between A: Chase Riichi cutting 6m, B: Fold 3p, C: Fold 6s."
     ],
     "guided_focus": {
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Check your tenpai value (1 Dora, 4 live outs on 5m) and threat safety before giving up a ready hand.",
+    "guided_hint": "Check your tenpai value (Pinfu + 1 Dora, 6 live outs on 2m-5m) and half-suji/one-chance safety on 6m before giving up a good-wait Dealer hand.",
     "options": [
       {
         "id": "A",
         "action": "Reach",
-        "tile": "3m",
-        "title": "Chase Riichi cutting 3m (5m)",
-        "subtitle": "musuji · 4 live outs, 1 Dora",
+        "tile": "6m",
+        "title": "Chase Riichi cutting 6m (2m-5m)",
+        "subtitle": "half-suji / one-chance · 6 live outs, Pinfu + 1 Dora",
         "is_recommended": true,
         "is_trap": false
       },
@@ -481,48 +481,39 @@
         "action": "Dahai",
         "tile": "3p",
         "title": "Fold 3p (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · gives up +EV tenpai",
+        "subtitle": "genbutsu vs Riichi · breaks good-wait tenpai",
         "is_recommended": false,
         "is_trap": true
       },
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "6m",
-        "title": "Stay Dama cutting 6m (2m-5m)",
-        "subtitle": "one-chance · 6 live outs, 1 Dora",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
         "tile": "6s",
         "title": "Fold 6s (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · drops tenpai",
+        "subtitle": "genbutsu vs Riichi · breaks good-wait tenpai",
         "is_recommended": false,
         "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Chase Riichi cutting 3m (5m)",
-    "verdict_sub": "Option A (3m) keeps 5m (4 live outs, 1 Dora), matching the positive EV push profile in the empirical data. Option B (3p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) leaves 2m-5m (one-chance); Option D (6s) drops tenpai to 1-shanten via genbutsu vs Riichi.",
-    "trap_label": "Option B (3p): genbutsu vs Riichi · gives up +EV tenpai",
+    "verdict_headline": "A: Chase Riichi cutting 6m (2m-5m)",
+    "verdict_sub": "Option A (6m) keeps a 6-live 2m-5m Pinfu ryanmen (1 Dora, 5 Honba, 3 Kyotaku) on half-suji/one-chance safety, matching the +2,389 EV Dealer good-wait push profile in PF_H5 Houou. Option B (3p) and Option C (6s) fold genbutsu vs Riichi and break good-wait tenpai to 1-shanten.",
+    "trap_label": "Option B (3p): genbutsu vs Riichi · breaks good-wait tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 3,
         "title": "Shimocha Declared Riichi on Turn 4",
-        "body": "Shimocha (Riichi T4) tests Player's 4-live 5m tenpai."
+        "body": "Shimocha (Riichi T4) tests Player's 6-live 2m-5m Pinfu + 1 Dora Dealer tenpai (5 Honba, 3 Kyotaku)."
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "3m",
-        "title": "Option A (3m) Is the Recommended Line",
-        "body": "Option A (3m) keeps 5m (4 live outs, 1 Dora), matching the positive EV push profile in the empirical data."
+        "player_tile": "6m",
+        "title": "Option A (6m) Is the Recommended Line",
+        "body": "Option A (6m) keeps 2m-5m (6 live outs, Pinfu + 1 Dora) with half-suji (9m passed) and one-chance (3 visible 8m), matching the +2,389 EV Dealer good-wait push profile in PF_H5 Houou."
       },
       {
         "pin": 3,
@@ -531,15 +522,11 @@
         "extra_targets": [
           {
             "seat": "player",
-            "player_tile": "6m"
-          },
-          {
-            "seat": "player",
             "player_tile": "6s"
           }
         ],
-        "title": "Why Option B (3p), Option C (6m), Option D (6s) Lose EV",
-        "body": "Option B (3p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) leaves 2m-5m (one-chance); Option D (6s) drops tenpai to 1-shanten via genbutsu vs Riichi."
+        "title": "Why Option B (3p), Option C (6s) Lose EV",
+        "body": "Option B (3p) and Option C (6s) both drop good-wait Dealer tenpai to 1-shanten via genbutsu vs Riichi, giving up +3,857 pts EV vs chasing."
       }
     ],
     "hidden_hands": [
@@ -552,8 +539,8 @@
     ],
     "outcome_text": "In the real game, Player discarded 6m. Shimocha won by Tsumo on 7m for 12,500 pts (4 han 40 fu (Riichi, Tsumo, Hatsu, Aka)).",
     "stat_preview": {
-      "headline": "PF_H5 Dealer Bad-Wait Tenpai: 25.1% Win & +38 EV vs -1,575 Fold (Houou)",
-      "sub": "Houou +38 vs -1,575 EV (n=104,316 vs 20,575) | Throne +41 vs -1,625 | Jade -78 vs -1,655 nf EV"
+      "headline": "PF_H5 Dealer Good-Wait Tenpai: 41.1% Win & +2,389 EV vs -1,468 Fold (Houou)",
+      "sub": "Houou +2,389 vs -1,468 EV (n=47,042 vs 6,471) | Throne +2,497 vs -1,573 | Jade +2,280 vs -1,563 nf EV"
     }
   },
   "chart": {
@@ -562,42 +549,43 @@
       {
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "25.1% vs 4.2% Win",
-        "delta": "+1,613 pts EV (+38 vs -1,575)",
+        "headline": "41.1% vs 4.3% Win",
+        "delta": "+3,857 pts EV (+2,389 vs -1,468)",
         "delta_good": true,
-        "sub": "n=104,316 vs 20,575 | deal-in 20.3% vs 7.8%"
+        "sub": "n=47,042 vs 6,471 | deal-in 21.7% vs 6.9%"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "25.1% vs 4.4% Win",
-        "delta": "+1,666 pts EV (+41 vs -1,625)",
+        "headline": "41.4% vs 4.3% Win",
+        "delta": "+4,070 pts EV (+2,497 vs -1,573)",
         "delta_good": true,
-        "sub": "n=107,361 vs 19,769 | deal-in 20.2% vs 8.8%"
+        "sub": "n=46,579 vs 6,115 | deal-in 21.0% vs 8.1%"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "24.7% vs 4.6% Win",
-        "delta": "+1,577 pts nf EV (-78 vs -1,655)",
+        "headline": "41.8% vs 4.7% Win",
+        "delta": "+3,843 pts nf EV (+2,280 vs -1,563)",
         "delta_good": true,
-        "sub": "n=466,490 vs 88,607 | deal-in 20.4% vs 9.5%"
+        "sub": "n=203,743 vs 27,672 | deal-in 21.0% vs 8.8%"
       }
     ],
     "svg": {
-      "title": "PF_H5 East Dealer vs Child Riichi (Bad-Wait Tenpai): Win Rate (%) & EV",
-      "x_max": 40,
+      "title": "PF_H5 East Dealer vs Child Riichi (Good-Wait Tenpai): Win Rate (%) & EV",
+      "x_max": 50,
       "x_ticks": [
         0,
         10,
         20,
         30,
-        40
+        40,
+        50
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "Dealer Push Bad-Wait",
+          "label": "Dealer Chase Good-Wait",
           "color": "#14B8A6"
         },
         {
@@ -608,78 +596,78 @@
       "groups": [
         {
           "title": "Tenhou / Houou (7d-8d · 2022-2026)",
-          "subtitle": "n = 104,316 vs 20,575 | deal-in 20.3% vs 7.8%",
+          "subtitle": "n = 47,042 vs 6,471 | deal-in 21.7% vs 6.9%",
           "rows": [
             {
-              "label": "Dealer Push Bad-Wait",
-              "value": 25.1,
-              "display": "25.1%",
+              "label": "Dealer Push Good-Wait",
+              "value": 41.1,
+              "display": "41.1%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "all EV +38",
+              "tag": "all EV +2,389",
               "tag_color": "#34D399"
             },
             {
               "label": "Dealer Fold Betaori",
-              "value": 4.2,
-              "display": "4.2%",
+              "value": 4.3,
+              "display": "4.3%",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
-              "tag": "all EV -1,575",
+              "tag": "all EV -1,468",
               "tag_color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Throne (2022-2026)",
-          "subtitle": "n = 107,361 vs 19,769 | deal-in 20.2% vs 8.8%",
+          "subtitle": "n = 46,579 vs 6,115 | deal-in 21.0% vs 8.1%",
           "rows": [
             {
-              "label": "Dealer Push Bad-Wait",
-              "value": 25.1,
-              "display": "25.1%",
+              "label": "Dealer Push Good-Wait",
+              "value": 41.4,
+              "display": "41.4%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "all EV +41",
+              "tag": "all EV +2,497",
               "tag_color": "#34D399"
             },
             {
               "label": "Dealer Fold Betaori",
-              "value": 4.4,
-              "display": "4.4%",
+              "value": 4.3,
+              "display": "4.3%",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
-              "tag": "all EV -1,625",
+              "tag": "all EV -1,573",
               "tag_color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Jade (2022-2026)",
-          "subtitle": "n = 466,490 vs 88,607 | deal-in 20.4% vs 9.5%",
+          "subtitle": "n = 203,743 vs 27,672 | deal-in 21.0% vs 8.8%",
           "rows": [
             {
-              "label": "Dealer Push Bad-Wait",
-              "value": 24.7,
-              "display": "24.7%",
+              "label": "Dealer Push Good-Wait",
+              "value": 41.8,
+              "display": "41.8%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "nf EV -78",
+              "tag": "nf EV +2,280",
               "tag_color": "#34D399"
             },
             {
               "label": "Dealer Fold Betaori",
-              "value": 4.6,
-              "display": "4.6%",
+              "value": 4.7,
+              "display": "4.7%",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
-              "tag": "nf EV -1,655",
+              "tag": "nf EV -1,563",
               "tag_color": "#F87171"
             }
           ]
@@ -694,7 +682,7 @@
   },
   "cheatsheet": {
     "rule": "East Dealer vs Child Riichi: 1.5x value + renchan pushes good-wait tenpai (+896 EV), bad-wait tenpai (+38 EV), and 2+ Dora 1-shanten.",
-    "metric": "+38 vs -1,575 EV (Houou)"
+    "metric": "+2,389 vs -1,468 EV (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [

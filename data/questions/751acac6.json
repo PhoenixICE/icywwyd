@@ -9,7 +9,7 @@
     "stat_family": "mangan_tenpai_musuji_push",
     "difficulty": "easy",
     "difficulty_score": 26,
-    "difficulty_reason": "Open 11,600 Dealer Mangan on an 8-live ryanmen with zero genbutsu/suji/kabe/safe honors: holding tenpai with 6s beats breaking tenpai on 7s or 4s."
+    "difficulty_reason": "Open 11,600 Dealer Mangan on an 8-live ryanmen with zero genbutsu/suji/kabe/safe honors: holding tenpai with 6s beats breaking tenpai on 7s."
   },
   "source": {
     "platform": "Tenhou",
@@ -409,7 +409,7 @@
     "brief": [
       "East 1, 1 Honba, 1 Riichi stick, Turn 8 (42 live tiles left). Leading 1st (37,700) as East Dealer with open 6p7p8p, Player draws 6s against Toimen's Ippatsu-live non-dealer Riichi (*Wh).",
       "Player holds zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero honors in hand -- every possible discard is raw musuji.",
-      "Cutting 6s holds an 11,600 Dealer Mangan (Tanyao, Dora 5s, aka 0m/0s) on a clean 8-live 2p-5p ryanmen. Do you push 6s or break tenpai onto 7s or 4s?"
+      "Cutting 6s holds an 11,600 Dealer Mangan (Tanyao, Dora 5s, aka 0m/0s) on a clean 8-live 2p-5p ryanmen. Do you push 6s or break tenpai onto 7s?"
     ],
     "guided_focus": {
       "target": "player",
@@ -434,22 +434,13 @@
         "subtitle": "2 in hand (2 live) · raw musuji drops to 1-shanten",
         "is_recommended": false,
         "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "4s",
-        "title": "Break tenpai cutting 4s",
-        "subtitle": "1 in pond + dora indicator (2 live) · drops to 1-shanten",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 6s (Hold 11,600 8-Live Dealer Mangan Tenpai)",
-    "verdict_sub": "Zero genbutsu exists anyway: Dealer good-wait pushes beat folding by +2,364 pts EV in Houou (+896 vs -1,468) while B (7s) and C (4s) both deal into Toimen.",
-    "trap_label": "B (7s) & C (4s): breaking an 11,600 tenpai with no safe tile still cuts raw musuji into Toimen's 4s-7s Ippatsu.",
+    "verdict_sub": "Zero genbutsu exists anyway: Dealer good-wait pushes beat folding by +2,364 pts EV in Houou (+896 vs -1,468) while B (7s) deals into Toimen.",
+    "trap_label": "B (7s): breaking an 11,600 tenpai with no safe tile still cuts raw musuji into Toimen's 4s-7s Ippatsu.",
     "spotlights": [
       {
         "pin": 1,
@@ -479,14 +470,8 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "7s",
-        "title": "B (7s) & C (4s) Give Up Mangan and Deal Into 4s-7s Ippatsu",
-        "body": "Option B (cutting pair 7s) and option C (cutting 4s) both drop to 1-shanten while still cutting raw Souzu musuji -- and both deal directly into Toimen's 4s-7s Ippatsu.",
-        "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "4s"
-          }
-        ]
+        "title": "B (7s) Gives Up Mangan and Deals Into 4s-7s Ippatsu",
+        "body": "Option B (cutting pair 7s) drops to 1-shanten while still cutting raw Souzu musuji -- and deals directly into Toimen's 4s-7s Ippatsu."
       }
     ],
     "hidden_hands": [
@@ -494,7 +479,7 @@
         "seat": 2,
         "role_tag": "TOIMEN · WEST · RIICHI #1 (IPPATSU LIVE)",
         "wait_label": "RYANMEN WAIT",
-        "value_badge": "6s passes cleanly. Both 4s and 7s deal into Ippatsu."
+        "value_badge": "6s passes cleanly. 7s deals into Ippatsu."
       }
     ],
     "outcome_text": "7d Player pushed 6s (tsumogiri) into Toimen's Ippatsu, and on the next draw Toimen (10d) drew and discarded 2p into Player's 11,600-pt Dealer Mangan (+12,900 with 1 Honba and Riichi stick).",

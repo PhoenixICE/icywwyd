@@ -346,7 +346,7 @@
     "brief": [
       "South 3, 1 Kyotaku, Turn 6 (49 live tiles left). Facing Kamicha (Riichi T5, Ippatsu live).",
       "You sit East Dealer, 2nd at 28,800 at 1-shanten (3 Dora). You hold zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero safe honors.",
-      "Choose between A: Push 5p, B: Break shape cutting 6m, C: Break shape cutting 3p, D: Break shape cutting 3s."
+      "Choose between A: Push 5p, B: Break shape cutting 6m."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -371,30 +371,12 @@
         "subtitle": "half-suji · gives up strong 1-shanten",
         "is_recommended": false,
         "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "3p",
-        "title": "Break shape cutting 3p (2-shanten)",
-        "subtitle": "musuji · drops to 2-shanten",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "3s",
-        "title": "Break shape cutting 3s (2-shanten)",
-        "subtitle": "musuji · drops to 2-shanten",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 5p (16 ukeire)",
-    "verdict_sub": "Option A (5p) keeps 16 ukeire (musuji) and protects winning speed for the 3-Dora hand. Option B (6m) drops 1-shanten to 2-shanten via half-suji; Option C (3p) drops 1-shanten to 2-shanten via musuji; Option D (3s) drops 1-shanten to 2-shanten via musuji.",
+    "verdict_sub": "Option A (5p) keeps 16 ukeire (musuji) and protects winning speed for the 3-Dora hand. Option B (6m) drops 1-shanten to 2-shanten via half-suji.",
     "trap_label": "Option B (6m): half-suji · gives up strong 1-shanten",
     "spotlights": [
       {
@@ -415,18 +397,8 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "6m",
-        "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "3p"
-          },
-          {
-            "seat": "player",
-            "player_tile": "3s"
-          }
-        ],
-        "title": "Why Option B (6m), Option C (3p), Option D (3s) Lose EV",
-        "body": "Option B (6m) drops 1-shanten to 2-shanten via half-suji; Option C (3p) drops 1-shanten to 2-shanten via musuji; Option D (3s) drops 1-shanten to 2-shanten via musuji."
+        "title": "Why Option B (6m) Loses EV",
+        "body": "Option B (6m) drops 1-shanten to 2-shanten via half-suji."
       }
     ],
     "hidden_hands": [

@@ -339,7 +339,7 @@
     "brief": [
       "East 2, 1 Kyotaku, Turn 5 (50 live tiles left). Facing Kamicha (Riichi T3).",
       "You sit 4th at 21,000 at 1-shanten (2 Dora).",
-      "Choose between A: Push 4p, B: Fold 2m, C: Break shape cutting 1m, D: Break shape cutting 3m."
+      "Choose between A: Push 4p, B: Fold 2m."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -364,30 +364,12 @@
         "subtitle": "genbutsu vs Riichi · gives up strong 1-shanten",
         "is_recommended": false,
         "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "1m",
-        "title": "Break shape cutting 1m (2-shanten)",
-        "subtitle": "musuji · weaker alternative",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "3m",
-        "title": "Break shape cutting 3m (2-shanten)",
-        "subtitle": "musuji · weaker alternative",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 4p (43 ukeire)",
-    "verdict_sub": "Option A (4p) keeps 43 ukeire (musuji) and preserves maximum winning speed for the 2-Dora hand. Option B (2m) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (1m) drops 1-shanten to 2-shanten via musuji; Option D (3m) drops 1-shanten to 2-shanten via musuji.",
+    "verdict_sub": "Option A (4p) keeps 43 ukeire (musuji) and preserves maximum winning speed for the 2-Dora hand. Option B (2m) drops 1-shanten to 2-shanten via genbutsu vs Riichi.",
     "trap_label": "Option B (2m): genbutsu vs Riichi · gives up strong 1-shanten",
     "spotlights": [
       {
@@ -408,18 +390,8 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "2m",
-        "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "1m"
-          },
-          {
-            "seat": "player",
-            "player_tile": "3m"
-          }
-        ],
-        "title": "Why Option B (2m), Option C (1m), Option D (3m) Lose EV",
-        "body": "Option B (2m) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (1m) drops 1-shanten to 2-shanten via musuji; Option D (3m) drops 1-shanten to 2-shanten via musuji."
+        "title": "Why Option B (2m) Loses EV",
+        "body": "Option B (2m) drops 1-shanten to 2-shanten via genbutsu vs Riichi."
       }
     ],
     "hidden_hands": [

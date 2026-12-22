@@ -407,7 +407,7 @@
     "brief": [
       "East 2, 1 Kyotaku, Turn 8 (40 live tiles left). Facing Kamicha (East Dealer) (Riichi T8, Ippatsu live).",
       "You sit 4th at 24,000 at 1-shanten (2 Dora).",
-      "Choose between A: Cut suji 8s for mawashi, B: Full betaori genbutsu 5s, C: Push musuji 2p."
+      "Choose between A: Cut suji 8s for mawashi, B: Full betaori genbutsu 5s, C: Cut suji 7m."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -436,9 +436,9 @@
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "2p",
-        "title": "Push musuji 2p (6 ukeire)",
-        "subtitle": "one-chance · cuts live risk when mawashi exists",
+        "tile": "7m",
+        "title": "Cut suji 7m (6 ukeire)",
+        "subtitle": "suji vs Riichi · drops 3 ukeire vs 8s",
         "is_recommended": false,
         "is_trap": false
       }
@@ -446,7 +446,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut suji 8s for mawashi (keep 1-shanten)",
-    "verdict_sub": "Option A (8s) is suji vs Riichi while keeping 1-shanten (9 ukeire), adding EV over full 2-shanten betaori in PF_H5 Houou. Option B (5s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (2p, one-chance) changes ukeire or risk vs 8s.",
+    "verdict_sub": "Option A (8s) is suji vs Riichi while keeping 1-shanten (9 ukeire), adding EV over full 2-shanten betaori in PF_H5 Houou. Option B (5s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (7m, suji vs Riichi) drops to 6 ukeire vs 9 on 8s.",
     "trap_label": "Option B (5s): genbutsu vs Riichi · breaks to 2-shanten unnecessarily",
     "spotlights": [
       {
@@ -470,11 +470,11 @@
         "extra_targets": [
           {
             "seat": "player",
-            "player_tile": "2p"
+            "player_tile": "7m"
           }
         ],
-        "title": "Why Option B (5s), Option C (2p) Lose EV",
-        "body": "Option B (5s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (2p, one-chance) changes ukeire or risk vs 8s."
+        "title": "Why Option B (5s), Option C (7m) Lose EV",
+        "body": "Option B (5s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (7m, suji vs Riichi) keeps 1-shanten with only 6 ukeire vs 9 on 8s."
       }
     ],
     "hidden_hands": [

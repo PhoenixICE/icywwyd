@@ -3,7 +3,7 @@
   "id": "dd01ca2d",
   "meta": {
     "section": "Push/Fold Judgement",
-    "title": "Mawashi vs Full Betaori: Keep 1-Shanten With Suji Cut",
+    "title": "Mawashi vs Full Betaori: Keep 1-Shanten With 4-Out West",
     "category": "PUSH / FOLD · MAWASHI 1-SHANTEN",
     "finding_ref": "PF_H5 · Safe Mawashi vs Full Betaori",
     "stat_family": "pf_mawashi_keep_1shanten_vs_betaori",
@@ -472,7 +472,7 @@
     "brief": [
       "South 1, 1 Kyotaku, Turn 10 (33 live tiles left). Facing Kamicha (East Dealer) (Riichi T10).",
       "You sit 1st at 39,000 (leading 1st) at 1-shanten (2 Dora).",
-      "Choose between A: Cut suji 6m for mawashi, B: Full betaori genbutsu 3m, C: Push musuji 7s."
+      "Choose between A: Cut 4-out West for mawashi, B: Full betaori genbutsu 3m, C: Cut nakasuji 6m."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -483,9 +483,9 @@
       {
         "id": "A",
         "action": "Dahai",
-        "tile": "6m",
-        "title": "Cut suji 6m for mawashi (keep 1-shanten)",
-        "subtitle": "suji vs Riichi · keeps 19 ukeire",
+        "tile": "W",
+        "title": "Cut 4-out West for mawashi (keep 1-shanten)",
+        "subtitle": "4-out honor (0 live) · keeps 33 ukeire",
         "is_recommended": true,
         "is_trap": false
       },
@@ -501,17 +501,17 @@
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "7s",
-        "title": "Push musuji 7s (15 ukeire)",
-        "subtitle": "one-chance · cuts live risk when mawashi exists",
+        "tile": "6m",
+        "title": "Cut nakasuji 6m (19 ukeire)",
+        "subtitle": "nakasuji vs Riichi · drops 14 ukeire and carries shanpon risk",
         "is_recommended": false,
         "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Cut suji 6m for mawashi (keep 1-shanten)",
-    "verdict_sub": "Option A (6m) is suji vs Riichi while keeping 19-ukeire 2-Dora 1-shanten, adding EV over full 2-shanten betaori in PF_H5 Houou. Option B (3m) drops to 2-shanten (genbutsu vs Riichi); Option C (7s) pushes one-chance unnecessarily.",
+    "verdict_headline": "A: Cut 4-out West for mawashi (keep 1-shanten)",
+    "verdict_sub": "Option A (West) is a 4-out (0 live) honor while keeping 33-ukeire 2-Dora 1-shanten, adding EV over full 2-shanten betaori in PF_H5 Houou. Option B (3m) drops to 2-shanten (genbutsu vs Riichi); Option C (6m) cuts nakasuji and drops 14 ukeire.",
     "trap_label": "Option B (3m): genbutsu vs Riichi · breaks to 2-shanten unnecessarily",
     "spotlights": [
       {
@@ -524,9 +524,9 @@
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "6m",
-        "title": "Option A (6m) Is the Recommended Line",
-        "body": "Option A (6m) is suji vs Riichi while keeping 19-ukeire 2-Dora 1-shanten, adding EV over full 2-shanten betaori in PF_H5 Houou."
+        "player_tile": "W",
+        "title": "Option A (West) Is the Recommended Line",
+        "body": "Option A (West) is a 4-out (0 live) honor while keeping 33-ukeire 2-Dora 1-shanten, adding EV over full 2-shanten betaori in PF_H5 Houou."
       },
       {
         "pin": 3,
@@ -535,11 +535,11 @@
         "extra_targets": [
           {
             "seat": "player",
-            "player_tile": "7s"
+            "player_tile": "6m"
           }
         ],
-        "title": "Why Option B (3m), Option C (7s) Lose EV",
-        "body": "Option B (3m) drops to 2-shanten (genbutsu vs Riichi); Option C (7s) pushes one-chance unnecessarily."
+        "title": "Why Option B (3m), Option C (6m) Lose EV",
+        "body": "Option B (3m) drops to 2-shanten (genbutsu vs Riichi); Option C (6m) cuts nakasuji (2 live) and drops 14 ukeire."
       }
     ],
     "hidden_hands": [

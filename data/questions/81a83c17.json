@@ -339,7 +339,7 @@
     "brief": [
       "East 2, 6 Honba, 1 Kyotaku, Turn 5 (52 live tiles left). Facing Kamicha (Riichi T4). Toimen also holds 1 open meld.",
       "You sit 2nd at 24,500 at 1-shanten (1 Dora).",
-      "Choose between A: Fold 2s, B: Push 2m."
+      "Choose between A: Fold 2s, B: Push 2m, C: Push suji 8p."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -364,12 +364,21 @@
         "subtitle": "musuji · risks deal-in for weak return",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "8p",
+        "title": "Push suji 8p (30 ukeire)",
+        "subtitle": "suji vs Riichi · not safe vs open Toimen at 6 Honba",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 2s (2-shanten)",
-    "verdict_sub": "Option A (2s) is genbutsu vs Riichi · safe vs toimen, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji for 31-ukeire 1-shanten.",
+    "verdict_sub": "Option A (2s) is genbutsu vs Riichi and safe vs Toimen, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji for 31-ukeire 1-shanten; Option C (8p) pushes suji for 30-ukeire 1-shanten, still not safe vs Toimen's open Pon Chun and costlier at 6 Honba.",
     "trap_label": "Option B (2m): musuji · risks deal-in for weak return",
     "spotlights": [
       {
@@ -390,8 +399,14 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "2m",
-        "title": "Why Option B (2m) Loses EV",
-        "body": "Option B (2m) pushes musuji for 31-ukeire 1-shanten."
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "8p"
+          }
+        ],
+        "title": "Why Option B (2m) and Option C (8p) Lose EV",
+        "body": "Option B (2m) pushes musuji for 31-ukeire 1-shanten, and Option C (8p) pushes suji (30 ukeire) while remaining not safe vs open Toimen at 6 Honba (+1,800 extra deal-in cost)."
       }
     ],
     "hidden_hands": [

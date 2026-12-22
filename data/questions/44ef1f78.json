@@ -446,7 +446,7 @@
     "brief": [
       "East 3, 2 Kyotaku sticks, 2 Honba, Turn 9 (39 live tiles left). Facing Toimen (Riichi T5).",
       "You sit 2nd at 25,500 at tenpai (0 Dora). You hold zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero safe honors.",
-      "Choose between A: Push 4m, B: Break tenpai with 3m, C: Break tenpai with 5m."
+      "Choose between A: Push 4m, B: Break tenpai with 5m."
     ],
     "guided_focus": {
       "target": "toimen",
@@ -466,27 +466,18 @@
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "3m",
-        "title": "Break tenpai with 3m (1-shanten)",
-        "subtitle": "musuji · gives up +EV tenpai",
-        "is_recommended": false,
-        "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
         "tile": "5m",
         "title": "Break tenpai with 5m (1-shanten)",
         "subtitle": "half-suji · drops tenpai",
         "is_recommended": false,
-        "is_trap": false
+        "is_trap": true
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 4m (3s-4s)",
-    "verdict_sub": "Option A (4m) keeps 3s-4s (4 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (3m) drops tenpai to 1-shanten via musuji; Option C (5m) drops tenpai to 1-shanten via half-suji.",
-    "trap_label": "Option B (3m): musuji · gives up +EV tenpai",
+    "verdict_sub": "Option A (4m) keeps 3s-4s (4 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (5m) drops tenpai to 1-shanten via half-suji.",
+    "trap_label": "Option B (5m): half-suji · drops tenpai",
     "spotlights": [
       {
         "pin": 1,
@@ -505,15 +496,9 @@
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "3m",
-        "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "5m"
-          }
-        ],
-        "title": "Why Option B (3m), Option C (5m) Lose EV",
-        "body": "Option B (3m) drops tenpai to 1-shanten via musuji; Option C (5m) drops tenpai to 1-shanten via half-suji."
+        "player_tile": "5m",
+        "title": "Why Option B (5m) Loses EV",
+        "body": "Option B (5m) drops tenpai to 1-shanten via half-suji."
       }
     ],
     "hidden_hands": [

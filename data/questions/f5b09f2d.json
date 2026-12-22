@@ -503,7 +503,7 @@
     "brief": [
       "East 3, 1 Honba, 1 Kyotaku, Turn 9 (33 live tiles left). Facing Shimocha (East Dealer) (Riichi T9). Toimen also holds 3 open melds.",
       "You sit 4th at 19,200 at 1-shanten (2 Dora).",
-      "Choose between A: Fold 4p, B: Push 5s, C: Fold 7s, D: Push 6m."
+      "Choose between A: Fold 4p, B: Push 5s, C: Fold 7s, D: Push 5m."
     ],
     "guided_focus": {
       "target": "shimocha",
@@ -541,17 +541,17 @@
       {
         "id": "D",
         "action": "Dahai",
-        "tile": "6m",
-        "title": "Push 6m (9 ukeire)",
-        "subtitle": "musuji · also risks live musuji",
+        "tile": "5m",
+        "title": "Push 5m (7 ukeire)",
+        "subtitle": "half-suji · risks 5m-8m into Shimocha",
         "is_recommended": false,
-        "is_trap": true
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 4p (2-shanten)",
-    "verdict_sub": "Option A (4p) is genbutsu vs Riichi · safe vs toimen, protecting score EV instead of paying deal-in risk. Option B (5s) pushes musuji for 1-shanten; Option C (7s, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (6m) pushes musuji for 1-shanten.",
+    "verdict_sub": "Option A (4p) is genbutsu vs Riichi · safe vs toimen, protecting score EV instead of paying deal-in risk. Option B (5s) pushes musuji for 1-shanten; Option C (7s, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (5m) pushes half-suji for 1-shanten (7 ukeire) into live 5m-8m.",
     "trap_label": "Option B (5s): musuji · risks deal-in for weak return",
     "spotlights": [
       {
@@ -579,11 +579,11 @@
           },
           {
             "seat": "player",
-            "player_tile": "6m"
+            "player_tile": "5m"
           }
         ],
-        "title": "Why Option B (5s), Option C (7s), Option D (6m) Lose EV",
-        "body": "Option B (5s) pushes musuji for 1-shanten; Option C (7s, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (6m) pushes musuji for 1-shanten."
+        "title": "Why Option B (5s), Option C (7s), Option D (5m) Lose EV",
+        "body": "Option B (5s) pushes musuji for 1-shanten; Option C (7s, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (5m) pushes half-suji for 1-shanten (7 ukeire) into live 5m-8m."
       }
     ],
     "hidden_hands": [

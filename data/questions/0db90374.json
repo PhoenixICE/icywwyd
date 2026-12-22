@@ -472,7 +472,7 @@
     "brief": [
       "South 2, 1 Kyotaku, Turn 10 (33 live tiles left). Facing Shimocha (East Dealer) (Riichi T8). Kamicha also holds 1 open meld.",
       "You sit 2nd at 26,100 at 1-shanten (3 Dora).",
-      "Choose between A: Push 9m, B: Break shape cutting Haku."
+      "Choose between A: Push 9m, B: Break shape cutting Haku, C: Fold 6s."
     ],
     "guided_focus": {
       "target": "shimocha",
@@ -497,19 +497,28 @@
         "subtitle": "3 out (1 live) · gives up strong 1-shanten",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "6s",
+        "title": "Fold 6s (2-shanten)",
+        "subtitle": "suji vs Riichi · breaks shape to 2-shanten",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 9m (17 ukeire)",
-    "verdict_sub": "Option A (9m) keeps 17 ukeire (one-chance) and protects winning speed for the 3-Dora hand. Option B (Haku) drops 1-shanten to 2-shanten via 3 out (1 live).",
+    "verdict_sub": "Option A (9m) keeps 17 ukeire (one-chance) and protects winning speed for the 3-Dora hand. Option B (Haku) drops 1-shanten to 2-shanten by breaking the triplet (3 out, 1 live); Option C (6s) folds suji vs Riichi at the cost of dropping to 2-shanten.",
     "trap_label": "Option B (Haku): 3 out (1 live) · gives up strong 1-shanten",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 7,
-        "title": "East Dealer Shimocha Declared Riichi Alongside Kamicha (1 open melds)",
+        "title": "East Dealer Shimocha Declared Riichi Alongside Kamicha (1 open meld)",
         "body": "Shimocha (East Dealer) (Riichi T8) tests Player's 3-Dora 1-shanten (17 ukeire). Kamicha also holds 1 open meld."
       },
       {
@@ -523,8 +532,14 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "P",
-        "title": "Why Option B (Haku) Loses EV",
-        "body": "Option B (Haku) drops 1-shanten to 2-shanten via 3 out (1 live)."
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "6s"
+          }
+        ],
+        "title": "Why Option B (Haku) and Option C (6s) Lose EV",
+        "body": "Option B (Haku) breaks the triplet to 2-shanten (3 out, 1 live), and Option C (6s) folds suji vs Shimocha (still not safe vs open Kamicha) while giving up a 17-ukeire 3-Dora 1-shanten."
       }
     ],
     "hidden_hands": [

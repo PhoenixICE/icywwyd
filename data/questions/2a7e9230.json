@@ -535,7 +535,7 @@
     "brief": [
       "East 4, 0 Honba (Turn 12, 24 left). Player (North, rank 1, 48,400) is 1-shanten with dora 6p.",
       "Toimen (South) declared Riichi (*6m), while Kamicha has 1 open meld.",
-      "Comparing 3p, 4p, 4m, which discard gives the lowest deal-in risk here?"
+      "Comparing 3p, 4p, 4m, East, which discard gives the lowest deal-in risk here?"
     ],
     "guided_focus": {
       "target": "toimen",
@@ -569,12 +569,21 @@
         "subtitle": "half-suji (1 genbutsu), one-side kabe, 2 in hand",
         "is_recommended": true,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "E",
+        "title": "Discard East",
+        "subtitle": "0-gire round wind pair, breaks safety pair",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "C: Discard 4m",
-    "verdict_sub": "Half-suji 4m adds one-side kabe on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji).",
+    "verdict_sub": "Half-suji 4m adds one-side kabe on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji), beating musuji 3p, plain half-suji 4p, and breaking the 0-gire East safety pair.",
     "trap_label": "A (3p): higher-risk choice compared with C (4m).",
     "spotlights": [
       {
@@ -589,7 +598,7 @@
         "seat": "player",
         "player_tile": "4m",
         "title": "C (4m) Is the Lowest-Risk Cut",
-        "body": "C (4m) is the recommended cut here, beating Option A (3p: musuji (2 live)), Option B (4p: half-suji (1 genbutsu))."
+        "body": "C (4m) is the recommended cut here (double-protected half-suji + one-side kabe at 2.18%, 2 in hand), beating Option A (3p: musuji (2 live)), Option B (4p: half-suji (1 genbutsu)), and Option D (East: 0-gire round wind pair, not genbutsu and breaks a 2-turn safety pair)."
       },
       {
         "pin": 3,

@@ -512,7 +512,7 @@
     "brief": [
       "East 1, 1 Kyotaku, Turn 12 (25 live tiles left). Facing Shimocha (Riichi T11, Ippatsu live).",
       "You sit East Dealer, 1st at 25,000 (leading 1st) at tenpai (2 Dora).",
-      "Choose between A: Push 3p, B: Fold 5p, C: Push 6p, D: Break tenpai with 4p."
+      "Choose between A: Push 3p, B: Fold 5p, C: Push 6p."
     ],
     "guided_focus": {
       "target": "shimocha",
@@ -546,21 +546,12 @@
         "subtitle": "one-chance · 4 live outs, 2 Dora",
         "is_recommended": false,
         "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
-        "tile": "4p",
-        "title": "Break tenpai with 4p (1-shanten)",
-        "subtitle": "one-chance · drops tenpai",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 3p (3s-4s)",
-    "verdict_sub": "Option A (3p) keeps 3s-4s (4 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (5p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6p) leaves 3s-4s (one-chance); Option D (4p) drops tenpai to 1-shanten via one-chance.",
+    "verdict_sub": "Option A (3p) keeps 3s-4s (4 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (5p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6p) leaves 3s-4s (one-chance).",
     "trap_label": "Option B (5p): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
@@ -585,14 +576,10 @@
           {
             "seat": "player",
             "player_tile": "6p"
-          },
-          {
-            "seat": "player",
-            "player_tile": "4p"
           }
         ],
-        "title": "Why Option B (5p), Option C (6p), Option D (4p) Lose EV",
-        "body": "Option B (5p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6p) leaves 3s-4s (one-chance); Option D (4p) drops tenpai to 1-shanten via one-chance."
+        "title": "Why Option B (5p), Option C (6p) Lose EV",
+        "body": "Option B (5p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6p) leaves 3s-4s (one-chance)."
       }
     ],
     "hidden_hands": [

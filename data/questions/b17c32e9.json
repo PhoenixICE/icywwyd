@@ -467,7 +467,7 @@
     "brief": [
       "South 1, 1 Kyotaku, Turn 10 (36 live tiles left). Facing Shimocha (East Dealer) (Riichi T10, Ippatsu live).",
       "You sit 2nd at 26,600 at tenpai (0 Dora). You hold zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero safe honors.",
-      "Choose between A: Push 5s, B: Break tenpai with 3p, C: Break tenpai with 7p."
+      "Choose between A: Push 5s, B: Break tenpai with 8p."
     ],
     "guided_focus": {
       "target": "shimocha",
@@ -487,27 +487,18 @@
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "3p",
-        "title": "Break tenpai with 3p (1-shanten)",
-        "subtitle": "musuji · gives up +EV tenpai",
+        "tile": "8p",
+        "title": "Break tenpai with 8p (1-shanten)",
+        "subtitle": "musuji (2/8, safest break) · gives up +EV tenpai",
         "is_recommended": false,
         "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "7p",
-        "title": "Break tenpai with 7p (1-shanten)",
-        "subtitle": "musuji · drops tenpai",
-        "is_recommended": false,
-        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 5s (3p-8p)",
-    "verdict_sub": "Option A (5s) keeps 3p-8p (4 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (3p) drops tenpai to 1-shanten via musuji; Option C (7p) drops tenpai to 1-shanten via musuji.",
-    "trap_label": "Option B (3p): musuji · gives up +EV tenpai",
+    "verdict_sub": "Option A (5s) keeps 3p-8p (4 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (8p) is the safest 2/8 no-defense break, yet still cuts musuji while dropping tenpai to 1-shanten.",
+    "trap_label": "Option B (8p): musuji · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
@@ -526,15 +517,9 @@
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "3p",
-        "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "7p"
-          }
-        ],
-        "title": "Why Option B (3p), Option C (7p) Lose EV",
-        "body": "Option B (3p) drops tenpai to 1-shanten via musuji; Option C (7p) drops tenpai to 1-shanten via musuji."
+        "player_tile": "8p",
+        "title": "Why Option B (8p) Loses EV",
+        "body": "Option B (8p) is the safest available break (outer 2/8 musuji, 33 ukeire), yet still risks musuji while giving up a live tenpai."
       }
     ],
     "hidden_hands": [

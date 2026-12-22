@@ -351,7 +351,7 @@
     "brief": [
       "South 1, 1 Honba, 1 Kyotaku, Turn 6 (48 live tiles left). Facing Toimen (Riichi T3).",
       "You sit 3rd at 24,700 at 1-shanten (3 Dora). You hold zero genbutsu, zero suji, zero kabe or one-chance blocks, and zero safe honors.",
-      "Choose between A: Push 6p, B: Break shape cutting 2m, C: Break shape cutting 3m, D: Break shape cutting 4m."
+      "Choose between A: Push 6p, B: Break shape cutting 4m."
     ],
     "guided_focus": {
       "target": "toimen",
@@ -371,36 +371,18 @@
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "2m",
-        "title": "Break shape cutting 2m (2-shanten)",
-        "subtitle": "musuji · gives up strong 1-shanten",
-        "is_recommended": false,
-        "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Dahai",
-        "tile": "3m",
-        "title": "Break shape cutting 3m (2-shanten)",
-        "subtitle": "musuji · drops to 2-shanten",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
         "tile": "4m",
         "title": "Break shape cutting 4m (2-shanten)",
-        "subtitle": "half-suji · drops to 2-shanten",
+        "subtitle": "musuji · drops to 2-shanten",
         "is_recommended": false,
-        "is_trap": false
+        "is_trap": true
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 6p (16 ukeire)",
-    "verdict_sub": "Option A (6p) keeps 16 ukeire (musuji) and protects winning speed for the 3-Dora hand. Option B (2m) drops 1-shanten to 2-shanten via musuji; Option C (3m) drops 1-shanten to 2-shanten via musuji; Option D (4m) drops 1-shanten to 2-shanten via half-suji.",
-    "trap_label": "Option B (2m): musuji · gives up strong 1-shanten",
+    "verdict_sub": "Option A (6p) keeps 16 ukeire (musuji) and protects winning speed for the 3-Dora hand. Option B (4m) drops 1-shanten to 2-shanten via musuji.",
+    "trap_label": "Option B (4m): musuji · gives up strong 1-shanten",
     "spotlights": [
       {
         "pin": 1,
@@ -419,19 +401,9 @@
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "2m",
-        "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "3m"
-          },
-          {
-            "seat": "player",
-            "player_tile": "4m"
-          }
-        ],
-        "title": "Why Option B (2m), Option C (3m), Option D (4m) Lose EV",
-        "body": "Option B (2m) drops 1-shanten to 2-shanten via musuji; Option C (3m) drops 1-shanten to 2-shanten via musuji; Option D (4m) drops 1-shanten to 2-shanten via half-suji."
+        "player_tile": "4m",
+        "title": "Why Option B (4m) Loses EV",
+        "body": "Option B (4m) drops 1-shanten to 2-shanten via musuji."
       }
     ],
     "hidden_hands": [

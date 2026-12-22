@@ -499,7 +499,7 @@
     "brief": [
       "East 1, 1 Kyotaku, Turn 11 (29 live tiles left). Facing Kamicha (East Dealer) (Riichi T8). Shimocha also holds 1 open meld.",
       "You sit 1st at 25,000 (leading 1st) at tenpai (1 Dora).",
-      "Choose between A: Fold 8s, B: Push 7m, C: Fold 8m."
+      "Choose between A: Fold 8s, B: Push 7m, C: Fold 8m, D: Push suji 3s."
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -533,12 +533,21 @@
         "subtitle": "genbutsu vs Riichi · alternative safe fold",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Push suji 3s (tenpai 7m)",
+        "subtitle": "suji vs Dealer Riichi · 2 live outs (not safe vs Shimocha)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 8s (1-shanten)",
-    "verdict_sub": "Option A (8s) is genbutsu vs Riichi · safe vs shimocha, protecting score EV instead of paying deal-in risk. Option B (7m) pushes musuji for tenpai (3s); Option C (8m, 1-shanten) is a weaker safe fold (genbutsu vs Riichi).",
+    "verdict_sub": "Option A (8s) is genbutsu vs Riichi and safe vs Shimocha, protecting score EV instead of paying deal-in risk. Option B (7m) pushes musuji for tenpai (3s); Option C (8m, 1-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (3s) pushes suji for a 2-live 7m tanki that stays not safe vs open Shimocha.",
     "trap_label": "Option B (7m): musuji · 3 live outs",
     "spotlights": [
       {
@@ -563,10 +572,14 @@
           {
             "seat": "player",
             "player_tile": "8m"
+          },
+          {
+            "seat": "player",
+            "player_tile": "3s"
           }
         ],
-        "title": "Why Option B (7m), Option C (8m) Lose EV",
-        "body": "Option B (7m) pushes musuji for tenpai (3s); Option C (8m, 1-shanten) is a weaker safe fold (genbutsu vs Riichi)."
+        "title": "Why Option B (7m), Option C (8m), Option D (3s) Lose EV",
+        "body": "Option B (7m) pushes musuji for tenpai (3s); Option C (8m, 1-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (3s) pushes suji for a 2-live 7m tanki that remains non-genbutsu vs Dealer Riichi and not safe vs Shimocha's open West Pon."
       }
     ],
     "hidden_hands": [
