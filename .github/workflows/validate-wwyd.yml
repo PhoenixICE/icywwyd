@@ -1,0 +1,32 @@
+name: Validate WWYD Deck
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/deck.json'
+      - 'data/questions/**'
+      - 'scripts/**'
+      - '.github/workflows/validate-wwyd.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/deck.json'
+      - 'data/questions/**'
+      - 'scripts/**'
+      - '.github/workflows/validate-wwyd.yml'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run mandatory WWYD validators (validate_deck + check_terms)
+        run: node scripts/validate_all.mjs --deck data/deck.json --skip-cytodev
