@@ -398,14 +398,14 @@
   "question": {
     "brief": [
       "East 3, 1 honba (Turn 7, 43 left). Player sits 3rd at 25,000 (Shimocha opened Hatsu; Dealer Kamicha sits at 30,400) and draws 4m with Dora 6s.",
-      "Cutting normal 5s keeps aka 5s for a 3-han 2p/5p ryanmen (all 8 outs live, 3,900 Dama -> 7,700+ Riichi), whereas cutting aka 5s drops a han.",
+      "Cutting 5s keeps aka 5s for a 3-han 2p/5p ryanmen (all 8 outs live, 3,900 Dama -> 7,700+ Riichi).",
       "What is the best play on Turn 7?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "T7 UNCONTESTED · 8-LIVE 2p/5p · KEEP AKA 5s"
     },
-    "guided_hint": "Check both whether to declare Riichi on 3-han T7 and which 5s discard preserves the aka 5.",
+    "guided_hint": "Check whether to declare Riichi or stay Dama on an uncontested Turn-7 3-han 8-live ryanmen.",
     "options": [
       {
         "id": "A",
@@ -424,29 +424,20 @@
         "subtitle": "Keep aka 5s · silent 3,900 on 2p/5p",
         "is_recommended": false,
         "is_trap": true
-      },
-      {
-        "id": "C",
-        "action": "Reach",
-        "tile": "0s",
-        "title": "Cut 0s & Declare Riichi",
-        "subtitle": "2p/5p (8 live) · drops 1 han from aka 5s",
-        "is_recommended": false,
-        "is_trap": true
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Cut 5s & Declare Riichi",
-    "verdict_sub": "On GoodWait | Mid at T5-8, declaring Riichi earns +1,367 more EV (+4,132 vs +2,765 in Houou) than Option B (Stay Dama), while Option C drops aka 5s.",
-    "trap_label": "B (Stay Dama) misses +1,367 EV; C (Cut 0s) discards a free han on aka 5s",
+    "verdict_sub": "On GoodWait | Mid at T5-8, declaring Riichi earns +1,367 more EV (+4,132 vs +2,765 in Houou) than Option B (Stay Dama).",
+    "trap_label": "B (Stay Dama) misses +1,367 EV at T5-8 on an 8-live 2p/5p ryanmen",
     "spotlights": [
       {
         "pin": 1,
         "seat": "player",
-        "player_tile": "0s",
-        "title": "Cut Normal 5s to Keep Aka 5s",
-        "body": "You hold both 5s and aka 5s next to 3s-4s-6s. Always cut 5s so Option C (cutting aka 5s) does not drop 1 han."
+        "player_tile": "5s",
+        "title": "Cut 5s to Keep Aka 5s and Pinfu Ryanmen",
+        "body": "Cutting 5s keeps aka 5s intact for a 3-han 2p/5p ryanmen (all 8 outs live) that rises from 3,900 Dama to 7,700+ Riichi."
       },
       {
         "pin": 2,
