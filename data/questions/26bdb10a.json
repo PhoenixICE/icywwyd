@@ -5,11 +5,11 @@
     "section": "Riichi vs Dama",
     "title": "Closed Haneman Good Wait: Dama Earns More EV",
     "category": "RIICHI VS DAMA · MANGAN GOOD WAIT",
-    "finding_ref": "HE_2 (GoodWait | High | T5-8, T9-12, T13+)",
+    "finding_ref": "new_discovery:HE_2|GoodWait|High|T9-12",
     "stat_family": "uncontested_mangan_goodwait_dama",
     "difficulty": "easy",
     "difficulty_score": 30,
-    "difficulty_reason": "Uncontested East 1 closed 5-han 12,000 Mangan on Ron (6,000-all Haneman on Tsumo) ryanmen (5p-8p, 7 live outs): HE_2 proves GoodWait | High Dama wins +8.7 to +9.6 pp more often and beats Riichi EV in every turn band across all 3 rooms."
+    "difficulty_reason": "Uncontested East 1 Turn 11 closed 5-han 12,000 Mangan on Ron (6,000-all Haneman on Tsumo) ryanmen (5p-8p, 7 live outs): HE_2 GoodWait | High at T9-12 proves Dama wins +12.7 pp more often (+6,553 vs +6,371 EV, 13.17% vs 23.14% 4th)."
   },
   "source": {
     "platform": "Tenhou",
@@ -18,7 +18,8 @@
     "date": "2025-01-04",
     "round_index": 0,
     "event_index": 80,
-    "log_url": "https://tenhou.net/0/?log=2025010401gm-00a9-0000-bdc9edac"
+    "log_url": "https://tenhou.net/0/?log=2025010401gm-00a9-0000-bdc9edac&tw=0&ts=0",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -512,8 +513,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 2p & Stay Dama (Silent 12,000 Mangan / 18,000 Tsumo)",
-    "verdict_sub": "On GoodWait | High (4+ han Mangan/Haneman ryanmen), Dama beats Riichi EV in every turn band across all 3 rooms (+5,262 vs +4,577 EV and 61.1% vs 51.5% win rate in Houou T9-12). Option B (Declare Riichi) forfeits -685 EV.",
-    "trap_label": "B (Declare Riichi): lowers win rate by -9.6 pp (51.5% vs 61.1% at T9-12) and round EV by -685 pts while freezing the table",
+    "verdict_sub": "On GoodWait | High (4+ han Mangan/Haneman ryanmen) at T9-12, Dama beats Riichi across all 3 rooms (+6,553 vs +6,371 EV and 64.4% vs 51.7% win rate in Houou 7d/8d, while cutting 4th rate 13.17% vs 23.14%). Option B (Declare Riichi) forfeits -182 EV.",
+    "trap_label": "B (Declare Riichi): lowers win rate by -12.7 pp (51.7% vs 64.4% at T9-12) and EV (+6,371 vs +6,553) while freezing the table",
     "spotlights": [
       {
         "pin": 1,
@@ -533,154 +534,137 @@
     "hidden_hands": [],
     "outcome_text": "8d Player discarded 2p tsumogiri and stayed Dama on 5p-8p. On Turn 13, staying unlocked let Player draw 0s and replace 8s with 0s (recorded 3 standard dora + 2 aka dora), upgrading from 12,000 to an 18,000 silent Ron when Kamicha (North) discarded 8p on Turn 16 (Tanyao, Dora 3, Aka 2).",
     "stat_preview": {
-      "headline": "Houou GoodWait | High: +5,262 vs +4,577 (T9-12) · +6,286 vs +5,853 (T5-8)",
-      "sub": "Dama wins +8.7 to +9.6 pp more often across Houou, Throne & Jade"
+      "headline": "64.4% vs 51.7%",
+      "note": "Houou 7d/8d GoodWait | High (T9-12): Dama wins 64.4% (+6,553 EV, 13.17% 4th) vs Riichi 51.7% (+6,371 EV, 23.14% 4th)."
     }
   },
   "chart": {
-    "slide_title": "4+ Han Good Wait (GoodWait | High): Dama Beats Riichi EV in Every Turn Band & Room",
+    "slide_title": "4+ Han Good Wait (GoodWait | High, T9-12): Dama Beats Riichi in Win Rate, EV & 4th Control",
+    "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate.",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "+5,262 vs +4,577 EV",
-        "delta": "+685 EV (61.1% vs 51.5% win, T9-12)",
+        "headline": "64.4% vs 51.7%",
+        "delta": "+12.7 pp win rate (+6,553 vs +6,371 EV)",
         "delta_good": true,
-        "sub": "T5-8: +6,286 vs +5,853 (n=155,994/265,901); T9-12 n=288,595/231,046"
+        "sub": "Riichi n=24,582 · Dama n=80,338 (4th: 23.14% vs 13.17%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+5,376 vs +4,755 EV",
-        "delta": "+621 EV (61.8% vs 52.9% win, T9-12)",
+        "headline": "65.0% vs 52.3%",
+        "delta": "+12.7 pp win rate (+6,705 vs +6,453 EV)",
         "delta_good": true,
-        "sub": "T5-8: +6,350 vs +5,955 (n=149,104/259,450); T9-12 n=273,257/234,700"
+        "sub": "Riichi n=29,788 · Dama n=75,466 (4th: 22.10% vs 12.77%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+5,321 vs +4,861 nf EV",
-        "delta": "+460 nf EV (62.6% vs 54.5% win, T9-12)",
+        "headline": "65.7% vs 54.2%",
+        "delta": "+11.5 pp win rate (+6,587 vs +6,447 nf EV)",
         "delta_good": true,
-        "sub": "T5-8 nf: +6,332 vs +6,040 (n=572,496/1,145,858); T9-12 n=1,039,792/1,073,424"
+        "sub": "Riichi n=163,074 · Dama n=283,334 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Uncontested GoodWait | High Expected Value (pts): Dama vs. Riichi",
-      "x_max": 7600,
+      "title": "Uncontested GoodWait | High (T9-12) Win Rate (%): Dama vs. Riichi",
+      "x_max": 80,
       "x_ticks": [
         0,
-        1500,
-        3000,
-        4500,
-        6000,
-        7500
+        20,
+        40,
+        60,
+        80
       ],
-      "unit": " pts",
+      "unit": "%",
       "legend": [
         {
-          "label": "Stay Dama (4+ Han Good Wait)",
-          "color": "#34D399"
+          "label": "Dama (4+ Han Good Wait)",
+          "color": "#14B8A6"
         },
         {
-          "label": "Declare Riichi",
-          "color": "#F87171"
+          "label": "Riichi (4+ Han Good Wait)",
+          "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (7d-8d · T5-8 & T9-12)",
-          "subtitle": "T13+ also favors Dama: +3,777 vs +3,376 (40.8% vs 37.4% win)",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=24,582 · Dama n=80,338)",
+          "subtitle": "EV: Dama +6,553 vs Riichi +6,371 (+182 EV) · 4th: 13.17% vs 23.14%",
           "rows": [
             {
-              "label": "T5-8 · Dama (n=155,994)",
-              "value": 6286,
-              "display": "+6,286",
+              "label": "Dama (GoodWait | High | T9-12)",
+              "value": 64.39,
+              "display": "64.4%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+433 EV (71.4% win)",
+              "tag": "+12.7 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "T5-8 · Riichi (n=265,901)",
-              "value": 5853,
-              "display": "+5,853",
-              "color": "#F87171"
-            },
-            {
-              "label": "T9-12 · Dama (n=288,595)",
-              "value": 5262,
-              "display": "+5,262",
-              "color": "#34D399",
-              "bold": true,
-              "highlight": true,
-              "tag": "+685 EV (61.1% win)",
-              "tag_color": "#34D399"
-            },
-            {
-              "label": "T9-12 · Riichi (n=231,046)",
-              "value": 4577,
-              "display": "+4,577",
-              "color": "#F87171"
+              "label": "Riichi (GoodWait | High | T9-12)",
+              "value": 51.69,
+              "display": "51.7%",
+              "color": "#64748B"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (T9-12 · Dama n=273,257 · Riichi n=234,700)",
-          "subtitle": "T5-8 also favors Dama: +6,350 vs +5,955 (71.6% vs 64.0% win)",
+          "title": "MahjongSoul / Throne (Riichi n=29,788 · Dama n=75,466)",
+          "subtitle": "EV: Dama +6,705 vs Riichi +6,453 (+252 EV) · 4th: 12.77% vs 22.10%",
           "rows": [
             {
-              "label": "T9-12 · Dama",
-              "value": 5376,
-              "display": "+5,376",
+              "label": "Dama (GoodWait | High | T9-12)",
+              "value": 65.02,
+              "display": "65.0%",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+621 EV",
+              "tag": "+12.7 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "T9-12 · Riichi",
-              "value": 4755,
-              "display": "+4,755",
-              "color": "#F87171"
+              "label": "Riichi (GoodWait | High | T9-12)",
+              "value": 52.32,
+              "display": "52.3%",
+              "color": "#64748B"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (T9-12 · Dama n=1,039,792 · Riichi n=1,073,424)",
-          "subtitle": "Non-final round EV (T5-8 nf: +6,332 vs +6,040)",
+          "title": "MahjongSoul / Jade (Riichi n=163,074 · Dama n=283,334)",
+          "subtitle": "Non-final EV: Dama +6,587 vs Riichi +6,447 nf EV (+140 EV)",
           "rows": [
             {
-              "label": "T9-12 · Dama (nf EV)",
-              "value": 5321,
-              "display": "+5,321",
+              "label": "Dama (GoodWait | High | T9-12)",
+              "value": 65.76,
+              "display": "65.7%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+460 nf EV",
+              "tag": "+11.5 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "T9-12 · Riichi (nf EV)",
-              "value": 4861,
-              "display": "+4,861",
-              "color": "#F87171"
+              "label": "Riichi (GoodWait | High | T9-12)",
+              "value": 54.22,
+              "display": "54.2%",
+              "color": "#64748B"
             }
           ]
         }
       ],
-      "footnote": "Contrast: on BadWait | High (kanchan/penchan/shanpon Mangan), Riichi still edges Dama EV (+2,659 vs +2,567 in Houou T9-12)."
+      "footnote": "Houou 7d/8d GoodWait | High (T9-12): Dama 64.4% win (+6,553 EV, 13.17% 4th) vs Riichi 51.7% (+6,371 EV, 23.14% 4th)."
     },
-    "controls": "docs/new_discovery_2022_2026.json HE_2 (GoodWait | High): uncontested closed 4+ han good-wait (ryanmen/6+ outs) tenpai; Jade reports non-final EV.",
-    "table_rule": "With an uncontested 4+ han Mangan/Haneman good wait (ryanmen/6+ outs), stay Dama across T5-8, T9-12, and T13+ to capture ~9-10 pp more wins without paying 1,000 pts.",
-    "caveat": "Wait shape reverses the verdict: on BadWait | High (kanchan/penchan/shanpon Mangan), Riichi still outperforms Dama EV in Houou (+3,741 vs +3,561 at T5-8; +2,659 vs +2,567 at T9-12), though Dama preserves lower 4th risk.",
-    "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate."
+    "controls": "HE_2 (Houou 7d/8d, Throne, Jade 2022-2026) uncontested closed 4+ han good waits at Turns 9-12.",
+    "table_rule": "With an uncontested 4+ han Mangan/Haneman good wait (ryanmen/6+ outs) at T9-12 or T13+, stay Dama to capture +12.7 pp more wins, +182 EV, and nearly half the 4th-place risk.",
+    "caveat": "Wait shape reverses the verdict early: on BadWait | High (kanchan/penchan/shanpon Mangan), Riichi outperforms Dama EV in Houou at T5-8 (+5,391 vs +4,984 EV) and T9-12 (+3,804 vs +3,706 EV), before flipping back to Dama at T13+ (+2,668 vs +2,523 EV)."
   },
   "cheatsheet": {
-    "rule": "Uncontested 4+ han Mangan/Haneman good wait: stay Dama (+9.6 pp win, +685 EV at T9-12).",
-    "metric": "+5,262 vs +4,577 EV (Houou)"
+    "rule": "Uncontested 4+ han Mangan/Haneman good wait (T9-12): stay Dama (+12.7 pp win, +6,553 vs +6,371 EV, 13.17% vs 23.14% 4th).",
+    "metric": "64.4% vs 51.7% win (T9-12 Houou 7d/8d)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -877,6 +861,7 @@
       ]
     },
     "legacy_id": "WWYD-99",
-    "legacy_file": "q99_uncontested_mangan_goodwait_dama.json"
+    "legacy_file": "q99_uncontested_mangan_goodwait_dama.json",
+    "log_url": "https://tenhou.net/0/?log=2025010401gm-00a9-0000-bdc9edac&tw=0&ts=0"
   }
 }

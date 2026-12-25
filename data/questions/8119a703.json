@@ -4,7 +4,7 @@
   "meta": {
     "title": "Suited Ryanmen 3p-6p Beats Middle Suited Shanpon 5p/4s",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories (Two Suited Pairs vs Ryanmen) & Discovery [C1]/[C4]",
+    "finding_ref": "standard-theories:suitedShanRyan",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_ryanmen_vs_suited_shanpon",
     "difficulty": "medium"
@@ -16,7 +16,7 @@
     "date": "2022-01-03",
     "round_index": 9,
     "event_index": 96,
-    "log_url": "https://tenhou.net/0/?log=2022010308gm-00a9-0000-b91596bc"
+    "log_url": "https://tenhou.net/0/?log=2022010308gm-00a9-0000-b91596bc&tw=3&ts=9"
   },
   "board": {
     "header": {
@@ -545,7 +545,7 @@
       "target": "player",
       "tag": "TENPAI: SHANPON VS RYANMEN"
     },
-    "guided_hint": "With no honors in either wait, compare 3p-6p ryanmen against 5p/4s suited shanpon at Turn 13.",
+    "guided_hint": "With no honors in either candidate wait, compare a wide ryanmen against a suited shanpon.",
     "options": [
       {
         "id": "A",
@@ -570,7 +570,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut 2p for 4-live 3p-6p ryanmen",
-    "verdict_sub": "Honor shanpons beat depleted ryanmen, yet pure suited shanpons do not. In Standard Theories (Two Suited Pairs vs Ryanmen), two suited pairs lose across all 3 rooms (40.31% vs 40.37% Houou, 41.45% vs 42.14% Throne, 41.46% vs 43.82% Jade). At Turn 12+ ([C1] vs [C4]), 4-live 3-6 ryanmen (31.3%, +1,292 EV) also beats 4-live 3-7 suited shanpon (27.8%, +1,011 EV). Cutting 2p (Option A) keeps 3p-6p cleanly.",
+    "verdict_sub": "Honor shanpons beat depleted ryanmen, yet pure suited shanpons do not. In Standard Theories (Two Suited Pairs vs Ryanmen), two suited pairs trail across all 3 rooms (40.31% vs 40.37% Houou, 41.45% vs 42.14% Throne, 41.46% vs 43.82% Jade). At Turn 12+ ([C1] vs [C4]), 4-5 live 3-6/4-7 ryanmen also beats 4-live 3-7 suited shanpon in every room (32.7% +1,767 EV vs 28.9% +1,368 EV Houou; 32.7% vs 29.5% Throne; 34.2% vs 29.8% Jade). Cutting 2p (Option A) keeps 3p-6p cleanly.",
     "trap_label": "Option B cuts 4p and breaks 3p-6p ryanmen for a middle 5p/4s suited shanpon that trails at Turn 12+",
     "spotlights": [
       {
@@ -605,7 +605,7 @@
         "headline": "40.37% vs 40.31%",
         "delta": "+0.06 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 41,469 vs 214,709 (T12+ [C1]/[C4]: 31.3% vs 27.8%)"
+        "sub": "2022-25: n = 41,469 vs 214,709 (T12+ [C1]/[C4]: 32.7% 4-5 live 3-6/4-7 vs 28.9% 4-live 3-7 shanpon)"
       },
       {
         "room": "MahjongSoul Throne",
@@ -717,12 +717,12 @@
     },
     "controls": "Matched exact unseen copies at each end (1-4 unseen), turn, wall remaining, seat, rank, dora, and open opponents across 2022-2025 (with suited-only shanpon).",
     "table_rule": "Do not give up a live 4-out ryanmen for a pure suited shanpon with no honor pair (especially 3-7 pairs late).",
-    "caveat": "Shanpon only beats a 1-4 out ryanmen when holding a live honor pair or when the ryanmen has one dead end.",
+    "caveat": "Shanpon only beats a 1-4 out ryanmen when holding a live honor pair or when the ryanmen has one dead end. Note: Standard Theories suited shanpon vs ryanmen 2022-25 Houou (-0.06 pp [-0.63, +0.52]) and 2026 Houou/Jade CI cross zero when turn stage is pooled; in Turn 12+ ([C1] 4-5 live 3-6/4-7 vs [C4] 4-live Both 3-7), ryanmen leads across all 3 rooms: Houou 32.7% (+1,767 EV) vs 28.9% (+1,368 EV), Throne 32.7% (+1,719 EV) vs 29.5% (+1,495 EV), and Jade 34.2% (nf +1,803 EV) vs 29.8% (nf +1,429 EV).",
     "provenance": "Standard Theories (2022-2025 Two Suited Pairs vs Ryanmen) & Discovery [C1]/[C4]."
   },
   "cheatsheet": {
     "rule": "With suited-only pairs, keep a 4-out live ryanmen over a middle suited shanpon.",
-    "metric": "43.82% vs 41.46% Jade (+2.36 pp; T12+ 31.3% vs 27.8%)"
+    "metric": "43.82% vs 41.46% Jade (+2.36 pp; T12+ Houou 32.7% vs 28.9%)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -873,6 +873,7 @@
       ]
     },
     "legacy_id": "WWYD-413",
-    "legacy_file": "q413_shanpon_suited_4live_vs_ryanmen.json"
+    "legacy_file": "q413_shanpon_suited_4live_vs_ryanmen.json",
+    "log_url": "https://tenhou.net/0/?log=2022010308gm-00a9-0000-b91596bc&tw=3&ts=9"
   }
 }

@@ -8,12 +8,12 @@
     "date": "2026-11-02",
     "round_index": 1,
     "event_index": 62,
-    "log_url": "https://tenhou.net/0/?log=2026110222gm-00a9-0000-20d93860"
+    "log_url": "https://tenhou.net/0/?log=2026110222gm-00a9-0000-20d93860&tw=0&ts=1"
   },
   "meta": {
     "title": "Cut 3p Over South for Closed Honitsu",
     "category": "UKEIRE SACRIFICE · HONITSU",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (Flush Shift)",
+    "finding_ref": "sideways_ukeire:by_group/honitsu",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_honitsu_yakuhai_pair",
     "difficulty": "medium",
@@ -417,14 +417,14 @@
   "question": {
     "brief": [
       "East 2, Turn 8 (38 live left). Holding 35p, 12345566778s, South (drawn South; Dora 8m).",
-      "At 1-shanten with 0 opponent Riichis, you are #4 (21,100 pts).",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #4 (21,100 pts).",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Count how many tiles already share one suit plus honors for a flush jump.",
+    "guided_hint": "Check whether keeping the flush blocks together yields more value than raw mixed-suit ukeire.",
     "options": [
       {
         "id": "A",
@@ -458,7 +458,7 @@
   "reveal": {
     "recommended_option": "C",
     "verdict_headline": "C: Cut 3p (13 live ukeire) for Honitsu shift",
-    "verdict_sub": "Option A (cut South) holds 30 live ukeire (+17 outs) but breaks the flush (11 tiles in one suit plus honors left) for a much smaller hand. Option C (cut 3p) stays 1-shanten with 13 live ukeire and keeps 12 tiles in one suit plus honors built for Honitsu (+3 han closed / +2 open). Option B (cut 4s, 10 live ukeire) also stays 1-shanten but does not match Option C's value and wait-quality edge.",
+    "verdict_sub": "Option A (cut South) holds 30 live ukeire (+17 outs) but breaks the flush (11 tiles in one suit plus honors left) for a much smaller hand. Option C (cut 3p) stays 1-shanten with 13 live ukeire and keeps 12 tiles in one suit plus honors built for Honitsu (+3 han closed / +2 open). Option B (cut 4s, 10 live ukeire) drops ukeire (10 vs 13), with fewer good waits (0 vs 6) and Ittsu draws (0 vs 8).",
     "trap_label": "Option A chases 30 raw ukeire instead of keeping 12 tiles in one suit plus honors",
     "spotlights": [
       {
@@ -479,140 +479,123 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "4s",
-        "title": "Option B: alternative cut (10 live ukeire)",
-        "body": "Cutting 4s stays 1-shanten without matching Option C's primary upgrade."
+        "title": "Option B: cut 4s (10 ukeire)",
+        "body": "Cutting 4s drops ukeire (10 vs 13), with fewer good waits (0 vs 6) and Ittsu draws (0 vs 8)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 3p. Player (North) won by Ron on 9s from Toimen (South) (9 han / 30 fu, 16,000 pts [Pinfu, Ittsu, Chinitsu]).",
     "speaker_notes": "Option A (cut South) holds 30 live ukeire (+17 outs) but breaks the flush (11 tiles in one suit plus honors left) for a much smaller hand. Option C (cut 3p) stays 1-shanten with 13 live ukeire and keeps 12 tiles in one suit plus honors built for Honitsu (+3 han closed / +2 open). Option B (cut 4s, 10 live ukeire) also stays 1-shanten but does not match Option C's value and wait-quality edge.",
     "stat_preview": {
-      "headline": "31.19% vs 27.08% Houou",
-      "sub": "Flush (Honitsu/Chinitsu) Shift win rate (avg win 9,678 pts)"
+      "headline": "Houou 28.14% vs 24.45%",
+      "sub": "Flush shift win rate & net EV vs matched max-ukeire control"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: Flush (Honitsu/Chinitsu) Shift vs Max-Ukeire 1-Shanten",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "31.19% vs 27.08%",
-        "delta": "+4.11 pp",
+        "headline": "28.14% vs 24.45%",
+        "delta": "+3.69 pp",
         "delta_good": true,
-        "sub": "8d-10d: n = 497 vs 50,639 (avg 9,678 pts)"
+        "sub": "n=1,212 | EV +1269 vs +348 | 4th 21.04%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "29.07% vs 26.80%",
-        "delta": "+2.27 pp",
+        "headline": "29.61% vs 24.58%",
+        "delta": "+5.03 pp",
         "delta_good": true,
-        "sub": "Throne: n = 375 vs 35,224 (net +1499 pts)"
+        "sub": "n=1,145 | EV +1602 vs +368"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "29.15% vs 27.36%",
-        "delta": "+1.79 pp",
+        "headline": "32.68% vs 24.55%",
+        "delta": "+8.13 pp",
         "delta_good": true,
-        "sub": "Jade: n = 621 vs 48,580"
+        "sub": "n=1,386 | +1667 vs +320 non-final EV"
       }
     ],
     "svg": {
-      "title": "1-Shanten Win Rate: Flush (Honitsu/Chinitsu) Shift vs Max-Ukeire Baseline (%)",
-      "x_max": 40,
-      "x_ticks": [
-        0,
-        10,
-        20,
-        30,
-        40
-      ],
+      "title": "1-Shanten Win Rate: Flush Shift vs Max-Ukeire Matched Control (%)",
       "unit": "%",
-      "legend": [
-        {
-          "label": "Flush (Honitsu/Chinitsu) Shift",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "x_max": 40,
       "groups": [
         {
           "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 497 vs 50,639 | avg +1926 vs +801 pts",
+          "subtitle": "n = 1,212 vs 138,869 | CI [25.68, 30.73]",
           "rows": [
             {
               "label": "Flush (Honitsu/Chinitsu) Shift",
-              "value": 31.19,
-              "display": "31.19%",
+              "value": 28.14,
+              "display": "28.14%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+4.11 pp",
+              "tag": "+3.69 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.08,
-              "display": "27.08%",
+              "label": "Max-ukeire matched",
+              "value": 24.45,
+              "display": "24.45%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 375 vs 35,224 | avg +1499 vs +718 pts",
+          "subtitle": "n = 1,145 vs 118,798 | CI [27.03, 32.32]",
           "rows": [
             {
               "label": "Flush (Honitsu/Chinitsu) Shift",
-              "value": 29.07,
-              "display": "29.07%",
+              "value": 29.61,
+              "display": "29.61%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+2.27 pp",
+              "tag": "+5.03 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 26.8,
-              "display": "26.80%",
+              "label": "Max-ukeire matched",
+              "value": 24.58,
+              "display": "24.58%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 621 vs 48,580",
+          "subtitle": "n = 1,386 vs 115,063 | CI [30.27, 35.2]",
           "rows": [
             {
               "label": "Flush (Honitsu/Chinitsu) Shift",
-              "value": 29.15,
-              "display": "29.15%",
+              "value": 32.68,
+              "display": "32.68%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+1.79 pp",
+              "tag": "+8.13 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.36,
-              "display": "27.36%",
+              "label": "Max-ukeire matched",
+              "value": 24.55,
+              "display": "24.55%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; sideways 1-shanten cuts losing >= 4 live outs vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "Switch to closed Honitsu or Chinitsu at 1-shanten when 11+ same-suit or honor tiles stay together with strong live ukeire.",
-    "caveat": "Houou 8d-10d flush hands won 9,678 pts on avg (+3,484 pts over baseline), with 13.68% deal-in rate; avoid switching late if live ukeire drops below 10 outs.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Houou 8d-10d flush hands avg 8,546 win pts (vs 7,035 baseline) with +1,269 [945, 1594] EV (DI 13.86%, 4th 21.04%); avoid shifting late if ukeire drops under 10 outs. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "Switch to closed Honitsu at 1-shanten when 11+ tiles stay in one suit plus honors with >= 10 live ukeire.",
@@ -799,6 +782,7 @@
         "D(S1:5p_)",
         "T(S2:7m)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026110222gm-00a9-0000-20d93860&tw=0&ts=1"
   }
 }

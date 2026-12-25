@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "4 Honba (+1,200) & 0-Yaku on 1p: Declare Riichi Cutting 5p Over 3p Shanpon",
     "category": "RIICHI VS DAMA · KYOTAKU & HONBA FLIP",
-    "finding_ref": "HE_2 (GoodWait | Low +2,639 EV + 4+ Honba Bonus)",
+    "finding_ref": "new_discovery:HE_2|GoodWait|Low|T9-12",
     "stat_family": "rd_kyotaku_honba_riichi_flip",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 4,
     "event_index": 78,
-    "log_url": "https://tenhou.net/0/?log=2022010202gm-00a9-0000-e31eaadf"
+    "log_url": "https://tenhou.net/0/?log=2022010202gm-00a9-0000-e31eaadf&tw=0&ts=4",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -481,7 +482,7 @@
       "target": "player",
       "tag": "4 HONBA (+1,200) · 41,900 LEAD · 1p/4p 6-LIVE RIICHI"
     },
-    "guided_hint": "Check what happens if 1p discards appear in Dama (0 Ron yaku, furiten) and how 4 honba (+1,200) boosts Riichi payoff in East 2.",
+    "guided_hint": "Check what happens if the no-yaku side of your wait is discarded in Dama (0 Ron yaku, furiten) and how 4 honba (+1,200) boosts Riichi payoff in East 2.",
     "options": [
       {
         "id": "A",
@@ -522,52 +523,52 @@
         "seat": "player",
         "player_tile": "5p",
         "title": "Cut 5p (Keep 2p-3p-3p-4p) for 6-Live 1p/4p",
-        "body": "Cutting 5p leaves 2p-2p-3p-3p-4p (Wait 1p/4p, 3+3 = 6 live). In Option B, 1p has 0 Ron yaku so passing on 1p makes you furiten. Option C drops to a 4-live shanpon."
+        "body": "Cutting 5p leaves 2p-2p-3p-3p-4p (Wait 1p/4p, 3+3 = 6 live). In Option B, 1p has 0 Ron yaku so passing on 1p makes Player furiten. Option C drops to a 4-live shanpon."
       },
       {
         "pin": 2,
         "seat": "center",
-        "title": "4 Honba (+1,200) Lifts East 2 Riichi EV Even at 41,900",
-        "body": "At Turn 10 in East 2 with 4 honba (+1,200 bonus), GoodWait | Low Riichi adds +1,069 EV at T9-12 (+1,932 vs +863) plus +1,200 honba on any 1p/4p win."
+        "title": "Houou 7d/8d T9-12 Base +1,315 EV Plus Table Bonus",
+        "body": "In Houou 7d/8d GoodWait | Low (T9-12), Riichi earns +2,064 vs +749 EV (Throne +2,104 vs +855; Jade +2,246 vs +914 nf EV), and 4 Honba (+1,200) raises payoff even further."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player declared Riichi cutting 5p on Turn 10 and reached Exhaustive Draw tenpai (+1,500), keeping 1st at 43,400.",
     "stat_preview": {
-      "headline": "Houou GoodWait | Low (T9-12): +2,017 Base EV (Riichi) vs +820 (Dama) + 1,200 Honba",
-      "sub": "4+ Honba / 2+ Kyotaku boost win upside across Houou, Throne, and Jade"
+      "headline": "+2,064 vs +749 EV",
+      "note": "Houou 7d/8d GoodWait | Low (T9-12): +2,064 vs +749 EV plus 4 Honba (+1,200)."
     }
   },
   "chart": {
     "slide_title": "2+ Kyotaku / 4+ Honba Bonus: Free +2,000+ Table Bonus Lifts Riichi EV",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "+2,017 vs +820 EV",
-        "delta": "+1,197 EV (52.6% vs 53.5% win)",
+        "headline": "+2,064 vs +749 EV",
+        "delta": "+1,315 EV (52.6% vs 53.5% win)",
         "delta_good": true,
-        "sub": "Riichi n=313,880 · Dama n=191,914 (4th: 24.2% vs 11.5%)"
+        "sub": "Riichi n=444,259 · Dama n=106,090 (4th: 23.72% vs 11.96%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+2,051 vs +899 EV",
-        "delta": "+1,151 EV (53.7% vs 54.2% win)",
+        "headline": "+2,104 vs +855 EV",
+        "delta": "+1,249 EV (53.7% vs 54.2% win)",
         "delta_good": true,
-        "sub": "Riichi n=308,066 · Dama n=191,729 (4th: 23.6% vs 13.2%)"
+        "sub": "Riichi n=433,752 · Dama n=108,777 (4th: 23.04% vs 13.70%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+2,200 vs +952 EV",
-        "delta": "+1,249 non-final EV (55.4% vs 55.1% win)",
+        "headline": "+2,246 vs +914 EV",
+        "delta": "+1,332 nf EV (55.4% vs 55.0% win)",
         "delta_good": true,
-        "sub": "Riichi n=1,382,172 · Dama n=763,357 (non-final rounds)"
+        "sub": "Riichi n=1,936,296 · Dama n=441,465 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Uncontested GoodWait | Low Expected Value (pts) Before Adding 2+ Kyotaku Bonus",
+      "title": "Uncontested GoodWait | Low (T9-12) Round EV (pts): Riichi vs. Dama",
       "x_max": 3000,
       "x_ticks": [
         0,
@@ -588,73 +589,79 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Riichi n=313,880 · Dama n=191,914)",
-          "subtitle": "Win rate 52.6% Riichi vs 53.5% Dama · 4th 24.2% vs 11.5%",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=444,259 · Dama n=106,090)",
+          "subtitle": "Win rate 52.6% Riichi vs 53.5% Dama · 4th 23.72% vs 11.96%",
           "rows": [
             {
               "label": "Riichi (GoodWait | Low | T9-12)",
-              "value": 2017,
-              "display": "+2,017",
+              "value": 2064,
+              "display": "+2,064",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+1,197 EV",
+              "tag": "+1,315 EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (GoodWait | Low | T9-12)",
-              "value": 820,
-              "display": "+820",
-              "color": "#64748B"
+              "value": 749,
+              "display": "+749",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Riichi n=308,066 · Dama n=191,729)",
-          "subtitle": "Win rate 53.7% Riichi vs 54.2% Dama · 4th 23.6% vs 13.2%",
+          "title": "MahjongSoul / Throne (Riichi n=433,752 · Dama n=108,777)",
+          "subtitle": "Win rate 53.7% Riichi vs 54.2% Dama · 4th 23.04% vs 13.70%",
           "rows": [
             {
               "label": "Riichi (GoodWait | Low | T9-12)",
-              "value": 2051,
-              "display": "+2,051",
+              "value": 2104,
+              "display": "+2,104",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+1,152 EV",
+              "tag": "+1,249 EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (GoodWait | Low | T9-12)",
-              "value": 899,
-              "display": "+899",
-              "color": "#64748B"
+              "value": 855,
+              "display": "+855",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Riichi n=1,382,172 · Dama n=763,357)",
-          "subtitle": "Win rate 55.4% Riichi vs 55.1% Dama (non-final EV)",
+          "title": "MahjongSoul / Jade (Riichi n=1,936,296 · Dama n=441,465)",
+          "subtitle": "Win rate 55.4% Riichi vs 55.0% Dama (non-final EV only)",
           "rows": [
             {
               "label": "Riichi (GoodWait | Low | T9-12)",
-              "value": 2200,
-              "display": "+2,200",
+              "value": 2246,
+              "display": "+2,246",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+1,248 EV",
+              "tag": "+1,332 nf EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (GoodWait | Low | T9-12)",
-              "value": 952,
-              "display": "+952",
-              "color": "#64748B"
+              "value": 914,
+              "display": "+914",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Baseline GoodWait | Low Riichi already beats Dama by +1,422 EV; adding 2+ Kyotaku (+2,000+) raises win payoff without adding deal-in loss."
+      "footnote": "Houou 7d/8d GoodWait | Low (T9-12) Riichi beats Dama by +1,315 EV (+2,064 vs +749); table 4 Honba (+1,200) adds direct win payoff."
     },
     "controls": "docs/new_discovery_2022_2026.json HE_2 (GoodWait | Low, 2022-2026) & Kyotaku/Honba EV thresholds.",
     "table_rule": "When 2+ Kyotaku (+2,000+) or 4+ Honba sit on the table, declare Riichi with a good wait: table sticks boost win payoff directly without raising deal-in loss.",
@@ -663,7 +670,7 @@
   },
   "cheatsheet": {
     "rule": "2+ Kyotaku (+2,000+) or 4+ Honba: declare Riichi on good waits (table bonus with zero extra deal-in risk).",
-    "metric": "+2,639 Base EV + 2,000+ Sticks"
+    "metric": "+2,064 vs +749 EV (T9-12) + 1,200 Honba"
   },
   "author_notes": {
     "actual_replay": {
@@ -696,6 +703,7 @@
       ]
     },
     "legacy_id": "WWYD-868",
-    "legacy_file": "q868_rd_kyotaku_honba_riichi_flip_4honba.json"
+    "legacy_file": "q868_rd_kyotaku_honba_riichi_flip_4honba.json",
+    "log_url": "https://tenhou.net/0/?log=2022010202gm-00a9-0000-e31eaadf&tw=0&ts=4"
   }
 }

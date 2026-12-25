@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "Aka 5p Chiitoi (T7): Cut Normal 6p to Keep 4,800 Dama & Upgrades",
     "category": "RIICHI VS DAMA · AKA 5 WAIT UPGRADE",
-    "finding_ref": "HE_2 (BadWait | Mid +1,634 -> GoodWait | Mid & Chiitoi Honor Shifts)",
+    "finding_ref": "standard-theories:honorChiitoi",
     "stat_family": "rd_aka5_dama_upgrade_keep",
     "difficulty": "medium",
     "difficulty_score": 42,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 6,
     "event_index": 48,
-    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-8d0f5620"
+    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-8d0f5620&tw=0&ts=6",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -387,7 +388,7 @@
       "target": "player",
       "tag": "DEALER T7 CHIITOI · KEEP AKA 5p (4,800) · WAIT FOR UPGRADES"
     },
-    "guided_hint": "Compare keeping aka 5p vs 6p (unseen copies and 4,800 vs 2,400 value), and weigh Dama flexibility vs Riichi on a middle 4/5/6 Chiitoi wait.",
+    "guided_hint": "Compare keeping the red five vs cutting it (unseen copies and 4,800 vs 2,400 value), and weigh Dama flexibility vs Riichi on a middle 4/5/6 Chiitoi wait.",
     "options": [
       {
         "id": "A",
@@ -420,7 +421,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 6p & Stay Dama",
-    "verdict_sub": "Cutting 6p keeps aka 5p (doubling 2,400 -> 4,800 and adding 1 live out over Option C), while staying Dama at Turn 7 lets you shift onto a live honor or Dora 7p instead of locking middle 5p in Option B.",
+    "verdict_sub": "Option A keeps 4,800 (Tanyao + Aka 5p) on a 3-live 5p tanki while staying free to shift onto a live honor (+9.0 pp Chiitoi win edge) or Dora 7p tanki and preserving fold safety. Option B locks middle 5p into Riichi early, while Option C cuts Aka 5p down to 2,400 on a 2-live 6p.",
     "trap_label": "B (Declare Riichi) locks a middle 5p Chiitoi at Turn 7; C (Cut 0p) gives up 2,400 pts and 1 out",
     "spotlights": [
       {
@@ -433,171 +434,144 @@
       {
         "pin": 2,
         "seat": "center",
-        "title": "Option B Gives Up 53.2% Honor Shift and Dora 7p Routes",
-        "body": "In Standard Theories, 78.5% of Houou Dealer hands stay Dama on 4/5/6 Chiitoi to shift onto live honors (53.2% win) or Dora 7p without locking in at Turn 7."
+        "title": "Chiitoi Shifts From Suited 5p Onto Live Honors (+9.0 pp)",
+        "body": "Chiitoi cannot upgrade to a ryanmen, so Dama gains via tanki shifts: honor Chiitoi wins 53.3% vs 44.2% suited (+9.0 pp Houou; 53.8% vs 45.0% Throne; 55.3% vs 44.8% Jade)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Dealer Player stayed Dama cutting 6p on Turn 7, which happened to deal into Kamicha Haku South Honitsu Dora (8,000); keeping aka 5p in Dama remains best at Turn 7.",
     "stat_preview": {
-      "headline": "Houou T5-8 Mid-Value: GoodWait Riichi +4,132 EV vs BadWait +2,214 EV",
-      "sub": "Keeping aka 5 and staying Dama preserves +1,918 to +2,498 EV ryanmen-upgrade upside"
+      "headline": "53.2% vs 44.2%",
+      "note": "Standard Theories (Honor Chiitoi): Honor tanki wins +9.0 pp more than suited tanki; Chiitoi allows tanki shifts rather than ryanmen upgrades."
     }
   },
   "chart": {
-    "slide_title": "Aka 5 & Shifting Kanchan (T5-8): Keeping Dama Value vs Locking Bad-Wait Riichi",
+    "slide_title": "Chiitoi Dama Flexibility: Shift Suited 5p Tanki Into Live Honors / Dora 7p",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "+1,634 vs +2,214 EV",
-        "delta": "-580 EV (49.0% vs 44.6% win)",
+        "headline": "53.2% vs 44.2%",
+        "delta": "+9.0 pp win rate on honor tanki",
         "delta_good": true,
-        "sub": "Riichi n=322,611 · Dama n=360,755 (4th: 24.9% vs 16.4%)"
+        "sub": "n=73,737 vs 108,591 (matched 63,835 vs 97,513)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+1,653 vs +2,292 EV",
-        "delta": "-639 EV (50.3% vs 44.9% win)",
+        "headline": "53.8% vs 45.0%",
+        "delta": "+8.8 pp win rate on honor tanki",
         "delta_good": true,
-        "sub": "Riichi n=294,857 · Dama n=391,103 (4th: 24.1% vs 17.9%)"
+        "sub": "n=77,991 vs 113,564 (matched 69,617 vs 104,165)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+1,607 vs +2,416 EV",
-        "delta": "-809 non-final EV (51.2% vs 44.9% win)",
+        "headline": "55.3% vs 44.8%",
+        "delta": "+10.5 pp win rate on honor tanki",
         "delta_good": true,
-        "sub": "Riichi n=1,208,177 · Dama n=1,817,264 (non-final rounds)"
+        "sub": "n=305,021 vs 472,898 (matched 291,873 vs 459,508)"
       }
     ],
     "svg": {
-      "title": "Uncontested BadWait | Mid (T5-8) vs GoodWait | Mid (T5-8) EV (pts)",
-      "x_max": 4800,
+      "title": "Chiitoi Win Rate by Tanki Tile (%): Honor vs. Suited Tile",
+      "x_max": 70,
       "x_ticks": [
         0,
-        1000,
-        2000,
-        3000,
-        4000
+        15,
+        30,
+        45,
+        60
       ],
-      "unit": " pts",
+      "unit": "%",
       "legend": [
         {
-          "label": "Stay Dama",
+          "label": "Honor Tanki (Chiitoi)",
           "color": "#14B8A6"
         },
         {
-          "label": "Declare Riichi",
-          "color": "#F87171"
+          "label": "Suited Tanki (Chiitoi)",
+          "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Riichi n=322,611 · Dama n=360,755)",
-          "subtitle": "Win rate 49.0% Riichi vs 44.6% Dama · 4th 24.9% vs 16.4%",
+          "title": "Tenhou / Houou (n=73,737 vs 108,591)",
+          "subtitle": "Matched 63,835 vs 97,513 hands",
           "rows": [
             {
-              "label": "Dama (BadWait | Mid | T5-8)",
-              "value": 1634,
-              "display": "+1,634",
+              "label": "Honor Tanki (Chiitoi)",
+              "value": 53.25,
+              "display": "53.2%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "-580 EV",
+              "tag": "+9.0 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Riichi (BadWait | Mid | T5-8)",
-              "value": 2214,
-              "display": "+2,214",
-              "color": "#F87171"
-            },
-            {
-              "label": "Riichi (GoodWait | Mid | T5-8)",
-              "value": 4132,
-              "display": "+4,132",
-              "color": "#34D399",
-              "bold": true,
-              "tag": "+2,498 vs Bad Dama",
-              "tag_color": "#34D399"
+              "label": "Suited Tanki (Chiitoi)",
+              "value": 44.21,
+              "display": "44.2%",
+              "color": "#64748B"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Riichi n=294,857 · Dama n=391,103)",
-          "subtitle": "Win rate 50.3% Riichi vs 44.9% Dama · 4th 24.1% vs 17.9%",
+          "title": "MahjongSoul / Throne (n=77,991 vs 113,564)",
+          "subtitle": "Matched 69,617 vs 104,165 hands",
           "rows": [
             {
-              "label": "Dama (BadWait | Mid | T5-8)",
-              "value": 1653,
-              "display": "+1,653",
+              "label": "Honor Tanki (Chiitoi)",
+              "value": 53.82,
+              "display": "53.8%",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "-639 EV",
+              "tag": "+8.8 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Riichi (BadWait | Mid | T5-8)",
-              "value": 2292,
-              "display": "+2,292",
-              "color": "#F87171"
-            },
-            {
-              "label": "Riichi (GoodWait | Mid | T5-8)",
-              "value": 4202,
-              "display": "+4,202",
-              "color": "#34D399",
-              "bold": true,
-              "tag": "+2,549 vs Bad Dama",
-              "tag_color": "#34D399"
+              "label": "Suited Tanki (Chiitoi)",
+              "value": 44.99,
+              "display": "45.0%",
+              "color": "#64748B"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Riichi n=1,208,177 · Dama n=1,817,264)",
-          "subtitle": "Win rate 51.2% Riichi vs 44.9% Dama (non-final EV)",
+          "title": "MahjongSoul / Jade (n=305,021 vs 472,898)",
+          "subtitle": "Matched 291,873 vs 459,508 hands",
           "rows": [
             {
-              "label": "Dama (BadWait | Mid | T5-8)",
-              "value": 1607,
-              "display": "+1,607",
+              "label": "Honor Tanki (Chiitoi)",
+              "value": 55.29,
+              "display": "55.3%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "-809 EV",
+              "tag": "+10.5 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Riichi (BadWait | Mid | T5-8)",
-              "value": 2416,
-              "display": "+2,416",
-              "color": "#F87171"
-            },
-            {
-              "label": "Riichi (GoodWait | Mid | T5-8)",
-              "value": 4280,
-              "display": "+4,280",
-              "color": "#34D399",
-              "bold": true,
-              "tag": "+2,673 vs Bad Dama",
-              "tag_color": "#34D399"
+              "label": "Suited Tanki (Chiitoi)",
+              "value": 44.79,
+              "display": "44.8%",
+              "color": "#64748B"
             }
           ]
         }
       ],
-      "footnote": "Upgrading a 5,200 BadWait (+1,634 Dama EV) into a GoodWait (+4,132 Riichi EV) adds +2,498 EV when live upgrade draws remain and you hold yaku + aka 5."
+      "footnote": "Standard Theories (Honor Chiitoi 2022-25): honor Chiitoi tanki beats suited tanki by +9.0 pp in Houou (+8.8 pp Throne, +10.5 pp Jade)."
     },
     "controls": "docs/new_discovery_2022_2026.json HE_2 (BadWait | Mid vs GoodWait | Mid, T5-8, 2022-2026): uncontested closed tenpai; Jade reports non-final EV.",
-    "table_rule": "When holding a 3,900-5,200 aka 5 bad wait with ryanmen or value upgrades, keep the aka 5 and stay Dama rather than locking a 3-live kanchan into Riichi.",
-    "caveat": "Once wait upgrades are gone or turns pass T9+ on a pure 1,300-2,600 bad wait, Riichi outperforms Dama.",
+    "table_rule": "With 4,800-8,000+ Chiitoi holding a suited middle tanki (like 5p), stay Dama to preserve fold safety and tanki shifts onto live honors (+9.0 pp win rate) or Dora 7p.",
+    "caveat": "Chiitoi has 7 pairs and cannot improve into a ryanmen; Dama gains by shifting off a 3-live suited 5p onto a 53.3% live honor or terminal tanki without locking in.",
     "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "3,900-5,200 aka 5 bad wait with ryanmen upgrades (T5-8): keep aka 5 and stay Dama for +2,498 EV upside.",
-    "metric": "+4,132 Good vs +2,214 Bad EV"
+    "rule": "4,800+ Chiitoi on a middle suited tanki: stay Dama to shift onto live honors (+9.0 pp win rate) or Dora tanki.",
+    "metric": "53.2% vs 44.2% honor tanki"
   },
   "author_notes": {
     "actual_replay": {
@@ -646,6 +620,7 @@
       ]
     },
     "legacy_id": "WWYD-865",
-    "legacy_file": "q865_rd_aka5_dama_upgrade_keep_chiitoi.json"
+    "legacy_file": "q865_rd_aka5_dama_upgrade_keep_chiitoi.json",
+    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-8d0f5620&tw=0&ts=6"
   }
 }

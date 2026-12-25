@@ -5,7 +5,7 @@
     "title": "Genbutsu on the Wait (Dama vs. Chase)",
     "category": "DAMA VS. CHASE RIICHI",
     "section": "Riichi vs Dama",
-    "finding_ref": "Finding 9",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "genbutsu_ryanmen_dama",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,8 @@
     "date": "2024-01-01",
     "round_index": 3,
     "event_index": 64,
-    "log_url": "https://tenhou.net/0/?log=2024010118gm-00a9-0000-cbabda28"
+    "log_url": "https://tenhou.net/0/?log=2024010118gm-00a9-0000-cbabda28&tw=0&ts=3",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -428,7 +429,7 @@
       "target": "shimocha",
       "tag": "DEALER RIICHI TILE IS *5p"
     },
-    "guided_hint": "Look at Dealer's sideways *5p: it is one end of your 5p–8p ryanmen. What will the other two folding players do with 5p if you stay Dama vs. declare Chase Riichi?",
+    "guided_hint": "Check how many copies of your waits appear in the Riichi opponent pond and whether Staying Dama wins safely from two seats.",
     "options": [
       {
         "id": "A",
@@ -685,6 +686,61 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-09",
-    "legacy_file": "q09_genbutsu_wait_dama.json"
+    "legacy_file": "q09_genbutsu_wait_dama.json",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "7s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        6200,
+        0,
+        0,
+        -5200
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "N",
+          "winner_role": "player",
+          "target_seat": 3,
+          "target_wind": "W",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "5p",
+          "winning_turn": 11,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 40,
+          "base_hand_points": 5200,
+          "actual_payment_received": 6200,
+          "deal_in_payment": 5200,
+          "yaku_names": [
+            "haku",
+            "dora",
+            "akadora"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:7s)",
+        "T(S1:1p)",
+        "D(S1:1p_)",
+        "T(S2:2s)",
+        "D(S2:1p)",
+        "T(S3:1s)",
+        "D(S3:W)",
+        "T(S0:2s)",
+        "D(S0:2s_)",
+        "T(S1:W)",
+        "D(S1:W_)",
+        "T(S2:E)"
+      ]
+    },
+    "log_url": "https://tenhou.net/0/?log=2024010118gm-00a9-0000-cbabda28&tw=0&ts=3"
   }
 }

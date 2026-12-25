@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 1m Over Pushing 2p",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H1 · Dealer Late-Turn Cutoff",
+    "finding_ref": "new_discovery:PF_H1",
     "stat_family": "pf_dealer_late_renchan_decay",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,8 @@
     "date": "2022-01-16",
     "round_index": 1,
     "event_index": 98,
-    "log_url": "https://tenhou.net/0/?log=2022011617gm-00a9-0000-b41d84fc"
+    "log_url": "https://tenhou.net/0/?log=2022011617gm-00a9-0000-b41d84fc&tw=1&ts=1",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -580,18 +581,27 @@
       },
       {
         "id": "B",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "2p",
-        "title": "Push 2p (tenpai 3p)",
-        "subtitle": "one-chance · safe vs kamicha · 4 live outs",
+        "title": "Chase Riichi cutting 2p (3p kanchan, 4 live)",
+        "subtitle": "One-chance, safe vs Kamicha (0 Ron yaku in Dama) · 21.8% DI vs 5.4% Fold",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "2p",
+        "title": "Cut 2p & Stay Dama (Tsumo-only, 0 Ron yaku)",
+        "subtitle": "0 Ron yaku on 3p kanchan · cannot win on Ron without Riichi",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 1m (1-shanten)",
-    "verdict_sub": "Option A (1m) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (2p) pushes one-chance for tenpai (3p).",
+    "verdict_sub": "Option A (1m) is genbutsu against Shimocha Ippatsu Riichi. Option B (Riichi on 2p) chases with a 0-Dora 3p kanchan at Turn 13 (21.8% deal-in rate in PF_H1 T13+); Option C (cut 2p) has 0 Ron yaku in Dama (Tsumo-only). Note PF_H1 T13+ adds all defender seats (while PF_H5 Dealer vs Child still warns against low-value Turn-13 bad waits).",
     "trap_label": "Option B (2p): one-chance · safe vs kamicha · 4 live outs",
     "spotlights": [
       {
@@ -613,7 +623,13 @@
         "seat": "player",
         "player_tile": "2p",
         "title": "Why Option B (2p) Loses EV",
-        "body": "Option B (2p) pushes one-chance for tenpai (3p)."
+        "body": "Option B (2p) pushes one-chance for tenpai (3p).",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "2p"
+          }
+        ]
       }
     ],
     "hidden_hands": [
@@ -771,7 +787,7 @@
     },
     "controls": "PF_H1 (2022-2026) Row-3 (Turn 13+) decisions on Low-Value Bad-Wait Tenpai vs 1 Riichi.",
     "table_rule": "Dealer 1.5x + renchan advantage drops in Row 3 (Turn 12+) as tsumo risk falls: fold low-value Dealer 1-shanten and cheap bad waits with safe genbutsu.",
-    "caveat": "In T13+ low-value bad-wait tenpai, Houou push deals in 15.1% (21.8% on Chase Riichi) vs 5.4% fold; Dealer edge drops in late Row 3.",
+    "caveat": "In T13+ low-value bad-wait tenpai, Houou push deals in 15.1% (21.8% on Chase Riichi) vs 5.4% fold; Dealer edge drops in late Row 3. Note: PF_H1 T13+ adds non-dealer and dealer defenders; even as East Dealer, a 0-Dora Turn-13 kanchan with no Dama yaku folds on genbutsu.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -956,6 +972,7 @@
       ]
     },
     "legacy_id": "WWYD-723",
-    "legacy_file": "q723_pf_dealer_row3_badwait_fold.json"
+    "legacy_file": "q723_pf_dealer_row3_badwait_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022011617gm-00a9-0000-b41d84fc&tw=1&ts=1"
   }
 }

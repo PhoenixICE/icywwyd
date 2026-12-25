@@ -6,7 +6,7 @@
     "title": "Haitei 1st (+13,200) vs. Dealer Riichi: Cut 1s",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Endgame Census (last-wall 1st vs. 2nd)",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "eg_haitei_1st_cushion_fold",
     "difficulty": "easy",
     "difficulty_score": 20,
@@ -19,7 +19,7 @@
     "date": "2022-11-23",
     "round_index": 7,
     "event_index": 140,
-    "log_url": "https://tenhou.net/0/?log=2022112321gm-00a9-0000-9822d0a4"
+    "log_url": "https://tenhou.net/0/?log=2022112321gm-00a9-0000-9822d0a4&tw=3&ts=7"
   },
   "board": {
     "header": {
@@ -719,43 +719,43 @@
         "is_trap": true
       },
       {
-        "id": "C",
         "action": "Dahai",
         "tile": "2s",
-        "title": "Discard 2s (Two-Seat Genbutsu)",
-        "subtitle": "Safe vs. Kamicha and Shimocha, not genbutsu vs. Toimen",
+        "title": "Discard 2s (0-Unseen Safe Fold)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks tenpai like A (1s)",
         "is_recommended": false,
-        "is_trap": false
+        "is_trap": true,
+        "id": "C"
       },
       {
-        "id": "D",
         "action": "Dahai",
         "tile": "3p",
-        "title": "Discard 3p (Two-Seat Genbutsu)",
-        "subtitle": "Safe vs. Kamicha and Shimocha, not genbutsu vs. Toimen",
+        "title": "Discard 3p (0-Unseen Safe Fold)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks tenpai like A (1s)",
         "is_recommended": false,
-        "is_trap": false
+        "is_trap": true,
+        "id": "D"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Discard 1s (All-Genbutsu Fold)",
     "verdict_sub": "Houou 1st-place rate drops -13.27 pp when 1st (+4,100+) pushes into 2nd at Haitei (n = 844).",
-    "trap_label": "Option B (6s): pushing non-genbutsu loses -13.27 pp 1st rate in Houou; C (2s) and D (3p) are not genbutsu to Toimen.",
+    "trap_label": "Option B (6s): pushing non-genbutsu tenpai loses -13.27 pp 1st rate in Houou; C (2s) and D (3p) are 0-unseen safe folds yet not full genbutsu like A (1s).",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 10,
         "title": "DEALER RIICHI 2ND (+13,200)",
-        "body": "Table cue at kamicha Riichi (#2) (30,500 pts vs. your 43,700 pts)."
+        "body": "Kamicha sits Riichi (2nd, 30,500 pts) against Player's 43,700 pts (1st place) in South 3."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "1s",
         "title": "Recommended A: Discard 1s (All-Genbutsu Fold)",
-        "body": "Option A (1s) is genbutsu against all three opponents and keeps your +10,200+ lead entering All-Last. Option B (6s) risks a direct-hit to 2nd Dealer Riichi; Options C (2s) and D (3p) skip Toimen safety."
+        "body": "Option A (1s) is genbutsu against all three opponents and keeps Player's +10,200+ lead entering All-Last. Option B (6s) risks a direct-hit to 2nd Dealer Riichi; Options C (2s) and D (3p) are 0-unseen safe folds yet skip Toimen/Shimocha pond safety."
       }
     ],
     "hidden_hands": [
@@ -809,7 +809,7 @@
     ],
     "svg": {
       "title": "1st-place rate change from pushing non-genbutsu vs. folding genbutsu (+4,100 lead, pp)",
-      "x_max": 20,
+      "x_max": 18,
       "x_ticks": [
         0,
         5,
@@ -835,7 +835,7 @@
           "rows": [
             {
               "label": "1st-place rate loss",
-              "value": 13.27,
+              "value": -13.27,
               "display": "-13.27 pp",
               "color": "#F43F5E",
               "bold": true,
@@ -855,7 +855,7 @@
           "rows": [
             {
               "label": "1st-place rate loss",
-              "value": 12.88,
+              "value": -12.88,
               "display": "-12.88 pp",
               "color": "#F43F5E",
               "bold": true,
@@ -875,7 +875,7 @@
           "rows": [
             {
               "label": "1st-place rate loss",
-              "value": 13.98,
+              "value": -13.98,
               "display": "-13.98 pp",
               "color": "#F43F5E",
               "bold": true,
@@ -890,7 +890,8 @@
           ]
         }
       ],
-      "footnote": "Source: Endgame Census (last-wall 1st vs. 2nd +4,100 lead, 2022–2026)."
+      "footnote": "Source: Endgame Census (last-wall 1st vs. 2nd +4,100 lead, 2022–2026).",
+      "x_min": -18
     },
     "controls": "1st place in South leading 2nd by 4,100+ at the final draw against 2nd in Riichi.",
     "table_rule": "With a 4,100+ cushion at Haitei against 2nd, fold genbutsu: max noten bappu is 3,000 and cannot lose 1st on draw.",
@@ -1074,6 +1075,7 @@
       ]
     },
     "legacy_id": "WWYD-603",
-    "legacy_file": "q603_haitei_1st_13200_cushion_all_genbutsu.json"
+    "legacy_file": "q603_haitei_1st_13200_cushion_all_genbutsu.json",
+    "log_url": "https://tenhou.net/0/?log=2022112321gm-00a9-0000-9822d0a4&tw=3&ts=7"
   }
 }

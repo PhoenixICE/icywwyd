@@ -4,7 +4,7 @@
   "meta": {
     "title": "Shanpon vs Dead-End Ryanmen (2,000 Sticks)",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories & Wait Selection",
+    "finding_ref": "standard-theories:ryanShanpon",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_shanpon_beats_ryanmen",
     "difficulty": "hard"
@@ -16,7 +16,7 @@
     "date": "2022-01-17",
     "round_index": 3,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022011722gm-00a9-0000-d21226c5"
+    "log_url": "https://tenhou.net/0/?log=2022011722gm-00a9-0000-d21226c5&tw=1&ts=3"
   },
   "board": {
     "header": {
@@ -458,7 +458,7 @@
       "target": "player",
       "tag": "TENPAI SHAPE & TABLE STICKS"
     },
-    "guided_hint": "Count unseen copies of 4p and 7p in ponds before trusting 4p-7p.",
+    "guided_hint": "Count remaining unseen copies on both ends of the ryanmen versus the shanpon pairs.",
     "options": [
       {
         "id": "A",
@@ -540,10 +540,10 @@
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "43.73% vs 40.35%",
-        "delta": "+3.38 pp",
+        "headline": "45.33% vs 42.00%",
+        "delta": "+3.33 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 1,972,953 vs 461,928"
+        "sub": "2022-25: n = 1,934,930 vs 441,375"
       }
     ],
     "svg": {
@@ -614,22 +614,22 @@
         },
         {
           "title": "MahjongSoul Jade (2022-25)",
-          "subtitle": "n = 1,972,953 vs 461,928",
+          "subtitle": "n = 1,934,930 vs 441,375",
           "rows": [
             {
               "label": "Shanpon",
-              "value": 43.73,
-              "display": "43.73%",
+              "value": 45.33,
+              "display": "45.33%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+3.38 pp",
+              "tag": "+3.33 pp",
               "tag_color": "#34D399"
             },
             {
               "label": "Ryanmen",
-              "value": 40.35,
-              "display": "40.35%",
+              "value": 42,
+              "display": "42.00%",
               "color": "#F43F5E"
             }
           ]
@@ -638,7 +638,7 @@
     },
     "controls": "Matched exact 1-4 unseen winning copies, turn, wall remaining, seat, rank, dora, and open opponents across 2022-2025.",
     "table_rule": "When a ryanmen drops to 4 or fewer outs and Pinfu is blocked, prefer a 3-4 out shanpon wait.",
-    "caveat": "If the ryanmen adds Pinfu (+1 han), the extra han can outweigh the win-rate gap.",
+    "caveat": "If the ryanmen adds Pinfu (+1 han), the extra han can outweigh the win-rate gap. In Standard Theories (both-ends-live vs one-end-dead ryanmen, 2-4 unseen copies), a one-end-dead ryanmen drops -10.64 pp vs both-ends-live in Tenhou Houou (26.99% vs 37.63%, 95% CI [9.60, 11.68], n = 77,386).",
     "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
@@ -813,6 +813,7 @@
       ]
     },
     "legacy_id": "WWYD-415",
-    "legacy_file": "q415_shanpon_3live_vs_dead_end_4live_ryanmen.json"
+    "legacy_file": "q415_shanpon_3live_vs_dead_end_4live_ryanmen.json",
+    "log_url": "https://tenhou.net/0/?log=2022011722gm-00a9-0000-d21226c5&tw=1&ts=3"
   }
 }

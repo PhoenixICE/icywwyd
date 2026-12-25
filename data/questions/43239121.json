@@ -1,0 +1,638 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "43239121",
+  "meta": {
+    "title": "Both Ends Live: 4m-7m Beats Dead-End Wait on 1p-4p",
+    "category": "OFFENSE",
+    "difficulty": "medium",
+    "stat_family": "ws_both_ends_live_ryanmen",
+    "section": "Wait Selection & Shape",
+    "finding_ref": "standard-theories:bothRyan"
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2023010612gm-00a9-0000-4499c15d",
+    "date": "2023-01-06",
+    "round_index": 5,
+    "player_seat": 1,
+    "event_index": 60,
+    "log_url": "https://tenhou.net/0/?log=2023010612gm-00a9-0000-4499c15d&tw=1&ts=5"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 4,
+      "round_label": "East 4",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 3,
+      "player_seat": 1,
+      "turn": 8,
+      "live_wall_remaining": 39,
+      "dora_indicators": [
+        "8p"
+      ],
+      "dora_tiles": [
+        "9p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 27800,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "1m",
+          "2m",
+          "3m",
+          "5m",
+          "5m",
+          "7m",
+          "6p",
+          "6p",
+          "9p",
+          "9p",
+          "4s",
+          "0s",
+          "6s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "6s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": true,
+        "dan_label": "9d",
+        "score": 20900,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "5m",
+          "1p",
+          "1p",
+          "2p",
+          "3p",
+          "0p",
+          "6p",
+          "7p",
+          "2s",
+          "3s",
+          "4s",
+          "4s"
+        ],
+        "drawn_tile": "4s",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "N",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 26900,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "4p",
+          "4p",
+          "8p",
+          "1s",
+          "2s",
+          "3s",
+          "5s",
+          "6s",
+          "7s",
+          "8s",
+          "9s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "F",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "5p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24400,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5p",
+          "7p",
+          "3s",
+          "5s",
+          "5s",
+          "7s",
+          "8s",
+          "E",
+          "S",
+          "W",
+          "W",
+          "N",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "2m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "1p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "C",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "8m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 8,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 4, Turn 8, 0 Honba. Player is South (4th place, 20,900 pts). Hand is 345m 1123067p 2344s.",
+      "Cutting 1p waits on 1s-4s (2 live 1s + 2 live 4s = 4 live), while cutting 4s waits on 1p-4p (0 live 1p + 4 live 4p = 4 live).",
+      "At equal 4 live outs and identical Riichi + Pinfu + aka 5p value, which Riichi discard wins more often?"
+    ],
+    "guided_focus": {
+      "target": "player",
+      "tag": "RYANMEN WAIT & POND CHECK"
+    },
+    "guided_hint": "Count unseen copies separately at both ends of each ryanmen wait across ponds and your hand.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "1p",
+        "is_recommended": true,
+        "is_trap": false,
+        "title": "Cut 1p & Riichi on 1s-4s",
+        "subtitle": "Both ends live: 1s (2 live) + 4s (2 live)"
+      },
+      {
+        "id": "B",
+        "action": "Reach",
+        "tile": "4s",
+        "is_recommended": false,
+        "is_trap": true,
+        "title": "Cut 4s & Riichi on 1p-4p",
+        "subtitle": "One end dead: 1p (0 live) + 4p (4 live)"
+      }
+    ]
+  },
+  "reveal": {
+    "recommended_option": "B",
+    "verdict_headline": "A: Cut 1p & Riichi for both-ends-live wait on 1s-4s",
+    "verdict_sub": "Both waits tie at 4 live outs with identical Riichi + Pinfu + aka 5p value. Option B leaves 1p completely dead (2 copies in Shimocha pond plus 11p in hand), leaving 1p-4p into a one-end-dead wait on 4p only ron target. Cutting 1p (Option A) keeps both 1s (2 live) and 4s (2 live) active: Standard Theories proves both-ends-live ryanmen beats one-end-dead ryanmen by +10.64 pp Houou (+11.29 pp Throne, +12.69 pp Jade).",
+    "trap_label": "Option B leaves 1p-4p one-end-dead (0 live 1p + 4 live 4p)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "1p",
+        "title": "Cut 1p for both-ends-live wait on 1s-4s",
+        "body": "2 live 1s and 2 live 4s stay live on both ends (+10.64 pp Houou at equal 2-4 unseen copies)."
+      },
+      {
+        "pin": 2,
+        "seat": "player",
+        "player_tile": "4s",
+        "title": "Option B leaves 1p dead (0 live)",
+        "body": "Holding 11p while Shimocha discarded two 1p tiles makes 1p-4p a one-end-dead wait on 4p only target."
+      },
+      {
+        "pin": 3,
+        "seat": "shimocha",
+        "pond_index": 4,
+        "title": "Two 1p discards leave 0 live 1p",
+        "body": "With two 1p copies in Shimocha pond and two in hand, zero 1p tiles remain live."
+      }
+    ],
+    "hidden_hands": [],
+    "outcome_text": "In the real game, Player declared Riichi discarding 1p on 1s-4s and reached Exhaustive Draw tenpai (+3,000 pts total gain after Riichi stick).",
+    "stat_preview": {
+      "headline": "37.63% vs 26.99% (+10.64 pp Houou)",
+      "sub": "Standard Theories (2-4 unseen)"
+    },
+    "speaker_notes": "A ryanmen with one dead end plays like a weak single wait and loses ron equity sharply."
+  },
+  "chart": {
+    "slide_title": "Empirical Proof: Both Ends Live vs One End Dead (Standard Theories)",
+    "kpis": [
+      {
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "37.63% vs 26.99%",
+        "delta": "+10.64 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 77,386 vs 11,169"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "39.81% vs 28.51%",
+        "delta": "+11.29 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 84,008 vs 12,864"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "41.33% vs 28.65%",
+        "delta": "+12.69 pp",
+        "delta_good": true,
+        "sub": "2022-25: n = 380,908 vs 58,662"
+      }
+    ],
+    "svg": {
+      "title": "Hand Win Rate at Equal 2-4 Unseen Copies (%)",
+      "x_max": 50,
+      "x_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Both ends live (2-4 unseen)",
+          "color": "#34D399"
+        },
+        {
+          "label": "One end dead (2-4 unseen)",
+          "color": "#F43F5E"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou Houou (2022-25)",
+          "subtitle": "n = 77,386 vs 11,169",
+          "rows": [
+            {
+              "label": "Both ends live",
+              "value": 37.63,
+              "display": "37.63%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+10.64 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "One end dead",
+              "value": 26.99,
+              "display": "26.99%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (2022-25)",
+          "subtitle": "n = 84,008 vs 12,864",
+          "rows": [
+            {
+              "label": "Both ends live",
+              "value": 39.81,
+              "display": "39.81%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+11.29 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "One end dead",
+              "value": 28.51,
+              "display": "28.51%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (2022-25)",
+          "subtitle": "n = 380,908 vs 58,662",
+          "rows": [
+            {
+              "label": "Both ends live",
+              "value": 41.33,
+              "display": "41.33%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+12.69 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "One end dead",
+              "value": 28.65,
+              "display": "28.65%",
+              "color": "#F43F5E"
+            }
+          ]
+        }
+      ]
+    },
+    "controls": "Matched exact total unseen copies (2-4), rank pair, turn, wall remaining, seat, rank, dora, and open opponents across 2022-2025.",
+    "table_rule": "Always prefer a both-sides live ryanmen over a ryanmen with one dead end.",
+    "caveat": "A one-end-dead ryanmen loses ron hits from that side and drops over 10 pp.",
+    "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
+  },
+  "cheatsheet": {
+    "rule": "Always prefer a both-sides live ryanmen over a one-end-dead ryanmen.",
+    "metric": "37.63% vs 26.99% Houou (+10.64 pp)"
+  },
+  "author_notes": {
+    "log_url": "https://tenhou.net/0/?log=2023010612gm-00a9-0000-4499c15d&tw=1&ts=5",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "1p",
+        "tsumogiri": false
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        -1000,
+        3000,
+        -1000,
+        -1000
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "Reach(S1)",
+        "D(S1:1p)",
+        "ReachAccepted(S1)",
+        "T(S2:7p)",
+        "D(S2:8p)",
+        "T(S3:E)",
+        "D(S3:S)",
+        "T(S0:S)",
+        "D(S0:7m)",
+        "T(S1:6s)",
+        "D(S1:6s_)",
+        "T(S2:9s)"
+      ]
+    }
+  }
+}

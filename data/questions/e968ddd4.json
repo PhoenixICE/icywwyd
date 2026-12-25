@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "The Two-Riichi Paradox",
     "category": "TWO-RIICHI · EV REVERSAL",
-    "finding_ref": "Finding 7",
+    "finding_ref": "replay-census:twoRiichi",
     "stat_family": "two_riichi_paradox",
     "difficulty": "hard",
     "difficulty_score": 80,
@@ -18,7 +18,7 @@
     "date": "2024-01-06",
     "round_index": 3,
     "event_index": 58,
-    "log_url": "https://tenhou.net/0/?log=2024010622gm-00a9-0000-610db2e0"
+    "log_url": "https://tenhou.net/0/?log=2024010622gm-00a9-0000-610db2e0&tw=0&ts=3"
   },
   "board": {
     "header": {
@@ -404,7 +404,7 @@
       "target": "center",
       "tag": "RIICHI #1 (DEALER) VS #2 (CHASE)"
     },
-    "guided_hint": "Both 3p and 3m are exact rank-3 single-genbutsu with equal visibility. Compare #1 (Dealer) vs. #2 (Non-Dealer chase with Ippatsu) on both hit rate and point cost.",
+    "guided_hint": "Both options are exact rank-3 single-genbutsu with equal visibility. Compare #1 (Dealer, no Ippatsu) against #2 (Ippatsu live).",
     "options": [
       {
         "id": "A",
@@ -478,8 +478,9 @@
     ],
     "outcome_text": "Player discarded 3p tsumogiri against #2 despite Ippatsu, avoiding Dealer's 3m–6m–9m wait. (Dealer later won by Tsumo on 3m for 10,600; Player avoided the deal-in).",
     "stat_preview": {
-      "headline": "Matched Hit Rate: #2 7.93% vs. #1 10.31% (−2.39 pp)",
-      "sub": "#1 Dealer Cost: 471 vs 746 pts (−275) · Reverses when #2 Dealer (+265)"
+      "headline": "#2 7.93% vs #1 10.31% (−2.39 pp · -275 pts (#1 Dealer))",
+      "sub": "n = 15,192 pairs · #2 Dealer reversal: +265 pts",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -657,6 +658,62 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-06",
-    "legacy_file": "q06_two_riichi_paradox.json"
+    "legacy_file": "q06_two_riichi_paradox.json",
+    "log_url": "https://tenhou.net/0/?log=2024010622gm-00a9-0000-610db2e0&tw=0&ts=3",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "3p",
+        "tsumogiri": true
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -2200,
+        10600,
+        -2200,
+        -2200
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "E",
+          "winner_role": "shimocha",
+          "target_seat": 1,
+          "target_wind": "E",
+          "target_role": "shimocha",
+          "is_ron": false,
+          "is_riichi": true,
+          "winning_tile": "3m",
+          "winning_turn": 18,
+          "winning_shape": "Ambiguous",
+          "han": 3,
+          "fu": 30,
+          "base_hand_points": 6000,
+          "actual_payment_received": 10600,
+          "yaku_names": [
+            "riichi",
+            "tsumo",
+            "tanyao"
+          ],
+          "ura_indicators": [
+            "9m"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S0:3p_)",
+        "T(S1:6s)",
+        "D(S1:6s_)",
+        "T(S2:F)",
+        "D(S2:F_)",
+        "T(S3:2s)",
+        "D(S3:6s)",
+        "T(S0:S)",
+        "D(S0:6s)",
+        "T(S1:5m)",
+        "D(S1:5m_)",
+        "T(S2:9p)"
+      ]
+    }
   }
 }

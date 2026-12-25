@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "2m Tenpai Push (4p-7p, 6 Live Outs)",
     "category": "PUSH / FOLD · MULTI-THREAT TENPAI",
-    "finding_ref": "PF_H5 · Multi-Threat 1 Riichi + 2 Melds",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_crossfire_1riichi_2meld_open",
     "difficulty": "hard",
     "difficulty_score": 82,
@@ -18,7 +18,8 @@
     "date": "2022-01-16",
     "round_index": 4,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022011617gm-00a9-0000-1f0ee740"
+    "log_url": "https://tenhou.net/0/?log=2022011617gm-00a9-0000-1f0ee740&tw=2&ts=4",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -482,14 +483,14 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (2 Dora, 6 live outs on 4p-7p) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (2 Dora, 6 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "2m",
         "title": "Push 2m (4p-7p)",
-        "subtitle": "one-chance · safe vs toimen · 6 live outs, 2 Dora",
+        "subtitle": "Genbutsu vs open 2-meld Toimen (6 live outs, 2 Dora on 4p-7p)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -507,7 +508,7 @@
         "action": "Dahai",
         "tile": "5m",
         "title": "Push 5m (4p-7p)",
-        "subtitle": "one-chance · 6 live outs, 2 Dora",
+        "subtitle": "Half-suji (3m one-chance) vs Kamicha, non-genbutsu vs Toimen",
         "is_recommended": false,
         "is_trap": false
       },
@@ -524,7 +525,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 2m (4p-7p)",
-    "verdict_sub": "Option A (2m) keeps 4p-7p (6 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (5m) leaves 4p-7p (one-chance); Option D (5p) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (2m) keeps 6-live 4p-7p (2 Dora) while cutting a tile that is genbutsu against 2-meld open Toimen (T9 2m). Option C (5m) is non-genbutsu into open Toimen and half-suji (three 3m visible) vs Kamicha; Options B (3m) and D (5p) fold +EV good-wait tenpai.",
     "trap_label": "Option B (3m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
@@ -556,7 +557,7 @@
           }
         ],
         "title": "Why Option B (3m), Option C (5m), Option D (5p) Lose EV",
-        "body": "Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (5m) leaves 4p-7p (one-chance); Option D (5p) drops tenpai to 1-shanten via genbutsu vs Riichi."
+        "body": "Option C (5m) deals in non-genbutsu into 2-meld open Toimen (whereas A 2m is genbutsu vs Toimen); Options B (3m) and D (5p) fold away good-wait tenpai."
       }
     ],
     "hidden_hands": [
@@ -915,6 +916,7 @@
       ]
     },
     "legacy_id": "WWYD-708",
-    "legacy_file": "q708_pf_multi_threat_mangan_ryanmen_push.json"
+    "legacy_file": "q708_pf_multi_threat_mangan_ryanmen_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022011617gm-00a9-0000-1f0ee740&tw=2&ts=4"
   }
 }

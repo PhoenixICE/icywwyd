@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Ura-Suji Split: 1 Rank Away Beats 4 Ranks Away (5s Over 8s)",
     "category": "URA-SUJI · 1 RANK VS 4 RANKS AWAY",
-    "finding_ref": "standard-theories.json · ura-suji 1 vs 4 ranks away",
+    "finding_ref": "standard-theories:ura|near|far",
     "stat_family": "dr_urasuji_near_vs_far",
     "difficulty": "hard",
     "difficulty_score": 75,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 3,
     "event_index": 54,
-    "log_url": "https://tenhou.net/0/?log=2022010118gm-00a9-0000-1b4b54c3"
+    "log_url": "https://tenhou.net/0/?log=2022010118gm-00a9-0000-1b4b54c3&tw=0&ts=3"
   },
   "board": {
     "header": {
@@ -394,7 +394,7 @@
       "target": "kamicha",
       "tag": "URA-SUJI FROM 4s: 1 VS 4 RANKS AWAY"
     },
-    "guided_hint": "Both 5s and 8s sit on the same ura-suji ryanmen, yet proximity to 4s blocks one end far more than the other.",
+    "guided_hint": "Both candidates sit on the same ura-suji ryanmen, yet proximity to the edge blocks one end more cleanly than the middle.",
     "options": [
       {
         "id": "A",
@@ -446,8 +446,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 9p and passed cleanly. Kamicha won by Tsumo on 1p for 4,000 pts (Riichi, Tsumo, Aka dora).",
     "stat_preview": {
-      "headline": "Ura-Suji: 1 Rank Away 8.01% vs 4 Ranks Away 11.37% (Houou)",
-      "sub": "-3.35 pp Houou (-2.55 pp Throne, -2.46 pp Jade)"
+      "headline": "8.01% vs 11.37% (-3.36 pp safer)",
+      "sub": "n = 13,831 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -575,7 +576,7 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "On any ura-suji pair (e.g. 2-5 after 1 or 6), cut the tile 1 rank from the tedashi rather than 4 ranks away.",
-    "caveat": "Compared to neither cut, 1 rank away is -2.09 pp safer than baseline (6.76% vs 8.86%), whereas 4 ranks away before Riichi rises +1.82 pp (11.37% vs 9.55%).",
+    "caveat": "Compared to neither cut, 1 rank away is -2.09 pp safer than baseline (6.76% vs 8.86%), whereas 4 ranks away before Riichi rises +1.82 pp (11.37% vs 9.55%). 2026 & CI caveat: baseline ura total-ron effect is small/negative (-0.68 pp Houou, includes zero in Throne/Jade 2026), though near vs far ura-suji rank splits hold inside ryanmen waits.",
     "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
   },
   "cheatsheet": {
@@ -764,6 +765,7 @@
       ]
     },
     "legacy_id": "WWYD-239",
-    "legacy_file": "q239_urasuji_1away_vs_4away_5s_vs_8s.json"
+    "legacy_file": "q239_urasuji_1away_vs_4away_5s_vs_8s.json",
+    "log_url": "https://tenhou.net/0/?log=2022010118gm-00a9-0000-1b4b54c3&tw=0&ts=3"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Avoid Dora 8p Gravity on Matched Safety",
     "category": "DEFENSE · DORA GRAVITY",
-    "finding_ref": "standard-theories.json (Dora & Dora Adjacent) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:dora|doraSoba",
     "stat_family": "def_dora_risk_gravity",
     "difficulty": "easy",
     "difficulty_score": 27,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 54,
-    "log_url": "https://tenhou.net/0/?log=2022010120gm-00a9-0000-0ef45b35"
+    "log_url": "https://tenhou.net/0/?log=2022010120gm-00a9-0000-0ef45b35&tw=2&ts=0"
   },
   "board": {
     "header": {
@@ -418,7 +418,7 @@
   "reveal": {
     "verdict_headline": "A: Discard 7s",
     "verdict_sub": "Non-dora 7s avoids both the +2.0 to +2.5 pp dora ron rise (7.92% vs 10.29%) and the extra dora han on deal-in.",
-    "trap_label": "B (8p): higher-risk choice compared with A (7s).",
+    "trap_label": "B (8p, Dora 8p): +2.0 to +2.4 pp Dora penalty vs non-Dora A (7s)",
     "spotlights": [
       {
         "pin": 1,
@@ -452,8 +452,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 7s. Player later won by Ron off Toimen (Chun / Honitsu / Aka dora, 7,700).",
     "stat_preview": {
-      "headline": "Houou Matched Risk: 10.29% (Dora) vs. 7.92% (Non-Dora)",
-      "sub": "+2.37 pp (n = 254,977) · Next to dora +1.02 pp (n = 254,503)"
+      "headline": "7.92% vs 10.29% (−2.37 pp (Non-Dora))",
+      "sub": "n = 254,977 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -774,6 +775,7 @@
       ]
     },
     "legacy_id": "WWYD-314",
-    "legacy_file": "q314_dora_risk_gravity.json"
+    "legacy_file": "q314_dora_risk_gravity.json",
+    "log_url": "https://tenhou.net/0/?log=2022010120gm-00a9-0000-0ef45b35&tw=2&ts=0"
   }
 }

@@ -3,13 +3,13 @@
   "id": "b7b8161b",
   "meta": {
     "section": "Calling & Kan",
-    "title": "South 2 (3rd, +1,000 Above 4th): Pass Slow South With Hatsu Already Closed",
+    "title": "South 3rd (+1,000 vs. 4th): Pon South for 2-Han Speed (-3.74 pp 4th)",
     "category": "CALLING · SOUTH PLACEMENT",
-    "finding_ref": "South close-3rd study (-3.74 pp avoid-4th)",
+    "finding_ref": "standard-theories:yakSouthThirdClose",
     "stat_family": "ck_yakuhai_south_placement",
     "difficulty": "hard",
     "difficulty_score": 86,
-    "difficulty_reason": "In tight 3rd place (+1,000 over 4th) holding a complete Hatsu triplet and 23m 34p 78s dora-4m shape, opening South shrinks the hand to 10 tiles for 1 extra han while costing 4th avoidance -3.74 pp.",
+    "difficulty_reason": "In tight 3rd place (+1,000 over 4th) holding a complete Hatsu triplet and 23m 34p 78s dora-4m shape, opening South adds +15.89 pp win rate, cuts 4th finishes by -3.74 pp, and gains +399 EV.",
     "placement_context": true
   },
   "source": {
@@ -19,7 +19,7 @@
     "date": "2026-11-30",
     "round_index": 5,
     "event_index": 33,
-    "log_url": "https://tenhou.net/0/?log=2026113022gm-00a9-0000-6b734ece"
+    "log_url": "https://tenhou.net/0/?log=2026113022gm-00a9-0000-6b734ece&tw=0&ts=5"
   },
   "board": {
     "header": {
@@ -322,9 +322,9 @@
   },
   "question": {
     "brief": [
-      "South 2, Turn 5 (53 live tiles left). Player (North, 3rd, 19,000) leads Toimen (4th, 18,000) by just 1,000 pts, trailing Kamicha (35,000) and Shimocha East Dealer (28,000).",
-      "Player holds 23m 346p 78s South-South North Hatsu-Hatsu-Hatsu (2-shanten, already has Hatsu triplet + dora 4m draw). Shimocha discarded South.",
-      "Opening Pon South leaves 10 tiles at 2-shanten just to add 1 han when closed Riichi Hatsu already pushes 5,200+ without losing fold safety. Pon South or Pass?"
+      "South 2, Turn 5 (53 live tiles left). You (North, 3rd, 19,000) lead Toimen (4th, 18,000) by just 1,000 pts, trailing Kamicha (35,000) and Shimocha East Dealer (28,000).",
+      "You hold 23m 346p 78s South-South North Hatsu-Hatsu-Hatsu (dora 4m). Shimocha just discarded South.",
+      "Passing keeps concealed Hatsu + Riichi upside, yet Pon South locks 2 han (South + Hatsu) at 1-shanten while reducing 4th-place finishes by -3.74 pp in South 3rd. Pon South or Pass?"
     ],
     "guided_focus": {
       "target": "player",
@@ -334,185 +334,189 @@
     "options": [
       {
         "id": "A",
-        "action": "Pass",
+        "action": "Pon",
         "tile": "S",
-        "title": "Pass South (keep closed Hatsu + 13 tiles)",
-        "subtitle": "Already has Hatsu yaku & 3 ryanmen; avoids cutting to 10 tiles (-3.7 pp 4th-avoid)",
+        "discard_tile": "N",
         "is_recommended": true,
-        "is_trap": false
+        "is_trap": false,
+        "title": "Pon South (cut North -> 2-shanten)",
+        "subtitle": "Locks 2 han South + Hatsu at 2-shanten (-3.74 pp 4th, +399 EV Houou)"
       },
       {
         "id": "B",
-        "action": "Pon",
+        "action": "Pass",
         "tile": "S",
-        "title": "Pon South (cut 6p or 2m)",
-        "subtitle": "Still 2-shanten with 10 tiles against East Dealer (-3.74 pp 4th avoidance)",
         "is_recommended": false,
         "is_trap": true,
-        "discard_tile": "6p"
+        "title": "Pass South (keep closed Hatsu + 13 tiles)",
+        "subtitle": "Holds concealed Riichi route, yet loses +15.9 pp win rate & speed vs. 4th"
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Pass South (Keep Closed Hatsu + 13-Tile Flexibility)",
-    "verdict_sub": "From 3rd place in South within 3,000 of 4th, calling a slow 2+ shanten yakuhai pair drops 4th-avoidance by -3.74 pp (Houou) and -3.86 pp (Throne).",
-    "trap_label": "Option B (Pon South): opens a hand that already has Hatsu triplet + three ryanmen (23m/34p/78s), staying 2-shanten with 3 fewer safe fold tiles.",
+    "verdict_headline": "A: Pon South, Discard North (2-Han 1-Shanten, -3.74 pp 4th)",
+    "verdict_sub": "From 3rd place in South within 3,000 of 4th, calling a yakuhai pair cuts 4th-place finishes by -3.74 pp in Houou (32.93% vs. 36.67%, +399 EV), -3.86 pp in Throne (+438 EV), and [-7.34, -1.39] pp in Jade (+551 nf EV).",
+    "trap_label": "Option B (Pass South): holds out for concealed Riichi + Hatsu on 23m/346p/78s, giving up +15.89 pp win rate and +399 EV when 4th sits 1,000 behind.",
     "spotlights": [
       {
         "pin": 1,
         "seat": "player",
-        "player_tile": "F",
-        "title": "Hatsu Triplet Already Guarantees Yaku",
-        "body": "Player does NOT need South for yaku; closed Hatsu + Riichi + dora 4m / Pinfu potential already rises to 5,200-8,000."
+        "player_tile": "S",
+        "title": "Pon South Locks 2 Han & 1-Shanten Speed",
+        "body": "With Hatsu already a triplet and 23m + 346p + 78s side blocks, Pon South moves straight to 2-han 1-shanten (3,900 with dora 4m)."
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "S",
-        "title": "Keep South Pair + North for 4th-Avoidance Defense",
-        "body": "With 4th place Toimen just 1,000 behind, keeping 13 tiles lets Player shift to fold if Kamicha/Dealer attack."
+        "player_tile": "N",
+        "title": "Cut Floating North Safely",
+        "body": "Discarding isolated guest North keeps 23m, 346p, and 78s intact with immediate tenpai draws."
       },
       {
         "pin": 3,
         "seat": "shimocha",
         "pond_index": 4,
-        "title": "Pon South Still Leaves 2-Shanten",
-        "body": "Calling South off Shimocha Dealer does not even advance shanten (still 2-shanten) while cutting away Riichi."
+        "title": "Tight 3rd (+1,000 vs. 4th) Favors Round Speed",
+        "body": "In matched tight-3rd South hands, calling Pon lifts win rate 37.53% vs. 21.64% and lowers 4th-place finish rate -3.74 pp (Houou)."
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "Player actually called Pon South, lost 3 safe tiles, and Kamicha won an 8,000 Tsumo on Turn 9 (dropping Player to 17,000 vs Toimen 16,000).",
+    "outcome_text": "In the real game, Player called Pon South and cut 6p before Kamicha won an 8,000 Tsumo on Turn 9; overall, tight-3rd Pon cuts 4th finishes by -3.74 pp (+399 EV Houou).",
     "stat_preview": {
-      "headline": "South 3rd Close (<=3,000 vs 4th): -3.74 / -3.86 pp 4th-Avoid",
-      "sub": "When yaku is already locked and Pon stays 2-shanten, Pass"
+      "headline": "South 3rd Close (<=3,000 vs 4th): -3.74 pp 4th (+399 EV Houou)",
+      "sub": "Houou +15.89 pp win, -3.74 pp 4th | Throne +438 EV, -3.86 pp | Jade +551 nf EV"
     }
   },
   "chart": {
-    "slide_title": "South Yakuhai Pon Flips From +7.1 pp 1st-Place Edge (Close Lead) to -2.5 pp (Wide Lead)",
+    "slide_title": "South Yakuhai Pon Gains +7.1 pp 1st (Close Lead) & Cuts 4th -3.74 pp (Close 3rd) vs. -2.5 pp (Wide 1st)",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "+7.08 vs -2.46 pp 1st",
-        "delta": "-3.74 pp avoid 4th (3rd)",
+        "headline": "-3.74 pp 4th",
+        "delta": "+399 EV (Close 3rd) · +7.08 / -2.46 pp 1st",
         "delta_good": true,
-        "sub": "Close 1st (n = 61,393/8,027), Wide 1st (n = 141,744/43,662), Close 3rd"
+        "sub": "Close 1st (n=61,393/8,027), Wide 1st (n=141,744/43,662), Close 3rd (n=77,536/8,918)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+7.29 vs -2.03 pp 1st",
-        "delta": "-3.86 pp avoid 4th (3rd)",
+        "headline": "-3.86 pp 4th",
+        "delta": "+438 EV (Close 3rd) · +7.29 / -2.03 pp 1st",
         "delta_good": true,
-        "sub": "Close 1st (n = 62,858/9,724), Wide 1st (n = 149,217/44,719), Close 3rd"
+        "sub": "Close 1st (n=62,858/9,724), Wide 1st (n=149,217/44,719), Close 3rd (n=75,326/14,011)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+2.4 to +11.7 pp 1st (Close)",
-        "delta": "-1.4 to -7.3 pp 4th (3rd)",
+        "headline": "-7.34..-1.39 pp 4th",
+        "delta": "+551 nf EV (Close 3rd) · Close 1st +2.44..+11.70 pp",
         "delta_good": true,
-        "sub": "Close 1st (n = 271,121/42,784), Wide 1st (n = 687,700/169,629) hold"
+        "sub": "Close 1st vs. Wide 1st (-5.18..+5.28 pp spans zero); Close 3rd (n=331,110/63,330)"
       }
     ],
     "svg": {
-      "title": "Placement Rate Change (pp): South Yakuhai Pon vs Pass (2022-25)",
-      "x_max": 10,
+      "title": "Placement Rate Change (pp): South Yakuhai Pon minus Pass (2022-25)",
+      "x_min": -8,
+      "x_max": 8,
       "x_ticks": [
         -6,
         -3,
         0,
         3,
-        6,
-        9
+        6
       ],
       "unit": " pp",
       "legend": [
         {
-          "label": "1st Close (<=3k lead): 1st Rate",
+          "label": "1st Close (<=3k): 1st% Gain",
           "color": "#34D399"
         },
         {
-          "label": "1st Wide (>=8k lead): 1st Rate",
+          "label": "1st Wide (>=8k): 1st% Loss",
           "color": "#F87171"
         },
         {
-          "label": "3rd Close (<=3k vs 4th): Avoid 4th Rate",
-          "color": "#F59E0B"
+          "label": "3rd Close (<=3k vs 4th): 4th% Reduction",
+          "color": "#38BDF8"
         }
       ],
       "groups": [
         {
           "title": "Tenhou / Houou",
-          "subtitle": "Close 1st gains +7.08 pp 1st; wide 1st loses -2.46 pp; 3rd close loses -3.74 pp 4th-avoid",
+          "subtitle": "Close 1st +7.08 pp 1st; Wide 1st -2.46 pp 1st; Close 3rd cuts 4th by -3.74 pp (+399 EV)",
           "rows": [
             {
-              "label": "1st Close (<=3k lead) -> 1st%",
+              "label": "1st Close (<=3k lead): 1st%",
               "value": 7.08,
-              "display": "+7.08 pp",
+              "display": "+7.08 pp 1st",
               "color": "#34D399",
-              "bold": true,
-              "highlight": true,
-              "tag": "CALL",
+              "bold": false,
+              "highlight": false,
+              "tag": "CALL FAST",
               "tag_color": "#34D399"
             },
             {
-              "label": "1st Wide (>=8k lead) -> 1st%",
+              "label": "1st Wide (>=8k lead): 1st%",
               "value": -2.46,
-              "display": "-2.46 pp",
+              "display": "-2.46 pp 1st",
               "color": "#F87171",
               "bold": true,
               "tag": "HOLD LEAD",
               "tag_color": "#F87171"
             },
             {
-              "label": "3rd Close (<=3k vs 4th) -> avoid 4th%",
+              "label": "3rd Close (<=3k vs 4th): 4th%",
               "value": -3.74,
-              "display": "-3.74 pp",
-              "color": "#F59E0B",
-              "tag": "PASS SLOW",
-              "tag_color": "#F59E0B"
+              "display": "-3.74 pp 4th",
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "PON CUTS 4TH",
+              "tag_color": "#34D399"
             }
           ]
         },
         {
           "title": "MahjongSoul / Throne",
-          "subtitle": "Same South placement thresholds across 2022-25",
+          "subtitle": "Close 1st +7.29 pp 1st; Wide 1st -2.03 pp 1st; Close 3rd cuts 4th by -3.86 pp (+438 EV)",
           "rows": [
             {
-              "label": "1st Close (<=3k lead) -> 1st%",
+              "label": "1st Close (<=3k lead): 1st%",
               "value": 7.29,
-              "display": "+7.29 pp",
+              "display": "+7.29 pp 1st",
               "color": "#34D399",
-              "bold": true,
-              "highlight": true
+              "bold": false,
+              "highlight": false
             },
             {
-              "label": "1st Wide (>=8k lead) -> 1st%",
+              "label": "1st Wide (>=8k lead): 1st%",
               "value": -2.03,
-              "display": "-2.03 pp",
+              "display": "-2.03 pp 1st",
               "color": "#F87171",
               "bold": true
             },
             {
-              "label": "3rd Close (<=3k vs 4th) -> avoid 4th%",
+              "label": "3rd Close (<=3k vs 4th): 4th%",
               "value": -3.86,
-              "display": "-3.86 pp",
-              "color": "#F59E0B"
+              "display": "-3.86 pp 4th",
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true
             }
           ]
         }
       ],
-      "footnote": "Opening at 2+ shanten in South when holding a wide lead or defending closely against 4th drops 3 safe fold tiles for small placement upside."
+      "footnote": "Source: Standard Theories (South yakuhai Pon vs. Pass placement outcomes, 2022-25). Negative 4th% = fewer 4th finishes."
     },
     "controls": "South round yakuhai Pon offers grouped by placement & lead (Close 1st <=3k, Wide 1st >=8k, Close 3rd <=3k vs 4th).",
-    "table_rule": "In South, call yakuhai fast from a close 1st (<=3,000 lead, +7.1 pp 1st), but hold safe tiles when leading wide (>=8,000, -2.5 pp) or defending a tight 3rd (-3.7 pp avoid 4th) on a slow hand.",
-    "caveat": "In close 3rd, if calling directly reaches tenpai or holds 2+ dora to overtake 2nd or 1st, calling overrides slow-hand defense.",
+    "table_rule": "In South, call yakuhai fast from a close 1st (<=3,000 lead, +7.1 pp 1st) or tight 3rd (<=3,000 over 4th, -3.74 pp 4th finishes, +399 EV); hold 13 safe tiles only when leading wide (>=8,000, -2.5 pp 1st).",
+    "caveat": "Negative 4th% edge (-3.74 pp Houou, -3.86 pp Throne, [-7.34, -1.39] pp Jade) means Pon reduces 4th-place finishes. Wide-lead Jade 1st-place range [-5.18, +5.28] spans zero. Pass wide 1st leads or slow 0-dora hands against active Riichi.",
     "provenance": "Source: standard-theories.json (2022-25 South placement). Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "In tight South 3rd (<=3,000 over 4th), pass a slow yakuhai when another yaku/Riichi route exists (-3.7 pp 4th avoidance).",
-    "metric": "-3.74 pp 4th-avoid"
+    "rule": "In tight South 3rd (<=3,000 over 4th), Pon yakuhai for speed: cuts 4th finishes -3.74 pp (+399 EV Houou).",
+    "metric": "-3.74 pp 4th · +399 EV"
   },
   "author_notes": {
     "actual_replay": {
@@ -575,6 +579,7 @@
       ]
     },
     "legacy_id": "WWYD-539",
-    "legacy_file": "q539_south2_3rd_close_pass_south_with_hatsu_triplet.json"
+    "legacy_file": "q539_south2_3rd_close_pass_south_with_hatsu_triplet.json",
+    "log_url": "https://tenhou.net/0/?log=2026113022gm-00a9-0000-6b734ece&tw=0&ts=5"
   }
 }

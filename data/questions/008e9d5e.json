@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "4-Out Kabe (9p) Beats One-Chance (8m)",
     "category": "DEFENSE · KABE VS ONE-CHANCE",
-    "finding_ref": "standard-theories.json (Kabe vs One-Chance) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:kabe|one",
     "stat_family": "def_kabe_vs_one_chance",
     "difficulty": "easy",
     "difficulty_score": 30,
@@ -18,7 +18,7 @@
     "date": "2022-01-05",
     "round_index": 5,
     "event_index": 100,
-    "log_url": "https://tenhou.net/0/?log=2022010517gm-00a9-0000-ff4a8377"
+    "log_url": "https://tenhou.net/0/?log=2022010517gm-00a9-0000-ff4a8377&tw=2&ts=5"
   },
   "board": {
     "header": {
@@ -594,8 +594,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 9p",
-    "verdict_sub": "4-out kabe on 9p removes all ryanmen waits (5.06%–5.71%), beating one-chance 8m (8.62%–8.79%) by 3.1–3.6 pp.",
-    "trap_label": "B (8m): higher-risk choice compared with A (9p).",
+    "verdict_sub": "4-out kabe on 9p (A, via four visible 8p) removes all sequence waits (5.06%-5.71%), beating both Option B (8m, 3-out 7m one-chance) and Option C (9m, 3-out 8m one-chance) by 3.1-3.6 pp.",
+    "trap_label": "B (8m) & C (9m, 3-out one-chance): 8.62%-8.79% vs 5.06%-5.71% 4-out kabe A (9p)",
     "spotlights": [
       {
         "pin": 1,
@@ -629,8 +629,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 9p. The hand ended in an Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Houou Paired Risk: 5.71% (Kabe) vs. 8.79% (One-Chance)",
-      "sub": "−3.08 pp across n = 17,624 matched pairs"
+      "headline": "5.71% vs 8.79% (−3.08 pp)",
+      "sub": "n = 17,624 paired hands",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -903,6 +904,7 @@
       ]
     },
     "legacy_id": "WWYD-309",
-    "legacy_file": "q309_kabe_vs_one_chance.json"
+    "legacy_file": "q309_kabe_vs_one_chance.json",
+    "log_url": "https://tenhou.net/0/?log=2022010517gm-00a9-0000-ff4a8377&tw=2&ts=5"
   }
 }

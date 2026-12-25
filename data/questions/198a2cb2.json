@@ -6,7 +6,7 @@
     "title": "South 3 2nd (+900 Over 3rd): Dama (Cut 5p) Protects Cushion vs. 4th Riichi",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Standard Theories (in South 2nd chase & stick)",
+    "finding_ref": "standard-theories:sticknoYaku",
     "stat_family": "eg_south4_stick_chase_tie",
     "difficulty": "medium",
     "difficulty_score": 54,
@@ -19,7 +19,7 @@
     "date": "2022-01-08",
     "round_index": 8,
     "event_index": 78,
-    "log_url": "https://tenhou.net/0/?log=2022010805gm-00a9-0000-e591a4df"
+    "log_url": "https://tenhou.net/0/?log=2022010805gm-00a9-0000-e591a4df&tw=0&ts=8"
   },
   "board": {
     "header": {
@@ -520,7 +520,7 @@
   },
   "reveal": {
     "verdict_headline": "B: Dama (Discard 5p)",
-    "verdict_sub": "Houou 2nd-place chase rate drops when unnecessary vs. 4th Riichi; keeping +900 beats weak Riichi.",
+    "verdict_sub": "No-yaku Riichi drops -11.53 pp in Houou (52.44% vs. 63.97%) when a 1,000-pt stick erases a 600–900 cushion; staying Dama on 5p keeps 6p Keiten and the +900 lead over 3rd.",
     "trap_label": "Option A (Riichi 5p): drops below 3rd (22,200 vs. 22,300) on a kanchan wait; C (7p) risks shanpon musuji.",
     "spotlights": [
       {
@@ -528,7 +528,7 @@
         "seat": "shimocha",
         "pond_index": 8,
         "title": "+900 OVER 3RD · KEITEN VS. STICK",
-        "body": "Table cue at shimocha Riichi (#4) (15,300 pts vs. your 23,200 pts)."
+        "body": "Shimocha sits Riichi (4th, 15,300 pts) against Player's 23,200 pts (2nd place) in South 3."
       },
       {
         "pin": 2,
@@ -548,131 +548,116 @@
     ],
     "outcome_text": "In the real game, Player discarded 5p. Round ended in an exhaustive draw (S0:-1000, S1:+3000, S2:-1000, S3:-1000).",
     "stat_preview": {
-      "headline": "39.13% vs. 32.46% (Tenhou Houou)",
-      "sub": "n = 1,269 vs. 2,608 | Throne 44.97% vs. 40.18% | Jade 41.77% vs. 39.27%"
+      "headline": "52.44% vs. 63.97% (-11.53 pp)",
+      "sub": "Houou South 4 no-yaku Riichi drop when 1,000-pt stick breaks 600-900 cushion"
     },
     "speaker_notes": "Option B (Dama, cut 5p) holds Keiten and keeps 2nd entering All-Last without paying 1,000 points. Option A (Riichi) drops to 3rd; Option C (7p) has worse safety."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Riichi Stick Rank-Flip & Table-Stick Chase Math in South",
+    "slide_title": "Empirical Proof: Avoiding the 1,000-Pt Stick When Leading by 600–900",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou / Houou",
+        "delta": "-11.53 pp Riichi drop at 600–900",
+        "sub": "n = 1,261 vs. 1,271 (no-yaku cushion)",
+        "headline": "52.44% vs. 63.97%",
         "color": "#38BDF8",
-        "headline": "39.13% vs. 32.46%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 1,269 vs. 2,608"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Throne",
+        "room": "MahjongSoul / Throne",
+        "delta": "-10.54 pp Riichi drop at 600–900",
+        "sub": "n = 1,216 vs. 1,308 (no-yaku cushion)",
+        "headline": "56.55% vs. 67.09%",
         "color": "#A78BFA",
-        "headline": "44.97% vs. 40.18%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 1,309 vs. 2,498"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Jade",
+        "room": "MahjongSoul / Jade",
+        "delta": "-6.85 pp Riichi drop at 600–900",
+        "sub": "n = 5,474 vs. 5,501 (no-yaku cushion)",
+        "headline": "56.64% vs. 63.49%",
         "color": "#34D399",
-        "headline": "41.77% vs. 39.27%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 5,649 vs. 10,791"
+        "delta_good": true
       }
     ],
     "svg": {
-      "title": "South 2nd-place chase rate after genbutsu by whether stick costs 2nd (%)",
-      "x_max": 60,
-      "x_ticks": [
-        0,
-        20,
-        40,
-        60
-      ],
-      "unit": "% chase rate",
-      "legend": [
-        {
-          "label": "Paying 1,000 stick drops below 3rd",
-          "color": "#38BDF8"
-        },
-        {
-          "label": "Paying 1,000 stick keeps 2nd",
-          "color": "#F59E0B"
-        }
-      ],
+      "title": "South 4 No-Yaku Riichi Rate: 600–900 Cushion vs. 1,100–1,400 Cushion (%)",
+      "unit": "% Riichi rate",
+      "x_min": 0,
+      "x_max": 75,
       "groups": [
         {
-          "title": "Tenhou Houou",
-          "subtitle": "n = 1,269 vs. 2,608",
+          "title": "Tenhou / Houou (n = 1,261 vs. 1,271)",
+          "subtitle": "Paying a 1,000-pt stick erases a 600-900 cushion (-11.53 pp Riichi)",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 39.13,
-              "display": "39.13%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "600–900 ahead (stick loses cushion)",
+              "value": 52.44,
+              "display": "52.44%",
+              "highlight": true,
+              "color": "#38BDF8"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 32.46,
-              "display": "32.46%",
-              "color": "#F59E0B"
+              "label": "1,100–1,400 ahead (cushion holds)",
+              "value": 63.97,
+              "display": "63.97%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Throne",
-          "subtitle": "n = 1,309 vs. 2,498",
+          "title": "MahjongSoul / Throne (n = 1,216 vs. 1,308)",
+          "subtitle": "Paying a 1,000-pt stick erases a 600-900 cushion (-10.54 pp Riichi)",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 44.97,
-              "display": "44.97%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "600–900 ahead (stick loses cushion)",
+              "value": 56.55,
+              "display": "56.55%",
+              "highlight": true,
+              "color": "#A78BFA"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 40.18,
-              "display": "40.18%",
-              "color": "#F59E0B"
+              "label": "1,100–1,400 ahead (cushion holds)",
+              "value": 67.09,
+              "display": "67.09%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Jade",
-          "subtitle": "n = 5,649 vs. 10,791",
+          "title": "MahjongSoul / Jade (n = 5,474 vs. 5,501)",
+          "subtitle": "Paying a 1,000-pt stick erases a 600-900 cushion (-6.85 pp Riichi)",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 41.77,
-              "display": "41.77%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "600–900 ahead (stick loses cushion)",
+              "value": 56.64,
+              "display": "56.64%",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 39.27,
-              "display": "39.27%",
-              "color": "#F59E0B"
+              "label": "1,100–1,400 ahead (cushion holds)",
+              "value": 63.49,
+              "display": "63.49%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 2nd-place chase & stick study, 2022–2025)."
+      "footnote": "Source: Standard Theories (2022–2025 South 4 no-yaku stick rule); applied here to South 4 2nd holding +900 over 3rd with a weak kanchan Keiten."
     },
     "controls": "South 2nd-place chase spots matched by turn, dealer, wait, and table sticks.",
-    "table_rule": "Count every 1,000-pt table stick and deposit: stay Dama when a table stick already puts your Dama win over 1st.",
-    "caveat": "Against an active 3rd-place Riichi without a yaku, chase to protect win equity.",
-    "provenance": "tools/BuildHtmlReport/standard-theories.json"
+    "table_rule": "With a 600–900 rank cushion and a weak kanchan Keiten against 4th Riichi, skip paying a 1,000-pt Riichi stick that immediately drops you a rank.",
+    "caveat": "This South 4 no-yaku study measures 3rd vs. 4th; the same 1,000-pt stick rules apply to 2nd leading 3rd by +900 on a 6p kanchan against 4th Riichi. Chase only when holding a good wait or trailing in 3rd/4th.",
+    "provenance": "Source: Standard Theories (2022–2025 South 4 no-yaku Riichi stick rule; 600-900 vs. 1,100-1,400 cushion)."
   },
   "cheatsheet": {
     "rule": "Count table sticks and 1,000-pt Riichi sticks before choosing Riichi vs. Dama.",
-    "metric": "+6.67 pp chase diff (Houou)"
+    "metric": "52.44% vs. 63.97% (-11.53 pp)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -849,6 +834,7 @@
       ]
     },
     "legacy_id": "WWYD-646",
-    "legacy_file": "q646_south3_2nd_900_lead_dama_5p.json"
+    "legacy_file": "q646_south3_2nd_900_lead_dama_5p.json",
+    "log_url": "https://tenhou.net/0/?log=2022010805gm-00a9-0000-e591a4df&tw=0&ts=8"
   }
 }

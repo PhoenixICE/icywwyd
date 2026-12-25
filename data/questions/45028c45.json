@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Chiitoi & Honor Alert: Cut 1/9 Suji 1s Over Live Honor Hatsu",
     "category": "CHIITOI & HONOR ALERT",
-    "finding_ref": "standard-theories.json · Chiitoi & honor alert",
+    "finding_ref": "standard-theories:chiSignal|honorSignal",
     "stat_family": "dr_chiitoi_pond_signal",
     "difficulty": "easy",
     "difficulty_score": 35,
@@ -18,7 +18,7 @@
     "date": "2024-03-27",
     "round_index": 0,
     "event_index": 56,
-    "log_url": "https://tenhou.net/0/?log=2024032708gm-00a9-0000-7bc0ac1e"
+    "log_url": "https://tenhou.net/0/?log=2024032708gm-00a9-0000-7bc0ac1e&tw=3&ts=0"
   },
   "board": {
     "header": {
@@ -475,8 +475,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 1s and passed cleanly. Kamicha won by Tsumo on 3p for 2,700 pts (Riichi, Tsumo, Pinfu).",
     "stat_preview": {
-      "headline": "Early Simples + Late Honor: Honor Risk 3.45% vs. 1.01% (Houou)",
-      "sub": "3.4x higher risk on honor (Throne 3.65%, Jade 3.64%) · Chiitoi 12.52% Houou vs. 1.64% 1/9 suji"
+      "headline": "1.01% vs 3.45% (-2.44 pp safer)",
+      "sub": "n = 5,365 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -604,7 +605,7 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "When Riichi cuts 3+ early simples, a late honor tedashi, and declares on a terminal/honor, treat shonpai/1-gire honors as 3.5%-3.7% threats.",
-    "caveat": "Chiitoi rate rises from 3.57% to 12.52% Houou (11.58% Throne, 10.11% Jade).",
+    "caveat": "Chiitoi rate rises from 3.57% to 12.52% Houou (11.58% Throne, 10.11% Jade). 2026 & CI caveat: a late honor cut alone includes zero in 2026 (+0.19 pp [-0.99, +1.37] Houou) and late honor Houou 22-25 hits near zero (+0.41 pp [-0.02, +0.84]).",
     "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
   },
   "cheatsheet": {
@@ -835,6 +836,7 @@
       ]
     },
     "legacy_id": "WWYD-246",
-    "legacy_file": "q246_chiitoi_signal_1s_vs_F.json"
+    "legacy_file": "q246_chiitoi_signal_1s_vs_F.json",
+    "log_url": "https://tenhou.net/0/?log=2024032708gm-00a9-0000-7bc0ac1e&tw=3&ts=0"
   }
 }

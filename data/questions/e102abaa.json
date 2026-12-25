@@ -8,12 +8,12 @@
     "date": "2026-11-04",
     "round_index": 0,
     "event_index": 62,
-    "log_url": "https://tenhou.net/0/?log=2026110421gm-00a9-0000-434c0ab7"
+    "log_url": "https://tenhou.net/0/?log=2026110421gm-00a9-0000-434c0ab7&tw=3&ts=0"
   },
   "meta": {
     "title": "Cut 4s Over 0p to Keep Aka 5",
     "category": "UKEIRE SACRIFICE · AKA 5",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (Dora Hold)",
+    "finding_ref": "sideways_ukeire:by_group/dora_retention",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_aka5_retention",
     "difficulty": "easy",
@@ -417,14 +417,14 @@
   "question": {
     "brief": [
       "East 1, Turn 8 (38 live left). Holding 678m, 33089p, 445678s (drawn 8s; Dora 8p).",
-      "At 1-shanten with 0 opponent Riichis, you are #4 (25,000 pts).",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #4 (25,000 pts).",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Weigh keeping the extra Dora or aka 5 against the raw ukeire gain from cutting it.",
+    "guided_hint": "Check whether the max-ukeire cut drops Dora immediately or on tenpai draws.",
     "options": [
       {
         "id": "A",
@@ -458,7 +458,7 @@
   "reveal": {
     "recommended_option": "B",
     "verdict_headline": "B: Cut 4s (13 live ukeire) to keep 2 Dora",
-    "verdict_sub": "Option C (cut 0p) reaches 17 live ukeire (+4 outs) by discarding an aka 5, which lowers hand value from 2 Dora to 1 Dora. Option B (cut 4s) stays 1-shanten with 13 live ukeire while keeping both Dora. Option A (cut 5s, 10 live ukeire) also stays 1-shanten but does not match Option B's value and wait-quality edge.",
+    "verdict_sub": "Option C (cut 0p) reaches 17 live ukeire (+4 outs) by discarding an aka 5, which lowers hand value from 2 Dora to 1 Dora. Option B (cut 4s) stays 1-shanten with 13 live ukeire while keeping both Dora. Option A (cut 5s, 10 live ukeire) drops ukeire (10 vs 13), with fewer good waits (0 vs 3) and Pinfu draws (0 vs 3).",
     "trap_label": "Option C chases 17 raw ukeire instead of keeping 2 Dora intact",
     "spotlights": [
       {
@@ -479,96 +479,123 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "5s",
-        "title": "Option A: alternative cut (10 live ukeire)",
-        "body": "Cutting 5s stays 1-shanten without matching Option B's primary upgrade."
+        "title": "Option A: cut 5s (10 ukeire)",
+        "body": "Cutting 5s drops ukeire (10 vs 13), with fewer good waits (0 vs 3) and Pinfu draws (0 vs 3)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 4s. Player (North) won by Ron on 7p from Shimocha (East) (3 han / 40 fu, 5,200 pts [Riichi, Ippatsu, Dora]).",
     "speaker_notes": "Option C (cut 0p) reaches 17 live ukeire (+4 outs) by discarding an aka 5, which lowers hand value from 2 Dora to 1 Dora. Option B (cut 4s) stays 1-shanten with 13 live ukeire while keeping both Dora. Option A (cut 5s, 10 live ukeire) also stays 1-shanten but does not match Option B's value and wait-quality edge.",
     "stat_preview": {
-      "headline": "6,693 vs 6,194 pts Houou",
-      "sub": "Holding Dora avg win value (+499 pts, -0.86 pp deal-in)"
+      "headline": "Houou +334 vs +348 EV (avg win 7,594)",
+      "sub": "Throne +567 vs +368 EV | Jade +604 vs +320 non-final EV"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: Holding Dora / Aka 5 Win Value & Safety",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "6,693 vs 6,194 pts",
-        "delta": "+499 pts",
-        "delta_good": true,
-        "sub": "8d-10d avg win: n = 997 | deal-in 12.74% vs 13.60%"
+        "headline": "+334 vs +348 pts",
+        "delta": "-14 pts",
+        "delta_good": false,
+        "sub": "n=1,428 | win 22.34% vs 24.45% | avg 7,594"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "+615 vs +718 pts",
-        "delta": "-103 pts",
-        "delta_good": false,
-        "sub": "Throne: n = 778 | win rate 22.62% vs 26.80%"
+        "headline": "+567 vs +368 pts",
+        "delta": "+199 pts",
+        "delta_good": true,
+        "sub": "n=1,407 | win 22.53% vs 24.58%"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "24.88% vs 27.36%",
-        "delta": "-2.48 pp",
-        "delta_good": false,
-        "sub": "Jade: n = 1,226 vs 48,580"
+        "headline": "+604 vs +320 nf EV",
+        "delta": "+284 nf EV",
+        "delta_good": true,
+        "sub": "n=1,668 | win 26.44% vs 24.55% (non-final)"
       }
     ],
     "svg": {
-      "title": "Tenhou Houou (8d-10d) Average Win Value: Holding Dora vs Max-Ukeire (pts)",
-      "x_max": 8000,
-      "x_ticks": [
-        0,
-        2000,
-        4000,
-        6000,
-        8000
-      ],
+      "title": "1-Shanten Net Round EV: Holding Dora vs Max-Ukeire Matched Control (pts)",
       "unit": "pts",
-      "legend": [
-        {
-          "label": "Hold Dora / Aka 5",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "x_max": 900,
       "groups": [
         {
-          "title": "Tenhou Houou Avg Win Value (8d-10d)",
-          "subtitle": "n = 997 vs 50,639 | deal-in 12.74% vs 13.60%",
+          "title": "Tenhou Houou (8d-10d)",
+          "subtitle": "n = 1,428 vs 138,869 | CI [73, 587]",
           "rows": [
             {
               "label": "Hold Dora / Aka 5",
-              "value": 6693,
-              "display": "6,693 pts",
+              "value": 334,
+              "display": "+334 pts",
+              "color": "#F59E0B",
+              "highlight": true,
+              "bold": true,
+              "tag": "-14 pts",
+              "tag_color": "#F59E0B"
+            },
+            {
+              "label": "Max-ukeire matched",
+              "value": 348,
+              "display": "+348 pts",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne",
+          "subtitle": "n = 1,407 vs 118,798 | CI [259, 802]",
+          "rows": [
+            {
+              "label": "Hold Dora / Aka 5",
+              "value": 567,
+              "display": "+567 pts",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+499 pts",
+              "tag": "+199 pts",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 6194,
-              "display": "6,194 pts",
+              "label": "Max-ukeire matched",
+              "value": 368,
+              "display": "+368 pts",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (nf EV)",
+          "subtitle": "n = 1,668 vs 115,063 | CI [342, 867]",
+          "rows": [
+            {
+              "label": "Hold Dora / Aka 5",
+              "value": 604,
+              "display": "+604 nf EV",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+284 nf",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Max-ukeire matched",
+              "value": 320,
+              "display": "+320 nf EV",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; keeping Dora or aka 5 at 1-shanten while losing >= 4 live outs vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "Hold Dora or aka 5 at 1-shanten when keeping it hits Dora 2-3 Mangan value with a clean shape.",
-    "caveat": "Across all Dora-hold turns (including awkward shapes), Houou win rate drops (19.76% vs 27.08%, avg net EV +90 pts), so only hold Dora when hitting 2-3+ Dora or keeping >= 10 live outs.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Holding Dora lifts avg win size (7,594 vs 7,035 pts Houou), yet lowers win rate (22.34% vs 24.45% Houou) and raises deal-in (14.36% vs 12.81%) and 4th rate (27.80% vs 24.18%), with Houou EV CI [83, 586] touching baseline +348; favor Dora holds when keeping 2-3+ Dora and >= 10 live outs. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "Keep Dora or aka 5 at 1-shanten when holding 2 Dora preserves Mangan or +1 han value.",
@@ -771,6 +798,7 @@
         "D(S0:1p_)",
         "T(S1:2s)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026110421gm-00a9-0000-434c0ab7&tw=3&ts=0"
   }
 }

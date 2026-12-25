@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Fewer Suji (8 Left): Avoid Musuji 1m",
     "category": "DEFENSE · REMAINING SUJI COUNT",
-    "finding_ref": "standard-theories.json (Remaining Suji 8 vs 13 & Kabe) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:remaining",
     "stat_family": "def_remaining_suji_count",
     "difficulty": "medium",
     "difficulty_score": 60,
@@ -18,7 +18,7 @@
     "date": "2022-01-04",
     "round_index": 7,
     "event_index": 112,
-    "log_url": "https://tenhou.net/0/?log=2022010411gm-00a9-0000-aa660cea"
+    "log_url": "https://tenhou.net/0/?log=2022010411gm-00a9-0000-aa660cea&tw=3&ts=7"
   },
   "board": {
     "header": {
@@ -629,8 +629,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 6m",
-    "verdict_sub": "With only 8 suji left, raw musuji rises to 10.39% (vs 8.01% at 13+ suji); cut 6m instead.",
-    "trap_label": "B (1m): higher-risk choice compared with A (6m).",
+    "verdict_sub": "With only 8 suji left, Option A (6m, half-suji via 9m + 4-out 8m one-side kabe, 2 in hand) avoids the 10.39% raw-musuji rise on Option B (1m, raw musuji with 2 in hand) and Option C (2p, raw musuji breaking 22p).",
+    "trap_label": "B (1m, raw musuji with <=8 suji left at 10.39%+) & C (2p, breaks 22p): lose to half-suji + one-side kabe A (6m)",
     "spotlights": [
       {
         "pin": 1,
@@ -664,8 +664,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 6m. Cutting 2p deals into the active wait. The hand ended in an Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Houou Low Remaining Suji (<=8 vs >=13): 10.39% vs. 8.01%",
-      "sub": "+2.38 pp (n = 4,532) · <=9 vs >=12: 11.18% vs. 9.02% (n = 35,682)"
+      "headline": "10.39% vs 8.01% (+2.38 pp (<=8 suji))",
+      "sub": "n = 4,532 (8 vs 13) · <=9: 11.18% vs 9.02%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -974,6 +975,7 @@
       ]
     },
     "legacy_id": "WWYD-330",
-    "legacy_file": "q330_remaining_suji_count.json"
+    "legacy_file": "q330_remaining_suji_count.json",
+    "log_url": "https://tenhou.net/0/?log=2022010411gm-00a9-0000-aa660cea&tw=3&ts=7"
   }
 }

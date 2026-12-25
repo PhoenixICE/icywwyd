@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Closed 4/5/6 Pusher = 23.5% Dama Alert",
     "category": "DEFENSE · DAMA DETECTOR",
-    "finding_ref": "Defense Catalog #22 (discovery_full [5])",
+    "finding_ref": "discovery_full:5",
     "stat_family": "rhythm_break_dama_detector",
     "difficulty": "hard",
     "difficulty_score": 78,
@@ -18,7 +18,7 @@
     "date": "2023-02-16",
     "round_index": 6,
     "event_index": 104,
-    "log_url": "https://tenhou.net/0/?log=2023021615gm-00a9-0000-9ef3252b"
+    "log_url": "https://tenhou.net/0/?log=2023021615gm-00a9-0000-9ef3252b&tw=0&ts=6"
   },
   "board": {
     "header": {
@@ -572,7 +572,7 @@
       "target": "shimocha",
       "tag": "CLOSED DEALER PUSHED 4m TEDASHI"
     },
-    "guided_hint": "When a closed opponent pushes a live non-suji 4/5/6 tedashi into Riichi, check Dama risk and compare 3m (Toimen genbutsu only) against 0.00% double-safe exits Chun and Haku.",
+    "guided_hint": "When a closed opponent pushes a live non-suji 4/5/6 tedashi into Riichi, compare single-genbutsu versus that closed pusher.",
     "options": [
       {
         "id": "A",
@@ -652,8 +652,9 @@
     ],
     "outcome_text": "In the real game, the 8d Player discarded 3m tsumogiri to keep 1-shanten Chiitoi + 2 Dora and dealt into Dealer Shimocha's 3m/6m closed Dama for 7,700 pts (Shimocha collected 8,700 with the Riichi stick). Folding 4-out (0 live) Haku was 0.00% risk against the whole table and kept the 2-Dora Chun pair.",
     "stat_preview": {
-      "headline": "Houou Closed Dama Rate: 23.54% (Non-Suji 4/5/6 Tedashi) vs. 6.52% Baseline",
-      "sub": "3.61× baseline (Throne 23.16%, Jade 22.74%) · vs. 1.51% Houou (1.68% Throne, 1.70% Jade) if cutting genbutsu"
+      "headline": "23.54% vs 6.52% (3.61× baseline Dama)",
+      "sub": "4+ tsumogiri: 16.18% · Genbutsu cut: 1.51%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -986,6 +987,7 @@
       ]
     },
     "legacy_id": "WWYD-50",
-    "legacy_file": "q50_closed_musuji_456_dama_detector.json"
+    "legacy_file": "q50_closed_musuji_456_dama_detector.json",
+    "log_url": "https://tenhou.net/0/?log=2023021615gm-00a9-0000-9ef3252b&tw=0&ts=6"
   }
 }

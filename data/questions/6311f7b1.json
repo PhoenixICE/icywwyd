@@ -2,9 +2,9 @@
   "schema": "wwyd-question-v2",
   "id": "6311f7b1",
   "meta": {
-    "title": "Equal 14 Ukeire: 6.29 Three-Way vs 2.86 Kanchan",
+    "title": "Equal 14 Ukeire: 6.29 3-Way vs 2.86 Kanchan",
     "category": "OFFENSE",
-    "finding_ref": "Replay Census (2024)",
+    "finding_ref": "replay-census:waitQuality",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_projected_1shanten_wait_quality",
     "difficulty": "hard"
@@ -16,7 +16,7 @@
     "date": "2022-01-07",
     "round_index": 1,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2022010721gm-00a9-0000-be4a0050"
+    "log_url": "https://tenhou.net/0/?log=2022010721gm-00a9-0000-be4a0050&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -448,7 +448,7 @@
       "target": "player",
       "tag": "1-SHANTEN: FINAL WAIT QUALITY"
     },
-    "guided_hint": "Compare Tanyao and final three-way wait potential across the three cuts.",
+    "guided_hint": "Compare raw 1-shanten ukeire against the average live outs and furiten safety of the final waits.",
     "options": [
       {
         "id": "A",
@@ -482,8 +482,8 @@
   "reveal": {
     "recommended_option": "B",
     "verdict_headline": "B: Cut 1p for 6.29 average wait outs",
-    "verdict_sub": "Option A and Option C tie at 14 ukeire, yet both lock into a narrow kanchan on 13p (2.86 average outs). Cutting 1p (Option B) keeps 33p + 33s pairs so drawing 3p or 3s leaves 34067888m on a wide wait on 2m-5m-8m three-way wait (6.29 average outs) plus Tanyao.",
-    "trap_label": "Option A/C trap the hand in 13p kanchan at equal 14 ukeire",
+    "verdict_sub": "Option A (cut 3p, 14 ukeire) puts 12 of 14 tenpai draws onto a furiten 2p wait (*2p sits in Player pond) and averages 2.86 final outs. Option C (cut 3s, 14 ukeire) keeps 133p 34067888m 30s where drawing 2m/5m/8m/3p enters non-furiten 4s kanchan with Tanyao and drawing 4s leaves 2m-5m-8m (4.57 avg final outs). Cutting 1p (Option B, 14 ukeire) keeps 33p + 33s pairs so drawing 3p or 3s keeps 2m-5m-8m three-way wait + Tanyao (6.29 avg outs).",
+    "trap_label": "Option A creates a furiten 2p wait on 12 of 14 draws; Option C averages 4.57 outs vs 6.29",
     "spotlights": [
       {
         "pin": 1,
@@ -496,8 +496,8 @@
         "pin": 2,
         "seat": "player",
         "player_tile": "3p",
-        "title": "Option A locks in 13p (2.86 average)",
-        "body": "Equal 14 ukeire, yet drawing 2m/5m/8m/4s leaves a weak kanchan on 2p without Tanyao."
+        "title": "Option A locks 12/14 draws onto furiten 2p (2.86 avg)",
+        "body": "Cutting 3p makes 12 of 14 tenpai draws wait on furiten 2p (*2p in pond), and Option C (cut 3s) drops to 4.57 avg outs vs 6.29 on Option B."
       }
     ],
     "hidden_hands": [],
@@ -628,11 +628,11 @@
     },
     "controls": "2024 Replay Census 1-shanten hands matched at 8-15 ukeire comparing 5+ final wait outs against <3 outs.",
     "table_rule": "At equal or near-equal 1-shanten ukeire, take the cut giving 5+ average final wait outs.",
-    "caveat": "Only prefer the narrower shape when it adds a large ukeire lead or keeps critical dora.",
+    "caveat": "Only prefer the narrower shape when it adds a large ukeire lead or keeps critical dora. Note: Replay Census waitQuality measures closed 1-shanten push hands vs 1 paid Riichi when genbutsu breaks shanten (under 2026 shape-controlled control, raw win difference shrinks to +0.05 pp); on this 0-Riichi 1-open board, uncontested [C1]/[C2] shapes also show three-way ryanmen beating kanchan waits.",
     "provenance": "Replay Census (2024): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
-    "rule": "Always check final tenpai wait outs at equal 1-shanten ukeire.",
+    "rule": "Always check tenpai wait outs at equal 1-shanten ukeire.",
     "metric": "9.76% vs 5.48% Throne (+4.28 pp)"
   },
   "author_notes": {
@@ -812,6 +812,7 @@
       ]
     },
     "legacy_id": "WWYD-430",
-    "legacy_file": "q430_projected_wait_quality_14uk_63vs29.json"
+    "legacy_file": "q430_projected_wait_quality_14uk_63vs29.json",
+    "log_url": "https://tenhou.net/0/?log=2022010721gm-00a9-0000-be4a0050&tw=2&ts=1"
   }
 }

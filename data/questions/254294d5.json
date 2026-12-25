@@ -1,0 +1,813 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "254294d5",
+  "meta": {
+    "section": "Defense & Threat Reading",
+    "stat_family": "def_open_pon_matagi",
+    "difficulty": "medium",
+    "difficulty_score": 63,
+    "title": "2nd Pon 1s Matagi (5s) vs. Other-Suit Trap (5p)",
+    "category": "DEFENSE · 2-PON MATAGI",
+    "finding_ref": "standard-theories:ponMatagi|ponMatagiSame"
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2022010118gm-00a9-0000-cce917e7",
+    "date": "2022-01-01",
+    "round_index": 3,
+    "event_index": 50,
+    "log_url": "https://tenhou.net/0/?log=2022010118gm-00a9-0000-cce917e7&tw=1&ts=3"
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "dealer_seat": 1,
+      "player_seat": 1,
+      "turn": 7,
+      "live_wall_remaining": 46,
+      "dora_indicators": [
+        "1p"
+      ],
+      "dora_tiles": [
+        "2p"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 29400,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "6m",
+          "7m",
+          "8m",
+          "9m",
+          "4p",
+          "0p",
+          "7p",
+          "7p",
+          "7p",
+          "S",
+          "C",
+          "C"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 5,
+            "tile": "1m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "2p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "7d",
+        "score": 32100,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "2m",
+          "3m",
+          "8m",
+          "8m",
+          "5p",
+          "3s",
+          "3s",
+          "0s",
+          "5s",
+          "5s",
+          "8s",
+          "9s",
+          "9s"
+        ],
+        "drawn_tile": "5p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "N",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "W",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 3
+          },
+          {
+            "turn": 3,
+            "tile": "P",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "9p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "6s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "3p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 15200,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "4m",
+          "4m",
+          "5m",
+          "8m",
+          "9m",
+          "1p",
+          "4p",
+          "5p",
+          "6p",
+          "8p",
+          "2s",
+          "4s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "F",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9s",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "E",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 2,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 23300,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "6p",
+          "6p",
+          "7p",
+          "8p",
+          "9p",
+          "6s",
+          "7s"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Pon",
+            "tiles": [
+              "W",
+              "W",
+              "W"
+            ],
+            "called_tile": "W",
+            "from_seat": 1
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "1s",
+              "1s",
+              "1s"
+            ],
+            "called_tile": "1s",
+            "from_seat": 0
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "S",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "6m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "7m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 5,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 6,
+            "tile": "8p",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 7,
+            "tile": "5m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": [
+          "5s",
+          "8s"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "mode": "pick_discard",
+    "prompt": "What would you discard?",
+    "brief": [
+      "East 2, Turn 7 (46 live tiles left). Player (East) sits 1st with 32,100 pts; Dora is 2p.",
+      "Toimen (W) has 2 open meld(s): Pon West, Pon 1s.",
+      "Player holds 1-shanten against Toimen 2-pon hand (Pon West + Pon 1s) who cut 7s from hand on Turn 5."
+    ],
+    "guided_hint": "Toimen has an honor pon plus a numbered 2nd pon and made a hand cut in that suit; compare matagi in the 2nd-pon suit against a floating central tile.",
+    "options": [
+      {
+        "id": "A",
+        "action": "Dahai",
+        "tile": "5s",
+        "title": "Cut 5s",
+        "subtitle": "7s matagi in 2nd-pon suit (2.27%, 9 ukeire)",
+        "is_recommended": true
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "5p",
+        "title": "Cut 5p",
+        "subtitle": "Other central 5p (3.39%, 6 ukeire)",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "3m",
+        "title": "Cut 3m",
+        "subtitle": "Other 3m (3.39%, 6 ukeire)",
+        "is_recommended": false
+      }
+    ]
+  },
+  "reveal": {
+    "verdict_headline": "A: Cut 5s (Option A) - 2nd-Pon Suit Matagi (2.27%)",
+    "verdict_sub": "Toimen second pon is 1s and Toimen cut 7s from hand on Turn 5 (making 5s straddle 5-8s around 7s). Against Yakuhai + a suited 2nd pon, same-suit matagi (Option A, 5s: 2.27% Houou, 9 ukeire) beats cutting another suit (Option B, 5p: 3.39%, 6 ukeire - Player actual cut dealt 1,000 Ron to Kamicha) or Option C (3m, 6 ukeire).",
+    "spotlights": [
+      {
+        "type": "tedashi",
+        "badge": "2ND PON MATAGI",
+        "title": "7s Tedashi After 1s Pon",
+        "body": "7s matagi 5s in the 2nd-pon suit deals in at 2.27% vs 3.39% (2022-2025).",
+        "seat": "toimen",
+        "pond_index": 4,
+        "pin": 1
+      },
+      {
+        "type": "danger",
+        "badge": "OTHER SUIT",
+        "title": "5p Dealt Ron in Replay",
+        "body": "Cutting 5p drops ukeire from 9 to 6 and dealt into Kamicha in the actual game.",
+        "seat": "player",
+        "player_tile": "5p",
+        "pin": 2
+      }
+    ],
+    "stat_preview": {
+      "label": "Tenhou / Houou",
+      "headline": "2.27% vs 3.39% (−1.12 pp (Same Suit))",
+      "sub": "n = 4,721 · 2-Honor Pon: 2.14% vs 1.76%"
+    },
+    "hidden_hands": [],
+    "outcome_text": "In the actual replay, Player cut 5p (tsumogiri) instead of A (5s). Toimen won by Ron off Player on 8s (1 han 30 fu, 1,000 base pts).",
+    "trap_label": "B (5p) & C (3m, other-suit cuts): 3.39% vs 2.27% Houou same-suit matagi 5s in 2nd-pon souzu"
+  },
+  "chart": {
+    "slide_title": "2-Pon Open Hands: Same-Suit Matagi Is Safer (2.27% vs. 3.39%); Double-Honor Pon Flips",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou",
+        "color": "#14B8A6",
+        "headline": "2.27% vs 3.39%",
+        "delta": "−1.12 pp (Same Suit)",
+        "delta_good": true,
+        "sub": "n = 4,721 · 2-Honor Pon: 2.14% vs 1.76%"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "2.38% vs 3.22%",
+        "delta": "−0.84 pp (Same Suit)",
+        "delta_good": true,
+        "sub": "n = 4,413 · 2-Honor Pon: 2.19% vs 1.65%"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "2.79% vs 3.58%",
+        "delta": "−0.79 pp (Same Suit)",
+        "delta_good": true,
+        "sub": "n = 19,238 · 2-Honor Pon: 2.28% vs 1.64%"
+      }
+    ],
+    "svg": {
+      "title": "Matagi Suji After 2nd Pon vs. Other Suit (%) by 2nd Pon Type",
+      "x_max": 4.5,
+      "x_ticks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unit": "%",
+      "legend": [
+        {
+          "label": "Same-Suit 2nd Pon Matagi (Safer)",
+          "color": "#14B8A6"
+        },
+        {
+          "label": "Other Suit Control (vs Same-Suit Pon)",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "2-Honor Pon Matagi (Riskier)",
+          "color": "#F87171"
+        },
+        {
+          "label": "Other Suit Control (vs 2-Honor Pon)",
+          "color": "#34D399"
+        }
+      ],
+      "groups": [
+        {
+          "title": "Tenhou / Houou",
+          "subtitle": "n = 4,721 (same suit) · n = 9,465 (2 honors)",
+          "rows": [
+            {
+              "label": "Same-Suit Pon · Matagi",
+              "value": 2.27,
+              "display": "2.27%",
+              "color": "#14B8A6",
+              "bold": true,
+              "highlight": true,
+              "tag": "−1.12 pp SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Same-Suit Pon · Other Suit",
+              "value": 3.39,
+              "display": "3.39%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "2-Honor Pon · Matagi",
+              "value": 2.14,
+              "display": "2.14%",
+              "color": "#F87171",
+              "bold": true,
+              "tag": "+0.38 pp RISKIER",
+              "tag_color": "#F87171"
+            },
+            {
+              "label": "2-Honor Pon · Other Suit",
+              "value": 1.76,
+              "display": "1.76%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "subtitle": "n = 4,413 (same suit) · n = 9,914 (2 honors)",
+          "rows": [
+            {
+              "label": "Same-Suit Pon · Matagi",
+              "value": 2.38,
+              "display": "2.38%",
+              "color": "#818CF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "−0.84 pp SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Same-Suit Pon · Other Suit",
+              "value": 3.22,
+              "display": "3.22%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "2-Honor Pon · Matagi",
+              "value": 2.19,
+              "display": "2.19%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "2-Honor Pon · Other Suit",
+              "value": 1.65,
+              "display": "1.65%",
+              "color": "#34D399",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Jade",
+          "subtitle": "n = 19,238 (same suit) · n = 43,681 (2 honors)",
+          "rows": [
+            {
+              "label": "Same-Suit Pon · Matagi",
+              "value": 2.79,
+              "display": "2.79%",
+              "color": "#F59E0B",
+              "bold": true,
+              "highlight": true,
+              "tag": "−0.79 pp SAFER",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Same-Suit Pon · Other Suit",
+              "value": 3.58,
+              "display": "3.58%",
+              "color": "#94A3B8"
+            },
+            {
+              "label": "2-Honor Pon · Matagi",
+              "value": 2.28,
+              "display": "2.28%",
+              "color": "#F87171",
+              "bold": true
+            },
+            {
+              "label": "2-Honor Pon · Other Suit",
+              "value": 1.64,
+              "display": "1.64%",
+              "color": "#34D399",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "footnote": "A numbered 2nd pon takes up copies in that suit and often leaves an extra isolated cut; two honor pons leave sequence or Toitoi shapes."
+    },
+    "controls": "1st pon Yakuhai, both options musuji, matched copies, suji, and kabe, without dora, aka 5, or genbutsu.",
+    "table_rule": "After Yakuhai + a numbered 2nd pon, matagi in that 2nd pon suit is safer (2.27% vs 3.39%); after two honor pons, avoid the matagi suit (2.14% vs 1.76%).",
+    "caveat": "2022-2025 matched pairs (n = 4,721 Houou, -1.12 pp): note 2026 95% CI for same-suit pon matagi contain zero in all 3 rooms, and two-honor pons flip the rule.",
+    "provenance": "Source: standard-theories.json (2-Pon Matagi Suji) · 2022–2025 · Rooms reported strictly separately."
+  },
+  "cheatsheet": {
+    "rule": "After Yakuhai + a numbered 2nd pon, matagi in that 2nd pon suit is safer (2.27% vs 3.39%); after two honor pons, avoid the matagi suit (2.14% vs 1.76%).",
+    "metric": "2.27% vs 3.39% Houou"
+  },
+  "author_notes": {
+    "log_url": "https://tenhou.net/0/?log=2022010118gm-00a9-0000-cce917e7&tw=1&ts=3",
+    "candidate_tiles": [
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "8m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [
+          "toimen"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "5p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0s",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "5s",
+        "public_visible": 0,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "8s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": [
+          "toimen"
+        ]
+      },
+      {
+        "tile": "9s",
+        "public_visible": 1,
+        "total_visible": 3,
+        "unseen": 1,
+        "post_discard_shanten": 2,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "shimocha"
+        ],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "5p",
+        "tsumogiri": true
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        0,
+        -1000,
+        0,
+        1000
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "winner_wind": "W",
+          "winner_role": "toimen",
+          "target_seat": 1,
+          "target_wind": "E",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": false,
+          "winning_tile": "8s",
+          "winning_turn": 10,
+          "winning_shape": "Ryanmen",
+          "han": 1,
+          "fu": 30,
+          "base_hand_points": 1000,
+          "actual_payment_received": 1000,
+          "deal_in_payment": 1000,
+          "yaku_names": [
+            "yakuhai_seat_w"
+          ],
+          "ura_indicators": []
+        }
+      ],
+      "next_events_preview": [
+        "D(S1:5p_)",
+        "T(S2:6p)",
+        "D(S2:9m)",
+        "T(S3:E)",
+        "D(S3:E_)",
+        "T(S0:2m)",
+        "D(S0:2m_)",
+        "Pon(S1<-S0:2m)",
+        "D(S1:3m)",
+        "T(S2:E)",
+        "D(S2:E_)",
+        "T(S3:4m)"
+      ]
+    }
+  }
+}

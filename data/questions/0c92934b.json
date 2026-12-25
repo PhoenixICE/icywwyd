@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Push 7m (17 Ukeire, 2 Dora 1-Shanten)",
     "category": "PUSH / FOLD · 1-SHANTEN PUSH",
-    "finding_ref": "Sacrifice · 16+ Ukeire High-Value 1-Shanten",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "pf_1shanten_16plus_high_value_push",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 3,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022010200gm-00a9-0000-c81ad249"
+    "log_url": "https://tenhou.net/0/?log=2022010200gm-00a9-0000-c81ad249&tw=1&ts=3",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -555,7 +556,7 @@
         "headline": "+10.42 pp vs +3.90 pp Wins",
         "delta": "16+ wins 13.34% (mid +7.29 pp)",
         "delta_good": true,
-        "sub": "2024 n=342,164 (high n=65,377)"
+        "sub": "2024 n=342,164 (high n=65,377) | +10.42 pp win vs +14.51 pp DI"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -563,7 +564,7 @@
         "headline": "+10.68 pp vs +4.27 pp Wins",
         "delta": "16+ wins 13.39% (mid +7.09 pp)",
         "delta_good": true,
-        "sub": "2024 n=530,639 (high n=100,534)"
+        "sub": "2024 n=530,639 (high n=100,534) | +10.68 pp win vs +13.58 pp DI"
       },
       {
         "room": "MahjongSoul / Jade",
@@ -571,7 +572,7 @@
         "headline": "+10.56 pp vs +3.87 pp Wins",
         "delta": "16+ wins 13.25% (mid +7.33 pp)",
         "delta_good": true,
-        "sub": "2024 n=1,722,370 (high n=320,272)"
+        "sub": "2024 n=1,722,370 (high n=320,272) | +10.56 pp win vs +14.27 pp DI"
       }
     ],
     "svg": {
@@ -607,7 +608,7 @@
             {
               "label": "16+ Ukeire (High)",
               "value": 10.42,
-              "display": "+10.42 pp",
+              "display": "+10.42 pp (+14.51 pp DI)",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
@@ -617,7 +618,7 @@
             {
               "label": "11-15 Ukeire (Mid)",
               "value": 7.29,
-              "display": "+7.29 pp",
+              "display": "+7.29 pp (+11.08 pp DI)",
               "color": "#38BDF8",
               "tag": "Borderline (needs Dora)",
               "tag_color": "#38BDF8"
@@ -625,7 +626,7 @@
             {
               "label": "1-10 Ukeire (Low)",
               "value": 3.9,
-              "display": "+3.90 pp",
+              "display": "+3.90 pp (+7.77 pp DI)",
               "color": "#94A3B8",
               "tag": "Weak return",
               "tag_color": "#F87171"
@@ -639,7 +640,7 @@
             {
               "label": "16+ Ukeire (High)",
               "value": 10.68,
-              "display": "+10.68 pp",
+              "display": "+10.68 pp (+13.58 pp DI)",
               "color": "#818CF8",
               "bold": true,
               "highlight": true
@@ -647,7 +648,7 @@
             {
               "label": "1-10 Ukeire (Low)",
               "value": 4.27,
-              "display": "+4.27 pp",
+              "display": "+4.27 pp (+8.33 pp DI)",
               "color": "#94A3B8"
             }
           ]
@@ -659,7 +660,7 @@
             {
               "label": "16+ Ukeire (High)",
               "value": 10.56,
-              "display": "+10.56 pp",
+              "display": "+10.56 pp (+14.27 pp DI)",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true
@@ -667,7 +668,7 @@
             {
               "label": "1-10 Ukeire (Low)",
               "value": 3.87,
-              "display": "+3.87 pp",
+              "display": "+3.87 pp (+8.88 pp DI)",
               "color": "#94A3B8"
             }
           ]
@@ -677,7 +678,7 @@
     },
     "controls": "sacrifice (2024) matches ukeire, draw, turn, Riichi turn, calls, dora, wait, tile risk, round, rank & score gaps on closed 1-shanten vs 1 paid Riichi.",
     "table_rule": "With 16+ ukeire and 2+ Dora in Row 1-2 against a non-dealer Riichi, push to keep double-ryanmen speed rather than folding genbutsu.",
-    "caveat": "16+ ukeire push EV turns negative in Row 3 (Turn 11+) or against Dealer Riichi with 0-1 Dora; always check turn and opponent seat.",
+    "caveat": "16+ ukeire push EV turns negative in Row 3 (Turn 11+) or against Dealer Riichi with 0-1 Dora; always check turn and opponent seat. Note: 2024 Sacrifice reports conditional benchmarks where genbutsu held (+10.42 pp wins vs +14.51 pp deal-ins in Houou); in 2026 holdout data, the 16+ ukeire extra win edge dropped to +0.95 pp [-1.66, +3.56].",
     "provenance": "Source: tools/BuildHtmlReport/replay-census.json (sacrifice) · 2024 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -885,6 +886,7 @@
       ]
     },
     "legacy_id": "WWYD-753",
-    "legacy_file": "q753_pf_16plus_ukeire_3dora_push.json"
+    "legacy_file": "q753_pf_16plus_ukeire_3dora_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022010200gm-00a9-0000-c81ad249&tw=1&ts=3"
   }
 }

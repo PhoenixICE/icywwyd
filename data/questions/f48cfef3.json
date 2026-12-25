@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Already Open: Call 3m for 3,900-Pt 5p-8p Tenpai",
     "category": "CALLING · HIGH VALUE / ZERO UPGRADE",
-    "finding_ref": "high-open study (+2,893 EV)",
+    "finding_ref": "standard-theories:chiitenHighOpen",
     "stat_family": "ck_chiiten_zero_upgrade_call",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 8,
     "event_index": 83,
-    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-e5dca386"
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-e5dca386&tw=3&ts=8"
   },
   "board": {
     "header": {
@@ -512,7 +512,7 @@
       "target": "player",
       "tag": "ALREADY OPEN · 3,900+ 5p-8p TENPAI"
     },
-    "guided_hint": "Since you are already open with dora 5m and aka 5s, compare the post-call shapes and pond safety of each Chi 3m line vs passing.",
+    "guided_hint": "Since you are already open with dora and aka dora, compare the post-call shapes and pond safety of taking tenpai vs. passing.",
     "options": [
       {
         "id": "A",
@@ -547,7 +547,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Chi 3m, Discard South (Use 4m5m, Safe)",
-    "verdict_sub": "High-value (3,900+) open Chi Tenpai wins 57.3-58.4% vs 38.8-41.1% (+2,893 to +3,168 pts EV across Houou, Throne, and Jade).",
+    "verdict_sub": "Already-open hands (Chi 0s6s7s) have zero closed Riichi upside; zero-upgrade open Chi Tenpai wins 56.6% vs. 33.6% and cuts deal-ins -3.46 to -4.17 pp, while high-value 3,900+ open calls add +3,016 EV (Throne) and +3,168 nf EV (Jade).",
     "trap_label": "Options B/C: Option B calls the bad side (2m4m) leaving 1-shanten; Option C passes a large 3,900-7,900 open tenpai.",
     "spotlights": [
       {
@@ -594,7 +594,7 @@
         "headline": "56.64% vs 33.63%",
         "delta": "+23.02 pp win",
         "delta_good": true,
-        "sub": "Zero (n = 30,407/38,213, -3.46 pp deal); High (57.3% vs 41.1%, +2,893 EV, n = 51,740/24,817)"
+        "sub": "Zero (n=30,407/38,213, -3.46 pp DI, -98 EV); High closed-1-shanten (57.3% vs 41.1%, +2,893 vs +2,962 EV)"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -610,7 +610,7 @@
         "headline": "56.53% vs 32.08%",
         "delta": "-4.17 pp deal",
         "delta_good": true,
-        "sub": "Zero (n = 113,505/209,695); High open (58.4% win, +3,168 EV, n = 245,465/148,661)"
+        "sub": "Zero (n=113,505/209,695, +71 nf EV); High (58.4% win, +3,168 nf EV, n=245,465/148,661)"
       }
     ],
     "svg": {
@@ -637,7 +637,7 @@
       "groups": [
         {
           "title": "Tenhou / Houou (Zero: n = 30,407/38,213 | High: 51,740/24,817)",
-          "subtitle": "Calling wins +23.02 pp more and drops deal-in rate by -3.46 pp (Zero) or earns +2,893 EV (High)",
+          "subtitle": "Already-open hands forfeit no closed Riichi; closed high-open baseline is +2,893 vs +2,962 EV (-69 EV)",
           "rows": [
             {
               "label": "Call Chi (0-upgrade)",
@@ -659,7 +659,7 @@
         },
         {
           "title": "MahjongSoul / Throne",
-          "subtitle": "Zero-upgrade deal-in drops -4.03 pp; High open averages +3,016 pts EV",
+          "subtitle": "Zero-upgrade deal-in drops -4.03 pp; High open averages +3,016 pts EV (+169 EV vs Pass)",
           "rows": [
             {
               "label": "Call Chi (0-upgrade)",
@@ -681,7 +681,7 @@
         },
         {
           "title": "MahjongSoul / Jade",
-          "subtitle": "Zero-upgrade deal-in drops -4.17 pp; High open averages +3,168 pts EV",
+          "subtitle": "Zero-upgrade deal-in drops -4.17 pp; High open averages +3,168 pts nf EV (+401 nf EV vs Pass)",
           "rows": [
             {
               "label": "Call Chi (0-upgrade)",
@@ -706,7 +706,7 @@
     },
     "controls": "Matched within room and year on turns 1-6, 7-12, 13+, East or South, and dealer status.",
     "table_rule": "Always call Chi into tenpai when the open hand is already >=3,900 pts or when staying closed offers no real value or shape upgrade.",
-    "caveat": "Only pass 1,000-pt open calls if staying closed keeps real Riichi Pinfu Tanyao aka 5 (5,200+) wide upgrade draws.",
+    "caveat": "Note: high-open (+2,893 vs. +2,962 Pass, -69 EV Houou) measures closed 1-shanten hands where Pass keeps closed Riichi. Here Player is ALREADY open (Chi 067s) with zero closed Riichi route, so 5p-8p 3,900-7,900 tenpai is strictly positive EV; Jade reports nf EV.",
     "provenance": "Source: standard-theories.json (2022-25 zero-upgrade & high-open). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -773,6 +773,7 @@
       ]
     },
     "legacy_id": "WWYD-516",
-    "legacy_file": "q516_high_open_chi_3m_cut_south.json"
+    "legacy_file": "q516_high_open_chi_3m_cut_south.json",
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-e5dca386&tw=3&ts=8"
   }
 }

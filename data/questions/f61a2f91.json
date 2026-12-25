@@ -6,7 +6,7 @@
     "title": "All-Last 2nd (-3,500, 1 Stick): Riichi West Clears 1st From Anyone",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Standard Theories (in South 4 2nd any-seat ron)",
+    "finding_ref": "standard-theories:paySecond",
     "stat_family": "eg_south4_direct_hit_vs_anyone",
     "difficulty": "hard",
     "difficulty_score": 80,
@@ -19,7 +19,7 @@
     "date": "2022-01-01",
     "round_index": 12,
     "event_index": 86,
-    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-45024b69"
+    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-45024b69&tw=1&ts=12"
   },
   "board": {
     "header": {
@@ -535,27 +535,36 @@
         "subtitle": "Genbutsu to Kamicha Riichi, breaks 3p/6p pinfu ryanmen",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "action": "Dahai",
+        "tile": "2m",
+        "title": "Discard 2m (0-Unseen Safe Fold)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks 3p/6p pinfu ryanmen like C",
+        "is_recommended": false,
+        "is_trap": true,
+        "id": "D"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Riichi (Discard West)",
     "verdict_sub": "Houou 2nd-place Riichi rate rises +32.99 pp when 100–500 short on any-seat ron (38.16% vs. 5.17%, n = 645 / 709).",
-    "trap_label": "Option A (Dama (cut West)): falls 500 short against 3rd/4th ron, needing a direct-hit or Tsumo; C (1m) cuts genbutsu and drops tenpai.",
+    "trap_label": "Option A (Dama (cut West)): falls 500 short against 3rd/4th ron, needing a direct-hit or Tsumo; C (1m) cuts genbutsu and drops tenpai. Option D (2m) is another 0-unseen safe fold that breaks pinfu tenpai like C (1m).",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 9,
         "title": "3,000 DAMA SHORT · 5,900 RIICHI",
-        "body": "Table cue at shimocha (#1) (41,800 pts vs. your 38,300 pts)."
+        "body": "Shimocha sits 1st at 41,800 pts against Player's 38,300 pts (2nd place) in South 4."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "W",
         "title": "Recommended B: Riichi (Discard West)",
-        "body": "Option B (Riichi West) turns 2,000 Dama into 3,900 + sticks, overtaking 1st from any seat (+32.99 pp Riichi jump in Houou). Option A (Dama) misses 1st from 3rd/4th; Option C (1m) cuts genbutsu and drops tenpai."
+        "body": "Option B (Riichi West) turns 2,000 Dama into 3,900 + sticks, overtaking 1st from any seat (+32.99 pp Riichi jump in Houou). Option A (Dama) misses 1st from 3rd/4th; Option C (1m) cuts genbutsu and drops tenpai. Option D (2m) is also 0-unseen safe yet breaks tenpai."
       }
     ],
     "hidden_hands": [
@@ -916,6 +925,7 @@
       ]
     },
     "legacy_id": "WWYD-636",
-    "legacy_file": "q636_south4_2nd_3500_behind_riichi_over_dama.json"
+    "legacy_file": "q636_south4_2nd_3500_behind_riichi_over_dama.json",
+    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-45024b69&tw=1&ts=12"
   }
 }

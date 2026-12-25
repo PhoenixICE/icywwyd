@@ -6,7 +6,7 @@
     "placement_context": true,
     "title": "6s Tenpai Push (2m, 3 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H4 · South 3/4 Placement Cushion",
+    "finding_ref": "standard-theories:fromThirdallYaku8000plus",
     "stat_family": "pf_south34_placement_cushion_fold",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -19,7 +19,8 @@
     "date": "2022-02-23",
     "round_index": 10,
     "event_index": 98,
-    "log_url": "https://tenhou.net/0/?log=2022022320gm-00a9-0000-2e3660e0"
+    "log_url": "https://tenhou.net/0/?log=2022022320gm-00a9-0000-2e3660e0&tw=3&ts=10",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -548,7 +549,7 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (0 Dora, 3 live outs on 2m) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (0 Dora, 3 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -576,20 +577,29 @@
         "subtitle": "genbutsu vs Riichi · drops tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "5p",
+        "title": "Fold 4-visible 5p (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks 567p down to 1-shanten)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 6s (2m)",
-    "verdict_sub": "Option A (6s) keeps 2m (3 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (7p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (8s) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (Riichi on 6s) chases in South 4 4th place (+675 EV swing over folding in PF_H4). Option B (7p), Option C (8s), and Option D (5p, 4-visible) all fold from 13,600 in South 4 4th place (-561 EV). In the replay, Player initially folded 1m before drawing again tenpai.",
     "trap_label": "Option B (7p): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 6,
-        "title": "Kamicha Declared Riichi on Turn 7",
-        "body": "Kamicha (Riichi T7) tests Player's 3-live 2m tenpai."
+        "title": "Kamicha Declared Turn-7 Riichi With 2p",
+        "body": "Kamicha discarded 2p to declare Riichi."
       },
       {
         "pin": 2,
@@ -952,6 +962,7 @@
       ]
     },
     "legacy_id": "WWYD-783",
-    "legacy_file": "q783_pf_south4_4th_desperate_push.json"
+    "legacy_file": "q783_pf_south4_4th_desperate_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022022320gm-00a9-0000-2e3660e0&tw=3&ts=10"
   }
 }

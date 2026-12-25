@@ -6,7 +6,7 @@
     "title": "Genbutsu Kanchan vs. 4th Riichi: Let the Other Seats Pay",
     "category": "RIICHI VS DAMA · GENBUTSU WAIT",
     "placement_context": true,
-    "finding_ref": "Rival-Payer Genbutsu-Wait Study (2024) & HE_2 (BadWait | High | T9-12)",
+    "finding_ref": "new_discovery:HE_2|BadWait|High|T9-12",
     "stat_family": "wait_study_rival_payer_dama",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -19,7 +19,8 @@
     "date": "2025-01-04",
     "round_index": 10,
     "event_index": 64,
-    "log_url": "https://tenhou.net/0/?log=2025010402gm-00a9-0000-e820303f"
+    "log_url": "https://tenhou.net/0/?log=2025010402gm-00a9-0000-e820303f&tw=1&ts=10",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -429,7 +430,7 @@
       "target": "toimen",
       "tag": "TOIMEN RIICHI GENBUTSU = 8s · 2ND PLACE MANGAN"
     },
-    "guided_hint": "Both 1st Dealer and 3rd place are navigating around 4th's Riichi. What happens to their 8s discards if you stay Dama vs. if you announce Chase Riichi?",
+    "guided_hint": "Both 1st Dealer and 3rd place are navigating around 4th's Riichi. What happens to those tiles if you stay Dama vs. if you announce Chase Riichi?",
     "options": [
       {
         "id": "A",
@@ -457,12 +458,20 @@
         "subtitle": "Break tenpai (4 out vs Toimen, suji vs Dealer)",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "title": "Cut 9s & Fold (4-Visible 0%)",
+        "subtitle": "4-visible 0% safe tile (breaks 8s tenpai and gives up 9,900 Mangan)",
+        "is_recommended": false,
+        "tile": "9s"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Cut 9m & Stay Dama (8,000 Mangan + Rival Deal-Ins)",
-    "verdict_sub": "Staying Dama on 1st Riichi's genbutsu gains +19.94 pp more confirmed Rons from the other two players in Houou (26.40% vs 6.46%), while Option B (Chase Riichi) lowers that edge and raises 4th-place risk; Option C (Fold 7p) gives up a 9,900-pt 1st-place turnaround.",
+    "verdict_sub": "Staying Dama on 1st Riichi genbutsu gains +19.94 pp more confirmed Rons from the other two players in Houou (26.40% vs 6.46%), while Option B (Chase Riichi) lowers that edge and raises 4th-place risk; Options C (genbutsu 7p) and D (4-visible 9s) give up a 9,900-pt 1st-place turnaround.",
     "trap_label": "B (Chase Riichi): warns Shimocha & Kamicha off 8s (lowering rival-payer edge from +19.94 pp to +5.87 pp) and raises 4th-place risk",
     "spotlights": [
       {
@@ -481,8 +490,8 @@
       },
       {
         "pin": 3,
-        "seat": "shimocha",
-        "pond_index": 7,
+        "seat": "toimen",
+        "pond_index": 5,
         "title": "Why Option C (Fold 7p) Is Too Passive",
         "body": "Although 7p is 4 out (0 live) genbutsu to Toimen and suji to Shimocha, Option C (Fold 7p) gives up an 8,000-pt Mangan that takes 1st in South 3 while cutting 9m (genbutsu & suji to 1st Dealer, terminal vs 4th) keeps full fold flexibility in Dama if Player later draws 7s."
       }
@@ -842,6 +851,7 @@
       ]
     },
     "legacy_id": "WWYD-101",
-    "legacy_file": "q101_wait_study_rival_payer_dama.json"
+    "legacy_file": "q101_wait_study_rival_payer_dama.json",
+    "log_url": "https://tenhou.net/0/?log=2025010402gm-00a9-0000-e820303f&tw=1&ts=10"
   }
 }

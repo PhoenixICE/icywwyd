@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "South 3 Narrow 1st Dealer (+1,100 Lead) Kanchan Dama",
     "category": "RIICHI VS DAMA · PLACEMENT",
-    "finding_ref": "HE_2 (BadWait | Low | T5-8) & Placement Study · Narrow-Lead Dealer Dama",
+    "finding_ref": "new_discovery:HE_2|BadWait|Low|T5-8",
     "stat_family": "rd_south4_narrow_lead",
     "placement_context": true,
     "difficulty": "medium",
@@ -19,7 +19,8 @@
     "date": "2025-01-01",
     "round_index": 9,
     "event_index": 32,
-    "log_url": "https://tenhou.net/0/?log=2025010102gm-00a9-0000-950d77d0"
+    "log_url": "https://tenhou.net/0/?log=2025010102gm-00a9-0000-950d77d0&tw=2&ts=9",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -321,7 +322,7 @@
       "target": "center",
       "tag": "1ST 36,400 (+1,100 OVER 2ND) · 4,800 / 2,600-ALL DEALER"
     },
-    "guided_hint": "Check what paying 1,000 pts does to your +1,100 lead over 2nd, and compare an 8p kanchan wait against a central 6p kanchan.",
+    "guided_hint": "Check what paying 1,000 pts does to your +1,100 lead over 2nd, and compare an outer kanchan wait against a central kanchan.",
     "options": [
       {
         "id": "A",
@@ -354,7 +355,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Stay Dama on 5p (Keep Lead, Flexibility, and Outer 8p)",
-    "verdict_sub": "A keeps 4,800 Dealer Ron (2 han 50 fu) / 2,600-all Tsumo on the outer 8p kanchan without locking in; B shrinks the lead to +100 and lifts 4th risk (+8.8 pp in Houou BadWait | Low | T5-8), and C takes the central 6p kanchan.",
+    "verdict_sub": "A keeps 4,800 Dealer Ron (2 han 50 fu) / 2,600-all Tsumo on the outer 8p kanchan without locking in; B shrinks the lead to +100 and lifts 4th risk (25.52% vs 17.90% in Houou BadWait | Low | T5-8), and C takes the central 6p kanchan.",
     "trap_label": "Option B (Riichi) puts 1,000 pts on the table (leaving only +100 over 2nd) and locks a 1st-place Dealer on a 4-out kanchan wait.",
     "spotlights": [
       {
@@ -381,141 +382,140 @@
     "hidden_hands": [],
     "outcome_text": "Player stayed Dama on 5p. Kamicha later declared Riichi and won by Tsumo on 8p for 8,000 (Riichi, Tsumo, Pinfu, Aka 1, Ura 1), while Player avoided dealing in.",
     "stat_preview": {
-      "headline": "BadWait | Low | T5-8 Dama Nearly Halves 4th Risk vs Riichi (18.1% vs 26.9%)",
-      "sub": "Avoid paying 1,000 pts (+1,100 -> +100) and adding +8.8 pp 4th risk when Dama already wins 4,800 / 2,600-all"
+      "headline": "+881 vs +1,779 EV",
+      "note": "Houou 7d/8d BadWait | Low (T5-8): Dama cuts 4th rate to 17.90% vs 25.52% Riichi (+881 vs +1,779 EV)."
     }
   },
   "chart": {
     "slide_title": "BadWait | Low at T5-8: 4th-Place Risk Rise & EV Tradeoff (HE_2)",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "18.1% vs 26.9% 4th",
-        "delta": "+8.8 pp 4th risk on Riichi (EV +549 vs +1,394)",
+        "headline": "+881 vs +1,779 EV",
+        "delta": "-898 EV (50.0% vs 41.1% win)",
         "delta_good": true,
-        "sub": "Dama n=383,185 (39.7% win) · Riichi n=220,447 (50.0% win)"
+        "sub": "Riichi n=489,426 · Dama n=340,049 (4th: 25.52% vs 17.90%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "19.4% vs 25.8% 4th",
-        "delta": "+6.4 pp 4th risk on Riichi (EV +618 vs +1,439)",
+        "headline": "+940 vs +1,850 EV",
+        "delta": "-910 EV (51.6% vs 42.0% win)",
         "delta_good": true,
-        "sub": "Dama n=401,195 (40.6% win) · Riichi n=204,944 (51.5% win)"
+        "sub": "Riichi n=450,089 · Dama n=363,830 (4th: 24.58% vs 19.21%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "41.2% vs 52.4% Win",
-        "delta": "nf EV +603 Dama vs +1,532 Riichi",
+        "headline": "+930 vs +1,951 EV",
+        "delta": "-1,021 nf EV (52.4% vs 42.3% win)",
         "delta_good": true,
-        "sub": "Dama n=1,818,503 · Riichi n=861,739 (non-final rounds only)"
+        "sub": "Riichi n=1,872,098 · Dama n=1,676,107 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Uncontested BadWait | Low (T5-8): 4th Rate (%) & EV",
-      "x_max": 60,
+      "title": "Uncontested BadWait | Low (T5-8) Round EV (pts): Riichi vs. Dama",
+      "x_max": 3000,
       "x_ticks": [
         0,
-        10,
-        20,
-        30,
-        40,
-        50,
-        60
+        1000,
+        2000,
+        3000
       ],
-      "unit": "%",
+      "unit": " pts",
       "legend": [
         {
-          "label": "Stay Dama (Lower 4th Risk)",
-          "color": "#34D399"
+          "label": "Stay Dama",
+          "color": "#14B8A6"
         },
         {
-          "label": "Declare Riichi (Higher 4th Risk)",
-          "color": "#F87171"
+          "label": "Declare Riichi",
+          "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (7d-8d · Dama n=383,185 · Riichi n=220,447)",
-          "subtitle": "All-round net EV: +549 Dama vs +1,394 Riichi · 4th risk rises +8.8 pp",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=489,426 · Dama n=340,049)",
+          "subtitle": "Win rate 50.0% Riichi vs 41.1% Dama · 4th 25.52% vs 17.90%",
           "rows": [
             {
-              "label": "T5-8 · Dama (4th-Place Rate)",
-              "value": 18.1,
-              "display": "18.1%",
+              "label": "Dama (BadWait | Low | T5-8)",
+              "value": 881,
+              "display": "+881",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "-8.8 pp 4th risk (+549 EV)",
+              "tag": "4th 17.90% vs 25.52%",
               "tag_color": "#34D399"
             },
             {
-              "label": "T5-8 · Riichi (4th-Place Rate)",
-              "value": 26.9,
-              "display": "26.9%",
+              "label": "Riichi (BadWait | Low | T5-8)",
+              "value": 1779,
+              "display": "+1,779",
               "color": "#F87171",
-              "tag": "+1,394 EV (50.0% win)",
-              "tag_color": "#F87171"
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Dama n=401,195 · Riichi n=204,944)",
-          "subtitle": "All-round net EV: +618 Dama vs +1,439 Riichi · 4th risk rises +6.4 pp",
+          "title": "MahjongSoul / Throne (Riichi n=450,089 · Dama n=363,830)",
+          "subtitle": "Win rate 51.6% Riichi vs 42.0% Dama · 4th 24.58% vs 19.21%",
           "rows": [
             {
-              "label": "T5-8 · Dama (4th-Place Rate)",
-              "value": 19.4,
-              "display": "19.4%",
+              "label": "Dama (BadWait | Low | T5-8)",
+              "value": 940,
+              "display": "+940",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "-6.4 pp 4th risk (+618 EV)",
+              "tag": "4th 19.21% vs 24.58%",
               "tag_color": "#34D399"
             },
             {
-              "label": "T5-8 · Riichi (4th-Place Rate)",
-              "value": 25.8,
-              "display": "25.8%",
+              "label": "Riichi (BadWait | Low | T5-8)",
+              "value": 1850,
+              "display": "+1,850",
               "color": "#F87171",
-              "tag": "+1,439 EV (51.5% win)",
-              "tag_color": "#F87171"
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Non-Final Win Rate · n=1,818,503 vs 861,739)",
-          "subtitle": "Jade omits 4th-place rate; nf EV: +603 Dama (41.2% win) vs +1,532 Riichi (52.4% win)",
+          "title": "MahjongSoul / Jade (Riichi n=1,872,098 · Dama n=1,676,107)",
+          "subtitle": "Win rate 52.4% Riichi vs 42.3% Dama (non-final EV only)",
           "rows": [
             {
-              "label": "T5-8 · Dama (Win Rate)",
-              "value": 41.2,
-              "display": "41.2% win (+603)",
+              "label": "Dama (BadWait | Low | T5-8)",
+              "value": 930,
+              "display": "+930",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "T5-8 · Riichi (Win Rate)",
-              "value": 52.4,
-              "display": "52.4% win (+1,532)",
-              "color": "#F87171"
+              "label": "Riichi (BadWait | Low | T5-8)",
+              "value": 1951,
+              "display": "+1,951",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Overall BadWait | Low (T5-8) Riichi adds EV (+1,394 vs +549) yet lifts 4th risk +8.8 pp (26.9% vs 18.1%); with 4,800 Dama and +1,100 over 2nd, stay Dama."
+      "footnote": "Houou 7d/8d BadWait | Low (T5-8): Riichi +1,779 EV (50.0% win, 25.52% 4th) vs Dama +881 EV (41.1% win, 17.90% 4th)."
     },
     "controls": "docs/new_discovery_2022_2026.json HE_2 (BadWait | Low | T5-8): uncontested closed 1-2 han bad-wait (kanchan/penchan/shanpon/tanki) tenpai at Turns 5-8; Jade reports non-final EV only.",
-    "table_rule": "When holding a narrow South 3/4 lead as Dealer (+1,100) with 4,800 / 2,600-all already in hand on a kanchan, stay Dama to keep your 1,000-pt lead and avoid +8.8 pp added 4th risk.",
-    "caveat": "On an early East-round 1,300/2,600 kanchan without a narrow 1st-place lead, BadWait | Low | T5-8 Riichi beats Dama EV (+1,394 vs +549 in Houou). Here, South 3 narrow 1st (+1,100 -> +100) and existing 4,800 (2 han 50 fu) reverse the play to Dama.",
+    "table_rule": "With a narrow South 4 Dealer lead (500-2,000 ahead) on a low-value bad wait, Dama avoids paying a 1,000 stick and preserves fold safety (Houou 7d/8d BadWait | Low T5-8 4th rate: 17.9% Dama vs 25.5% Riichi).",
+    "caveat": "On an early East-round 1,300/2,600 kanchan without a narrow 1st-place lead, BadWait | Low | T5-8 Riichi beats Dama EV (+1,779 vs +881 in Houou 7d/8d). Here, South 3 narrow 1st (+1,100 -> +100) and existing 4,800 (2 han 50 fu) reverse the play to Dama.",
     "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "In South 3/4 as narrow 1st Dealer (+1,100), stay Dama on a 4,800 (2 han 50 fu) outer kanchan rather than cutting your lead to +100 and locking in.",
-    "metric": "Keep +1,100 & 4,800 Dama"
+    "metric": "+881 vs +1,779 EV | 17.90% vs 25.52% 4th"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -707,6 +707,7 @@
       ]
     },
     "legacy_id": "WWYD-112",
-    "legacy_file": "q112_rd_south4_narrow_lead.json"
+    "legacy_file": "q112_rd_south4_narrow_lead.json",
+    "log_url": "https://tenhou.net/0/?log=2025010102gm-00a9-0000-950d77d0&tw=2&ts=9"
   }
 }

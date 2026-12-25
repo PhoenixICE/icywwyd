@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Mawashi vs Full Betaori: Keep 1-Shanten With Genbutsu 9s",
     "category": "PUSH / FOLD · MAWASHI 1-SHANTEN",
-    "finding_ref": "PF_H5 · Safe Mawashi vs Full Betaori",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_mawashi_keep_1shanten_vs_betaori",
     "difficulty": "hard",
     "difficulty_score": 72,
@@ -18,7 +18,8 @@
     "date": "2022-07-09",
     "round_index": 1,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2022070918gm-00a9-0000-726e9609"
+    "log_url": "https://tenhou.net/0/?log=2022070918gm-00a9-0000-726e9609&tw=1&ts=1",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -534,36 +535,36 @@
     ],
     "outcome_text": "In the real game, Player discarded 9s tsumogiri. Player won by Tsumo on 2p for 7,000 pts (3 han 30 fu (Tanyao, Aka)).",
     "stat_preview": {
-      "headline": "PF_H5 Mawashi vs Full Betaori: 9.2% vs 2.5% Win & +342 EV Edge (Houou)",
-      "sub": "Houou -862 vs -1,204 EV | Throne -855 vs -1,240 | Jade -881 vs -1,257 nf EV"
+      "headline": "PF_H5 Dealer Mawashi vs Full Betaori: 10.6% vs 3.1% win & +668 EV Edge (Houou 7d/8d)",
+      "sub": "Houou -1042 vs -1710 | Throne -1061 vs -1702 | Jade -1144 vs -1771 nf EV"
     }
   },
   "chart": {
-    "slide_title": "Mawashi (Genbutsu Keeping 1-Shanten) vs Full Betaori: +342 EV Edge (PF_H5)",
+    "slide_title": "Dealer Mawashi (Genbutsu Keeping 1-Shanten) vs Full Betaori: +668 EV Edge (PF_H5)",
     "kpis": [
       {
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "9.2% vs 2.5% Win",
-        "delta": "+342 pts EV (-862 vs -1,204)",
+        "headline": "10.6% vs 3.1% Win",
+        "delta": "+668 pts all-EV (-1042 vs -1710)",
         "delta_good": true,
-        "sub": "n=96,713 vs 56,747 | deal-in 11.0% vs 6.5%"
+        "sub": "Dealer vs Child Good 1-Shanten n=48,089 vs 23,806 | DI 12.6% vs 7.7%"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "9.6% vs 2.6% Win",
-        "delta": "+385 pts EV (-855 vs -1,240)",
+        "headline": "10.7% vs 3.5% Win",
+        "delta": "+641 pts all-EV (-1061 vs -1702)",
         "delta_good": true,
-        "sub": "n=94,860 vs 50,848 | deal-in 11.5% vs 7.3%"
+        "sub": "n=47,943 vs 21,068 | DI 13.3% vs 8.2%"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "9.5% vs 2.8% Win",
-        "delta": "+376 pts nf EV (-881 vs -1,257)",
+        "headline": "10.7% vs 3.5% Win",
+        "delta": "+627 pts nf EV (-1144 vs -1771)",
         "delta_good": true,
-        "sub": "n=430,070 vs 231,336 | deal-in 12.1% vs 7.9%"
+        "sub": "Jade non-final EV only: n=220,137 vs 99,735"
       }
     ],
     "svg": {
@@ -590,79 +591,61 @@
       "groups": [
         {
           "title": "Tenhou / Houou (7d-8d · 2022-2026)",
-          "subtitle": "n = 96,713 vs 56,747 | deal-in 11.0% vs 6.5%",
+          "subtitle": "Dealer vs Child n=48,089 vs 23,806",
           "rows": [
             {
-              "label": "Mawashi (Keep 1-Shanten)",
-              "value": 9.2,
-              "display": "9.2%",
-              "color": "#14B8A6",
-              "bold": true,
+              "label": "Mawashi (Genbutsu 1-Shanten)",
+              "value": 10.6,
+              "display": "10.6% (all EV -1042)",
               "highlight": true,
-              "tag": "all EV -862",
-              "tag_color": "#34D399"
+              "color": "#14B8A6"
             },
             {
-              "label": "Fold Betaori (2-Shanten)",
-              "value": 2.5,
-              "display": "2.5%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Fold Betaori (Break)",
+              "value": 3.1,
+              "display": "3.1% (all EV -1710)",
               "highlight": false,
-              "tag": "all EV -1,204",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Throne (2022-2026)",
-          "subtitle": "n = 94,860 vs 50,848 | deal-in 11.5% vs 7.3%",
+          "subtitle": "n=47,943 vs 21,068",
           "rows": [
             {
-              "label": "Mawashi (Keep 1-Shanten)",
-              "value": 9.6,
-              "display": "9.6%",
-              "color": "#14B8A6",
-              "bold": true,
+              "label": "Mawashi (Genbutsu 1-Shanten)",
+              "value": 10.7,
+              "display": "10.7% (all EV -1061)",
               "highlight": true,
-              "tag": "all EV -855",
-              "tag_color": "#34D399"
+              "color": "#818CF8"
             },
             {
-              "label": "Fold Betaori (2-Shanten)",
-              "value": 2.6,
-              "display": "2.6%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Fold Betaori (Break)",
+              "value": 3.5,
+              "display": "3.5% (all EV -1702)",
               "highlight": false,
-              "tag": "all EV -1,240",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Jade (2022-2026)",
-          "subtitle": "n = 430,070 vs 231,336 | deal-in 12.1% vs 7.9%",
+          "subtitle": "n=220,137 vs 99,735",
           "rows": [
             {
-              "label": "Mawashi (Keep 1-Shanten)",
-              "value": 9.5,
-              "display": "9.5%",
-              "color": "#14B8A6",
-              "bold": true,
+              "label": "Mawashi (Genbutsu 1-Shanten)",
+              "value": 10.7,
+              "display": "10.7% (nf EV -1144)",
               "highlight": true,
-              "tag": "nf EV -881",
-              "tag_color": "#34D399"
+              "color": "#F59E0B"
             },
             {
-              "label": "Fold Betaori (2-Shanten)",
-              "value": 2.8,
-              "display": "2.8%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Fold Betaori (Break)",
+              "value": 3.5,
+              "display": "3.5% (nf EV -1771)",
               "highlight": false,
-              "tag": "nf EV -1,257",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         }
@@ -854,6 +837,7 @@
       ]
     },
     "legacy_id": "WWYD-765",
-    "legacy_file": "q765_pf_mawashi_keep_1sh_ukeire.json"
+    "legacy_file": "q765_pf_mawashi_keep_1sh_ukeire.json",
+    "log_url": "https://tenhou.net/0/?log=2022070918gm-00a9-0000-726e9609&tw=1&ts=1"
   }
 }

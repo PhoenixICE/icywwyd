@@ -8,12 +8,12 @@
     "date": "2026-10-30",
     "round_index": 2,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2026103023gm-00a9-0000-154eb44f"
+    "log_url": "https://tenhou.net/0/?log=2026103023gm-00a9-0000-154eb44f&tw=0&ts=2"
   },
   "meta": {
     "title": "Cut 9m Over 5s to Preserve Iipeikou",
     "category": "UKEIRE SACRIFICE · IIPEIKOU",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (Iipeikou and Sanankou)",
+    "finding_ref": "sideways_ukeire:by_group/triplet_pair_yaku",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_iipeikou_preserve",
     "difficulty": "hard",
@@ -466,14 +466,14 @@
   "question": {
     "brief": [
       "East 3, 1 Honba, Turn 10 (31 live left). Holding 56677889m, 12p, 5789s (drawn 6m; Dora 3s).",
-      "At 1-shanten with 0 opponent Riichis, you are #1 (26,500 pts).",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #1 (26,500 pts).",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Check whether keeping paired sequences preserves +1 han Iipeikou without losing wait quality.",
+    "guided_hint": "Compare closed triplet/pair yaku value against raw Chiitoi or mixed-hand speed.",
     "options": [
       {
         "id": "A",
@@ -498,7 +498,7 @@
         "action": "Dahai",
         "tile": "5s",
         "title": "Cut 5s",
-        "subtitle": "1-shanten (21 live ukeire); max acceptance, 1 Iipeikou draws",
+        "subtitle": "1-shanten (21 live ukeire); max acceptance, 1 Iipeikou draw",
         "is_recommended": false,
         "is_trap": true
       }
@@ -507,7 +507,7 @@
   "reveal": {
     "recommended_option": "B",
     "verdict_headline": "B: Cut 9m (12 live ukeire) for closed Iipeikou",
-    "verdict_sub": "Option C (cut 5s) adds 9 raw live outs (21 total) but reduces Iipeikou draws to 1. Option B (cut 9m) keeps 1-shanten (12 live ukeire) so 10 live draws keep closed Iipeikou (+1 han) alive without losing good waits (0 vs 0). Option A (cut 1p, 11 live ukeire) also stays 1-shanten but does not match Option B's value and wait-quality edge.",
+    "verdict_sub": "Option C (cut 5s) adds 9 raw live outs (21 total) but reduces Iipeikou draws to 1. Option B (cut 9m) keeps 1-shanten (12 live ukeire) so 10 live draws keep closed Iipeikou (+1 han) alive (keeping 4 Pinfu draws alive, trading 4 good waits: 4 vs 8). Option A (cut 1p, 11 live ukeire) drops ukeire (11 vs 12) and loses all Iipeikou draws (no Iipeikou draws vs 10).",
     "trap_label": "Option C chases 21 raw ukeire instead of keeping Iipeikou alive (10 draws)",
     "spotlights": [
       {
@@ -522,123 +522,129 @@
         "seat": "player",
         "player_tile": "5s",
         "title": "Option C: breaks the Iipeikou shape",
-        "body": "Cutting 5s reaches 21 live ukeire but leaves only 1 Iipeikou draws."
+        "body": "Cutting 5s reaches 21 live ukeire but leaves only 1 Iipeikou draw."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "1p",
-        "title": "Option A: alternative cut (11 live ukeire)",
-        "body": "Cutting 1p stays 1-shanten without matching Option B's primary upgrade."
+        "title": "Option A: drops to 11 ukeire with no Iipeikou draws",
+        "body": "Cutting 1p loses 1 ukeire (11 vs 12) and drops closed Iipeikou from 10 draws to 0."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 9m. Player (West) won by Ron on 3p from Shimocha (North) (1 han / 40 fu, 1,300 pts [Riichi]).",
     "speaker_notes": "Option C (cut 5s) adds 9 raw live outs (21 total) but reduces Iipeikou draws to 1. Option B (cut 9m) keeps 1-shanten (12 live ukeire) so 10 live draws keep closed Iipeikou (+1 han) alive without losing good waits (0 vs 0). Option A (cut 1p, 11 live ukeire) also stays 1-shanten but does not match Option B's value and wait-quality edge.",
     "stat_preview": {
-      "headline": "+888 vs +801 pts Houou",
-      "sub": "Iipeikou / Sanankou Line avg round net EV (avg win 7,019 pts)"
+      "headline": "Houou 19.68% vs 24.45%",
+      "sub": "Triplet/Pair Yaku avg win 7,716 vs 7,035 (Houou +148 EV, Jade +352 non-final EV)"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: Iipeikou / Sanankou Line Net Round Value (Houou & Throne)",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "+888 vs +801 pts",
-        "delta": "+87 pts",
-        "delta_good": true,
-        "sub": "8d-10d: n = 162 | avg win 7,019 vs 6,194 pts"
+        "headline": "19.68% vs 24.45%",
+        "delta": "-4.77 pp",
+        "delta_good": false,
+        "sub": "n=818 | EV +148 vs +348 | 4th 24.94%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "+1,491 vs +718 pts",
-        "delta": "+773 pts",
-        "delta_good": true,
-        "sub": "Throne: n = 137 | win rate 32.12% vs 26.80%"
+        "headline": "22.74% vs 24.58%",
+        "delta": "-1.84 pp",
+        "delta_good": false,
+        "sub": "n=840 | EV +196 vs +368"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "25.59% win (15.64% DI)",
-        "delta": "-1.77 pp",
+        "headline": "24.31% vs 24.55%",
+        "delta": "-0.24 pp",
         "delta_good": false,
-        "sub": "Jade: n = 211 (vs 27.36% win / 13.97% DI)"
+        "sub": "n=1,008 | +352 vs +320 non-final EV"
       }
     ],
     "svg": {
-      "title": "Average Round Net EV: Iipeikou / Sanankou Line vs Max-Ukeire Baseline (pts)",
-      "x_max": 1800,
-      "x_ticks": [
-        0,
-        600,
-        1200,
-        1800
-      ],
-      "unit": "pts",
-      "legend": [
-        {
-          "label": "Iipeikou / Sanankou Line",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "title": "1-Shanten Win Rate: Triplet / Pair Yaku vs Max-Ukeire Matched Control (%)",
+      "unit": "%",
+      "x_max": 40,
       "groups": [
         {
           "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 162 vs 50,639 | avg win 7,019 pts",
+          "subtitle": "n = 818 vs 138,869 | CI [17.1, 22.55]",
           "rows": [
             {
-              "label": "Iipeikou / Sanankou Line",
-              "value": 888,
-              "display": "+888 pts",
-              "color": "#34D399",
+              "label": "Triplet / Pair Yaku Line",
+              "value": 19.68,
+              "display": "19.68%",
+              "color": "#38BDF8",
               "highlight": true,
               "bold": true,
-              "tag": "+87 pts",
-              "tag_color": "#34D399"
+              "tag": "-4.77 pp",
+              "tag_color": "#38BDF8"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 801,
-              "display": "+801 pts",
+              "label": "Max-ukeire matched",
+              "value": 24.45,
+              "display": "24.45%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 137 vs 35,224 | win rate 32.12%",
+          "subtitle": "n = 840 vs 118,798 | CI [20.03, 25.69]",
           "rows": [
             {
-              "label": "Iipeikou / Sanankou Line",
-              "value": 1491,
-              "display": "+1,491 pts",
-              "color": "#34D399",
+              "label": "Triplet / Pair Yaku Line",
+              "value": 22.74,
+              "display": "22.74%",
+              "color": "#F59E0B",
               "highlight": true,
               "bold": true,
-              "tag": "+773 pts",
-              "tag_color": "#34D399"
+              "tag": "-1.84 pp",
+              "tag_color": "#F59E0B"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 718,
-              "display": "+718 pts",
+              "label": "Max-ukeire matched",
+              "value": 24.58,
+              "display": "24.58%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade",
+          "subtitle": "n = 1,008 vs 115,063 | CI [21.76, 27.05]",
+          "rows": [
+            {
+              "label": "Triplet / Pair Yaku Line",
+              "value": 24.31,
+              "display": "24.31%",
+              "color": "#38BDF8",
+              "highlight": true,
+              "bold": true,
+              "tag": "-0.24 pp",
+              "tag_color": "#38BDF8"
+            },
+            {
+              "label": "Max-ukeire matched",
+              "value": 24.55,
+              "display": "24.55%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; sideways 1-shanten cuts losing >= 4 live outs vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "Keep closed Iipeikou or double triplets over low-value or single-wait Chiitoi cuts when win value gains 2+ han.",
-    "caveat": "Houou 8d-10d Iipeikou or Sanankou hands won at 26.54% with 7,019 avg win pts (15.43% deal-in); avoid the sacrifice when fewer than 8 live outs remain.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Houou triplet/pair yaku cuts raise avg win to 7,716 pts (vs 7,035), yet win rate drops (19.68% vs 24.45%) and EV CI [-183, 478] spans zero (Jade +352 [31, 673] non-final EV); keep Toitoi/Sanankou only when >= 10 strong outs remain. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "Preserve closed Iipeikou at 1-shanten when good-wait count stays intact for a modest ukeire trade.",
@@ -834,6 +840,7 @@
         "ReachAccepted(S0)",
         "T(S1:3p)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026103023gm-00a9-0000-154eb44f&tw=0&ts=2"
   }
 }

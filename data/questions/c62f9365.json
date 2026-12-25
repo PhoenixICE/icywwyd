@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Late Ura-Suji Does Not Void Early Sotogawa",
     "category": "DEFENSE · LATE SOTOGAWA",
-    "finding_ref": "Defense Catalog #20 (Late Matagi vs. Sotogawa)",
+    "finding_ref": "replay-census:sotoLate",
     "stat_family": "late_matagi_undoes_sotogawa",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,7 @@
     "date": "2024-08-28",
     "round_index": 2,
     "event_index": 100,
-    "log_url": "https://tenhou.net/0/?log=2024082810gm-00a9-0000-1d84ce12"
+    "log_url": "https://tenhou.net/0/?log=2024082810gm-00a9-0000-1d84ce12&tw=1&ts=2"
   },
   "board": {
     "header": {
@@ -570,7 +570,7 @@
       "target": "shimocha",
       "tag": "EARLY T4 6s + LATE *8s URA-SUJI"
     },
-    "guided_hint": "Compare early Turn-4 6s sotogawa (7s, before late *8s Riichi tile) against 7p (untouched Pinzu) and 4s: does a late *8s declaration void an early 6s sotogawa read?",
+    "guided_hint": "Compare early Row-1 sotogawa followed by a late Riichi-tile matagi cut against an untouched exit.",
     "options": [
       {
         "id": "A",
@@ -638,8 +638,9 @@
     ],
     "outcome_text": "Player didn't panic over Dealer's *8s ura-suji and cut 7s, avoiding Dealer's 1p/4p/7p 3-sided wait and securing tenpai draw (+1,500).",
     "stat_preview": {
-      "headline": "Houou Early Sotogawa + Late Ura-Suji: 3.19% (vs. 3.69% Early-Only)",
-      "sub": "−0.50 pp (no undo) · Throne 3.17% · Jade 3.74%"
+      "headline": "3.19% vs 3.69% (−0.50 pp (sotogawa intact))",
+      "sub": "n = 2,864 (vs 9.55% late matagi)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -791,7 +792,7 @@
     },
     "controls": "2024 matched 4-group comparison on musuji 3/7, non-dora, ≥2 unseen connectors, Riichi turn ≥ 7.",
     "table_rule": "Separate late matagi (voids sotogawa) from late ura-suji (keeps sotogawa intact at 3.2%–3.7%); never give up early 4/6 sotogawa over a *2/*7 or *8/*3 Riichi tile.",
-    "caveat": "Only 7s (the outer sotogawa tile) has this shield: inner 4s in the same ura-suji pair has no sotogawa protection.",
+    "caveat": "Only 7s (the outer sotogawa tile) has this shield: inner 4s in the same ura-suji pair has no sotogawa protection. 2026 holdout caveat: late-matagi vs clean-sotogawa gap holds at +2.44 pp in Houou 2026 (n = 1,902), though late-matagi vs baseline alone includes zero in 2023, 2025, and 2026 (-0.88 pp in 2026).",
     "provenance": "Source: replay-census.json (late-cut sotogawa study) · 2024 standard 4-player games."
   },
   "cheatsheet": {
@@ -902,6 +903,7 @@
       ]
     },
     "legacy_id": "WWYD-47",
-    "legacy_file": "q47_late_urasuji_keeps_sotogawa.json"
+    "legacy_file": "q47_late_urasuji_keeps_sotogawa.json",
+    "log_url": "https://tenhou.net/0/?log=2024082810gm-00a9-0000-1d84ce12&tw=1&ts=2"
   }
 }

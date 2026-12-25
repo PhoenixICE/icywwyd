@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 7m Over Pushing 9p",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "Open Cheap 1-2 Out Tenpai Fold",
+    "finding_ref": "standard-theories:cheapThin",
     "stat_family": "pf_open_cheap_thin_tenpai_fold",
     "difficulty": "hard",
     "difficulty_score": 72,
@@ -18,7 +18,8 @@
     "date": "2022-01-03",
     "round_index": 2,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022010320gm-00a9-0000-050ec08b"
+    "log_url": "https://tenhou.net/0/?log=2022010320gm-00a9-0000-050ec08b&tw=3&ts=2",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -502,7 +503,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 7m (1-shanten)",
-    "verdict_sub": "Option A (7m) is genbutsu vs Riichi · safe vs toimen, protecting score EV instead of paying deal-in risk. Option B (9p) pushes musuji for tenpai (5p).",
+    "verdict_sub": "Option A (7m) is genbutsu against both Shimocha Riichi and open Toimen, protecting 1st place (29,000). Option B (9p) pushes raw musuji for a 2-live 5p wait worth only 1,000 pts (+9.9 pp deal-in penalty; -322 to -967 pts at >=8% risk). In the actual replay, Player discarded omitted North rather than strictly safer genbutsu 7m.",
     "trap_label": "Option B (9p): musuji · 2 live outs",
     "spotlights": [
       {
@@ -676,7 +677,7 @@
     },
     "controls": "standard-theories.json open <=2,000 1-2 out study (2022-2025) matched on turn, wall, rank, dealer, dora, genbutsu count, and discard danger.",
     "table_rule": "When an open tenpai is <=2,000 pts with only 1-2 unseen outs and needs cutting live unrestricted musuji (or facing Dealer Riichi), fold genbutsu.",
-    "caveat": "In cheap 1-2 out open tenpai, pushing adds +9.9 pp deal-ins for just 20.9% win of <=2,000 pts (-1,216 vs -1,446 EV matched; negative once facing central musuji or Dealer Riichi).",
+    "caveat": "Wait/threat note: Pooled Cheap Low-Out averages +231 EV because safe/suji tiles are included; here cutting raw musuji 9p for 2 live 5p outs (1,000 pts) into Turn-7 Riichi + open Toimen while leading 1st at 29,000 carries +9.9 pp deal-in risk, where 2024 Replay Census cheap tenpai >=8-16% risk turns negative (-322 to -967 pts Houou).",
     "provenance": "Source: tools/BuildHtmlReport/standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -830,6 +831,7 @@
       ]
     },
     "legacy_id": "WWYD-739",
-    "legacy_file": "q739_pf_open_cheap_thin_musuji_fold.json"
+    "legacy_file": "q739_pf_open_cheap_thin_musuji_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010320gm-00a9-0000-050ec08b&tw=3&ts=2"
   }
 }

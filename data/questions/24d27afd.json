@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "1/9-Genbutsu Half-Suji Equals 3/7-Genbutsu",
     "category": "DEFENSE · HALF-SUJI ENDS",
-    "finding_ref": "standard-theories.json (Half-Suji Ends & 4 After 1) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:halfEnds|half4from1",
     "stat_family": "def_half_suji_terminal_myth",
     "difficulty": "medium",
     "difficulty_score": 44,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 7,
     "event_index": 98,
-    "log_url": "https://tenhou.net/0/?log=2022010214gm-00a9-0000-fe710ebc"
+    "log_url": "https://tenhou.net/0/?log=2022010214gm-00a9-0000-fe710ebc&tw=1&ts=7"
   },
   "board": {
     "header": {
@@ -587,7 +587,7 @@
   "reveal": {
     "verdict_headline": "B: Discard 4s",
     "verdict_sub": "1/9-genbutsu half-suji 4s equals 3/7-genbutsu (6.77% vs 6.77% Houou) and adds one-chance on the open side.",
-    "trap_label": "A (6m): higher-risk choice compared with B (4s).",
+    "trap_label": "A (6m, plain half-suji via 3m): 8.46% Houou vs 4.91% half-suji + one-chance B (4s)",
     "spotlights": [
       {
         "pin": 1,
@@ -621,12 +621,13 @@
     ],
     "outcome_text": "In the actual replay, Player cut 4s. Toimen won by Tsumo (Riichi / Tsumo / Aka dora, 4,000).",
     "stat_preview": {
-      "headline": "Houou Half-Suji 1/9 vs. 3/7: 6.77% vs. 6.77% (0.00 pp)",
-      "sub": "n = 1,448 pairs · Half-suji 4 after 1 = 5.33% vs 11.28% musuji"
+      "headline": "6.77% vs 6.77% (0.00 pp (Equal))",
+      "sub": "n = 1,448 (half-suji ends CI includes zero) · +1C: 4.91% vs 8.46%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
-    "slide_title": "1/9-Genbutsu Half-Suji Is Just as Safe as 3/7-Genbutsu (6.77% vs. 6.77%)",
+    "slide_title": "Half-Suji Ends Tie at 6.77%, So Break Ties With Half-Suji + One-Chance (4.91%)",
     "kpis": [
       {
         "room": "Tenhou / Houou",
@@ -634,7 +635,7 @@
         "headline": "6.77% vs 6.77%",
         "delta": "0.00 pp (Equal)",
         "delta_good": true,
-        "sub": "n = 1,448 pairs · 4 after 1 = 5.33%"
+        "sub": "n = 1,448 (half-suji ends CI includes zero) · +1C: 4.91% vs 8.46%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -704,6 +705,16 @@
               "value": 11.28,
               "display": "11.28%",
               "color": "#F87171"
+            },
+            {
+              "label": "Half-Suji + One-Chance",
+              "value": 4.91,
+              "display": "4.91%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true,
+              "tag": "-3.54 pp",
+              "tag_color": "#34D399"
             }
           ]
         },
@@ -726,6 +737,14 @@
               "value": 7.55,
               "display": "7.55%",
               "color": "#38BDF8"
+            },
+            {
+              "label": "Half-Suji + One-Chance",
+              "value": 5.14,
+              "display": "5.14%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true
             }
           ]
         },
@@ -748,6 +767,14 @@
               "value": 6.86,
               "display": "6.86%",
               "color": "#38BDF8"
+            },
+            {
+              "label": "Half-Suji + One-Chance",
+              "value": 4.86,
+              "display": "4.86%",
+              "color": "#34D399",
+              "bold": true,
+              "highlight": true
             }
           ]
         }
@@ -756,7 +783,7 @@
     },
     "controls": "Same-hand 4/6 half-suji comparisons matching visible connector counts (<= 2 out each).",
     "table_rule": "Do not fear 1/9-genbutsu half-suji: it matches 3/7-genbutsu half-suji (6.77% vs 6.77% in Houou), so break ties by one-chance, kabe, or shape.",
-    "caveat": "Both remain half-suji (~6.7%) with one open ryanmen side; check for kabe or one-chance on the unblocked side.",
+    "caveat": "2022-2025 matched pairs: half-suji ends alone (6.77% vs 6.77%, 95% CI [-1.90, +1.90] Houou) shows zero real difference between 1/9-genbutsu and 3/7-genbutsu half-suji; the real tiebreaker is adding one-chance on the open side (half-suji + one-chance: 4.91% vs 8.46% Houou, -3.54 pp [-3.88, -3.20]).",
     "provenance": "Source: standard-theories.json (Half-Suji Ends & 4 After 1) · 2022–2025 · Rooms reported strictly separately."
   },
   "cheatsheet": {
@@ -896,6 +923,7 @@
       ]
     },
     "legacy_id": "WWYD-319",
-    "legacy_file": "q319_half_suji_terminal_myth.json"
+    "legacy_file": "q319_half_suji_terminal_myth.json",
+    "log_url": "https://tenhou.net/0/?log=2022010214gm-00a9-0000-fe710ebc&tw=1&ts=7"
   }
 }

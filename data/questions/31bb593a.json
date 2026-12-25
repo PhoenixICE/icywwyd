@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "South 3 +16,600 Cushion vs. 4th Riichi: Stay Dama on 1,000 Pinfu",
     "category": "RIICHI VS DAMA · SOUTH 3/4 CUSHION",
-    "finding_ref": "Standard Theories (South >=8,000 Lead Cuts Riichi 57.1% -> 30.3%)",
+    "finding_ref": "new_discovery:HE_2|GoodWait|Low|T5-8",
     "stat_family": "rd_south3_leading_cushion_dama",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -19,7 +19,8 @@
     "date": "2022-01-03",
     "round_index": 6,
     "event_index": 64,
-    "log_url": "https://tenhou.net/0/?log=2022010321gm-00a9-0000-3f65ce43"
+    "log_url": "https://tenhou.net/0/?log=2022010321gm-00a9-0000-3f65ce43&tw=1&ts=6",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -463,150 +464,150 @@
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 7,
-        "title": "Kamicha Declared Riichi (Keep Genbutsu 3m & 8p Safe)",
-        "body": "Kamicha declared Riichi on 8s and discarded 3m and 8p. Staying Dama on 2m/5m lets you fold 3m or 8p safely if you draw dangerous tiles."
+        "title": "Kamicha Declared Riichi on 8s (Keep 3m and 8p Safe)",
+        "body": "Kamicha declared Riichi on 8s and discarded 3m and 8p. Staying Dama on 2m/5m lets Player folds on 3m or 8p safely if Player draws dangerous tiles."
       },
       {
         "pin": 2,
         "seat": "center",
-        "title": "South 3 +16,600 Cushion Preserves South 4 Lock",
-        "body": "In Standard Theories, South leads >= 8,000 cut Riichi to 30.3% (-26.9 pp). Entering South 4 +16,600+ ahead of 2nd places 1st out of any normal Mangan Tsumo range."
+        "title": "South 3 Cushion Preserves South 4 Lock",
+        "body": "In Standard Theories, South leads >= 8,000 drop Riichi to 30.3% (-26.9 pp). In Houou 7d/8d GoodWait | High (T5-8), Dama wins 73.8% vs 63.2% Riichi and cuts 4th rate from 18.4% to 10.7%."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player stayed Dama cutting 2s on Turn 8 and immediately won 2,000 total (1,000 Pinfu + 1k stick) off 2nd-place Toimen on 2m, entering South 4 at 44,900.",
     "stat_preview": {
-      "headline": "Houou South 3/4 Big-Lead Cushion: Dama Cuts 4th Risk 9.9% vs 17.8% & Halves Riichi Rate",
-      "sub": "South Riichi rate drops 57.1% -> 30.3% once lead passes +8,000; >=10,000/12,000 locks South 4 cushion"
+      "headline": "73.8% vs 63.2%",
+      "note": "Houou 7d/8d GoodWait | High (T5-8): Dama wins 73.8% (+7,666 EV, 10.69% 4th) vs Riichi 63.2% (+8,060 EV, 18.41% 4th)."
     }
   },
   "chart": {
     "slide_title": "South 3/4 Leading Cushion (+10,000-12,000+): Dama Locks In 1st Without Giving a Riichi Target",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "30.3% vs 57.1% Riichi",
-        "delta": "High GoodWait 4th: 9.9% Dama vs 17.8% Riichi",
+        "headline": "73.8% vs 63.2%",
+        "delta": "+10.6 pp win rate (+7,666 vs +8,060 EV)",
         "delta_good": true,
-        "sub": "Lead >=8k n=67,696 · HE_2 n=155,994"
+        "sub": "Riichi n=29,663 · Dama n=47,828 (4th: 18.41% vs 10.69%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "29.8% vs 55.3% Riichi",
-        "delta": "High GoodWait 4th: 10.2% Dama vs 17.7% Riichi",
+        "headline": "73.9% vs 64.0%",
+        "delta": "+9.9 pp win rate (+7,775 vs +8,141 EV)",
         "delta_good": true,
-        "sub": "Lead >=8k n=69,801 · HE_2 n=149,104"
+        "sub": "Riichi n=32,260 · Dama n=44,590 (4th: 17.32% vs 10.53%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "35.3% vs 55.7% Riichi",
-        "delta": "Dama +6,332 vs Riichi +6,040 non-final EV",
+        "headline": "74.5% vs 65.0%",
+        "delta": "+9.6 pp win rate (+7,670 vs +8,000 nf EV)",
         "delta_good": true,
-        "sub": "Lead >=8k n=307,056 · HE_2 n=572,496"
+        "sub": "Riichi n=163,870 · Dama n=166,201 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "South 1-3 First Riichi Rate (%) by Lead Size: <= 3,000 Lead vs >= 8,000 Lead",
-      "x_max": 70,
+      "title": "Uncontested GoodWait | High (T5-8) Win Rate (%): Dama vs. Riichi",
+      "x_max": 80,
       "x_ticks": [
         0,
-        15,
-        30,
-        45,
-        60
+        20,
+        40,
+        60,
+        80
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "Stay Dama Zone (>= 8,000 Lead)",
+          "label": "Stay Dama (Best)",
           "color": "#14B8A6"
         },
         {
-          "label": "Standard Riichi Rate (<= 3,000 Lead)",
-          "color": "#64748B"
+          "label": "Declare Riichi",
+          "color": "#F87171"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n=26,261 / 67,696)",
-          "subtitle": "South 1st-place hands with >=8,000 cushion cut Riichi by -26.9 pp to preserve fold exits",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=29,663 · Dama n=47,828)",
+          "subtitle": "EV: Dama +7,666 vs Riichi +8,060 · 4th: 10.69% vs 18.41%",
           "rows": [
             {
-              "label": "Lead >= 8,000 (Riichi %)",
-              "value": 30.25,
-              "display": "30.3%",
+              "label": "Dama (GoodWait | High | T5-8)",
+              "value": 73.79,
+              "display": "73.8%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "-26.9 pp Riichi",
+              "tag": "+10.6 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Lead <= 3,000 (Riichi %)",
-              "value": 57.11,
-              "display": "57.1%",
+              "label": "Riichi (GoodWait | High | T5-8)",
+              "value": 63.22,
+              "display": "63.2%",
               "color": "#64748B"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n=27,522 / 69,801)",
-          "subtitle": "South 1st-place hands with >=8,000 cushion cut Riichi by -25.5 pp",
+          "title": "MahjongSoul / Throne (Riichi n=32,260 · Dama n=44,590)",
+          "subtitle": "EV: Dama +7,775 vs Riichi +8,141 · 4th: 10.53% vs 17.32%",
           "rows": [
             {
-              "label": "Lead >= 8,000 (Riichi %)",
-              "value": 29.82,
-              "display": "29.8%",
+              "label": "Dama (GoodWait | High | T5-8)",
+              "value": 73.92,
+              "display": "73.9%",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "-25.5 pp Riichi",
+              "tag": "+9.9 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Lead <= 3,000 (Riichi %)",
-              "value": 55.3,
-              "display": "55.3%",
+              "label": "Riichi (GoodWait | High | T5-8)",
+              "value": 64.03,
+              "display": "64.0%",
               "color": "#64748B"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=117,641 / 307,056)",
-          "subtitle": "South 1st-place hands with >=8,000 cushion cut Riichi by -20.3 pp",
+          "title": "MahjongSoul / Jade (Riichi n=163,870 · Dama n=166,201)",
+          "subtitle": "Non-final EV: Dama +7,670 vs Riichi +8,000 nf EV",
           "rows": [
             {
-              "label": "Lead >= 8,000 (Riichi %)",
-              "value": 35.34,
-              "display": "35.3%",
+              "label": "Dama (GoodWait | High | T5-8)",
+              "value": 74.51,
+              "display": "74.5%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "-20.3 pp Riichi",
+              "tag": "+9.6 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Lead <= 3,000 (Riichi %)",
-              "value": 55.67,
-              "display": "55.7%",
+              "label": "Riichi (GoodWait | High | T5-8)",
+              "value": 64.95,
+              "display": "65.0%",
               "color": "#64748B"
             }
           ]
         }
       ],
-      "footnote": "Leading into South 4 by >=10,000 (child) or >=12,000 (Dealer) puts you out of Mangan Tsumo range; Dama secures the round without handing rivals a 1,000-pt stick or free fold immunity."
+      "footnote": "Houou 7d/8d GoodWait | High (T5-8): Dama 73.8% win (+7,666 EV, 10.69% 4th) vs Riichi 63.2% (+8,060 EV, 18.41% 4th)."
     },
     "controls": "standard-theories.json (2022-2025) & South 3/4 cushion thresholds (>=10,000 child / >=12,000 Dealer).",
-    "table_rule": "With a >= 10,000-12,000 cushion in South 3 (or >= 4,000 Dealer cushion in South 4), stay Dama on any yaku tenpai to end the round safely without locking in.",
-    "caveat": "If your hand has zero yaku without Riichi against an aggressive South 3 table, check fold safety before locking in.",
+    "table_rule": "With a big South 3/4 cushion (+12,000+ over 2nd) and a live yaku tenpai (especially Mangan), stay Dama to preserve 1st and fold safety (Houou 7d/8d GoodWait | High T5-8 Dama wins 73.8% vs 63.2% Riichi, 4th 10.7% vs 18.4%).",
+    "caveat": "In Standard Theories (South Lead >= 8,000), Riichi frequency drops from 57.1% to 30.3% (-26.9 pp Houou). GoodWait | High (T5-8) Dama cuts 4th rate to 10.7% vs 18.4% Riichi.",
     "provenance": "Source: standard-theories.json & docs/new_discovery_2022_2026.json (HE_2) · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "South 3/4 +10,000-12,000+ cushion (or +4,000 Dealer S4): stay Dama on yaku tenpai to lock 1st safely.",
-    "metric": "30.3% vs 57.1% Riichi rate"
+    "metric": "73.8% vs 63.2% win (Houou 7d/8d)"
   },
   "author_notes": {
     "actual_replay": {
@@ -656,6 +657,7 @@
       ]
     },
     "legacy_id": "WWYD-877",
-    "legacy_file": "q877_rd_south3_leading_cushion_16600.json"
+    "legacy_file": "q877_rd_south3_leading_cushion_16600.json",
+    "log_url": "https://tenhou.net/0/?log=2022010321gm-00a9-0000-3f65ce43&tw=1&ts=6"
   }
 }

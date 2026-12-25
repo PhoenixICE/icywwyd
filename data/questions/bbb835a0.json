@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "5s Tenpai Push (4s-7s, 7 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "Open High-Value Wide Tenpai",
+    "finding_ref": "standard-theories:highWide",
     "stat_family": "pf_open_high_wide_tenpai_push",
     "difficulty": "easy",
     "difficulty_score": 34,
@@ -18,7 +18,8 @@
     "date": "2022-01-03",
     "round_index": 3,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-bcd4887b"
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-bcd4887b&tw=3&ts=3",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -488,7 +489,7 @@
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (3 Dora, 7 live outs on 4s-7s) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (3 Dora, 7 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -537,8 +538,8 @@
         "pin": 1,
         "seat": "toimen",
         "pond_index": 9,
-        "title": "East Dealer Toimen Declared Riichi Alongside Shimocha (1 open meld)",
-        "body": "Toimen (East Dealer) (Riichi T10, Ippatsu live) tests Player's 7-live 4s-7s tenpai. Shimocha also holds 1 open meld."
+        "title": "East Dealer Toimen Declared Turn-10 Ippatsu Riichi With 3p",
+        "body": "Toimen discarded 3p to declare Riichi."
       },
       {
         "pin": 2,
@@ -719,7 +720,7 @@
     },
     "controls": "standard-theories.json open >3,900 5+ out study (2022-2025) matched on turn, wall, round wind, rank, dealer, dora, genbutsu count, and discard danger.",
     "table_rule": "An open tenpai above 3,900 (5,200-8,000+) with 5+ unseen winning copies gains +2,321 to +2,512 EV over folding across all 3 rooms.",
-    "caveat": "Only fold high-value open tenpai in South 3/4 placement spots where a single deal-in drops you to 4th or breaks a safe cushion.",
+    "caveat": "Only fold high-value open tenpai in South 3/4 placement spots where a single deal-in drops you to 4th or breaks a safe cushion. Facing East Dealer Ippatsu raises deal-in cost ~1.5x, yet a 3-Dora 7-live open good wait still stays solidly +EV.",
     "provenance": "Source: tools/BuildHtmlReport/standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -894,6 +895,7 @@
       ]
     },
     "legacy_id": "WWYD-736",
-    "legacy_file": "q736_pf_open_high_wide_ryanmen_push.json"
+    "legacy_file": "q736_pf_open_high_wide_ryanmen_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-bcd4887b&tw=3&ts=3"
   }
 }

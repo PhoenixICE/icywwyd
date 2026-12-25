@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Inward Suji-Step on 9m->6m Suppresses 8m (8m Over 8p)",
     "category": "INWARD SUJI-STEP",
-    "finding_ref": "new_discovery_2022_2026.json · inward suji-step",
+    "finding_ref": "new_discovery:R1A_05",
     "stat_family": "dr_suji_stepping_inward",
     "difficulty": "hard",
     "difficulty_score": 81,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 4,
     "event_index": 52,
-    "log_url": "https://tenhou.net/0/?log=2022010206gm-00a9-0000-5c3cf905"
+    "log_url": "https://tenhou.net/0/?log=2022010206gm-00a9-0000-5c3cf905&tw=3&ts=4"
   },
   "board": {
     "header": {
@@ -379,14 +379,14 @@
   "question": {
     "brief": [
       "East 3, 1 Honba, Turn 7 (44 live tiles left). Player (South, 3rd, 25,000) is closed 2-shanten with no genbutsu, no suji, and no safe honors against Kamicha's Turn-5 Riichi (tedashi *6m).",
-      "Kamicha cut inward in Manzu by discarding 9m tedashi (Turn 1) and then 6m tedashi (Turn 5). Both 8m (2 out) and 8p (1 out) are non-dora (Dora is North).",
+      "Kamicha cut high-to-low in Manzu by discarding 9m tedashi (Turn 1) and then 6m tedashi (Turn 5). Both 8m (2 out) and 8p (1 out) are non-dora (Dora is North).",
       "Both 8m and 8p keep 2-shanten. Which same-rank tile is safer?"
     ],
     "guided_focus": {
       "target": "kamicha",
-      "tag": "INWARD STEP ON 9m->6m IN MANZU"
+      "tag": "CUT 9m->6m IN MANZU"
     },
-    "guided_hint": "Look at the two tedashi in Manzu (9m then 6m): ask what inward order from terminal toward middle tells you about the blocks left in that suit.",
+    "guided_hint": "Look at the two tedashi moving from terminal 9 down to 6: ask what this discard order signals about middle waits.",
     "options": [
       {
         "id": "A",
@@ -442,10 +442,11 @@
         "value_badge": "Riichi · 1 han 40 fu (2,000 pts)"
       }
     ],
-    "outcome_text": "In the real game, Player discarded 1m and passed cleanly. Kamicha won by Ron on 1m for 2,000 pts (Riichi).",
+    "outcome_text": "In the actual replay, Player discarded 1m instead of 8m and dealt 2,000 pts (2,300 with 1 honba, 3,300 total with Riichi stick) Ron directly into Kamicha (Riichi).",
     "stat_preview": {
-      "headline": "Inward Suji-Step (1->4 / 9->6): 6.90% vs 8.96% Baseline (Houou)",
-      "sub": "0.77x risk across 423,722 Houou sequences (z = -39.0)"
+      "headline": "6.90% vs 8.96% (-2.06 pp (0.77x))",
+      "sub": "n = 423,722 (z = -39.0)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -764,6 +765,7 @@
       ]
     },
     "legacy_id": "WWYD-269",
-    "legacy_file": "q269_suji_step_9m_to_6m_8m_vs_8p.json"
+    "legacy_file": "q269_suji_step_9m_to_6m_8m_vs_8p.json",
+    "log_url": "https://tenhou.net/0/?log=2022010206gm-00a9-0000-5c3cf905&tw=3&ts=4"
   }
 }

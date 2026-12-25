@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 5p Over Pushing 7p",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "After-Genbutsu Next-Draw vs Later Return",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_after_genbutsu_reentry",
     "difficulty": "hard",
     "difficulty_score": 76,
@@ -18,7 +18,8 @@
     "date": "2022-01-16",
     "round_index": 8,
     "event_index": 114,
-    "log_url": "https://tenhou.net/0/?log=2022011621gm-00a9-0000-a9be2794"
+    "log_url": "https://tenhou.net/0/?log=2022011621gm-00a9-0000-a9be2794&tw=2&ts=8",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -626,8 +627,8 @@
         "id": "B",
         "action": "Dahai",
         "tile": "7p",
-        "title": "Push 7p (tenpai 2m)",
-        "subtitle": "suji vs Riichi · 1 live outs",
+        "title": "Push 7p (2m tanki, Tsumo-only 0 Ron yaku)",
+        "subtitle": "Suji vs Riichi, not safe vs Shimocha · 1 live out, 0 Ron yaku without Riichi",
         "is_recommended": false,
         "is_trap": true
       },
@@ -644,7 +645,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 5p (1-shanten)",
-    "verdict_sub": "Option A (5p) is genbutsu vs Riichi · safe vs shimocha, protecting score EV instead of paying deal-in risk. Option B (7p) pushes suji vs Riichi for tenpai (2m); Option C (3m, 1-shanten) is a weaker safe fold (genbutsu vs Riichi).",
+    "verdict_sub": "Option A (5p) is genbutsu against both East Dealer Toimen and open Shimocha. Option B (7p, played in the replay dealing 4,500) enters a 1-live 2m tanki with 0 Ron yaku in Dama; Option C (3m) is genbutsu only vs Toimen while leaving open Shimocha unpassed.",
     "trap_label": "Option B (7p): suji vs Riichi · 1 live outs",
     "spotlights": [
       {
@@ -672,7 +673,7 @@
           }
         ],
         "title": "Why Option B (7p), Option C (3m) Lose EV",
-        "body": "Option B (7p) pushes suji vs Riichi for tenpai (2m); Option C (3m, 1-shanten) is a weaker safe fold (genbutsu vs Riichi)."
+        "body": "Option B (7p) enters a 1-live 2m tanki with 0 Ron yaku in Dama and is risky vs Shimocha; Option C (3m) covers only Toimen, whereas A (5p) covers both threats."
       }
     ],
     "hidden_hands": [
@@ -685,41 +686,41 @@
     ],
     "outcome_text": "In the real game, Player discarded 7p. Toimen won by Ron off Player on 1m for 4,500 pts (5,500 with table sticks) (2 han 40 fu (Riichi, Dora)).",
     "stat_preview": {
-      "headline": "After-Genbutsu Late Return (2+ Turns): -324 EV & +21.4 pp Deal-In (Houou)",
-      "sub": "Houou n=3,275/2,697 | Throne -335 EV | Jade -141 nf EV | 1-2 out returns lose in Throne and Jade"
+      "headline": "PF_H5 Dealer Bad-Wait: Fold 6.97% DI (19.46% 4th) vs Push 17.55% DI (Houou 7d/8d)",
+      "sub": "Houou Fold n=35,234 vs Push n=109,576 | Chase 4th 38.58%"
     }
   },
   "chart": {
-    "slide_title": "After Cutting Genbutsu (2+ Turns Later): 1-2 Out Bad Waits Stay Folded",
+    "slide_title": "1-Out Bad-Wait Tenpai vs Dealer Riichi (After Folding Genbutsu, PF_H5)",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "29.4% vs 4.9% Win",
-        "delta": "+790 pts EV (-324 vs -1,114)",
-        "delta_good": false,
-        "sub": "Matched n=3,275 vs 2,697 | deal-in +21.4 pp"
+        "headline": "Fold 4th: 19.46% vs 26.13%",
+        "delta": "DI 6.97% vs 17.55% (nf EV -1624 vs -690)",
+        "delta_good": true,
+        "sub": "Fold n=35,234 vs Push n=109,576 | Chase 4th 38.58%"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "29.6% vs 4.6% Win",
-        "delta": "+850 pts EV (-335 vs -1,186)",
-        "delta_good": false,
-        "sub": "Matched n=4,009 vs 3,054 | deal-in +21.1 pp"
+        "headline": "Fold 4th: 19.80% vs 26.06%",
+        "delta": "DI 7.69% vs 18.13%",
+        "delta_good": true,
+        "sub": "Fold n=32,449 vs Push n=106,628"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "30.0% vs 4.4% Win",
-        "delta": "+985 pts nf EV (-141 vs -1,126)",
-        "delta_good": false,
-        "sub": "Matched n=34,405 vs 23,571 | deal-in +19.9 pp"
+        "headline": "DI 8.23% vs 18.54%",
+        "delta": "Fold -1699 vs Push -761 nf EV",
+        "delta_good": true,
+        "sub": "Jade non-final EV only: n=140,058 vs 447,278"
       }
     ],
     "svg": {
-      "title": "Chasing Riichi 2+ Draws After Cutting Genbutsu: Win Rate (%) & Net EV",
-      "x_max": 40,
+      "title": "PF_H5 Child vs Dealer Bad-Wait: 4th-Place Rate (%)",
+      "x_max": 42,
       "x_ticks": [
         0,
         10,
@@ -740,80 +741,47 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (2022-2025)",
-          "subtitle": "Matched n = 3,275 vs 2,697 | deal-in diff +21.4 pp",
+          "title": "Tenhou / Houou (7d-8d)",
           "rows": [
             {
-              "label": "Late Return Chase",
-              "value": 29.4,
-              "display": "29.4%",
-              "color": "#F87171",
-              "bold": true,
-              "highlight": false,
-              "tag": "EV -324",
-              "tag_color": "#94A3B8"
+              "label": "Fold Betaori (6.97% DI)",
+              "value": 19.46,
+              "display": "19.46% (6.97% DI)",
+              "highlight": true,
+              "color": "#14B8A6"
             },
             {
-              "label": "Stay Folded (Genbutsu)",
-              "value": 4.9,
-              "display": "4.9%",
-              "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "EV -1,114",
-              "tag_color": "#34D399"
+              "label": "Push Aggressive (17.55% DI)",
+              "value": 26.13,
+              "display": "26.13% (17.55% DI)",
+              "highlight": false,
+              "color": "#F87171"
+            },
+            {
+              "label": "Chase Riichi (25.61% DI)",
+              "value": 38.58,
+              "display": "38.58% (25.61% DI)",
+              "highlight": false,
+              "color": "#EF4444"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (2022-2025)",
-          "subtitle": "Matched n = 4,009 vs 3,054 | deal-in diff +21.1 pp",
+          "title": "MahjongSoul / Throne",
           "rows": [
             {
-              "label": "Late Return Chase",
-              "value": 29.6,
-              "display": "29.6%",
-              "color": "#F87171",
-              "bold": true,
-              "highlight": false,
-              "tag": "EV -335",
-              "tag_color": "#94A3B8"
+              "label": "Fold Betaori (7.69% DI)",
+              "value": 19.8,
+              "display": "19.80% (7.69% DI)",
+              "highlight": true,
+              "color": "#818CF8"
             },
             {
-              "label": "Stay Folded (Genbutsu)",
-              "value": 4.6,
-              "display": "4.6%",
-              "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "EV -1,186",
-              "tag_color": "#34D399"
-            }
-          ]
-        },
-        {
-          "title": "MahjongSoul / Jade (2022-2025)",
-          "subtitle": "Matched n = 34,405 vs 23,571 | deal-in diff +19.9 pp",
-          "rows": [
-            {
-              "label": "Late Return Chase",
-              "value": 30,
-              "display": "30.0%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Push Aggressive (18.13% DI)",
+              "value": 26.06,
+              "display": "26.06% (18.13% DI)",
               "highlight": false,
-              "tag": "EV -141",
-              "tag_color": "#94A3B8"
-            },
-            {
-              "label": "Stay Folded (Genbutsu)",
-              "value": 4.4,
-              "display": "4.4%",
-              "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "EV -1,126",
-              "tag_color": "#34D399"
+              "color": "#F87171"
             }
           ]
         }
@@ -821,13 +789,13 @@
       "footnote": "Cutting genbutsu once does not lock you into folding if you draw a strong 6+ out or Mangan tenpai immediately."
     },
     "controls": "standard-theories.json after-genbutsu later return (2022-2025) matched on first and turn of choice, winning copies, Ron with Riichi, danger, genbutsu count, dealer, rank & score gaps.",
-    "table_rule": "Two or more turns after folding genbutsu, deal-in rises +21.4 pp while win rate drops (29.4%); fold 1-2 out low-value waits when safe tiles remain.",
-    "caveat": "In 6+ out musuji returns, Houou wins 42.9% vs 4.8% (+738 vs -1,103 EV); in 1-2 out returns, Throne (-1,043) and Jade (-866) lose vs folding.",
-    "provenance": "Source: tools/BuildHtmlReport/standard-theories.json · 2022-2025 · Rooms strictly separate."
+    "table_rule": "After folding genbutsu, keep folding against East Dealer Riichi with a 0-yaku 1-out bad wait rather than reaching on non-genbutsu.",
+    "caveat": "PF_H5 Child vs Dealer Bad-Wait shows Fold Betaori halves 4th-place finishes vs Chase (19.46% vs 38.58%) and cuts deal-ins from 17.55% to 6.97% in Houou 7d/8d (selection bias favors stronger pushers in raw EV).",
+    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "After cutting genbutsu: push again with 6+ out or Mangan tenpai (+1,000 EV next turn); stay folded on late 1-2 out cheap waits.",
-    "metric": "+1,000 EV next turn (Houou)"
+    "rule": "After cutting genbutsu: keep folding against East Dealer Riichi on a 1-out bad wait (19.46% vs 38.58% Chase 4th).",
+    "metric": "19.46% vs 26.13%/38.58% 4th (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -1073,6 +1041,7 @@
       ]
     },
     "legacy_id": "WWYD-774",
-    "legacy_file": "q774_pf_after_gen_later_thin_fold.json"
+    "legacy_file": "q774_pf_after_gen_later_thin_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022011621gm-00a9-0000-a9be2794&tw=2&ts=8"
   }
 }

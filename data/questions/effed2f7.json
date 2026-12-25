@@ -5,8 +5,8 @@
     "section": "Push/Fold Judgement",
     "title": "8m Tenpai Push (3s-6s, 8 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H1 · Dealer Late-Turn Cutoff",
-    "stat_family": "pf_dealer_late_renchan_decay",
+    "finding_ref": "new_discovery:PF_H5",
+    "stat_family": "pf_dealer_vs_child_push_ev",
     "difficulty": "hard",
     "difficulty_score": 78,
     "difficulty_reason": "Check your tenpai value (3 Dora, 8 live outs on 3s-6s) and threat safety before giving up a ready hand."
@@ -18,7 +18,8 @@
     "date": "2022-07-11",
     "round_index": 9,
     "event_index": 90,
-    "log_url": "https://tenhou.net/0/?log=2022071100gm-00a9-0000-75cf4563"
+    "log_url": "https://tenhou.net/0/?log=2022071100gm-00a9-0000-75cf4563&tw=0&ts=9",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -542,7 +543,7 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (3 Dora, 8 live outs on 3s-6s) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (3 Dora, 8 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -570,20 +571,29 @@
         "subtitle": "genbutsu vs Riichi · drops tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "W",
+        "title": "Fold 4-visible W (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks West pair down to 1-shanten)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 8m (3s-6s)",
-    "verdict_sub": "Option A (8m) keeps 3s-6s (8 live outs, 3 Dora), matching the positive EV push profile in the empirical data. Option B (8s) drops tenpai to 1-shanten via genbutsu vs Riichi · safe vs shimocha; Option C (9s) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (8m) pushes an 11,600 Dealer Mangan good wait (3s-6s, 8 live, 3 Dora) where Dealer Safe-Keep/Open Push averages +1406 EV (All-Out Push +896) vs -1468 Fold. Options B (8s), C (9s), and D (West, 4-visible) all fold away 11,600 Mangan.",
     "trap_label": "Option B (8s): genbutsu vs Riichi · safe vs shimocha · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 9,
-        "title": "Kamicha Declared Riichi on Turn 10 Alongside Shimocha (1 open meld)",
-        "body": "Kamicha (Riichi T10) tests Player's 8-live 3s-6s tenpai. Shimocha also holds 1 open meld."
+        "title": "Kamicha Declared Turn-10 Riichi With 6p Alongside Open Shimocha",
+        "body": "Kamicha discarded 6p to declare Riichi."
       },
       {
         "pin": 2,
@@ -616,8 +626,8 @@
     ],
     "outcome_text": "In the real game, Player discarded 8m tsumogiri. Kamicha won by Ron off Player on 4s for 2,600 pts (3,600 with table sticks) (2 han 40 fu (Riichi, Aka)).",
     "stat_preview": {
-      "headline": "PF_H5 Dealer Good-Wait Tenpai: 41.1% Win & +2,389 EV vs -1,468 Fold (Houou)",
-      "sub": "Houou +2,389 vs -1,468 EV (n=47,042 vs 6,471) | Throne +2,497 vs -1,573 | Jade +2,280 vs -1,563 nf EV"
+      "headline": "PF_H5 Dealer Good-Wait Tenpai (Open 3 Dora): 38.8% win & +1406 vs -1468 EV (Houou 7d/8d)",
+      "sub": "Houou n=51,217 vs 6,471 | Push Aggressive +896 EV"
     }
   },
   "chart": {
@@ -626,26 +636,26 @@
       {
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "41.1% vs 4.3% Win",
-        "delta": "+3,857 pts EV (+2,389 vs -1,468)",
+        "headline": "38.8% vs 4.3% Win",
+        "delta": "+2874 pts EV (+1406 vs -1468)",
         "delta_good": true,
-        "sub": "n=47,042 vs 6,471 | deal-in 21.7% vs 6.9%"
+        "sub": "Open/Safe Push n=51,217 vs Fold n=6,471 | DI 11.0% vs 6.9%"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "41.4% vs 4.3% Win",
-        "delta": "+4,070 pts EV (+2,497 vs -1,573)",
+        "headline": "38.8% vs 4.3% Win",
+        "delta": "+2999 pts EV (+1426 vs -1573)",
         "delta_good": true,
-        "sub": "n=46,579 vs 6,115 | deal-in 21.0% vs 8.1%"
+        "sub": "n=51,541 vs 6,115"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "41.8% vs 4.7% Win",
-        "delta": "+3,843 pts nf EV (+2,280 vs -1,563)",
+        "headline": "39.1% vs 4.7% Win",
+        "delta": "+2961 pts nf EV (+1398 vs -1563)",
         "delta_good": true,
-        "sub": "n=203,743 vs 27,672 | deal-in 21.0% vs 8.8%"
+        "sub": "Jade non-final EV only: n=215,573 vs 27,672"
       }
     ],
     "svg": {
@@ -673,79 +683,61 @@
       "groups": [
         {
           "title": "Tenhou / Houou (7d-8d · 2022-2026)",
-          "subtitle": "n = 47,042 vs 6,471 | deal-in 21.7% vs 6.9%",
+          "subtitle": "Dealer Open/Safe Good-Wait n=51,217 vs 6,471",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait",
-              "value": 41.1,
-              "display": "41.1%",
-              "color": "#14B8A6",
-              "bold": true,
+              "label": "Push Safe-Cut/Open",
+              "value": 38.8,
+              "display": "38.8% (+1,406 all EV)",
               "highlight": true,
-              "tag": "all EV +2,389",
-              "tag_color": "#34D399"
+              "color": "#14B8A6"
             },
             {
-              "label": "Dealer Fold Betaori",
+              "label": "Fold Betaori",
               "value": 4.3,
-              "display": "4.3%",
-              "color": "#F87171",
-              "bold": true,
+              "display": "4.3% (-1,468 all EV)",
               "highlight": false,
-              "tag": "all EV -1,468",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Throne (2022-2026)",
-          "subtitle": "n = 46,579 vs 6,115 | deal-in 21.0% vs 8.1%",
+          "subtitle": "n=51,541 vs 6,115",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait",
-              "value": 41.4,
-              "display": "41.4%",
-              "color": "#14B8A6",
-              "bold": true,
+              "label": "Push Safe-Cut/Open",
+              "value": 38.8,
+              "display": "38.8% (+1,426 all EV)",
               "highlight": true,
-              "tag": "all EV +2,497",
-              "tag_color": "#34D399"
+              "color": "#818CF8"
             },
             {
-              "label": "Dealer Fold Betaori",
+              "label": "Fold Betaori",
               "value": 4.3,
-              "display": "4.3%",
-              "color": "#F87171",
-              "bold": true,
+              "display": "4.3% (-1,573 all EV)",
               "highlight": false,
-              "tag": "all EV -1,573",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Jade (2022-2026)",
-          "subtitle": "n = 203,743 vs 27,672 | deal-in 21.0% vs 8.8%",
+          "subtitle": "n=215,573 vs 27,672",
           "rows": [
             {
-              "label": "Dealer Push Good-Wait",
-              "value": 41.8,
-              "display": "41.8%",
-              "color": "#14B8A6",
-              "bold": true,
+              "label": "Push Safe-Cut/Open",
+              "value": 39.1,
+              "display": "39.1% (+1,398 nf EV)",
               "highlight": true,
-              "tag": "nf EV +2,280",
-              "tag_color": "#34D399"
+              "color": "#F59E0B"
             },
             {
-              "label": "Dealer Fold Betaori",
+              "label": "Fold Betaori",
               "value": 4.7,
-              "display": "4.7%",
-              "color": "#F87171",
-              "bold": true,
+              "display": "4.7% (-1,563 nf EV)",
               "highlight": false,
-              "tag": "nf EV -1,563",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         }
@@ -923,6 +915,7 @@
       ]
     },
     "legacy_id": "WWYD-724",
-    "legacy_file": "q724_pf_dealer_row3_3dora_push.json"
+    "legacy_file": "q724_pf_dealer_row3_3dora_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022071100gm-00a9-0000-75cf4563&tw=0&ts=9"
   }
 }

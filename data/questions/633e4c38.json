@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Open Flush With 0 S Cuts: Cut 9p",
     "category": "DEFENSE · OPEN FLUSH READING",
-    "finding_ref": "standard-theories.json (Honitsu & Earlier Suit Cuts) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:honitsu|earlierSuit",
     "stat_family": "def_honitsu_suit_tells",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 5,
     "event_index": 36,
-    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-1d92235b"
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-1d92235b&tw=3&ts=5"
   },
   "board": {
     "header": {
@@ -382,8 +382,8 @@
   },
   "reveal": {
     "verdict_headline": "C: Discard 9p",
-    "verdict_sub": "With 0 discards in the called suit, 4s faces 3.35%–4.09% flush risk vs 1.43%–1.81% for 9p in another suit.",
-    "trap_label": "A (5m): higher-risk choice compared with C (9p).",
+    "verdict_sub": "Against Kamicha Pon Hatsu + Pon 1s with zero souzu discards, Option C (9p, other-suit 1.43%-1.81%) avoids 0-cut souzu flush danger on Option B (4s, 3.35%-4.09%) and keeps the 55m/66m shapes intact compared with Option A (5m, 2 in hand).",
+    "trap_label": "B (4s, 0-cut souzu Honitsu suit at 3.35%-4.09%) & A (5m, 2 in hand): lose to other-suit C (9p, 1.43%-1.81%)",
     "spotlights": [
       {
         "pin": 1,
@@ -410,8 +410,9 @@
     "hidden_hands": [],
     "outcome_text": "In the actual replay, Player cut 9p. Player later won by Ron off Toimen (Iipeikou / Dora / Aka dora, 12,000 Mangan).",
     "stat_preview": {
-      "headline": "Houou Open Flush: 3.35% (0 Cuts) vs. 1.81% (Other Suit)",
-      "sub": "Pure Honitsu: 4.09% vs 1.43% (+2.66 pp) · Earlier cut drops to 2.96% vs 4.61%"
+      "headline": "1.43% vs 4.09% (−2.66 pp (Other Suit))",
+      "sub": "n = 8,114 (Honitsu) · 0-cuts: 1.81% vs 3.35%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -735,6 +736,7 @@
       ]
     },
     "legacy_id": "WWYD-332",
-    "legacy_file": "q332_honitsu_suit_tells.json"
+    "legacy_file": "q332_honitsu_suit_tells.json",
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-1d92235b&tw=3&ts=5"
   }
 }

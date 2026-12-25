@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 3s Over Pushing 5s",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H8 · Two Riichis Bad-Wait & 1-Shanten Fold",
+    "finding_ref": "replay-census:twoRiichi",
     "stat_family": "pf_two_riichi_bad_wait_fold",
     "difficulty": "hard",
     "difficulty_score": 72,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 1,
     "event_index": 94,
-    "log_url": "https://tenhou.net/0/?log=2022010213gm-00a9-0000-d8c20f38"
+    "log_url": "https://tenhou.net/0/?log=2022010213gm-00a9-0000-d8c20f38&tw=2&ts=1",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -542,19 +543,19 @@
       },
       {
         "id": "B",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "5s",
-        "title": "Push 5s (tenpai 5p-7s)",
-        "subtitle": "one-chance · 4 live outs",
+        "title": "Chase Riichi cutting 5s (5p-7s shanpon, 4 live)",
+        "subtitle": "One-chance into 2 Riichis (0 Ron yaku in Dama) · -940 EV & 36.72% 4th rate",
         "is_recommended": false,
         "is_trap": true
       },
       {
         "id": "C",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "7s",
-        "title": "Push 7s (tenpai)",
-        "subtitle": "musuji · also risks live musuji",
+        "title": "Chase Riichi cutting 7s (6s kanchan, 3 live)",
+        "subtitle": "Musuji into 2 Riichis (0 Ron yaku in Dama) · -940 EV & 36.72% 4th rate",
         "is_recommended": false,
         "is_trap": true
       }
@@ -562,7 +563,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 3s (1-shanten)",
-    "verdict_sub": "Option A (3s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (5s) pushes one-chance for tenpai (5p-7s); Option C (7s) pushes musuji for tenpai (6s).",
+    "verdict_sub": "Option A (3s) is double-genbutsu against Shimocha and Kamicha. Both Option B (Riichi on 5s, 4-live 5p-7s shanpon) and Option C (Riichi on 7s, 3-live 6s kanchan) have 0 Ron yaku in Dama and deal in into two Riichis (including East Dealer Kamicha), losing -940 EV with 26.3% deal-in and 36.72% 4th rate in PF_H8.",
     "trap_label": "Option B (5s): one-chance · 4 live outs",
     "spotlights": [
       {
@@ -590,7 +591,7 @@
           }
         ],
         "title": "Why Option B (5s), Option C (7s) Lose EV",
-        "body": "Option B (5s) pushes one-chance for tenpai (5p-7s); Option C (7s) pushes musuji for tenpai (6s)."
+        "body": "Both Option B (5s -> 5p-7s, 4 live) and Option C (7s -> 6s kanchan, 3 live) miss Dama Ron yaku and hit -940 EV / 36.72% 4th rate if chasing two active Riichis."
       }
     ],
     "hidden_hands": [
@@ -610,7 +611,7 @@
     "outcome_text": "In the real game, Player discarded 3s. Player won by Ron off Kamicha on 6s for 2,600 pts (4,600 with table sticks) (2 han 40 fu (Iipeikou, Aka)).",
     "stat_preview": {
       "headline": "PF_H8 2-Riichi Bad-Wait Tenpai: Deal-In Rises 4.1% to 15.6% / 26.3% Chase (Houou)",
-      "sub": "Houou Bad-Wait Push -734 EV / Chase -940 EV (26.3% deal-in) vs Safe Cut -179 EV"
+      "sub": "Houou Bad-Wait Push -734 EV / Chase -940 EV (26.3% deal-in) vs Safe Cut -179 EV | Houou 4th: 18.87% Fold vs 24.07% Push / 36.72% Chase% Push"
     }
   },
   "chart": {
@@ -620,9 +621,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "4.1% vs 15.6% Deal-In",
-        "delta": "-791 pts EV (-1,525 vs -734)",
+        "delta": "-791 pts all-EV (-1,525 vs -734)",
         "delta_good": false,
-        "sub": "n=19,712 vs 31,470 | deal-in 4.1% vs 15.6% | Chase Riichi 26.3% DI (-940 EV) | Safe Cut -179 EV"
+        "sub": "n=19,712 vs 31,470 | deal-in 4.1% vs 15.6% | Chase Riichi 26.3% DI (-940 EV) | Safe Cut -179 EV | 4th rate: Fold 18.87% vs Push 24.07% Push / 36.72% Chase%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -748,7 +749,7 @@
     },
     "controls": "PF_H8 (2022-2026) two-Riichi defense (2+ active Riichis) when holding a common safe tile.",
     "table_rule": "Against 2 active Riichis, fold 1-shanten automatically and fold bad-wait tenpai unless holding 4+ han Mangan. If no common genbutsu exists, cut safe vs the Dealer or higher threat.",
-    "caveat": "Against 2 Riichis, even good 1-shanten wins only 6.0% in Houou (vs 12.1% deal-in), and bad-wait Chase Riichi deals in 26.3% (-940 EV).",
+    "caveat": "Descriptive PF_H8 2-Riichi Bad-Wait Tenpai sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (18.87% vs 24.07% Push / 36.72% Chase%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -945,6 +946,7 @@
       ]
     },
     "legacy_id": "WWYD-712",
-    "legacy_file": "q712_pf_two_riichi_2han_badwait_fold.json"
+    "legacy_file": "q712_pf_two_riichi_2han_badwait_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010213gm-00a9-0000-d8c20f38&tw=2&ts=1"
   }
 }

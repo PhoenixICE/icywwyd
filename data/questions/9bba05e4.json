@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "1/9-Genbutsu Half-Suji Equals 3/7-Genbutsu",
     "category": "DEFENSE · HALF-SUJI ENDS",
-    "finding_ref": "standard-theories.json (Half-Suji Ends & 4 After 1) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:halfEnds|half4from1",
     "stat_family": "def_half_suji_terminal_myth",
     "difficulty": "medium",
     "difficulty_score": 52,
@@ -18,7 +18,7 @@
     "date": "2022-01-04",
     "round_index": 6,
     "event_index": 78,
-    "log_url": "https://tenhou.net/0/?log=2022010421gm-00a9-0000-1ac0670a"
+    "log_url": "https://tenhou.net/0/?log=2022010421gm-00a9-0000-1ac0670a&tw=2&ts=6"
   },
   "board": {
     "header": {
@@ -162,8 +162,8 @@
         "riichi": {
           "declared": true,
           "order": 1,
-          "turn": 8,
-          "declaration_tile": "2s",
+          "turn": 7,
+          "declaration_tile": "0p",
           "declaration_tsumogiri": false,
           "ippatsu_live": false
         },
@@ -238,7 +238,7 @@
             "turn": 8,
             "tile": "2s",
             "tsumogiri": true,
-            "is_riichi_tile": true,
+            "is_riichi_tile": false,
             "called_by": null
           },
           {
@@ -478,9 +478,9 @@
   },
   "question": {
     "brief": [
-      "South 1, 0 Honba (Turn 10, 32 left). Player (West, rank 3, 24,800) is 1-shanten with dora 6p.",
-      "Kamicha (South) declared Riichi (Turn 8, *2s), and Player holds no genbutsu.",
-      "Comparing 6s, 6m, which discard gives the lowest deal-in risk here?"
+      "South 1, 0 Honba (Turn 10, 32 left). Player (West, rank 3, 24,800) holds open Chi 406p (1-shanten) with Dora 6p and zero genbutsu against Kamicha.",
+      "Kamicha (South, 20,000) declared Riichi on Turn 7 with *0p (called by Player Chi) after earlier 3m, and cut 2s, 1m, West post-Riichi.",
+      "Comparing 6s and 6m, which cut has better defense and hand shape?"
     ],
     "guided_focus": {
       "target": "kamicha",
@@ -493,7 +493,7 @@
         "action": "Dahai",
         "tile": "6s",
         "title": "Discard 6s",
-        "subtitle": "half-suji (9 genbutsu)",
+        "subtitle": "unprotected musuji vs Kamicha (9s was cut only by Toimen), drops to 2-shanten",
         "is_recommended": false,
         "is_trap": true
       },
@@ -502,37 +502,43 @@
         "action": "Dahai",
         "tile": "6m",
         "title": "Discard 6m",
-        "subtitle": "half-suji (3 genbutsu), one-chance, 2 in hand",
+        "subtitle": "half-suji (3m genbutsu vs Kamicha), keeps 1-shanten, 2 in hand",
         "is_recommended": true,
         "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "B: Discard 6m",
-    "verdict_sub": "Both half-suji ends tie at 6.77% vs 6.77% overall; 6m wins the tiebreaker via one-chance on its open side.",
-    "trap_label": "A (6s): higher-risk choice compared with B (6m).",
+    "verdict_headline": "B: Discard 6m | 3m Genbutsu Blocks 45m & Keeps 1-Shanten (While 6s Is Unprotected)",
+    "verdict_sub": "Kamicha declared Riichi on *0p (called by Player Chi 406p on Turn 7) after cutting 3m, giving B (6m) half-suji protection on 45m while keeping 1-shanten (56m + 406788s). Option A (6s) has no genbutsu protection in Kamicha pond (9s was only cut by Toimen) and drops to 2-shanten.",
+    "trap_label": "A (6s, unpassed musuji dropping to 2-shanten): loses on EV & shape to half-suji 3m B (6m, keeps 1-shanten)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 6,
-        "title": "Kamicha's Riichi Board & Pond Clues",
-        "body": "Both half-suji ends tie at 6.77% vs 6.77% overall; 6m wins the tiebreaker via one-chance on its open side."
+        "title": "Kamicha Called *0p Riichi & Earlier 3m",
+        "body": "Kamicha declared Riichi on Turn 7 with *0p (called into Player Chi 406p) after Turn-6 3m, giving B (6m) 45m protection while A (6s) is raw musuji.",
+        "extra_targets": [
+          {
+            "seat": "kamicha",
+            "pond_index": 5
+          }
+        ]
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "6m",
-        "title": "B (6m) Is the Lowest-Risk Cut",
-        "body": "B (6m) is the recommended cut here, beating Option A (6s: half-suji, 9 genbutsu)."
+        "title": "B (6m) Beats A (6s) on Half-Suji & Shape",
+        "body": "B (6m) blocks the 45m ryanmen via 3m genbutsu and keeps 1-shanten, whereas A (6s) is unpassed musuji dropping to 2-shanten."
       },
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "6s",
-        "title": "Why A (6s) Loses to B",
-        "body": "Cutting A (6s) carries higher risk (half-suji, 9 genbutsu) compared with B (6m)."
+        "player_tile": "6m",
+        "title": "Actual Replay: B (6m) Deals Into Kanchan 3m-6m",
+        "body": "Player matched recommended B (6m) on Turn 10 and dealt 2,600 Ron into Kamicha 57m kanchan wait - single-hand variance, while half-suji 6m keeping 1-shanten still wins on averages."
       }
     ],
     "hidden_hands": [
@@ -543,10 +549,11 @@
         "value_badge": "Riichi / Aka dora = 2,600"
       }
     ],
-    "outcome_text": "In the actual replay, Player cut 6m. Kamicha won by Ron off Player (Riichi / Aka dora, 2,600).",
+    "outcome_text": "In the actual replay, Player matched recommended B by cutting 6m on Turn 10 and dealt 2,600 pts Ron into Kamicha (Riichi, Aka dora, kanchan 6m). Even when half-suji deals in to a specific kanchan wait, keeping 1-shanten with 3m protection beats raw musuji 6s on expected averages.",
     "stat_preview": {
-      "headline": "Houou Half-Suji 1/9 vs. 3/7: 6.77% vs. 6.77% (0.00 pp)",
-      "sub": "n = 1,448 pairs · Half-suji 4 after 1 = 5.33% vs 11.28% musuji"
+      "headline": "6.77% vs 6.77% (0.00 pp (Equal))",
+      "sub": "n = 1,448 pairs · 4 after 1 = 5.33%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -688,6 +695,7 @@
     "metric": "6.77% vs 6.77% Houou"
   },
   "author_notes": {
+    "log_url": "https://tenhou.net/0/?log=2022010421gm-00a9-0000-1ac0670a&tw=2&ts=6",
     "candidate_tiles": [
       {
         "tile": "5m",
@@ -826,8 +834,6 @@
         "D(S2:6m)",
         "Hora(S1<-S2:6m)"
       ]
-    },
-    "legacy_id": "WWYD-321",
-    "legacy_file": "q321_half_suji_terminal_myth.json"
+    }
   }
 }

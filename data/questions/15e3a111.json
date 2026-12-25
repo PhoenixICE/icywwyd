@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "South 1 (+23,500 Lead): Pass Double-East to Protect 13-Tile Defense",
     "category": "CALLING · SOUTH PLACEMENT",
-    "finding_ref": "South wide-1st study (-2.46 pp 1st)",
+    "finding_ref": "standard-theories:yakSouthFirstWide",
     "stat_family": "ck_yakuhai_south_placement",
     "difficulty": "hard",
     "difficulty_score": 81,
@@ -19,7 +19,7 @@
     "date": "2022-12-12",
     "round_index": 4,
     "event_index": 21,
-    "log_url": "https://tenhou.net/0/?log=2022121218gm-00a9-0000-c1bef688"
+    "log_url": "https://tenhou.net/0/?log=2022121218gm-00a9-0000-c1bef688&tw=0&ts=4"
   },
   "board": {
     "header": {
@@ -288,7 +288,7 @@
       "target": "player",
       "tag": "SOUTH 1 (+23,500 LEAD) · PASS DOUBLE-EAST"
     },
-    "guided_hint": "Check your +23,500 lead in South 1 and your 3-shanten shapes (7m, 779p, 13668s): what actually risks 1st place here, speed or a large deal-in?",
+    "guided_hint": "Check your +23,500 lead in South 1 and your 3-shanten side shapes: compare moving to 10 tiles vs. holding 13 safe tiles.",
     "options": [
       {
         "id": "A",
@@ -352,126 +352,130 @@
     }
   },
   "chart": {
-    "slide_title": "South Yakuhai Pon Flips From +7.1 pp 1st-Place Edge (Close Lead) to -2.5 pp (Wide Lead)",
+    "slide_title": "South Yakuhai Pon Gains +7.1 pp 1st (Close Lead) & Cuts 4th -3.74 pp (Close 3rd) vs. -2.5 pp (Wide 1st)",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "+7.08 vs -2.46 pp 1st",
-        "delta": "-3.74 pp avoid 4th (3rd)",
+        "headline": "+7.08 vs. -2.46 pp 1st",
+        "delta": "-3.74 pp 4th (Close 3rd, +399 EV)",
         "delta_good": true,
-        "sub": "Close 1st (n = 61,393/8,027), Wide 1st (n = 141,744/43,662), Close 3rd"
+        "sub": "Close 1st (n=61,393/8,027), Wide 1st (n=141,744/43,662), Close 3rd (n=77,536/8,918)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+7.29 vs -2.03 pp 1st",
-        "delta": "-3.86 pp avoid 4th (3rd)",
+        "headline": "+7.29 vs. -2.03 pp 1st",
+        "delta": "-3.86 pp 4th (Close 3rd, +438 EV)",
         "delta_good": true,
-        "sub": "Close 1st (n = 62,858/9,724), Wide 1st (n = 149,217/44,719), Close 3rd"
+        "sub": "Close 1st (n=62,858/9,724), Wide 1st (n=149,217/44,719), Close 3rd (n=75,326/14,011)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+2.4 to +11.7 pp 1st (Close)",
-        "delta": "-1.4 to -7.3 pp 4th (3rd)",
+        "headline": "+2.4..+11.7 pp 1st (Close)",
+        "delta": "-1.4..-7.3 pp 4th (+551 nf EV)",
         "delta_good": true,
-        "sub": "Close 1st (n = 271,121/42,784), Wide 1st (n = 687,700/169,629) hold"
+        "sub": "Close 1st vs. Wide 1st (-5.18..+5.28 pp spans zero); Close 3rd (n=331,110/63,330)"
       }
     ],
     "svg": {
-      "title": "Placement Rate Change (pp): South Yakuhai Pon vs Pass (2022-25)",
-      "x_max": 10,
+      "title": "Placement Rate Change (pp): South Yakuhai Pon minus Pass (2022-25)",
+      "x_min": -8,
+      "x_max": 8,
       "x_ticks": [
         -6,
         -3,
         0,
         3,
-        6,
-        9
+        6
       ],
       "unit": " pp",
       "legend": [
         {
-          "label": "1st Close (<=3k lead): 1st Rate",
+          "label": "1st Close (<=3k): 1st% Gain",
           "color": "#34D399"
         },
         {
-          "label": "1st Wide (>=8k lead): 1st Rate",
+          "label": "1st Wide (>=8k): 1st% Loss",
           "color": "#F87171"
         },
         {
-          "label": "3rd Close (<=3k vs 4th): Avoid 4th Rate",
-          "color": "#F59E0B"
+          "label": "3rd Close (<=3k vs 4th): 4th% Reduction",
+          "color": "#38BDF8"
         }
       ],
       "groups": [
         {
           "title": "Tenhou / Houou",
-          "subtitle": "Close 1st gains +7.08 pp 1st; wide 1st loses -2.46 pp; 3rd close loses -3.74 pp 4th-avoid",
+          "subtitle": "Close 1st +7.08 pp 1st; Wide 1st -2.46 pp 1st; Close 3rd cuts 4th by -3.74 pp (+399 EV)",
           "rows": [
             {
-              "label": "1st Close (<=3k lead) -> 1st%",
+              "label": "1st Close (<=3k lead): 1st%",
               "value": 7.08,
-              "display": "+7.08 pp",
+              "display": "+7.08 pp 1st",
               "color": "#34D399",
               "bold": true,
               "highlight": true,
-              "tag": "CALL",
+              "tag": "CALL FAST",
               "tag_color": "#34D399"
             },
             {
-              "label": "1st Wide (>=8k lead) -> 1st%",
+              "label": "1st Wide (>=8k lead): 1st%",
               "value": -2.46,
-              "display": "-2.46 pp",
+              "display": "-2.46 pp 1st",
               "color": "#F87171",
               "bold": true,
               "tag": "HOLD LEAD",
               "tag_color": "#F87171"
             },
             {
-              "label": "3rd Close (<=3k vs 4th) -> avoid 4th%",
+              "label": "3rd Close (<=3k vs 4th): 4th%",
               "value": -3.74,
-              "display": "-3.74 pp",
-              "color": "#F59E0B",
-              "tag": "PASS SLOW",
-              "tag_color": "#F59E0B"
+              "display": "-3.74 pp 4th",
+              "color": "#38BDF8",
+              "bold": false,
+              "highlight": false,
+              "tag": "PON CUTS 4TH",
+              "tag_color": "#34D399"
             }
           ]
         },
         {
           "title": "MahjongSoul / Throne",
-          "subtitle": "Same South placement thresholds across 2022-25",
+          "subtitle": "Close 1st +7.29 pp 1st; Wide 1st -2.03 pp 1st; Close 3rd cuts 4th by -3.86 pp (+438 EV)",
           "rows": [
             {
-              "label": "1st Close (<=3k lead) -> 1st%",
+              "label": "1st Close (<=3k lead): 1st%",
               "value": 7.29,
-              "display": "+7.29 pp",
+              "display": "+7.29 pp 1st",
               "color": "#34D399",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "1st Wide (>=8k lead) -> 1st%",
+              "label": "1st Wide (>=8k lead): 1st%",
               "value": -2.03,
-              "display": "-2.03 pp",
+              "display": "-2.03 pp 1st",
               "color": "#F87171",
               "bold": true
             },
             {
-              "label": "3rd Close (<=3k vs 4th) -> avoid 4th%",
+              "label": "3rd Close (<=3k vs 4th): 4th%",
               "value": -3.86,
-              "display": "-3.86 pp",
-              "color": "#F59E0B"
+              "display": "-3.86 pp 4th",
+              "color": "#38BDF8",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Opening at 2+ shanten in South when holding a wide lead or defending closely against 4th drops 3 safe fold tiles for small placement upside."
+      "footnote": "Source: Standard Theories (South yakuhai Pon vs. Pass placement outcomes, 2022-25). Negative 4th% = fewer 4th finishes."
     },
     "controls": "South round yakuhai Pon offers grouped by placement & lead (Close 1st <=3k, Wide 1st >=8k, Close 3rd <=3k vs 4th).",
-    "table_rule": "In South, call yakuhai fast from a close 1st (<=3,000 lead, +7.1 pp 1st), but hold safe tiles when leading wide (>=8,000, -2.5 pp) or defending a tight 3rd (-3.7 pp avoid 4th) on a slow hand.",
-    "caveat": "In close 3rd, if calling directly reaches tenpai or holds 2+ dora to overtake 2nd or 1st, calling overrides slow-hand defense.",
+    "table_rule": "In South, call yakuhai fast from a close 1st (<=3,000 lead, +7.1 pp 1st) or tight 3rd (<=3,000 over 4th, -3.74 pp 4th finishes, +399 EV); hold 13 safe tiles only when leading wide (>=8,000, -2.5 pp 1st).",
+    "caveat": "Negative 4th% edge (-3.74 pp Houou, -3.86 pp Throne, [-7.34, -1.39] pp Jade) means Pon reduces 4th-place finishes. Wide-lead Jade 1st-place range [-5.18, +5.28] spans zero. Pass wide 1st leads or slow 0-dora hands against active Riichi.",
     "provenance": "Source: standard-theories.json (2022-25 South placement). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -537,6 +541,7 @@
       ]
     },
     "legacy_id": "WWYD-538",
-    "legacy_file": "q538_south1_wide_23500_lead_pass_double_east.json"
+    "legacy_file": "q538_south1_wide_23500_lead_pass_double_east.json",
+    "log_url": "https://tenhou.net/0/?log=2022121218gm-00a9-0000-c1bef688&tw=0&ts=4"
   }
 }

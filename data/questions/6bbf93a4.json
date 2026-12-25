@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Suji 1/9 (9p) Beats Suji 3/7 (7p)",
     "category": "DEFENSE · SUJI RANK",
-    "finding_ref": "standard-theories.json (Suji 1/9, 2/8, 3/7) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:suji19|suji28|suji37",
     "stat_family": "def_suji_rank_hierarchy",
     "difficulty": "easy",
     "difficulty_score": 20,
@@ -18,7 +18,7 @@
     "date": "2022-01-03",
     "round_index": 6,
     "event_index": 68,
-    "log_url": "https://tenhou.net/0/?log=2022010315gm-00a9-0000-7bc19ffd"
+    "log_url": "https://tenhou.net/0/?log=2022010315gm-00a9-0000-7bc19ffd&tw=2&ts=6"
   },
   "board": {
     "header": {
@@ -450,7 +450,7 @@
         "action": "Dahai",
         "tile": "7p",
         "title": "Discard 7p",
-        "subtitle": "suji 7/9",
+        "subtitle": "suji 3/7",
         "is_recommended": false,
         "is_trap": true
       },
@@ -459,7 +459,7 @@
         "action": "Dahai",
         "tile": "9p",
         "title": "Discard 9p",
-        "subtitle": "suji 9/9",
+        "subtitle": "suji 1/9",
         "is_recommended": true,
         "is_trap": false
       }
@@ -468,7 +468,7 @@
   "reveal": {
     "verdict_headline": "B: Discard 9p",
     "verdict_sub": "Suji 1/9 (9p) cuts deal-in risk to 1.64%–2.03%, roughly 3x safer than suji 3/7 (7p, 4.83%–5.22%).",
-    "trap_label": "A (7p): higher-risk choice compared with B (9p).",
+    "trap_label": "A (7p, 3/7 suji): 4.83%-5.22% deal-in vs 1.64%-2.03% 1/9 suji B (9p) (~3x higher risk)",
     "spotlights": [
       {
         "pin": 1,
@@ -482,14 +482,14 @@
         "seat": "player",
         "player_tile": "9p",
         "title": "B (9p) Is the Lowest-Risk Cut",
-        "body": "B (9p) is the recommended cut here, beating Option A (7p: suji 7/9)."
+        "body": "B (9p) is the recommended cut here, beating Option A (7p: suji 3/7)."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "7p",
         "title": "Why A (7p) Loses to B",
-        "body": "Cutting A (7p) carries higher risk (suji 7/9) compared with B (9p)."
+        "body": "Cutting A (7p) carries higher risk (suji 3/7) compared with B (9p)."
       }
     ],
     "hidden_hands": [
@@ -502,8 +502,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 9p. Shimocha won by Tsumo (Riichi / Tsumo / Pinfu, 2,700).",
     "stat_preview": {
-      "headline": "Houou Suji Risk: 1.64% (1/9) vs. 4.83% (3/7)",
-      "sub": "n = 7,626 (1/9) vs. 56,841 (3/7) · Musuji 7.26%–9.20%"
+      "headline": "1.64% vs 4.83% (−3.19 pp (1/9 vs 3/7))",
+      "sub": "n = 7,626 (1/9) · n = 56,841 (3/7)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -867,6 +868,7 @@
       ]
     },
     "legacy_id": "WWYD-301",
-    "legacy_file": "q301_suji_rank_hierarchy.json"
+    "legacy_file": "q301_suji_rank_hierarchy.json",
+    "log_url": "https://tenhou.net/0/?log=2022010315gm-00a9-0000-7bc19ffd&tw=2&ts=6"
   }
 }

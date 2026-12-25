@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "South 4 3rd (7,700 + 1k): Every Dama Win Already Takes 1st",
     "category": "RIICHI VS DAMA · SOUTH 4 3RD PLACEMENT",
-    "finding_ref": "Standard Theories (South 4 3rd Taking 1st vs Dama)",
+    "finding_ref": "standard-theories:fromThirdallYakuallcase0",
     "stat_family": "rd_south4_3rd_dama_takes_1st",
     "difficulty": "hard",
     "difficulty_score": 76,
@@ -19,7 +19,8 @@
     "date": "2022-01-04",
     "round_index": 9,
     "event_index": 74,
-    "log_url": "https://tenhou.net/0/?log=2022010420gm-00a9-0000-c331805f"
+    "log_url": "https://tenhou.net/0/?log=2022010420gm-00a9-0000-c331805f&tw=1&ts=9",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -479,7 +480,7 @@
       "target": "player",
       "tag": "SOUTH 4 3RD · 7,700+1K WINS 1ST · DEALER RIICHI"
     },
-    "guided_hint": "Check whether 7,700 + 1,000 already beats 30,600 from any seat, and compare safe 5m Dama vs Riichi vs folding 6m.",
+    "guided_hint": "Check whether 7,700 + 1,000 already beats 30,600 from any seat, and compare safe genbutsu Dama against Riichi or folding.",
     "options": [
       {
         "id": "A",
@@ -512,7 +513,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 5m & Stay Dama",
-    "verdict_sub": "Any 7,700 Dama Ron (+1k stick) reaches 36,200 (1st over Shimocha 30,600), so Option B (Riichi) adds just +300 Ron while giving up your 6m fold exit vs Dealer Toimen; Option C gives up a 7-live 1st-place hand.",
+    "verdict_sub": "Any 7,700 Dama Ron (+1k stick) reaches 36,200 (1st over Shimocha 30,600), so Option B (Riichi) adds just +300 Ron while cutting the 6m fold exit vs Dealer Toimen; Option C gives up a 7-live 1st-place hand.",
     "trap_label": "B (Declare Riichi): risks dealing into Dealer Toimen or losing 1,000 stick for +300 Ron when 7,700 already wins 1st",
     "spotlights": [
       {
@@ -520,159 +521,156 @@
         "seat": "player",
         "player_tile": "5m",
         "title": "Keep 0m, Cut 5m for 7-Live 4s/7s (36,200 = 1st)",
-        "body": "Cutting 5m holds Pinfu + Dora 6s + Aka 5m + Aka 5s (7,700 Ron, 2,000/4,000 Tsumo). With the 1k stick, every Dama win lifts you to 36,200+, easily passing Shimocha (30,600)."
+        "body": "Cutting 5m holds Pinfu + Dora 6s + Aka 5m + Aka 5s (7,700 Ron, 2,000/4,000 Tsumo). With the 1k stick, every Dama win lifts Player to 36,200+, easily passing Shimocha (30,600)."
       },
       {
         "pin": 2,
         "seat": "toimen",
         "pond_index": 8,
         "title": "Option B Locks Defense vs Dealer Riichi + 2-Meld Kamicha",
-        "body": "Dealer Toimen declared Riichi on 6m and Kamicha has 2 melds (Haku, 999m). Option B (Riichi) gains only +300 Ron while removing your genbutsu 6m fold exit (Option C folds too early at Turn 10)."
+        "body": "Dealer Toimen declared Riichi on 6m and Kamicha has 2 melds (Haku, 999m). Option B (Riichi) gains only +300 Ron while cutting the genbutsu 6m fold exit (Option C folds too early at Turn 10)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player stayed Dama cutting 5m on Turn 10; Dealer Toimen drew 5p for a 2-han 30-fu Tsumo (Riichi, Tsumo; 1,000-all + 1,000 = 4,000 total).",
     "stat_preview": {
-      "headline": "Houou South 4 3rd (<3,000 Lead): Dama Wins 58.7% vs 53.3% Riichi (-3.4 pp Deal-In)",
-      "sub": "Replicated in Throne (56.9% vs 53.3%) and Jade (57.1% vs 54.3%)"
+      "headline": "56.0% vs 54.4%",
+      "note": "Houou Standard Theories (All Wins Clear): Dama wins 56.0% vs 54.4% Riichi while avoiding +2.1 pp deal-ins."
     }
   },
   "chart": {
-    "slide_title": "South 4 3rd Place: When Dama Already Takes 1st vs When Only Riichi Can",
+    "slide_title": "South 4 From 3rd: Stay Dama When Dama Already Takes 1st",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "53.3% vs 58.7%",
-        "delta": "Dama +5.4 pp win rate (Riichi +3.4 pp deal-ins)",
+        "headline": "56.0% vs 54.4%",
+        "delta": "+1.6 pp Dama win (+1.7 pp Riichi 4th)",
         "delta_good": true,
-        "sub": "n=3,072 vs 8,670 (matched 895 vs 1,224)"
+        "sub": "n=10,652 vs 26,564 (matched 6,944 vs 11,235)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "53.3% vs 56.9%",
-        "delta": "Dama +3.6 pp win rate (Riichi +1.6 pp deal-ins)",
+        "headline": "53.0% vs 51.7%",
+        "delta": "+1.3 pp Dama win (+2.5 pp Riichi 4th)",
         "delta_good": true,
-        "sub": "n=5,114 vs 7,755 (matched 1,877 vs 2,571)"
+        "sub": "n=18,505 vs 23,205 (matched 12,321 vs 14,895)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "54.3% vs 57.1%",
-        "delta": "Dama +2.8 pp win rate (Riichi +1.4 pp deal-ins)",
+        "headline": "54.8% vs 53.9%",
+        "delta": "+0.9 pp Dama win · deal-in +1.4 pp Riichi",
         "delta_good": true,
-        "sub": "n=19,275 vs 34,473 (matched 11,376 vs 18,830)"
+        "sub": "n=71,109 vs 100,365 (matched 61,205 vs 81,637)"
       }
     ],
     "svg": {
-      "title": "South 4 3rd Place (<3,000 Over 4th) Hand Win Rate (%): Riichi vs. Dama",
+      "title": "South 4 3rd (Big Cushion, Neither Only-Riichi 1st): Win Rate (%) Dama vs. Riichi",
       "x_max": 70,
       "x_ticks": [
         0,
-        10,
-        20,
+        15,
         30,
-        40,
-        50,
-        60,
-        70
+        45,
+        60
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "Declare Riichi",
-          "color": "#F87171"
+          "label": "Stay Dama (Every Win Takes 1st)",
+          "color": "#14B8A6"
         },
         {
-          "label": "Stay Dama",
-          "color": "#14B8A6"
+          "label": "Declare Riichi",
+          "color": "#F87171"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n=3,072 vs 8,670)",
-          "subtitle": "Matched 895 vs 1,224 hands",
+          "title": "Tenhou / Houou (n=10,652 vs 26,564)",
+          "subtitle": "Matched 6,944 vs 11,235 hands",
           "rows": [
             {
-              "label": "Declare Riichi (<3,000 Over 4th)",
-              "value": 53.34,
-              "display": "53.3%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (<3,000 Over 4th)",
-              "value": 58.71,
-              "display": "58.7%",
+              "label": "Stay Dama (All Wins Clear)",
+              "value": 55.98,
+              "display": "56.0%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+5.4 pp",
+              "tag": "+1.6 pp win",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Declare Riichi",
+              "value": 54.39,
+              "display": "54.4%",
+              "color": "#F87171",
+              "tag": "+2.1 pp deal-in",
+              "tag_color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n=5,114 vs 7,755)",
-          "subtitle": "Matched 1,877 vs 2,571 hands",
+          "title": "MahjongSoul / Throne (n=18,505 vs 23,205)",
+          "subtitle": "Matched 12,321 vs 14,895 hands",
           "rows": [
             {
-              "label": "Declare Riichi (<3,000 Over 4th)",
-              "value": 53.35,
-              "display": "53.3%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (<3,000 Over 4th)",
-              "value": 56.94,
-              "display": "56.9%",
+              "label": "Stay Dama (All Wins Clear)",
+              "value": 53.01,
+              "display": "53.0%",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+3.6 pp",
+              "tag": "+1.3 pp win",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Declare Riichi",
+              "value": 51.72,
+              "display": "51.7%",
+              "color": "#F87171",
+              "tag": "+1.6 pp deal-in",
+              "tag_color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=19,275 vs 34,473)",
-          "subtitle": "Matched 11,376 vs 18,830 hands",
+          "title": "MahjongSoul / Jade (n=71,109 vs 100,365)",
+          "subtitle": "Matched 61,205 vs 81,637 hands",
           "rows": [
             {
-              "label": "Declare Riichi (<3,000 Over 4th)",
-              "value": 54.34,
-              "display": "54.3%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (<3,000 Over 4th)",
-              "value": 57.14,
-              "display": "57.1%",
+              "label": "Stay Dama (All Wins Clear)",
+              "value": 54.76,
+              "display": "54.8%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+2.8 pp",
+              "tag": "+0.9 pp win",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Declare Riichi",
+              "value": 53.9,
+              "display": "53.9%",
+              "color": "#F87171",
+              "tag": "+1.4 pp deal-in",
+              "tag_color": "#F87171"
             }
           ]
         }
       ],
-      "footnote": "When every Dama win already reaches 1st, Dama avoids +3.4 pp deal-ins and keeps 3rd safe; when only Riichi reaches 1st and 4th is far behind, Riichi unlocks 1st."
+      "footnote": "Standard Theories (South 4 3rd, All Wins Clear): Dama wins more often (56.0% vs 54.4% Houou) and avoids +2.1 pp deal-ins and +1.7 pp 4th-place risk."
     },
     "controls": "standard-theories.json (2022-2025): South 4 3rd place with ordinary Ron yaku (<3,000 over 4th).",
-    "table_rule": "In South 4 3rd place, check whether Dama already overtakes 1st: if every Dama win takes 1st, stay Dama; declare Riichi only when only Riichi reaches 1st and your cushion over 4th is safe.",
+    "table_rule": "From 3rd when every ordinary Dama win already secures 1st (and +16k cushion over 4th), stay Dama rather than warning the table with Riichi.",
     "caveat": "With < 3,000 cushion over 4th, Riichi reduces win rate (-5.4 pp) and raises deal-ins (+3.4 pp) in Houou.",
     "provenance": "Source: standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "South 4 3rd: stay Dama if Dama wins already take 1st; Riichi only if needed to catch 1st safely.",
-    "metric": "58.7% vs 53.3% win (<3,000 lead)"
+    "metric": "56.0% vs 54.4% win (Houou)"
   },
   "author_notes": {
     "actual_replay": {
@@ -730,6 +728,7 @@
       ]
     },
     "legacy_id": "WWYD-829",
-    "legacy_file": "q829_rd_south4_3rd_dama_takes_1st_mangan.json"
+    "legacy_file": "q829_rd_south4_3rd_dama_takes_1st_mangan.json",
+    "log_url": "https://tenhou.net/0/?log=2022010420gm-00a9-0000-c331805f&tw=1&ts=9"
   }
 }

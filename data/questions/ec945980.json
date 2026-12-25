@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Tsumogiri Riichi Inversion: 1/9 Beats 3/7 Suji (1p Over 7s)",
     "category": "TSUMOGIRI RIICHI · SUJI INVERSION",
-    "finding_ref": "standard-theories.json · tsumogiri vs tedashi Riichi",
+    "finding_ref": "standard-theories:matagiTsumo",
     "stat_family": "dr_riichi_tile_tsumogiri_vs_tedashi",
     "difficulty": "medium",
     "difficulty_score": 60,
@@ -18,7 +18,7 @@
     "date": "2022-02-07",
     "round_index": 2,
     "event_index": 58,
-    "log_url": "https://tenhou.net/0/?log=2022020717gm-00a9-0000-d8c3c1e7"
+    "log_url": "https://tenhou.net/0/?log=2022020717gm-00a9-0000-d8c3c1e7&tw=2&ts=2"
   },
   "board": {
     "header": {
@@ -443,10 +443,10 @@
       },
       {
         "pin": 2,
-        "seat": "kamicha",
-        "pond_index": 0,
+        "seat": "player",
         "title": "A (7s) Is 3/7 Suji in a Tsumogiri Pool",
-        "body": "Because 3/7 suji is already the most dangerous suji rank, against a tsumogiri Riichi A (7s) loses its edge over 1/9 1p (6.28% 1-3/7-9 musuji)."
+        "body": "Because 3/7 suji is already the most dangerous suji rank, against a tsumogiri Riichi A (7s) loses its edge over 1/9 1p (6.28% 1-3/7-9 musuji).",
+        "player_tile": "7s"
       },
       {
         "pin": 3,
@@ -466,8 +466,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 3s tsumogiri and passed cleanly. Toimen won by Ron on 7s for 8,000 pts (Haku, Dora).",
     "stat_preview": {
-      "headline": "Tsumogiri Riichi: 1-3/7-9 Suji 6.79% vs Musuji 6.28% (Houou)",
-      "sub": "Suji rises +3.08 pp Houou / +4.06 pp Throne on tsumogiri vs tedashi Riichi"
+      "headline": "Musuji 6.28% < Suji 6.79% (+3.08 pp suji rise)",
+      "sub": "n = 6,436 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -832,6 +833,7 @@
       ]
     },
     "legacy_id": "WWYD-226",
-    "legacy_file": "q226_tsumogiri_riichi_suji_inversion_1p_vs_7s.json"
+    "legacy_file": "q226_tsumogiri_riichi_suji_inversion_1p_vs_7s.json",
+    "log_url": "https://tenhou.net/0/?log=2022020717gm-00a9-0000-d8c3c1e7&tw=2&ts=2"
   }
 }

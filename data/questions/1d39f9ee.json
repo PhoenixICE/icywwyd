@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Double One-Chance (1m) Beats Single One-Chance",
     "category": "DEFENSE · DOUBLE ONE-CHANCE",
-    "finding_ref": "standard-theories.json (Double One-Chance) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:doubleOne",
     "stat_family": "def_double_one_chance",
     "difficulty": "medium",
     "difficulty_score": 45,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 2,
     "event_index": 100,
-    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-88816c07"
+    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-88816c07&tw=1&ts=2"
   },
   "board": {
     "header": {
@@ -607,8 +607,8 @@
   },
   "reveal": {
     "verdict_headline": "B: Discard 1m",
-    "verdict_sub": "Double one-chance 1m (3 visible of both connectors) drops ron risk to 7.22%–8.24% vs 8.85%–9.26% for single one-chance.",
-    "trap_label": "A (5m): higher-risk choice compared with B (1m).",
+    "verdict_sub": "Double one-chance 1m (B, blocked on 2m and 3m connectors) drops risk to 7.22%-8.24%, beating single one-chance Option A (5m, half-suji + one-chance), Option C (0p, single one-chance cutting aka 5p), and Option D (3m, raw cut with 2 in hand).",
+    "trap_label": "A (5m, single one-chance), C (0p, cuts aka 5p), & D (3m, raw): lose to double one-chance B (1m, 7.22%-8.24%)",
     "spotlights": [
       {
         "pin": 1,
@@ -648,8 +648,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 1m. Cutting 3m deals into the active wait. Kamicha won by Tsumo (Riichi / Tsumo / Pinfu / Dora / Aka dora / Ura-dora, 12,000 Haneman).",
     "stat_preview": {
-      "headline": "Houou Double One-Chance: 7.70% vs. 9.26% (Single One-Chance)",
-      "sub": "−1.55 pp (n = 7,205 pairs) · 3-copy connectors lower ryanmen odds"
+      "headline": "7.70% vs 9.26% (−1.55 pp)",
+      "sub": "n = 7,205 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -969,6 +970,7 @@
       ]
     },
     "legacy_id": "WWYD-325",
-    "legacy_file": "q325_double_one_chance.json"
+    "legacy_file": "q325_double_one_chance.json",
+    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-88816c07&tw=1&ts=2"
   }
 }

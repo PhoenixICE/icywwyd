@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 6m Over Pushing 5m",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "Sacrifice · Narrow 1-Shanten Fold",
+    "finding_ref": "standard-theories:oneNarrow",
     "stat_family": "pf_1shanten_narrow_low_fold",
     "difficulty": "easy",
     "difficulty_score": 34,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 1,
     "event_index": 58,
-    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-539aa0a2"
+    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-539aa0a2&tw=1&ts=1",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -423,7 +424,7 @@
         "action": "Dahai",
         "tile": "5m",
         "title": "Push 5m (10 ukeire)",
-        "subtitle": "kabe block · risks deal-in for weak return",
+        "subtitle": "Half-kabe (four 6m block 6-7m, 3m-4m still live) · risks deal-in for weak return",
         "is_recommended": false,
         "is_trap": true
       },
@@ -440,7 +441,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 6m (2-shanten)",
-    "verdict_sub": "Option A (6m) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (5m) pushes kabe block for 1-shanten; Option C (1m) pushes musuji for 1-shanten.",
+    "verdict_sub": "Option A (6m) is genbutsu against Kamicha Riichi. Option B (5m) is only half-kabe (four visible 6m block the high side, while 3m-4m low side remains live) for a 10-ukeire 0-Dora East Dealer hand; Option C (1m) deals in raw musuji (7 ukeire). In the replay, Player discarded omitted Chun and lost to Shimocha Tsumo.",
     "trap_label": "Option B (5m): kabe block · risks deal-in for weak return",
     "spotlights": [
       {
@@ -537,12 +538,12 @@
       "groups": [
         {
           "title": "Tenhou / Houou (2022-2025)",
-          "subtitle": "Matched n = 28,915 vs 36,773 | deal-in diff +5.5 pp",
+          "subtitle": "Matched n = 28,915 vs 36,773 | deal-in diff +5.5 pp (East Dealer 10 ukeire = Sacrifice 1-10 band)",
           "rows": [
             {
               "label": "Push Narrow (1-7 Ukeire)",
               "value": 5.5,
-              "display": "5.5%",
+              "display": "5.5% (+5.5 pp DI)",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
@@ -568,7 +569,7 @@
             {
               "label": "Push Narrow (1-7 Ukeire)",
               "value": 5.6,
-              "display": "5.6%",
+              "display": "5.6% (+5.5 pp DI)",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
@@ -594,7 +595,7 @@
             {
               "label": "Push Narrow (1-7 Ukeire)",
               "value": 5.3,
-              "display": "5.3%",
+              "display": "5.3% (+5.5 pp DI)",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
@@ -782,6 +783,7 @@
       ]
     },
     "legacy_id": "WWYD-756",
-    "legacy_file": "q756_pf_narrow_1sh_1dora_fold.json"
+    "legacy_file": "q756_pf_narrow_1sh_1dora_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-539aa0a2&tw=1&ts=1"
   }
 }

@@ -6,7 +6,7 @@
     "title": "All-Last 2nd (-400, 1 Stick): Dama (Cut 1p) Wins 1st Without Riichi",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Standard Theories (in South 2nd chase & stick)",
+    "finding_ref": "standard-theories:paySecond",
     "stat_family": "eg_south4_stick_chase_tie",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -19,7 +19,7 @@
     "date": "2022-01-03",
     "round_index": 11,
     "event_index": 82,
-    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-0a6e0925"
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-0a6e0925&tw=3&ts=11"
   },
   "board": {
     "header": {
@@ -532,7 +532,7 @@
         "seat": "toimen",
         "pond_index": 9,
         "title": "-400 GAP + 1,000 TABLE STICK",
-        "body": "Table cue at toimen (#1) (29,600 pts vs. your 29,200 pts)."
+        "body": "Toimen sits 1st at 29,600 pts against Player's 29,200 pts (2nd place) in South 4."
       },
       {
         "pin": 2,
@@ -552,131 +552,116 @@
     ],
     "outcome_text": "In the real game, Player discarded 1p. Shimocha (South) won by Tsumo on 3m (6 han / 30 fu, 12,000 pts [Riichi, Tsumo, Sanshoku, Dora, Aka dora]).",
     "stat_preview": {
-      "headline": "39.13% vs. 32.46% (Tenhou Houou)",
-      "sub": "n = 1,269 vs. 2,608 | Throne 44.97% vs. 40.18% | Jade 41.77% vs. 39.27%"
+      "headline": "5.17% vs. 38.16% (-32.99 pp)",
+      "sub": "Houou South 4 2nd Riichi drops when any-seat Dama overtakes 1st"
     },
     "speaker_notes": "Option B (Dama, cut 1p) scores 2,900 Dealer Ron (Pinfu + Tanyao) + 1,000 stick (33,100 > 29,600) from any seat while keeping 5m/8m silent. Option A (Riichi) warns Toimen; Option C (7m) cuts genbutsu and drops tenpai."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Riichi Stick Rank-Flip & Table-Stick Chase Math in South",
+    "slide_title": "Empirical Proof: Staying Dama When Any-Seat Ron Clears 1st",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou / Houou",
+        "delta": "-32.99 pp when ahead",
+        "sub": "n = 709 ahead vs. 645 short (2nd place)",
+        "headline": "5.17% vs. 38.16% Riichi",
         "color": "#38BDF8",
-        "headline": "39.13% vs. 32.46%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 1,269 vs. 2,608"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Throne",
+        "room": "MahjongSoul / Throne",
+        "delta": "-37.93 pp when ahead",
+        "sub": "n = 727 ahead vs. 647 short (2nd place)",
+        "headline": "7.56% vs. 45.49% Riichi",
         "color": "#A78BFA",
-        "headline": "44.97% vs. 40.18%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 1,309 vs. 2,498"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Jade",
+        "room": "MahjongSoul / Jade",
+        "delta": "-28.47 pp when ahead",
+        "sub": "n = 3,310 ahead vs. 2,935 short (2nd place)",
+        "headline": "16.79% vs. 45.26% Riichi",
         "color": "#34D399",
-        "headline": "41.77% vs. 39.27%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 5,649 vs. 10,791"
+        "delta_good": true
       }
     ],
     "svg": {
-      "title": "South 2nd-place chase rate after genbutsu by whether stick costs 2nd (%)",
-      "x_max": 60,
-      "x_ticks": [
-        0,
-        20,
-        40,
-        60
-      ],
-      "unit": "% chase rate",
-      "legend": [
-        {
-          "label": "Paying 1,000 stick drops below 3rd",
-          "color": "#38BDF8"
-        },
-        {
-          "label": "Paying 1,000 stick keeps 2nd",
-          "color": "#F59E0B"
-        }
-      ],
+      "title": "South 4 2nd-Place Riichi Rate: Ahead vs. Short of Any-Seat 1st Overtake (%)",
+      "unit": "% Riichi rate",
+      "x_min": 0,
+      "x_max": 55,
       "groups": [
         {
-          "title": "Tenhou Houou",
-          "subtitle": "n = 1,269 vs. 2,608",
+          "title": "Tenhou / Houou (n = 709 vs. 645)",
+          "subtitle": "Riichi drops -32.99 pp when Dama clears 1st from any seat",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 39.13,
-              "display": "39.13%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "Any-seat Dama clears 1st",
+              "value": 5.17,
+              "display": "5.17%",
+              "highlight": true,
+              "color": "#38BDF8"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 32.46,
-              "display": "32.46%",
-              "color": "#F59E0B"
+              "label": "100–500 short of any-seat 1st",
+              "value": 38.16,
+              "display": "38.16%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Throne",
-          "subtitle": "n = 1,309 vs. 2,498",
+          "title": "MahjongSoul / Throne (n = 727 vs. 647)",
+          "subtitle": "Riichi drops -37.93 pp when Dama clears 1st from any seat",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 44.97,
-              "display": "44.97%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "Any-seat Dama clears 1st",
+              "value": 7.56,
+              "display": "7.56%",
+              "highlight": true,
+              "color": "#A78BFA"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 40.18,
-              "display": "40.18%",
-              "color": "#F59E0B"
+              "label": "100–500 short of any-seat 1st",
+              "value": 45.49,
+              "display": "45.49%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Jade",
-          "subtitle": "n = 5,649 vs. 10,791",
+          "title": "MahjongSoul / Jade (n = 3,310 vs. 2,935)",
+          "subtitle": "Riichi drops -28.47 pp when Dama clears 1st from any seat",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 41.77,
-              "display": "41.77%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "Any-seat Dama clears 1st",
+              "value": 16.79,
+              "display": "16.79%",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 39.27,
-              "display": "39.27%",
-              "color": "#F59E0B"
+              "label": "100–500 short of any-seat 1st",
+              "value": 45.26,
+              "display": "45.26%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 2nd-place chase & stick study, 2022–2025)."
+      "footnote": "Source: Standard Theories (2022–2025 South 4 2nd-place any-seat overtake study)."
     },
     "controls": "South 2nd-place chase spots matched by turn, dealer, wait, and table sticks.",
     "table_rule": "Count every 1,000-pt table stick and deposit: stay Dama when a table stick already puts your Dama win over 1st.",
     "caveat": "Against an active 3rd-place Riichi without a yaku, chase to protect win equity.",
-    "provenance": "tools/BuildHtmlReport/standard-theories.json"
+    "provenance": "Source: Standard Theories (2022–2025 South 4 2nd-place any-seat overtake)."
   },
   "cheatsheet": {
     "rule": "Count table sticks and 1,000-pt Riichi sticks before choosing Riichi vs. Dama.",
-    "metric": "+6.67 pp chase diff (Houou)"
+    "metric": "-32.99 pp Riichi (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -893,6 +878,7 @@
       ]
     },
     "legacy_id": "WWYD-644",
-    "legacy_file": "q644_south4_2nd_400_behind_1stick_dama_1p.json"
+    "legacy_file": "q644_south4_2nd_400_behind_1stick_dama_1p.json",
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-0a6e0925&tw=3&ts=11"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "When 3-Out Honors Are Not Safe",
     "category": "RIVER TELLS · CHIITOI 3-OUT HONOR",
-    "finding_ref": "Defense Family 4 (Twist)",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "chiitoitsu_row1_tell",
     "difficulty": "medium",
     "difficulty_score": 60,
@@ -18,7 +18,7 @@
     "date": "2024-01-10",
     "round_index": 4,
     "event_index": 98,
-    "log_url": "https://tenhou.net/0/?log=2024011023gm-00a9-0000-7d07a150"
+    "log_url": "https://tenhou.net/0/?log=2024011023gm-00a9-0000-7d07a150&tw=2&ts=4"
   },
   "board": {
     "header": {
@@ -549,7 +549,7 @@
       "target": "toimen",
       "tag": "ROW-1: 4s 7m 5p 6p · ZERO HONORS"
     },
-    "guided_hint": "Against a normal Riichi, a 3-out (1 live) honor is almost genbutsu (0.29%). What happens to 3-out honors when the Riichi pond opens with four middle 3–7 tedashi (4s, 7m, 5p, 6p) and zero honors?",
+    "guided_hint": "Against a normal Riichi, a 3-out honor is very safe; check what a Row-1 middle-heavy pond signals about Chiitoi tanki waits.",
     "options": [
       {
         "id": "A",
@@ -633,7 +633,7 @@
         "pin": 2,
         "seat": "toimen",
         "pond_index": 5,
-        "title": "Even 3-Out Honors (A: Haku, C: West) Triple to ~1.00%",
+        "title": "6p Hand Cut Completes Row-1 Middle Tell (Haku/West ~1.00%)",
         "body": "Normally a 3-out honor is ~0.29% risk. Against a Row-1 middle-heavy pond, A (2-gire Haku) rises 3.4×–3.7× to 0.99%–1.09% (over 91% Chiitoi tanki), and C (1-gire West) is worse still (only 1 on table and breaks WW pair to 3-shanten)."
       },
       {
@@ -652,10 +652,11 @@
         "value_badge": "Hell Wait Haku Tanki (6,400 Ippatsu; 1s passes)"
       }
     ],
-    "outcome_text": "Player trusted 2-gire Haku and dealt into Toimen's hell wait Haku tanki (Riichi + Ippatsu + Chiitoi = 6,400 paid; Toimen collected 7,400 with the Riichi stick).",
+    "outcome_text": "In the actual replay, Player trusted 2-gire Haku pair safety over 1/9 suji B (1s) despite Row-1 middle tells, dealing into Toimen tanki Haku (Riichi + Ippatsu + Chiitoi = 6,400 paid; 7,400 with the Riichi stick).",
     "stat_preview": {
-      "headline": "3-Out Honor Risk: 0.29% Normal → 0.99% vs. Row-1 Tell (3.4x)",
-      "sub": "Normal 3-out honor: 0.29% · 3-out suji 1/9 stays ~0.28%"
+      "headline": "0.99% vs 0.28% (3.5×) (92.9% Chiitoi)",
+      "sub": "3-Out Suji 1/9: 0.28% (n=56,483) · Tell honor: 0.99% (n=44,362)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -978,6 +979,7 @@
       ]
     },
     "legacy_id": "WWYD-16",
-    "legacy_file": "q16_chiitoi_row1_3known_honor.json"
+    "legacy_file": "q16_chiitoi_row1_3known_honor.json",
+    "log_url": "https://tenhou.net/0/?log=2024011023gm-00a9-0000-7d07a150&tw=2&ts=4"
   }
 }

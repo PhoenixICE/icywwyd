@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Late 2nd Inside Cut Voids Sotogawa (7p + *8p)",
     "category": "SOTOGAWA · LATE DOUBLE-CUT REVERSAL",
-    "finding_ref": "Defense Family 10 (Twist 2)",
+    "finding_ref": "replay-census:inwardStudy",
     "stat_family": "double_inward_sotogawa_backfire",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -18,7 +18,7 @@
     "date": "2024-04-10",
     "round_index": 3,
     "event_index": 54,
-    "log_url": "https://tenhou.net/0/?log=2024041020gm-00a9-0000-877363b9"
+    "log_url": "https://tenhou.net/0/?log=2024041020gm-00a9-0000-877363b9&tw=1&ts=3"
   },
   "board": {
     "header": {
@@ -401,7 +401,7 @@
       "target": "kamicha",
       "tag": "7p + *8p RIICHI TILE VS SINGLE 7m"
     },
-    "guided_hint": "Think about what 4-tile Pinzu shape discards 7p on Turn 6 and *8p from hand on Turn 7 as the Riichi tile: what wait stays in the hand?",
+    "guided_hint": "Reconstruct what 4-tile shape discards an inner-adjacent pair inward right into Riichi and raises terminal waits.",
     "options": [
       {
         "id": "A",
@@ -464,10 +464,11 @@
         "value_badge": "6p–9p Pinfu Wait (9p deals in; 8m passes)"
       }
     ],
-    "outcome_text": "Player immediately discarded 9p tsumogiri and dealt straight into Kamicha's 7p–8p ryanmen (Riichi + Ippatsu + Pinfu = 3,900 paid; Kamicha collected 4,900 with the Riichi stick).",
+    "outcome_text": "In the actual replay, Player stayed with tsumogiri on terminal 9p over B (8m) without a read on 6p -> *8p double inward tell, dealing straight into Kamicha 7p-8p ryanmen (Riichi + Ippatsu + Pinfu = 3,900 paid; Kamicha took 4,900 with the Riichi stick).",
     "stat_preview": {
-      "headline": "Double Inside Cut: ~81% of Hits Are Retained Ryanmen (7788 → 78)",
-      "sub": "Single Row-1 sotogawa (3.34%) beats double inside cuts (7.18%)"
+      "headline": "7.18% vs 3.34% (2.15×) (~81% retained ryanmen)",
+      "sub": "Baseline neither cut: 8.07% (n = 1,453,495)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -768,6 +769,7 @@
       ]
     },
     "legacy_id": "WWYD-28",
-    "legacy_file": "q28_double_inward_decl_backfire.json"
+    "legacy_file": "q28_double_inward_decl_backfire.json",
+    "log_url": "https://tenhou.net/0/?log=2024041020gm-00a9-0000-877363b9&tw=1&ts=3"
   }
 }

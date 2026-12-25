@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Zero-Gap Cut on 4m->*2m Is NOT the Gap Trap (1m Over 7p)",
     "category": "ZERO-GAP VS GAP 4->2 ORDER",
-    "finding_ref": "standard-theories.json · 0-gap vs gap 4->2 order",
+    "finding_ref": "standard-theories:orderNext",
     "stat_family": "dr_nonconsecutive_4_to_2_order",
     "difficulty": "hard",
     "difficulty_score": 86,
@@ -18,7 +18,7 @@
     "date": "2022-11-27",
     "round_index": 6,
     "event_index": 82,
-    "log_url": "https://tenhou.net/0/?log=2022112717gm-00a9-0000-c17a6ebd"
+    "log_url": "https://tenhou.net/0/?log=2022112717gm-00a9-0000-c17a6ebd&tw=0&ts=6"
   },
   "board": {
     "header": {
@@ -506,7 +506,7 @@
       "target": "shimocha",
       "tag": "ZERO-GAP CUT ON 4m->*2m"
     },
-    "guided_hint": "Compare the timing between 4m and *2m: did other discards sit between them, or did they come straight in order?",
+    "guided_hint": "Check the timing between the 4-rank and *2-rank cuts: did intervening discards create a gap trap or come with zero gap?",
     "options": [
       {
         "id": "A",
@@ -564,8 +564,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 3p tsumogiri and passed cleanly. Shimocha won by Ron on 7s for 7,700 pts (Riichi, Pinfu, Dora, Aka dora).",
     "stat_preview": {
-      "headline": "Zero-Gap 4->*2 (3.27%) vs Gap 4...*2 (7.6%)",
-      "sub": "-4.33 pp Houou (-5.32 pp Throne, -4.08 pp Jade)"
+      "headline": "3.27% vs 7.60% (-4.33 pp safer)",
+      "sub": "n = 4,710 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -849,6 +850,7 @@
       ]
     },
     "legacy_id": "WWYD-251",
-    "legacy_file": "q251_consecutive_order_4m_to_2m_1m_vs_7p.json"
+    "legacy_file": "q251_consecutive_order_4m_to_2m_1m_vs_7p.json",
+    "log_url": "https://tenhou.net/0/?log=2022112717gm-00a9-0000-c17a6ebd&tw=0&ts=6"
   }
 }

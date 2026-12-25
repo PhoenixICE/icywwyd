@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 3s Over Pushing 4m",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "PF_H8 · Two Riichis Bad-Wait & 1-Shanten Fold",
+    "finding_ref": "replay-census:twoRiichi",
     "stat_family": "pf_two_riichi_bad_wait_fold",
     "difficulty": "easy",
     "difficulty_score": 24,
@@ -18,7 +18,8 @@
     "date": "2022-07-09",
     "round_index": 6,
     "event_index": 116,
-    "log_url": "https://tenhou.net/0/?log=2022070911gm-00a9-0000-475d77f5"
+    "log_url": "https://tenhou.net/0/?log=2022070911gm-00a9-0000-475d77f5&tw=1&ts=6",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -687,7 +688,7 @@
     "outcome_text": "In the real game, Player discarded 3s. Toimen won by Ron off Shimocha on 3m for 3,900 pts (5,900 with table sticks) (3 han 30 fu (Riichi, Pinfu, Dora)).",
     "stat_preview": {
       "headline": "PF_H8 2-Riichi 1-Shanten: Deal-In Rises 3.9% to 12.1% for Only 6.0% Win (Houou)",
-      "sub": "Houou Fold 3.9% vs Push 12.1% deal-in (n=26,497 vs 22,268) | Throne 4.0% vs 13.6% | Jade 4.4% vs 15.1%"
+      "sub": "Houou Fold 3.9% vs Push 12.1% deal-in (n=26,497 vs 22,268) | Throne 4.0% vs 13.6% | Jade 4.4% vs 15.1% | Houou 4th: 21.39% Fold vs 28.79% Push"
     }
   },
   "chart": {
@@ -697,9 +698,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "3.9% vs 12.1% Deal-In",
-        "delta": "-162 pts EV (-1,559 vs -1,397)",
+        "delta": "-162 pts all-EV (-1,559 vs -1,397)",
         "delta_good": false,
-        "sub": "n=26,497 vs 22,268 | deal-in 3.9% vs 12.1% | win 0.5% vs 6.0%"
+        "sub": "n=26,497 vs 22,268 | deal-in 3.9% vs 12.1% | win 0.5% vs 6.0% | 4th rate: Fold 21.39% vs Push 28.79%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -825,12 +826,12 @@
     },
     "controls": "PF_H8 (2022-2026) two-Riichi defense (2+ active Riichis) when holding a common safe tile.",
     "table_rule": "Against 2 active Riichis, fold 1-shanten automatically and fold bad-wait tenpai unless holding 4+ han Mangan. If no common genbutsu exists, cut safe vs the Dealer or higher threat.",
-    "caveat": "Against 2 Riichis, even good 1-shanten wins only 6.0% in Houou (vs 12.1% deal-in), and bad-wait Chase Riichi deals in 26.3% (-940 EV).",
+    "caveat": "Descriptive PF_H8 2-Riichi Good 1-Shanten sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (21.39% vs 28.79%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "Against 2 Riichis: fold 1-shanten automatically and fold bad-wait tenpai below 4 han.",
-    "metric": "26.3% deal-in on bad-wait chase"
+    "metric": "3.9% vs 12.1% deal-in (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -998,6 +999,7 @@
       ]
     },
     "legacy_id": "WWYD-710",
-    "legacy_file": "q710_pf_two_riichi_1shanten_fold.json"
+    "legacy_file": "q710_pf_two_riichi_1shanten_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022070911gm-00a9-0000-475d77f5&tw=1&ts=6"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Kuinobashi Chi Read (7s for 567s + Cut 1s → 2s–5s)",
     "category": "DEFENSE · CALL READING",
-    "finding_ref": "Offense Family 16",
+    "finding_ref": "standard-theories:kuinobashi",
     "stat_family": "kuinobashi_chi_read",
     "difficulty": "medium",
     "difficulty_score": 62,
@@ -18,7 +18,7 @@
     "date": "2023-09-20",
     "round_index": 1,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2023092022gm-00a9-0000-0b6efbe5"
+    "log_url": "https://tenhou.net/0/?log=2023092022gm-00a9-0000-0b6efbe5&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -485,7 +485,7 @@
       "target": "toimen",
       "tag": "CLAIMED 7s FOR 567s + CUT 1s"
     },
-    "guided_hint": "Reconstruct what 5-tile Souzu shape turns into 567s plus a 1s discard when claiming 7s, and notice which ryanmen remains.",
+    "guided_hint": "Reconstruct what 5-tile shape leaves a completed chi plus an isolated terminal discard when claiming, and spot the shifted ryanmen wait.",
     "options": [
       {
         "id": "A",
@@ -544,8 +544,9 @@
     ],
     "outcome_text": "In the real game, Player also spotted Toimen's 7s-call + 1s-cut kuinobashi, held 2s (folding 2m instead), avoided the 7,700 hand, and collected +1,500 tenpai at Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Kuinobashi Target Ryanmen: 4.96% vs. 1.38% (3.59× Houou)",
-      "sub": "Total Ron: Houou 6.52% vs 2.87% · Throne 6.81% vs 3.20% · Jade 6.35% vs 3.43%"
+      "headline": "6.52% vs 2.87% (+3.65 pp (3.59× ryanmen))",
+      "sub": "2024 n=15,431/28,069 · Exact ryanmen: 4.96% vs 1.38%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -730,9 +731,15 @@
         "T(S3:7m)",
         "D(S3:3m)",
         "T(S0:4p)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "2m",
+        "tsumogiri": false
+      }
     },
     "legacy_id": "WWYD-86",
-    "legacy_file": "q86_kuinobashi_chi_read.json"
+    "legacy_file": "q86_kuinobashi_chi_read.json",
+    "log_url": "https://tenhou.net/0/?log=2023092022gm-00a9-0000-0b6efbe5&tw=2&ts=1"
   }
 }

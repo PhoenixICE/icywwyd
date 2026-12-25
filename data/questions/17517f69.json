@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Honor Riichi Tile: Cut Outside Earlier Tedashi (7s Over 7p)",
     "category": "HONOR RIICHI · EARLIER TEDASHI",
-    "finding_ref": "standard-theories.json · honor Riichi earlier tedashi",
+    "finding_ref": "standard-theories:same_simple|same_h0|same_h1",
     "stat_family": "dr_previous_tedashi_sotogawa",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,7 @@
     "date": "2022-01-28",
     "round_index": 4,
     "event_index": 42,
-    "log_url": "https://tenhou.net/0/?log=2022012819gm-00a9-0000-d0ba95e4"
+    "log_url": "https://tenhou.net/0/?log=2022012819gm-00a9-0000-d0ba95e4&tw=0&ts=4"
   },
   "board": {
     "header": {
@@ -408,14 +408,15 @@
         "value_badge": "Riichi closed hand"
       }
     ],
-    "outcome_text": "In the real game, Player discarded 5m and passed cleanly. Player won by Ron on 6s for 2,000 pts (Tanyao).",
+    "outcome_text": "In the actual replay, Player discarded 5m to push and won by Ron on 6s off Shimocha for 2,000 pts (Tanyao), though 7s gave cleaner outside-tedashi defense against *Hatsu.",
     "stat_preview": {
-      "headline": "Honor Riichi: Outside Earlier Tedashi 3.68% vs Other Suit 9.24%",
-      "sub": "-5.56 pp safer in Houou (n = 9,619 matched pairs)"
+      "headline": "3.68% vs 9.24% (-5.56 pp safer)",
+      "sub": "n = 9,619 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
-    "slide_title": "On an Honor Riichi, Cutting Outside the Earlier Tedashi Cuts Risk by 5+ pp",
+    "slide_title": "Third-Suit Simple Tedashi Benchmark (3.68% vs. 9.24%) & Honor-Riichi Splits",
     "kpis": [
       {
         "room": "Tenhou / Houou",
@@ -542,8 +543,8 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "When Riichi declares on an honor, read sotogawa off the last suited tedashi before Riichi.",
-    "caveat": "If the Riichi honor had 0 earlier copies on table, outside-tedashi drops even further (3.02% Houou); with 2+ copies, the gap shrinks to 6.04% vs 8.29%.",
-    "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
+    "caveat": "Note: 3.68% vs 9.24% (-5.56 pp, n = 9,619 Houou; 2026: -4.66 pp [-6.14, -3.18]) is the simple tedashi baseline in a third suit. Specifically on honor Riichi with 0 earlier table copies, Houou is 3.02% vs 5.16% (-2.14 pp [-4.50, +0.23], n = 562; Throne -3.41 pp; Jade -3.05 pp; 2+ table copies flips +1.75 pp in 2026).",
+    "provenance": "Source: standard-theories.json · Third-Suit Simple Tedashi & Honor-Riichi Splits · 2022-2026."
   },
   "cheatsheet": {
     "rule": "On honor Riichi, cut outside the last suited tedashi (3.68% vs 9.24%).",
@@ -713,6 +714,7 @@
       ]
     },
     "legacy_id": "WWYD-221",
-    "legacy_file": "q221_honor_riichi_prev_sotogawa_7s_vs_7p.json"
+    "legacy_file": "q221_honor_riichi_prev_sotogawa_7s_vs_7p.json",
+    "log_url": "https://tenhou.net/0/?log=2022012819gm-00a9-0000-d0ba95e4&tw=0&ts=4"
   }
 }

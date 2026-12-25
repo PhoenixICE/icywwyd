@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "After Genbutsu, Next-Draw Live 8-Out Tenpai: Chase Riichi (33.6% Win)",
     "category": "RIICHI VS DAMA · CHASE AFTER GENBUTSU",
-    "finding_ref": "Standard Theories (Next-Draw Chase After Genbutsu: 33.6% vs 5.5% Fold)",
+    "finding_ref": "standard-theories:afterGenNext",
     "stat_family": "rd_chase_after_genbutsu_next",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 110,
-    "log_url": "https://tenhou.net/0/?log=2022010104gm-00a9-0000-0a8092be"
+    "log_url": "https://tenhou.net/0/?log=2022010104gm-00a9-0000-0a8092be&tw=2&ts=0",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -617,12 +618,20 @@
         "subtitle": "Genbutsu vs Shimocha (drops to 5.5% win rate)",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "title": "Cut 2s & Fold (4-Visible 0%)",
+        "subtitle": "4-visible 0% safe tile (breaks 4m/7m tenpai down to 5.5% fold win rate)",
+        "is_recommended": false,
+        "tile": "2s"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Cut 6s & Declare Chase Riichi",
-    "verdict_sub": "Cutting genbutsu earlier does not lock betaori: drawing 8-live 4m/7m with Aka 2 wins 33.6% via Chase Riichi (vs 5.5% in Option C Fold) and unlocks 5,200+ Ron that Option B (0 Ron yaku Dama) misses.",
+    "verdict_sub": "Cutting genbutsu earlier does not lock betaori: drawing 8-live 4m/7m with Aka 2 wins 33.6% via Option A (Chase Riichi) vs 5.5% in Options C (genbutsu 1m) and D (4-visible 2s), unlocking 5,200+ Ron that Option B (0 Ron yaku Dama) misses.",
     "trap_label": "B (Stay Dama): pushes suji 6s while remaining Tsumo-only with 0 Ron yaku on an 8-live hand",
     "spotlights": [
       {
@@ -630,7 +639,7 @@
         "seat": "player",
         "player_tile": "0s",
         "title": "Keep Both Aka 5s/5m, Cut 3-Seat Suji 6s for 8-Live 4m/7m",
-        "body": "Cutting 6s (suji to 3s in your pond and Shimocha 1s/2s) preserves both aka 5m and aka 5s for 8 live outs on 4m/7m. Option B has 0 Ron yaku and loses 5,200+ Ron wins."
+        "body": "Cutting 6s (suji to 3s in the pond and Shimocha 1s/2s) preserves both aka 5m and aka 5s for 8 live outs on 4m/7m. Option B has 0 Ron yaku and loses 5,200+ Ron wins."
       },
       {
         "pin": 2,
@@ -838,6 +847,7 @@
       ]
     },
     "legacy_id": "WWYD-849",
-    "legacy_file": "q849_rd_chase_after_genbutsu_3sided_t14.json"
+    "legacy_file": "q849_rd_chase_after_genbutsu_3sided_t14.json",
+    "log_url": "https://tenhou.net/0/?log=2022010104gm-00a9-0000-0a8092be&tw=2&ts=0"
   }
 }

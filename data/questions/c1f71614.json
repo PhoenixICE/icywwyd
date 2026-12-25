@@ -6,7 +6,7 @@
     "title": "All-Last 3rd (+1,900) vs. 2nd Riichi: Push 4s",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Endgame Census (last-wall 3rd <3,000 lead)",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "eg_haitei_other_riichi_3rd_vs_4th",
     "difficulty": "medium",
     "difficulty_score": 54,
@@ -19,7 +19,7 @@
     "date": "2022-05-16",
     "round_index": 7,
     "event_index": 146,
-    "log_url": "https://tenhou.net/0/?log=2022051621gm-00a9-0000-f9cccf70"
+    "log_url": "https://tenhou.net/0/?log=2022051621gm-00a9-0000-f9cccf70&tw=1&ts=7"
   },
   "board": {
     "header": {
@@ -757,30 +757,39 @@
         "action": "Dahai",
         "tile": "4s",
         "title": "Discard 4s (Push Tenpai, Safe vs. 4th)",
-        "subtitle": "6m wait; genbutsu to Shimocha 4th (open 2 melds)",
+        "subtitle": "6m Keiten wait (no Ron yaku); genbutsu to Shimocha 4th (open 2 melds)",
         "is_recommended": true,
         "is_trap": false
+      },
+      {
+        "action": "Dahai",
+        "tile": "3s",
+        "title": "Discard 3s (0-Unseen Safe Fold)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · drops to 4th if Shimocha is tenpai",
+        "is_recommended": false,
+        "is_trap": false,
+        "id": "C"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Discard 4s (Push Tenpai, Safe vs. 4th)",
     "verdict_sub": "Houou 3rd (<3,000 lead) pushing Haitei vs. upper-seat Riichi cuts 4th rate -19.10 pp (n = 335).",
-    "trap_label": "Option A (2s): folding makes -1,500/+1,500 bappu loss against tenpai 4th.",
+    "trap_label": "Option A (2s): folding makes -1,500/+1,500 bappu loss against tenpai 4th. Option C (3s) is 4-visible (0% safe) like A (2s), yet also folds into a -3,000 bappu swing.",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 17,
         "title": "+1,900 OVER 4TH (2 MELDS)",
-        "body": "Table cue at shimocha open 2 meld (#4) (13,300 pts vs. your 15,200 pts)."
+        "body": "Shimocha sits 2 open melds (4th, 13,300 pts) against Player's 15,200 pts (3rd place) in South 4."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "4s",
         "title": "Recommended B: Discard 4s (Push Tenpai, Safe vs. 4th)",
-        "body": "Option B (4s) is genbutsu to Shimocha 4th (2 melds) and keeps 6m tenpai to lock 3rd. Option A (2s) loses 3rd to draw bappu."
+        "body": "Option B (4s) is genbutsu to Shimocha 4th (2 melds) and keeps 6m tenpai to lock 3rd. Option A (2s) loses 3rd to draw bappu. Option C (3s) is also 4-visible safe yet forfeits tenpai."
       }
     ],
     "hidden_hands": [
@@ -834,7 +843,7 @@
     ],
     "svg": {
       "title": "4th-place rate saved when 3rd (<3,000 lead) pushes Haitei vs. other Riichi (pp)",
-      "x_max": 30,
+      "x_max": 28,
       "x_ticks": [
         0,
         10,
@@ -859,7 +868,7 @@
           "rows": [
             {
               "label": "4th-place saved",
-              "value": 19.1,
+              "value": -19.1,
               "display": "-19.10 pp",
               "color": "#34D399",
               "bold": true,
@@ -879,7 +888,7 @@
           "rows": [
             {
               "label": "4th-place saved",
-              "value": 24.47,
+              "value": -24.47,
               "display": "-24.47 pp",
               "color": "#34D399",
               "bold": true,
@@ -899,7 +908,7 @@
           "rows": [
             {
               "label": "4th-place saved",
-              "value": 18.47,
+              "value": -18.47,
               "display": "-18.47 pp",
               "color": "#34D399",
               "bold": true,
@@ -914,10 +923,11 @@
           ]
         }
       ],
-      "footnote": "Source: Endgame Census (last-wall 3rd <3,000 lead vs. upper-seat Riichi, 2022–2026)."
+      "footnote": "Source: Endgame Census (last-wall 3rd <3,000 lead vs. upper-seat Riichi, 2022–2026).",
+      "x_min": -28
     },
     "controls": "South 3/4 Haitei where 3rd leads 4th by under 3,000 and 1st or 2nd is in Riichi.",
-    "table_rule": "Under a 3,000 lead over 4th, even a 2-tenpai 1,500 bappu flips 3rd and 4th: fight for tenpai.",
+    "table_rule": "Under a 3,000 lead over 4th, even a 2-tenpai 1,500 bappu reverses 3rd and 4th: fight for tenpai.",
     "caveat": "Against 4th open hand, cut genbutsu to 4th while keeping tenpai.",
     "provenance": "tools/BuildHtmlReport/replay-census.json"
   },
@@ -1125,6 +1135,7 @@
       ]
     },
     "legacy_id": "WWYD-609",
-    "legacy_file": "q609_south4_haitei_3rd_1900_lead_vs_2nd_riichi.json"
+    "legacy_file": "q609_south4_haitei_3rd_1900_lead_vs_2nd_riichi.json",
+    "log_url": "https://tenhou.net/0/?log=2022051621gm-00a9-0000-f9cccf70&tw=1&ts=7"
   }
 }

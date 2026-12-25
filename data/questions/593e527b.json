@@ -6,7 +6,7 @@
     "title": "All-Last 2nd (−2,900) vs. 4th's Riichi: +67 pp Instant 1st",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Offense Family 19",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "south_1st_2nd_draw_race",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -19,7 +19,7 @@
     "date": "2023-02-16",
     "round_index": 12,
     "event_index": 150,
-    "log_url": "https://tenhou.net/0/?log=2023021606gm-00a9-0000-fb7b0ee0"
+    "log_url": "https://tenhou.net/0/?log=2023021606gm-00a9-0000-fb7b0ee0&tw=1&ts=12"
   },
   "board": {
     "header": {
@@ -758,8 +758,8 @@
   },
   "question": {
     "brief": [
-      "South 4 (All Last), Turn 19: 0 live tiles left (final discard). Player (West, 2nd, 34,400) trails 1st-place Toimen Dealer (East, 37,300) by 2,900 pts.",
-      "4th-place Kamicha (South, 2,100) declared Riichi on Turn 11. Player has Pon N + Pon 6p and just drew 8m (suji to Kamicha's Turn 8 5m).",
+      "South 4 (All Last), Turn 19: 0 live tiles left (final discard). You (West, 2nd, 34,400) trails 1st-place Toimen Dealer (East, 37,300) by 2,900 pts.",
+      "4th-place Kamicha (South, 2,100) declared Riichi on Turn 11. You have Pon N + Pon 6p and just drew 8m (suji to Kamicha's Turn 8 5m).",
       "Cutting genbutsu 2p breaks tenpai (guaranteeing 2nd place). Pushing suji 8m keeps East tanki tenpai for Exhaustive Draw. Push 8m or fold 2p?"
     ],
     "guided_focus": {
@@ -785,13 +785,22 @@
         "subtitle": "100% safe, breaks tenpai (locks in 2nd place)",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "action": "Dahai",
+        "tile": "6p",
+        "title": "Fold 6p (0-Unseen Safe)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks East tanki tenpai",
+        "is_recommended": false,
+        "is_trap": false,
+        "id": "C"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push Suji 8m",
     "verdict_sub": "Trailing 1st by <3,000 against 3rd/4th's Riichi, pushing raises 1st-place win rate by +65.8 to +68.6 pp.",
-    "trap_label": "B (Fold 2p): gives up an instant All-Last 1st-place comeback by +100 points.",
+    "trap_label": "B (Fold 2p): gives up an instant All-Last 1st-place comeback by +100 points. Option C (6p) is 4-visible (0% risk) like B (2p), yet also breaks East tenpai and gives up the comeback.",
     "spotlights": [
       {
         "pin": 1,
@@ -978,9 +987,15 @@
       "next_events_preview": [
         "D(S1:8m_)",
         "Ryukyoku(Sundefined)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "8m",
+        "tsumogiri": true
+      }
     },
     "legacy_id": "WWYD-91",
-    "legacy_file": "q91_south_2nd_vs_4th_riichi.json"
+    "legacy_file": "q91_south_2nd_vs_4th_riichi.json",
+    "log_url": "https://tenhou.net/0/?log=2023021606gm-00a9-0000-fb7b0ee0&tw=1&ts=12"
   }
 }

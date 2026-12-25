@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "First Simple Beats Last Simple for Sotogawa (8p Over 2s)",
     "category": "SOTOGAWA CUT ORDER",
-    "finding_ref": "standard-theories.json · 1st vs last simple",
+    "finding_ref": "standard-theories:sotoPositions|sotoFirstVsLast",
     "stat_family": "dr_sotogawa_ordinal_position",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,7 @@
     "date": "2024-12-11",
     "round_index": 1,
     "event_index": 100,
-    "log_url": "https://tenhou.net/0/?log=2024121115gm-00a9-0000-401ac08f"
+    "log_url": "https://tenhou.net/0/?log=2024121115gm-00a9-0000-401ac08f&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -631,8 +631,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 2m tsumogiri and passed cleanly. Shimocha won by Ron on 9s for 5,200 pts (Hatsu, Dora).",
     "stat_preview": {
-      "headline": "Sotogawa Order: 1st Simple 4.42% vs Last Simple 9.63% (Houou)",
-      "sub": "+4.78 pp Houou (+4.40 pp Throne, +4.94 pp Jade) on last simple"
+      "headline": "4.42% vs 9.63% (-5.21 pp safer)",
+      "sub": "n = 15,165 / 27,495 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -763,7 +764,7 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "Always check cut order: cut outside the 1st simple tedashi (4.3%-4.5%), not the last simple before Riichi (9.4%-9.8%).",
-    "caveat": "Even with 4 simples before Riichi, a 1st simple tedashi is 3.02% vs 6.63% on the last simple.",
+    "caveat": "Even with 4 simples before Riichi, a 1st simple tedashi is 3.02% vs 6.63% on the last simple. Caveat: the 4+ earlier simples count includes double-draw noise, so trust matched ordinal pairs (1st vs last simple).",
     "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
   },
   "cheatsheet": {
@@ -883,6 +884,7 @@
       ]
     },
     "legacy_id": "WWYD-230",
-    "legacy_file": "q230_sotogawa_first_vs_last_simple_8p_vs_2s.json"
+    "legacy_file": "q230_sotogawa_first_vs_last_simple_8p_vs_2s.json",
+    "log_url": "https://tenhou.net/0/?log=2024121115gm-00a9-0000-401ac08f&tw=2&ts=1"
   }
 }

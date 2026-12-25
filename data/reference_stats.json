@@ -4,9 +4,9 @@
     "pill": "QUICK RISK REFERENCE",
     "title": "Riichi Push Danger by Tile Rank & Open Ryanmen Directions",
     "right_pill": "Press [R] Anytime · Houou 2024",
-    "notes": "Quick Risk Reference (Tenhou/Houou 2024 replay-census.json): Tile Rank x Open Ryanmen Directions (late-wall 1-16 draws left legal-Ron rates), All-Turns 0-open benchmark (3.08%-4.79%, 4.36% overall, n=4.32M), 3-Step Tabletop Rule, and 3-Band Calibration across 24.75M pushes. Press R on any slide to pull this table up as an overlay.",
+    "notes": "Quick Risk Reference (Tenhou/Houou 2024 replay-census.json): Open-hand late-wall (1-16 draws left) legal-Ron rates (n=79..680), separate All-Turns 0-open held benchmark (3.08%-4.79%, 4.36% overall, n=4.32M), 3-Step Tabletop Rule, and 3-Band Calibration across 24.75M forecast pushes (with separate selected-discard denominators on paid ron). Press R on any slide to pull this table up as an overlay.",
     "kicker": "TILE RANK × OPEN RYANMEN DIRECTIONS",
-    "subtitle": "Late-wall (1–16 draws left) first-draw non-dora / non-aka pushes · Legal-Ron rate",
+    "subtitle": "Open-hand late-wall (1–16 draws left) first-draw non-dora / non-aka pushes (n=79..680) · Legal-Ron rate",
     "source_pill": "Tenhou / Houou 2024",
     "band_legend": [
       {
@@ -111,8 +111,8 @@
       }
     ],
     "all_turns_benchmark": {
-      "title": "ALL-TURNS FIRST-DRAW 0-OPEN BENCHMARK (NON-DORA / NON-AKA · n = 4.32M)",
-      "body_html": "Across all turns combined, 0-open pushes run <strong>3.08%–4.79%</strong> (<strong>4.36%</strong> overall: <code>1/9</code> <strong>3.08%</strong> · <code>2–3/7–8</code> <strong>4.79%</strong> · <code>4–6</code> <strong>4.37%</strong>). Late-wall 1–16 draws left runs ~2–4 pp hotter as suji thin out."
+      "title": "ALL-TURNS FIRST-DRAW 0-OPEN HELD BENCHMARK (NON-DORA / NON-AKA · n = 4.32M)",
+      "body_html": "Separate population from the open-hand late-wall table above: across all closed+open turns combined, 0-open held pushes run <strong>3.08%–4.79%</strong> (<strong>4.36%</strong> overall: <code>1/9</code> <strong>3.08%</strong> · <code>2–3/7–8</code> <strong>4.79%</strong> · <code>4–6</code> <strong>4.37%</strong>). Late-wall 1–16 draws left runs ~2–4 pp hotter as suji thin out."
     },
     "tabletop_rule": {
       "kicker": "3-STEP TABLETOP RULE",
@@ -144,7 +144,7 @@
           "n": "11.86M",
           "forecast": "5.58%",
           "legal": "5.60%",
-          "paid": "4.00%"
+          "paid": "4.00% (n=535.9k)"
         },
         {
           "band": "8–<16%",
@@ -152,7 +152,7 @@
           "n": "12.30M",
           "forecast": "10.77%",
           "legal": "10.72%",
-          "paid": "10.15%"
+          "paid": "10.15% (n=209.8k)"
         },
         {
           "band": "≥ 16%",
@@ -160,17 +160,17 @@
           "n": "590.6k",
           "forecast": "17.97%",
           "legal": "18.54%",
-          "paid": "17.37%"
+          "paid": "17.37% (n=6.58k)"
         }
       ],
-      "note_html": "Forecast matches Actual Legal Ron within <strong>±0.6 pp</strong> across 24.75M pushes. Press <kbd>R</kbd> on any slide to toggle this card instantly."
+      "note_html": "Forecast &amp; Legal Ron span all 24.75M held candidate pushes (n column); Paid Ron uses separate selected-discard denominators (535,884 / 209,773 / 6,580). Forecast matches Actual Legal Ron within <strong>±0.6 pp</strong>."
     }
   },
   "baselines_reference": {
     "defense_ladder": {
       "kicker": "BASELINE RIICHI DEFENSE LADDER",
-      "subtitle": "Tenhou / Houou reference anchors (safe → lethal)",
-      "source_pill": "Houou",
+      "subtitle": "Tenhou / Houou reference anchors (safe → lethal, unless noted)",
+      "source_pill": "Houou (unless noted)",
       "rows": [
         {
           "label": "Genbutsu (Riichi discards)",
@@ -193,13 +193,13 @@
         {
           "label": "Full Nakasuji 4 / 5 / 6",
           "rate": "3.04%",
-          "note": "Both suji passed · Houou paired",
+          "note": "Both suji passed · Houou 2022–26 Red-5-conditioned pairs (74/2,437)",
           "band": "low"
         },
         {
           "label": "Shonpai Honor (0-gire)",
           "rate": "3.22%",
-          "note": "Paid deal-in (4.32% wait · n=293.8k)",
+          "note": "Paid deal-in (4.35% wait · n=491.7k discards · 165k 3-room balanced corpus)",
           "band": "low"
         },
         {
@@ -224,53 +224,53 @@
     },
     "wait_anchors": {
       "kicker": "WAIT WIN-RATES & OPEN-HAND ANCHORS",
-      "subtitle": "2024–2026 Focused Wait Efficiency ([C1]–[C4]) & Houou T6–15",
+      "subtitle": "2024–2026 Tenhou / Houou Wait Efficiency ([C1]–[C4]: Win%, All-Round EV) & T6–15",
       "rows": [
         {
           "wait": "Both-Honor Shanpon",
           "ctx": "Mid T7–11 · 4-live",
-          "rate": "58.5%",
-          "ev": "+4,172"
+          "rate": "58.7%",
+          "ev": "+4,460"
         },
         {
           "wait": "Kanchan 2 / 8",
           "ctx": "Early T1–6 · 4-live",
-          "rate": "57.8%",
-          "ev": "+2,829"
+          "rate": "56.1%",
+          "ev": "+2,703"
         },
         {
           "wait": "Penchan 3 / 7",
           "ctx": "Early T1–6 · 4-live",
-          "rate": "52.7%",
-          "ev": "+2,415"
+          "rate": "51.5%",
+          "ev": "+2,498"
         },
         {
           "wait": "Outer Ryanmen 1–4 / 6–9",
           "ctx": "Mid T7–11 · 4–5 live",
-          "rate": "50.8%",
-          "ev": "+2,467"
+          "rate": "49.8%",
+          "ev": "+2,568"
         },
         {
           "wait": "Central Ryanmen 3–6 / 4–7",
           "ctx": "Mid T7–11 · 6-live",
-          "rate": "48.9%",
-          "ev": "+2,716"
+          "rate": "48.5%",
+          "ev": "+2,827"
         },
         {
           "wait": "Kanchan 5",
           "ctx": "Early T1–6 · 4-live",
-          "rate": "44.5%",
-          "ev": "+2,181"
+          "rate": "45.0%",
+          "ev": "+2,250"
         }
       ],
       "highlights": [
         {
-          "kicker": "LATE HONOR TANKI (T12+ YAKUHAI · [C3])",
-          "body_html": "<strong>1-gire (2 live):</strong> <span class=\"mono bold\" style=\"color:#6EE7B7;\">40.9% (+2,579 EV)</span> &nbsp;vs.&nbsp; <strong>shonpai (3 live):</strong> <span class=\"mono bold\" style=\"color:#FDA4AF;\">21.3% (+648 EV)</span>"
+          "kicker": "LATE HONOR TANKI (T12+ YAKUHAI · [C3] · HOUOU NET EV)",
+          "body_html": "<strong>1-gire (2 live):</strong> <span class=\"mono bold\" style=\"color:#6EE7B7;\">39.3% (+2,583 EV)</span> &nbsp;vs.&nbsp; <strong>shonpai (3 live):</strong> <span class=\"mono bold\" style=\"color:#FDA4AF;\">22.3% (+1,099 EV)</span>"
         },
         {
-          "kicker": "2-CALL OPEN TENPAI (HOUOU T6–15)",
-          "body_html": "After <em>tedashi</em> <span class=\"mono bold\">43.33%</span> → after <em>tsumogiri</em> <span class=\"mono bold\" style=\"color:#FDE68A;\">60.93%</span> · 2+ vis dora avg <span class=\"mono bold\" style=\"color:#6EE7B7;\">9,857 pts</span> vs. avg <em>tedashi</em> Riichi <span class=\"mono bold\">9,039 pts</span>."
+          "kicker": "2-CALL OPEN TENPAI (HOUOU T6–15, EXCL. ANKAN)",
+          "body_html": "After <em>tedashi</em> <span class=\"mono bold\">43.13%</span> → after <em>tsumogiri</em> <span class=\"mono bold\" style=\"color:#FDE68A;\">60.68%</span> · 2+ vis dora Houou avg <span class=\"mono bold\" style=\"color:#6EE7B7;\">9,779 pts</span> vs. Houou avg <em>tedashi</em> Riichi <span class=\"mono bold\">9,035 pts</span>."
         }
       ]
     },

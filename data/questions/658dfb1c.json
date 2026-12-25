@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Open Hands: The \"Third Suit\" Trap",
     "category": "OPEN DEFENSE · 3RD SUIT",
-    "finding_ref": "Finding 11",
+    "finding_ref": "discovery_full:12",
     "stat_family": "open_uncalled_3rd_suit",
     "difficulty": "medium",
     "difficulty_score": 52,
@@ -18,7 +18,7 @@
     "date": "2024-04-28",
     "round_index": 9,
     "event_index": 106,
-    "log_url": "https://tenhou.net/0/?log=2024042820gm-00a9-0000-ef7ab355"
+    "log_url": "https://tenhou.net/0/?log=2024042820gm-00a9-0000-ef7ab355&tw=3&ts=9"
   },
   "board": {
     "header": {
@@ -716,8 +716,9 @@
     ],
     "outcome_text": "Player trusted the called-suit read and discarded 5s (even keeping a drawn 4m on the next turn), avoiding Dealer's 12,000-pt 4m Mangan and reaching Exhaustive Draw (−1,500).",
     "stat_preview": {
-      "headline": "Uncalled 3rd Suit: 47.47% Wait Share · 1.42× Tile Risk",
-      "sub": "2-Call Tsumogiri Tenpai: 60.9% · 2+ Dora on Table Avg: 9,857 pts"
+      "headline": "47.47% vs 29.57% (1.42× tile risk (+1.21 pp))",
+      "sub": "Matched n = 58,930 · 2-call Tsumogiri Tenpai: 60.93%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -898,6 +899,36 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-05",
-    "legacy_file": "q05_open_3rd_suit.json"
+    "legacy_file": "q05_open_3rd_suit.json",
+    "log_url": "https://tenhou.net/0/?log=2024042820gm-00a9-0000-ef7ab355&tw=3&ts=9",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "5s",
+        "tsumogiri": false
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        1500,
+        1500,
+        -1500,
+        -1500
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "D(S3:5s)",
+        "T(S0:7p)",
+        "D(S0:7p_)",
+        "T(S1:8s)",
+        "D(S1:8s_)",
+        "T(S2:1s)",
+        "D(S2:1s_)",
+        "T(S3:4m)",
+        "D(S3:0s)",
+        "T(S0:1m)",
+        "D(S0:1m_)",
+        "T(S1:8m)"
+      ]
+    }
   }
 }

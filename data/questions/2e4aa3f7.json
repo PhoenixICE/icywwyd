@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Riichi + 2-Pon Tenpai Threat vs 6-Out Tanki Push",
     "category": "PUSH / FOLD · MULTI-THREAT TENPAI",
-    "finding_ref": "PF_H5 & Multi-Threat Pressure (1R + 2M)",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_multi_tenpai_crossfire",
     "difficulty": "hard",
     "difficulty_score": 80,
@@ -18,7 +18,8 @@
     "date": "2025-01-01",
     "round_index": 1,
     "event_index": 54,
-    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-6d6c606c"
+    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-6d6c606c&tw=0&ts=1",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -411,7 +412,7 @@
       "target": "kamicha",
       "tag": "RIICHI IPPATSU + 2-PON KAMICHA (1.7R)"
     },
-    "guided_hint": "Weigh Toimen's Ippatsu Riichi alongside Kamicha's 2 open Pons (~1.7 Riichis). Compare pushing raw central 4p into both threats against cutting 7m.",
+    "guided_hint": "Weigh Toimen's Ippatsu Riichi alongside Kamicha's 2 open Pons (~1.7 Riichis). Compare pushing raw central the candidate tile into both threats against cutting the candidate tile.",
     "options": [
       {
         "id": "A",
@@ -628,7 +629,7 @@
     },
     "controls": "PF_H5 (2022–2026) Child vs Child Good-Wait Tenpai first-response decisions vs 1 non-dealer Riichi (conditional on holding a safe tile); PF_H8 Good-Wait Tenpai vs 2 active Riichis.",
     "table_rule": "When facing an Ippatsu Riichi plus a 2-meld open opponent (~1.7 Riichis), fold a safe genbutsu tile rather than pushing central musuji on a 6-out shanpon wait.",
-    "caveat": "On a true 8-out ryanmen against 1 Riichi, Chase Riichi gains +1,346 EV in Houou; a 3s/6s shanpon pushing raw central 4p into Ippatsu plus an active 2-Pon seat faces far higher multi-threat risk than a clean ryanmen.",
+    "caveat": "On a true 8-out ryanmen against 1 Riichi, Chase Riichi gains +1,346 EV in Houou; a 3s-6s 4-in-a-row tanki (two-tile tanki) pushing raw central 4p into Ippatsu plus an active 2-Pon seat faces far higher multi-threat risk than a clean ryanmen. See PF_H8 2-Riichi benchmarks (24.5% DI) for multi-threat rising.",
     "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H5 & PF_H8) · 2022–2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -838,6 +839,7 @@
       ]
     },
     "legacy_id": "WWYD-116",
-    "legacy_file": "q116_pf_multi_tenpai_crossfire.json"
+    "legacy_file": "q116_pf_multi_tenpai_crossfire.json",
+    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-6d6c606c&tw=0&ts=1"
   }
 }

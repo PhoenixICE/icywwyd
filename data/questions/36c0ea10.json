@@ -4,7 +4,7 @@
   "meta": {
     "title": "Limited-Ryanmen Trap: 5-Live 3p-6p vs 7-Live 4p-7p",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories & Wait Selection",
+    "finding_ref": "standard-theories:ryanStock",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_ari_ryanmen",
     "difficulty": "easy"
@@ -16,7 +16,7 @@
     "date": "2022-02-02",
     "round_index": 3,
     "event_index": 100,
-    "log_url": "https://tenhou.net/0/?log=2022020201gm-00a9-0000-b4530fd3"
+    "log_url": "https://tenhou.net/0/?log=2022020201gm-00a9-0000-b4530fd3&tw=1&ts=3"
   },
   "board": {
     "header": {
@@ -567,7 +567,7 @@
       "target": "player",
       "tag": "TENPAI DISCARD & WAIT SELECTION"
     },
-    "guided_hint": "Count how many copies sit in your hand on each ryanmen wait and check Pinfu.",
+    "guided_hint": "Count how many winning copies sit inside your own concealed hand and check whether Pinfu stays intact.",
     "options": [
       {
         "id": "A",
@@ -592,7 +592,7 @@
   "reveal": {
     "recommended_option": "B",
     "verdict_headline": "B: Cut 8s & Riichi for 7-live 4p-7p + Pinfu",
-    "verdict_sub": "Option A falls into the limited-ryanmen wait trap. In 40566p, keeping 4066p leaves extra 6p copies sitting in hand and cuts 3p-6p down to 5 live outs without Pinfu. Cutting 8s (Option B) leaves 55s as the pair and keeps 56p waiting on 4p-7p with 7 live outs plus Pinfu.",
+    "verdict_sub": "Option A falls into the limited-ryanmen wait trap. In 40566p, keeping 4066p leaves extra 6p copies sitting in hand and cuts 3p-6p down to 5 live outs without Pinfu. Cutting 8s (Option B) leaves 55s as the pair and keeps 56p waiting on 4p-7p with 7 live outs plus Pinfu (the real 8d player cut 8s Dama in East 4 1st place at 32,200 pts to protect the lead at Turn 13).",
     "trap_label": "Option A keeps 555s and drops 2 live outs plus Pinfu",
     "spotlights": [
       {
@@ -611,7 +611,7 @@
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player discarded 8s. Shimocha (North) won by Tsumo on 5p (5 han / 20 fu, 8,000 pts [Riichi, Tsumo, Pinfu, dora]).",
+    "outcome_text": "In the real game, Player discarded 8s and stayed Dama to protect 1st place in East 4 at Turn 13. Shimocha (North) won by Tsumo on 5p (5 han / 20 fu, 8,000 pts [Riichi, Tsumo, Pinfu, dora]).",
     "stat_preview": {
       "headline": "50.05% vs 38.37% (+11.68 pp Houou)",
       "sub": "Standard Theories wide vs low-out ryanmen"
@@ -640,10 +640,10 @@
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "51.54% vs 39.87%",
-        "delta": "+11.67 pp",
+        "headline": "53.38% vs 41.58%",
+        "delta": "+11.80 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 6,084,347 vs 461,928"
+        "sub": "2022-25: n = 5,989,302 vs 441,375"
       }
     ],
     "svg": {
@@ -714,22 +714,22 @@
         },
         {
           "title": "MahjongSoul Jade (2022-25)",
-          "subtitle": "n = 6,084,347 vs 461,928",
+          "subtitle": "n = 5,989,302 vs 441,375",
           "rows": [
             {
               "label": "6-8 unseen",
-              "value": 51.54,
-              "display": "51.54%",
+              "value": 53.38,
+              "display": "53.38%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+11.67 pp",
+              "tag": "+11.80 pp",
               "tag_color": "#34D399"
             },
             {
               "label": "1-4 unseen",
-              "value": 39.87,
-              "display": "39.87%",
+              "value": 41.58,
+              "display": "41.58%",
               "color": "#F43F5E"
             }
           ]
@@ -738,7 +738,7 @@
     },
     "controls": "Matched rank pairs, turn, wall remaining, dealer, round wind, rank, 25,000-point split, dora or aka held, and open opponents across 2022-2025.",
     "table_rule": "Always count remaining live outs on limited-ryanmen shapes; take a true wide ryanmen over a 3-5 live wait.",
-    "caveat": "Only drop live outs when the narrower wait adds real yaku or defensive safety.",
+    "caveat": "Only drop live outs when the narrower wait adds real yaku or defensive safety. Note: Waiting on 3p-6p leaves 5 live outs on 3p (3 live) + 6p (2 live), sitting between the 1-4 and 6-8 unseen ryanmen tiers, while Option B adds 2 more outs (7 live) plus Pinfu.",
     "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
@@ -977,6 +977,7 @@
       ]
     },
     "legacy_id": "WWYD-401",
-    "legacy_file": "q401_ari_ryanmen_5live_vs_7live_pinzu.json"
+    "legacy_file": "q401_ari_ryanmen_5live_vs_7live_pinzu.json",
+    "log_url": "https://tenhou.net/0/?log=2022020201gm-00a9-0000-b4530fd3&tw=1&ts=3"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Stale Genbutsu vs. Pushing Closed Hand",
     "category": "DEFENSE · DAMA & TIMING",
-    "finding_ref": "Defense Catalog #16 (Passed-Tiles Pair Study)",
+    "finding_ref": "replay-census:afterTedashi",
     "stat_family": "passed_genbutsu_after_tedashi",
     "difficulty": "hard",
     "difficulty_score": 78,
@@ -18,7 +18,7 @@
     "date": "2024-07-28",
     "round_index": 1,
     "event_index": 122,
-    "log_url": "https://tenhou.net/0/?log=2024072814gm-00a9-0000-a4812b8f"
+    "log_url": "https://tenhou.net/0/?log=2024072814gm-00a9-0000-a4812b8f&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -651,14 +651,14 @@
   "question": {
     "brief": [
       "East 1, 1 Honba (Turn 15, 12 left). Player (West, 3rd, 24,000) is folding (2-shanten) against Dealer Toimen's Turn-8 Riichi (*5p).",
-      "Watch Kamicha (South, closed): Kamicha has pushed 5 musuji into Dealer's Riichi: ending with Turn-10 7p tedashi, followed by five straight tsumogiri (W, 7m, 9s, S, 2m).",
+      "Watch Kamicha (South, closed) pushing 5 musuji ending in Turn-10 7p tedashi then five straight tsumogiri (W, 7m, 9s, S, 2m), while Shimocha (North) already has 3 open melds (Pon Chun, Chi 789p, Pon 8s).",
       "Both 4p and 1s are 100% genbutsu to Dealer's Riichi (and neither is in Kamicha's pond). Which Riichi-genbutsu must you cut?"
     ],
     "guided_focus": {
       "target": "kamicha",
       "tag": "CLOSED PUSHER: T10 7p → 5× TSUMOGIRI"
     },
-    "guided_hint": "Check when 4p and 1s passed relative to Kamicha's last tedashi (Turn-10 7p). One passed after Kamicha locked their hand; the other passed before.",
+    "guided_hint": "Check when each Riichi-genbutsu passed in order relative to Kamicha last tedashi before going tsumogiri.",
     "options": [
       {
         "id": "A",
@@ -732,8 +732,9 @@
     ],
     "outcome_text": "8d Player tracked Kamicha's T10 7p tedashi and cut fresh Riichi-genbutsu 4p (100% safe to both Dealer and Kamicha). Shimocha won by Tsumo on 2s the next turn for 1,100.",
     "stat_preview": {
-      "headline": "Houou Closed Pusher (2+ Musuji): 0.043% (After) vs. 2.675% (Before)",
-      "sub": "61.5× riskier on stale genbutsu (Throne 136×, Jade 483×)"
+      "headline": "0.043% vs 2.675% (61.5× safer (After Tedashi))",
+      "sub": "n = 4,598 pairs (2+ musuji pushed)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -1092,6 +1093,7 @@
       ]
     },
     "legacy_id": "WWYD-39",
-    "legacy_file": "q39_passed_genbutsu_after_tedashi.json"
+    "legacy_file": "q39_passed_genbutsu_after_tedashi.json",
+    "log_url": "https://tenhou.net/0/?log=2024072814gm-00a9-0000-a4812b8f&tw=2&ts=1"
   }
 }

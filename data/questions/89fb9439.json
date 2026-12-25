@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Pass Chi 6p When Every Tenpai Cut Cuts Non-Genbutsu Into Dealer Ippatsu",
     "category": "CALLING · WIDE UKEIRE PASS",
-    "finding_ref": "Offers Natural & Danger",
+    "finding_ref": "replay-census:offers",
     "stat_family": "ck_call_wide_ukeire_pass",
     "difficulty": "medium",
     "difficulty_score": 52,
@@ -18,7 +18,7 @@
     "date": "2022-05-11",
     "round_index": 1,
     "event_index": 91,
-    "log_url": "https://tenhou.net/0/?log=2022051103gm-00a9-0000-159a3730"
+    "log_url": "https://tenhou.net/0/?log=2022051103gm-00a9-0000-159a3730&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -587,7 +587,7 @@
         "seat": "toimen",
         "pond_index": 11,
         "title": "Toimen Dealer Riichi With Live Ippatsu",
-        "body": "Toimen only has 1m in ponds, leaving 4m/5m completely musuji against Dealer Ippatsu."
+        "body": "Toimen declared Dealer Riichi on South with live Ippatsu, and zero safe Manzu remain in ponds if Player calls Chi on 6p."
       },
       {
         "pin": 2,
@@ -625,31 +625,31 @@
     }
   },
   "chart": {
-    "slide_title": "Open Hands With 13+ Post-Pass Ukeire Lose -5.6 to -8.5 pp Win Lift vs Risky Calls",
+    "slide_title": "Wide 13+ Ukeire Open Hands Gain Less From Risky Calls (-5.6 to -8.5 pp Win-Lift Drop)",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "-5.64 pp win",
-        "delta": "-7.76 pp extra deal-in",
+        "headline": "+13.74 vs. +19.38 pp",
+        "delta": "-5.64 pp DiD · -7.76 pp pay",
         "delta_good": false,
-        "sub": "2024 wide pass: 13+ ukeire (n = 2,322) vs 0-5 ukeire (n = 642)"
+        "sub": "13+ (21.18% Call vs. 7.44% Pass, n=2,322/2,092) vs. 0-5 (20.45% vs. 1.07%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "-8.54 pp win",
-        "delta": "Call edge flips",
+        "headline": "+11.99 vs. +20.53 pp",
+        "delta": "-8.54 pp DiD win lift",
         "delta_good": false,
-        "sub": "2024 wide pass: 13+ ukeire (n = 5,072) vs 0-5 ukeire (n = 1,163)"
+        "sub": "13+ (18.91% Call vs. 6.92% Pass, n=5,072/4,119) vs. 0-5 (22.86% vs. 2.33%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "-8.09 pp win",
-        "delta": "Hold wide shapes",
+        "headline": "+12.98 vs. +21.07 pp",
+        "delta": "-8.09 pp DiD win lift",
         "delta_good": false,
-        "sub": "2024 wide pass: 13+ ukeire (n = 32,986) vs 0-5 ukeire (n = 6,458)"
+        "sub": "13+ (20.84% Call vs. 7.86% Pass, n=32,986/25,494) vs. 0-5 (23.67% vs. 2.60%)"
       }
     ],
     "svg": {
@@ -666,34 +666,34 @@
       "unit": " pp",
       "legend": [
         {
-          "label": "Pass Win Rate (13+ Ukeire)",
-          "color": "#14B8A6"
+          "label": "13+ Ukeire Call-Pass Lift (Pass Already Wins 6.9-7.9%)",
+          "color": "#F87171"
         },
         {
-          "label": "Pass Win Rate (0-5 Ukeire)",
-          "color": "#94A3B8"
+          "label": "0-5 Ukeire Call-Pass Lift (Pass Only Wins 1.1-2.6%)",
+          "color": "#14B8A6"
         }
       ],
       "groups": [
         {
           "title": "Tenhou / Houou (n = 5,974 offers)",
-          "subtitle": "13+ ukeire shrinks the call win lift by -5.64 pp and raises deal-in gap",
+          "subtitle": "13+: Call 21.18% vs. Pass 7.44% (-5.64 pp DiD, CI [-9.57, -1.71])",
           "rows": [
             {
-              "label": "13+ ukeire after Pass (n = 2,322)",
-              "value": 21.18,
-              "display": "21.18% pass win",
-              "color": "#14B8A6",
+              "label": "13+ ukeire lift (Pass 7.44%)",
+              "value": 13.74,
+              "display": "+13.74 pp lift",
+              "color": "#F87171",
               "bold": true,
               "highlight": true,
-              "tag": "-5.64 pp lift",
+              "tag": "-5.64 pp DiD",
               "tag_color": "#F87171"
             },
             {
-              "label": "0-5 ukeire after Pass (n = 642)",
-              "value": 1.07,
-              "display": "1.07% pass win",
-              "color": "#94A3B8",
+              "label": "0-5 ukeire lift (Pass 1.07%)",
+              "value": 19.38,
+              "display": "+19.38 pp lift",
+              "color": "#14B8A6",
               "tag": "CALL NEEDED",
               "tag_color": "#34D399"
             }
@@ -701,23 +701,23 @@
         },
         {
           "title": "MahjongSoul / Throne (n = 12,511 offers)",
-          "subtitle": "13+ ukeire shrinks the call win lift by -8.54 pp",
+          "subtitle": "13+: Call 18.91% vs. Pass 6.92% (-8.54 pp DiD)",
           "rows": [
             {
-              "label": "13+ ukeire after Pass (n = 5,072)",
-              "value": 18.91,
-              "display": "18.91% pass win",
-              "color": "#818CF8",
+              "label": "13+ ukeire lift (Pass 6.92%)",
+              "value": 11.99,
+              "display": "+11.99 pp lift",
+              "color": "#F87171",
               "bold": true,
               "highlight": true,
-              "tag": "-8.54 pp lift",
+              "tag": "-8.54 pp DiD",
               "tag_color": "#F87171"
             },
             {
-              "label": "0-5 ukeire after Pass (n = 1,163)",
-              "value": 2.33,
-              "display": "2.33% pass win",
-              "color": "#94A3B8",
+              "label": "0-5 ukeire lift (Pass 2.33%)",
+              "value": 20.53,
+              "display": "+20.53 pp lift",
+              "color": "#818CF8",
               "tag": "CALL NEEDED",
               "tag_color": "#34D399"
             }
@@ -725,30 +725,30 @@
         },
         {
           "title": "MahjongSoul / Jade (n = 80,170 offers)",
-          "subtitle": "13+ ukeire shrinks the call win lift by -8.09 pp",
+          "subtitle": "13+: Call 20.84% vs. Pass 7.86% (-8.09 pp DiD)",
           "rows": [
             {
-              "label": "13+ ukeire after Pass (n = 32,986)",
-              "value": 20.84,
-              "display": "20.84% pass win",
-              "color": "#F59E0B",
+              "label": "13+ ukeire lift (Pass 7.86%)",
+              "value": 12.98,
+              "display": "+12.98 pp lift",
+              "color": "#F87171",
               "bold": true,
               "highlight": true,
-              "tag": "-8.09 pp lift",
+              "tag": "-8.09 pp DiD",
               "tag_color": "#F87171"
             },
             {
-              "label": "0-5 ukeire after Pass (n = 6,458)",
-              "value": 2.6,
-              "display": "2.60% pass win",
-              "color": "#94A3B8",
+              "label": "0-5 ukeire lift (Pass 2.60%)",
+              "value": 21.07,
+              "display": "+21.07 pp lift",
+              "color": "#F59E0B",
               "tag": "CALL NEEDED",
               "tag_color": "#34D399"
             }
           ]
         }
       ],
-      "footnote": "Passing with 13+ live ukeire wins 19-21% without cutting a dangerous non-genbutsu tile into active Riichi."
+      "footnote": "Source: Replay Census (2024 natural ukeire call study, Call minus Pass win lift by post-pass ukeire)."
     },
     "controls": "First legal Chi or Pon offer at 1-shanten grouped by post-pass effective ukeire (0-5, 6-8, 9-12, 13+) across rooms in 2024.",
     "table_rule": "When passing leaves 13+ live ukeire (or safe tiles) and calling requires cutting a live non-genbutsu tile into Riichi, pass and let safe draws convert.",
@@ -822,6 +822,7 @@
       ]
     },
     "legacy_id": "WWYD-505",
-    "legacy_file": "q505_pass_unsafe_5m_vs_dealer_ippatsu.json"
+    "legacy_file": "q505_pass_unsafe_5m_vs_dealer_ippatsu.json",
+    "log_url": "https://tenhou.net/0/?log=2022051103gm-00a9-0000-159a3730&tw=2&ts=1"
   }
 }

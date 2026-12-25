@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Early Simples + Late Honor Tedashi Raise North Above Suji 4m",
     "category": "DEFENSE · CHIITOI HONOR TELL",
-    "finding_ref": "standard-theories.json (Chiitoi Honors & Suji 1/9) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:chiSignal|honorSignal|suji19",
     "stat_family": "def_chiitoi_honors_tell",
     "difficulty": "hard",
     "difficulty_score": 79,
@@ -18,7 +18,7 @@
     "date": "2022-01-19",
     "round_index": 2,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022011915gm-00a9-0000-d0635885"
+    "log_url": "https://tenhou.net/0/?log=2022011915gm-00a9-0000-d0635885&tw=1&ts=2"
   },
   "board": {
     "header": {
@@ -489,15 +489,15 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 4m",
-    "verdict_sub": "After 3+ early simples and a late honor tedashi, shonpai honor North rises to 3.45%–3.65%, riskier than nakasuji 4m (2.20%–2.81%).",
-    "trap_label": "B (North): higher-risk choice compared with A (4m).",
+    "verdict_sub": "After 3+ early simples and a late *West honor Riichi, Option A (4m, nakasuji via 1m/7m at 2.20%-2.81%) beats Option B (North, shonpai honor at 3.45%-3.65%) and Option C (6m, 2 in hand).",
+    "trap_label": "B (North, shonpai honor at 3.45%-3.65% vs Chiitoi alert) & C (6m, 2 in hand): lose to full nakasuji A (4m, 2.20%-2.81%)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 6,
-        "title": "Kamicha's Riichi Board & Pond Clues",
-        "body": "After 3+ early simples and a late honor tedashi, shonpai honor North rises to 3.45%–3.65%, riskier than nakasuji 4m (2.20%–2.81%)."
+        "title": "Kamicha's *West Riichi: North vs. 4m Nakasuji",
+        "body": "After 3+ early simples and a late *West honor Riichi, shonpai honor North rises to 3.45%-3.65%, riskier than nakasuji 4m (2.20%-2.81%)."
       },
       {
         "pin": 2,
@@ -524,8 +524,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 4m. Kamicha won by Ron off Shimocha (Riichi / Pinfu / Aka dora, 3,900).",
     "stat_preview": {
-      "headline": "Houou Honor Risk After Chiitoi Tells: 3.45% vs. 1.01% Baseline",
-      "sub": "+2.44 pp (n = 5,365) · Chiitoi tenpai 12.52% (vs 3.57%) · Suji 1/9 = 1.64%"
+      "headline": "3.45% vs 1.01% (+2.44 pp Honor Risk)",
+      "sub": "n = 5,365 · Chiitoi 12.52% · Suji 1/9 1.64%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -672,7 +673,7 @@
     },
     "controls": "Tedashi Riichi T7–12, matched declaration/response turns, dealer, round wind, score gap, and honor count.",
     "table_rule": "When a Riichi cuts 3+ early simples and then a late honor tedashi, shonpai honors rise to 3.45%–3.65%: prefer suji 1/9 (1.64%–2.03%) or nakasuji (2.20%–2.40%).",
-    "caveat": "2-gire honors (1 in hand + 2 on table) remain safer (<0.5%) even against Chiitoi ponds.",
+    "caveat": "2-gire honors (1 in hand + 2 on table) remain safer (<0.5%) even against Chiitoi ponds. 2026 & CI caveat: a late honor cut alone includes zero in 2026 (+0.19 pp [-0.99, +1.37] Houou) and late honor Houou 22-25 hits near zero (+0.41 pp [-0.02, +0.84]).",
     "provenance": "Source: standard-theories.json (Chiitoi Honors & Suji 1/9) · 2022–2025 · Rooms reported strictly separately."
   },
   "cheatsheet": {
@@ -838,6 +839,7 @@
       ]
     },
     "legacy_id": "WWYD-351",
-    "legacy_file": "q351_chiitoi_honors_tell.json"
+    "legacy_file": "q351_chiitoi_honors_tell.json",
+    "log_url": "https://tenhou.net/0/?log=2022011915gm-00a9-0000-d0635885&tw=1&ts=2"
   }
 }

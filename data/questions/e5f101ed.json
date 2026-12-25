@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Open Ittsu Warning: Avoid Unseen 789 (7s)",
     "category": "DEFENSE · OPEN ITTSU",
-    "finding_ref": "standard-theories.json (Open Ittsu) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:ittsu|ittsuOff",
     "stat_family": "def_open_ittsu_missing_seq",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -18,7 +18,7 @@
     "date": "2022-01-10",
     "round_index": 1,
     "event_index": 46,
-    "log_url": "https://tenhou.net/0/?log=2022011007gm-00a9-0000-0def3b21"
+    "log_url": "https://tenhou.net/0/?log=2022011007gm-00a9-0000-0def3b21&tw=3&ts=1"
   },
   "board": {
     "header": {
@@ -417,8 +417,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 3m",
-    "verdict_sub": "The needed Ittsu sequence ranks (789, 7s) deal in 3.61%–4.02% vs 0.97%–1.01% for 3m in another suit.",
-    "trap_label": "B (7s): higher-risk choice compared with A (3m).",
+    "verdict_sub": "Against Kamicha open Chi 123s + Chi 406s (Ittsu setup), Option A (3m, other suit 0.97%-1.01%) avoids the open 789s Ittsu wait on Option B (7s, 3.61%-4.02%) and keeps better manzu flexibility than Option C (4m, central musuji).",
+    "trap_label": "B (7s, open 789s Ittsu wait at 3.61%-4.02%) & C (4m, central musuji): lose to clean manzu A (3m, 0.97%-1.01%)",
     "spotlights": [
       {
         "pin": 1,
@@ -445,8 +445,9 @@
     "hidden_hands": [],
     "outcome_text": "In the actual replay, Player cut 5p. Player later won by Ron off Shimocha (Riichi / Ippatsu / Chiitoi / Dora / Ura-dora, 16,000 Baiman).",
     "stat_preview": {
-      "headline": "Houou Open Ittsu: 3.66% (Needed Seq) vs. 1.01% (Other Suit)",
-      "sub": "+2.65 pp (n = 793 pairs) · Unseen 789 = 4.48% vs 0.75%"
+      "headline": "1.01% vs 3.66% (−2.65 pp (Other Suit))",
+      "sub": "n = 793 pairs · Unseen 789: 4.48%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -749,6 +750,7 @@
       ]
     },
     "legacy_id": "WWYD-336",
-    "legacy_file": "q336_open_ittsu_missing_seq.json"
+    "legacy_file": "q336_open_ittsu_missing_seq.json",
+    "log_url": "https://tenhou.net/0/?log=2022011007gm-00a9-0000-0def3b21&tw=3&ts=1"
   }
 }

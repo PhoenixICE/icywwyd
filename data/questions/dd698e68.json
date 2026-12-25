@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "Dealer Pinfu-Only (1,500): Convert 1,500 Into 2,900-7,800+",
     "category": "RIICHI VS DAMA · DEALER PINFU",
-    "finding_ref": "Standard Theories (Dealer Pinfu-Only: 86.1% Riichi)",
+    "finding_ref": "new_discovery:HE_2|GoodWait|Low|T5-8",
     "stat_family": "rd_dealer_pinfu_riichi",
     "difficulty": "easy",
     "difficulty_score": 20,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 0,
     "event_index": 62,
-    "log_url": "https://tenhou.net/0/?log=2022010204gm-00a9-0000-ea314c84"
+    "log_url": "https://tenhou.net/0/?log=2022010204gm-00a9-0000-ea314c84&tw=0&ts=0",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -460,7 +461,7 @@
   "reveal": {
     "verdict_headline": "A: Cut 2m & Declare Riichi",
     "verdict_sub": "With a 1,500 Dealer Pinfu-only hand at Turn 8, 86.1% of Houou Dealer hands declare Riichi rather than Option B (Stay Dama) to turn 700-all into 1,300-all/2,600-all+.",
-    "trap_label": "B (Stay Dama): takes 1,500 pts as East 1 Dealer instead of claiming +1,422 EV in HE_2 GoodWait | Low",
+    "trap_label": "B (Stay Dama): takes 1,500 pts as East 1 Dealer instead of claiming +1,523 EV in HE_2 GoodWait | Low",
     "spotlights": [
       {
         "pin": 1,
@@ -472,150 +473,148 @@
       {
         "pin": 2,
         "seat": "center",
-        "title": "Option B Gives Up +1,422 EV (HE_2 GoodWait | Low)",
-        "body": "Dealer Pinfu-only declares Riichi 86.1% in Houou (+21.6 pp over non-dealer) and HE_2 GoodWait | Low T5-8 shows Riichi beats Dama by +1,422 EV (+2,639 vs +1,217)."
+        "title": "Dealer Pinfu-Only Declares Riichi 86.1% (+1,523 EV)",
+        "body": "In Standard Theories, Dealer Pinfu-only hands declare Riichi 86.1% in Houou (+21.6 pp vs non-dealer), 83.2% in Throne, and 83.0% in Jade. In Houou 7d/8d GoodWait | Low (T5-8), Riichi gains +2,735 EV vs +1,212 EV for Option B (Dama)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Dealer Player declared Riichi cutting 2m on Turn 8; Shimocha (South) won 6,200 on Chun (Seat Wind, Honitsu) from Kamicha.",
     "stat_preview": {
-      "headline": "Houou Dealer Pinfu-Only: 86.1% Riichi Rate (+21.6 pp vs Non-Dealer)",
-      "sub": "HE_2 GoodWait | Low gives +1,422 EV for Riichi at T5-8; replicated across Throne and Jade"
+      "headline": "+2,735 vs +1,212 EV",
+      "note": "Houou 7d/8d GoodWait | Low (T5-8): Riichi gains +1,523 EV over Dama (63.9% vs 63.1% win)."
     }
   },
   "chart": {
-    "slide_title": "Dealer Pinfu-Only: 86.1% Riichi Rate Turns 1,500 Into 2,900-12,000",
+    "slide_title": "Dealer Pinfu-Only Hand: EV & Riichi Rate (Standard Theories & HE_2)",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "56.1% vs 64.7%",
-        "delta": "Dealer Riichi rate 86.1% (+21.6 pp vs non-dealer)",
+        "headline": "+2,735 vs +1,212 EV",
+        "delta": "+1,523 EV (63.9% vs 63.1% win)",
         "delta_good": true,
-        "sub": "n=30,763 vs 5,200 (matched 20,419 vs 4,551)"
+        "sub": "Riichi n=604,207 · Dama n=79,330 (4th: 20.95% vs 12.15%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "57.1% vs 63.4%",
-        "delta": "Dealer Riichi rate 83.2% (+19.7 pp vs non-dealer)",
+        "headline": "+2,768 vs +1,345 EV",
+        "delta": "+1,423 EV (65.1% vs 63.5% win)",
         "delta_good": true,
-        "sub": "n=30,714 vs 6,546 (matched 25,014 vs 5,898)"
+        "sub": "Riichi n=575,027 · Dama n=86,107 (4th: 20.60% vs 14.21%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "59.3% vs 64.4%",
-        "delta": "Dealer Riichi rate 83.0% (+15.8 pp vs non-dealer)",
+        "headline": "+2,852 vs +1,441 EV",
+        "delta": "+1,411 nf EV (66.4% vs 63.7% win)",
         "delta_good": true,
-        "sub": "n=132,016 vs 27,755 (matched 124,241 vs 26,575)"
+        "sub": "Riichi n=2,462,062 · Dama n=350,295 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Dealer Pinfu-Only Hand Win Rate (%): Riichi vs. Dama (Standard Theories)",
-      "x_max": 80,
+      "title": "Uncontested GoodWait | Low (T5-8) Round EV (pts): Riichi vs. Dama",
+      "x_max": 4000,
       "x_ticks": [
         0,
-        20,
-        40,
-        60,
-        80
+        2000,
+        4000
       ],
-      "unit": "%",
+      "unit": " pts",
       "legend": [
         {
-          "label": "Declare Riichi (Dealer)",
-          "color": "#F87171"
+          "label": "Declare Riichi",
+          "color": "#14B8A6"
         },
         {
-          "label": "Stay Dama (Dealer)",
-          "color": "#14B8A6"
+          "label": "Stay Dama",
+          "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n=30,763 vs 5,200)",
-          "subtitle": "Matched 20,419 vs 4,551 hands",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=604,207 · Dama n=79,330)",
+          "subtitle": "Win rate 63.9% Riichi vs 63.1% Dama · 4th 20.95% vs 12.15%",
           "rows": [
             {
-              "label": "Declare Riichi (Dealer Pinfu)",
-              "value": 56.11,
-              "display": "56.1%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (Dealer Pinfu)",
-              "value": 64.67,
-              "display": "64.7%",
+              "label": "Riichi (GoodWait | Low | T5-8)",
+              "value": 2735,
+              "display": "+2,735",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+8.6 pp",
+              "tag": "+1,523 EV",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Dama (GoodWait | Low | T5-8)",
+              "value": 1212,
+              "display": "+1,212",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n=30,714 vs 6,546)",
-          "subtitle": "Matched 25,014 vs 5,898 hands",
+          "title": "MahjongSoul / Throne (Riichi n=575,027 · Dama n=86,107)",
+          "subtitle": "Win rate 65.1% Riichi vs 63.5% Dama · 4th 20.60% vs 14.21%",
           "rows": [
             {
-              "label": "Declare Riichi (Dealer Pinfu)",
-              "value": 57.12,
-              "display": "57.1%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (Dealer Pinfu)",
-              "value": 63.41,
-              "display": "63.4%",
+              "label": "Riichi (GoodWait | Low | T5-8)",
+              "value": 2768,
+              "display": "+2,768",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+6.3 pp",
+              "tag": "+1,423 EV",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Dama (GoodWait | Low | T5-8)",
+              "value": 1345,
+              "display": "+1,345",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=132,016 vs 27,755)",
-          "subtitle": "Matched 124,241 vs 26,575 hands",
+          "title": "MahjongSoul / Jade (Riichi n=2,462,062 · Dama n=350,295)",
+          "subtitle": "Win rate 66.4% Riichi vs 63.7% Dama (non-final EV only)",
           "rows": [
             {
-              "label": "Declare Riichi (Dealer Pinfu)",
-              "value": 59.25,
-              "display": "59.3%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (Dealer Pinfu)",
-              "value": 64.39,
-              "display": "64.4%",
+              "label": "Riichi (GoodWait | Low | T5-8)",
+              "value": 2852,
+              "display": "+2,852",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+5.1 pp",
+              "tag": "+1,411 nf EV",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Dama (GoodWait | Low | T5-8)",
+              "value": 1441,
+              "display": "+1,441",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Even though Dama wins 64.7% vs 56.1% (-8.6 pp), Dealer hands declare Riichi 86.1% of the time on Pinfu-only because 1,500 Dama gives up Dealer 1.5x and renchan upside."
+      "footnote": "Houou 7d/8d GoodWait | Low (T5-8): Riichi +2,735 EV (63.9% win, 20.95% 4th) vs Dama +1,212 EV (63.1% win, 12.15% 4th)."
     },
     "controls": "standard-theories.json (2022-2025): closed Dealer Pinfu-only tenpai at first tenpai before any Riichi or kan.",
-    "table_rule": "With a Pinfu-only hand as Dealer outside a big South 3/4 lead, declare Riichi: 1,500 Dama gives up Dealer 1.5x Tsumo, Ippatsu, and ura-dora value.",
-    "caveat": "When leading in South 3/4 or already holding 5,800-7,700+ Dealer good wait, Dama overtakes Riichi.",
+    "table_rule": "With uncontested Dealer Pinfu-only (1,500 Dama vs 2,900-5,800+ Riichi), declare Riichi: Houou 7d/8d GoodWait | Low (T5-8) adds +1,523 EV (+2,735 vs +1,212) and Dealer hands declare Riichi 86.1%.",
+    "caveat": "In Standard Theories (Dealer Pinfu-Only), Dama shows higher raw win rate (64.7% vs 56.1% Houou, 63.4% vs 57.1% Throne, 64.4% vs 59.3% Jade) because Dealer hands still push Riichi 86.1% of the time for 1.5x value and renchan.",
     "provenance": "Source: standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "Dealer Pinfu-only (1,500): declare Riichi (86.1% Houou rate; turns 1,500 into 2,900-12,000).",
-    "metric": "86.1% Dealer Riichi rate"
+    "metric": "+2,735 vs +1,212 EV | 86.1% Dealer Riichi"
   },
   "author_notes": {
     "actual_replay": {
@@ -670,6 +669,7 @@
       ]
     },
     "legacy_id": "WWYD-814",
-    "legacy_file": "q814_rd_dealer_pinfu_riichi_1500.json"
+    "legacy_file": "q814_rd_dealer_pinfu_riichi_1500.json",
+    "log_url": "https://tenhou.net/0/?log=2022010204gm-00a9-0000-ea314c84&tw=0&ts=0"
   }
 }

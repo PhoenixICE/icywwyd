@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Zero Closed Upgrade: Call 4s Into 7-Out 2m-5m Tanyao Tenpai",
     "category": "CALLING · ZERO UPGRADE",
-    "finding_ref": "zero-upgrade study (+23 pp win)",
+    "finding_ref": "standard-theories:chiitenZero",
     "stat_family": "ck_chiiten_zero_upgrade_call",
     "difficulty": "medium",
     "difficulty_score": 46,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 1,
     "event_index": 41,
-    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-23d3e7d1"
+    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-23d3e7d1&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -357,7 +357,7 @@
       "target": "player",
       "tag": "ZERO-UPGRADE ON 1345p -> 2m-5m (7 OUTS)"
     },
-    "guided_hint": "Look at 345p + 13p (holding dora) and 35567s: check your closed Riichi upside against calling Chi 4s.",
+    "guided_hint": "Look at your Pinzu dora shape and Souzu blocks: check closed Riichi upside against calling immediately and cutting isolated dora early.",
     "options": [
       {
         "id": "A",
@@ -439,7 +439,7 @@
         "headline": "56.64% vs 33.63%",
         "delta": "+23.02 pp win",
         "delta_good": true,
-        "sub": "Zero (n = 30,407/38,213, -3.46 pp deal); High (n = 51,740/24,817, +2,893 EV)"
+        "sub": "Zero (n=30,407/38,213, -3.46 pp DI; pooled Houou +333 vs +431 Pass EV); High (+2,893 vs +2,962 EV)"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -455,7 +455,7 @@
         "headline": "56.53% vs 32.08%",
         "delta": "-4.17 pp deal",
         "delta_good": true,
-        "sub": "Zero (n = 113,505/209,695); High open (n = 245,465/148,661, +3,168 EV)"
+        "sub": "Zero (n=113,505/209,695, +71 nf EV); High (n=245,465/148,661, +3,168 nf EV)"
       }
     ],
     "svg": {
@@ -482,7 +482,7 @@
       "groups": [
         {
           "title": "Tenhou / Houou (Zero: n = 30,407/38,213 | High: 51,740/24,817)",
-          "subtitle": "Calling wins +23.02 pp more and drops deal-in rate by -3.46 pp (Zero) or earns +2,893 EV (High)",
+          "subtitle": "Calling wins +23.02 pp more and drops deal-in -3.46 pp; pooled Houou EV is +333 vs +431 Pass (-98 EV)",
           "rows": [
             {
               "label": "Call Chi (0-upgrade)",
@@ -526,7 +526,7 @@
         },
         {
           "title": "MahjongSoul / Jade",
-          "subtitle": "Zero-upgrade deal-in drops -4.17 pp; High open averages +3,168 pts EV",
+          "subtitle": "Zero-upgrade deal-in drops -4.17 pp; High open averages +3,168 pts nf EV",
           "rows": [
             {
               "label": "Call Chi (0-upgrade)",
@@ -551,7 +551,7 @@
     },
     "controls": "Matched within room and year on turns 1-6, 7-12, 13+, East or South, and dealer status.",
     "table_rule": "Always call Chi into tenpai when the open hand is already >=3,900 pts or when staying closed offers no real value or shape upgrade.",
-    "caveat": "Only pass 1,000-pt open calls if staying closed keeps real Riichi Pinfu Tanyao aka 5 (5,200+) wide upgrade draws.",
+    "caveat": "Pooled Houou zero-upgrade EV favors Pass by -98.2 pts (+333 vs. +431 EV, vs. +25 Throne / +71 nf EV Jade) because rare closed Riichi upgrades lift Pass EV; here dora 1p is closely stuck in 13p, making Turn-6 dora cutting and 7-out tenpai stronger.",
     "provenance": "Source: standard-theories.json (2022-25 zero-upgrade & high-open). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -616,6 +616,7 @@
       ]
     },
     "legacy_id": "WWYD-517",
-    "legacy_file": "q517_zero_upgrade_chi_4s_cut_1p.json"
+    "legacy_file": "q517_zero_upgrade_chi_4s_cut_1p.json",
+    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-23d3e7d1&tw=2&ts=1"
   }
 }

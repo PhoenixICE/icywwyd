@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "4m Tenpai Push (3s-4s, 4 Live Outs)",
     "category": "PUSH / FOLD · NO DEFENCE THEORY TENPAI",
-    "finding_ref": "2024 Replay Census · Zero Safe Tiles Tenpai",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "pf_no_defense_tenpai_preserve",
     "difficulty": "easy",
     "difficulty_score": 26,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 3,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2022010223gm-00a9-0000-9e9281ab"
+    "log_url": "https://tenhou.net/0/?log=2022010223gm-00a9-0000-9e9281ab&tw=3&ts=3",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -452,7 +453,7 @@
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (0 Dora, 4 live outs on 3s-4s) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (0 Dora, 4 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -483,8 +484,8 @@
         "pin": 1,
         "seat": "toimen",
         "pond_index": 4,
-        "title": "Toimen Declared Riichi on Turn 5",
-        "body": "Toimen (Riichi T5) tests Player's 4-live 3s-4s tenpai."
+        "title": "Toimen Declared Turn-5 Riichi With 2p (Zero Safe Tiles in Hand)",
+        "body": "Toimen discarded 2p to declare Riichi."
       },
       {
         "pin": 2,
@@ -676,7 +677,7 @@
     },
     "controls": "2024 Replay Census immediate deal-in rates across non-genbutsu discards against 1 active Riichi, split by ryanmen route blocks.",
     "table_rule": "When holding zero genbutsu, suji, kabe, or safe honors at tenpai, keep tenpai cleanly rather than breaking to 1-shanten on another raw musuji.",
-    "caveat": "Terminal hard blocks still carry ~1.6% tanki/shanpon/kokushi risk; check total visible copies and honors before cutting.",
+    "caveat": "Terminal hard blocks still carry ~1.6% tanki/shanpon/kokushi risk; check total visible copies and honors before cutting. Note: Route Safety shows single-discard deal-in rates; at 0-Dora 4-out open tenpai vs Child Turn-5 Riichi with zero safe tiles, breaking onto half-suji 5m still forfeits tenpai draw equity.",
     "provenance": "Source: tools/BuildHtmlReport/replay-census.json (2024 Replay Census) · 2024 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -795,6 +796,7 @@
       ]
     },
     "legacy_id": "WWYD-746",
-    "legacy_file": "q746_pf_no_def_hold_tenpai_push.json"
+    "legacy_file": "q746_pf_no_def_hold_tenpai_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022010223gm-00a9-0000-9e9281ab&tw=3&ts=3"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Double Inside Cuts Raise Risk (2p + 3p)",
     "category": "SOTOGAWA · DOUBLE INSIDE CUT",
-    "finding_ref": "Defense Family 10 (Twist 1)",
+    "finding_ref": "replay-census:inwardStudy",
     "stat_family": "double_inward_sotogawa_backfire",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -18,7 +18,7 @@
     "date": "2024-05-04",
     "round_index": 1,
     "event_index": 52,
-    "log_url": "https://tenhou.net/0/?log=2024050407gm-00a9-0000-62809275"
+    "log_url": "https://tenhou.net/0/?log=2024050407gm-00a9-0000-62809275&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -385,7 +385,7 @@
       "target": "kamicha",
       "tag": "ROW 1: BOTH 2p + 3p VS SINGLE 8s"
     },
-    "guided_hint": "Compare 1p and 8p (outside Dealer's adjacent 2p -> 3p Row-1 tedashi) against 9s (outside single Row-1 8s): does cutting two adjacent inside tiles reduce or raise sotogawa safety?",
+    "guided_hint": "Compare outer terminals outside Dealer adjacent Row-1 inward tedashi against an exit outside a single early simple.",
     "options": [
       {
         "id": "A",
@@ -457,10 +457,11 @@
         "value_badge": "1p Tanki (9,600 Ippatsu; 9s passes cleanly)"
       }
     ],
-    "outcome_text": "Player immediately discarded 1p tsumogiri (trusting 2p + 3p double sotogawa) and dealt directly into Dealer's 1p Ippatsu Chiitoi for 9,600 (Dealer collected 10,600 with the Riichi stick).",
+    "outcome_text": "In the actual replay, Player stayed with 2p + 3p double sotogawa on tsumogiri 1p instead of cutting C (9s) without a read on 6p -> *4p inward shift, dealing straight into Dealer 1p Ippatsu Chiitoi for 9,600 (10,600 with the Riichi stick).",
     "stat_preview": {
-      "headline": "Row-1 Double Cut (2+3): 7.18% vs. Single Sotogawa: 3.34% (2.15x)",
-      "sub": "Removes nearly all sotogawa safety (raw baseline: 8.07%)."
+      "headline": "7.18% vs 3.34% (2.15×) (+3.84 pp worse)",
+      "sub": "Both n = 14,341 · Single n = 341,341 · Base 8.07%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -750,6 +751,7 @@
       ]
     },
     "legacy_id": "WWYD-27",
-    "legacy_file": "q27_double_inward_row1_backfire.json"
+    "legacy_file": "q27_double_inward_row1_backfire.json",
+    "log_url": "https://tenhou.net/0/?log=2024050407gm-00a9-0000-62809275&tw=2&ts=1"
   }
 }

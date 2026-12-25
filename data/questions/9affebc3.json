@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Suji 1/9 (1s) Beats Suji 3/7 (3s)",
     "category": "DEFENSE · SUJI RANK",
-    "finding_ref": "standard-theories.json (Suji 1/9, 2/8, 3/7) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:suji19|suji28|suji37",
     "stat_family": "def_suji_rank_hierarchy",
     "difficulty": "easy",
     "difficulty_score": 24,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 7,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-bf2e3999"
+    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-bf2e3999&tw=3&ts=7"
   },
   "board": {
     "header": {
@@ -486,7 +486,7 @@
         "action": "Dahai",
         "tile": "3s",
         "title": "Discard 3s",
-        "subtitle": "suji 3/9",
+        "subtitle": "suji 3/7",
         "is_recommended": false,
         "is_trap": false
       },
@@ -503,14 +503,14 @@
   },
   "reveal": {
     "verdict_headline": "C: Discard 1s",
-    "verdict_sub": "Suji 1/9 (1s) cuts deal-in risk to 1.64%–2.03%, roughly 3x safer than suji 3/7 (3s, 4.83%–5.22%).",
-    "trap_label": "A (5p): higher-risk choice compared with C (1s).",
+    "verdict_sub": "Suji 1/9 (C: 1s) cuts deal-in risk to 1.64%-2.03%, roughly 3x safer than Option B (3s, suji 3/7 at 4.83%-5.22%) and far safer than Option A (5p, half-suji via 2p/8p with one side wide open).",
+    "trap_label": "B (3s, 3/7 suji at 4.83%-5.22%) & A (5p, half-suji): both far riskier than 1/9 suji C (1s, 1.64%-2.03%)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 9,
-        "title": "Kamicha's Riichi Board & Pond Clues",
+        "title": "Kamicha's *7m Riichi & Suji Rank Hierarchy",
         "body": "Suji 1/9 (1s) cuts deal-in risk to 1.64%–2.03%, roughly 3x safer than suji 3/7 (3s, 4.83%–5.22%)."
       },
       {
@@ -518,7 +518,7 @@
         "seat": "player",
         "player_tile": "1s",
         "title": "C (1s) Is the Lowest-Risk Cut",
-        "body": "C (1s) is the recommended cut here, beating Option A (5p: half-suji, one end safe), Option B (3s: suji 3/9)."
+        "body": "C (1s) is the recommended cut here, beating Option A (5p: half-suji, one end safe), Option B (3s: suji 3/7)."
       },
       {
         "pin": 3,
@@ -538,8 +538,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 1s. Kamicha won by Ron off Player (Riichi / Dora / Aka dora, 12,000 Mangan).",
     "stat_preview": {
-      "headline": "Houou Suji Risk: 1.64% (1/9) vs. 4.83% (3/7)",
-      "sub": "n = 7,626 (1/9) vs. 56,841 (3/7) · Musuji 7.26%–9.20%"
+      "headline": "1.64% vs 4.83% (−3.19 pp (1/9 vs 3/7))",
+      "sub": "n = 7,626 (1/9) · n = 56,841 (3/7)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -906,6 +907,7 @@
       ]
     },
     "legacy_id": "WWYD-302",
-    "legacy_file": "q302_suji_rank_hierarchy.json"
+    "legacy_file": "q302_suji_rank_hierarchy.json",
+    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-bf2e3999&tw=3&ts=7"
   }
 }

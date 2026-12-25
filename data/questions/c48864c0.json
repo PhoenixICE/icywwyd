@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Zero-Genbutsu 1-Shanten vs. Dealer Ippatsu: 20-Live Outer Push",
     "category": "PUSH / FOLD · ZERO GENBUTSU 1-SHANTEN",
-    "finding_ref": "tools/BuildHtmlReport/replay-census.json (sacrifice) & PF_H5",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "no_genbutsu_1shanten_sacrifice_ev",
     "difficulty": "hard",
     "difficulty_score": 78,
@@ -18,7 +18,8 @@
     "date": "2024-12-15",
     "round_index": 8,
     "event_index": 60,
-    "log_url": "https://tenhou.net/0/?log=2024121514gm-00a9-0000-99c33c41"
+    "log_url": "https://tenhou.net/0/?log=2024121514gm-00a9-0000-99c33c41&tw=3&ts=8",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -414,7 +415,7 @@
       "target": "player",
       "tag": "ALL 4 WITHIN 2,300 PTS · 20 LIVE UKEIRE (16+ BAND)"
     },
-    "guided_hint": "Check the ukeire gap (9, 12, or 20 live), the 2 aka dora value, and tile risk across 8s, 6s, 0p, and 9m against Dealer Ippatsu.",
+    "guided_hint": "Check the ukeire gap (9, 12, or 20 live), the 2 aka dora value, and tile risk across the candidate waits and cuts against Dealer Ippatsu.",
     "options": [
       {
         "id": "A",
@@ -456,7 +457,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Push Outer 8s (20 Live Ukeire + 2 aka dora Beats Narrowing or Breaking)",
-    "verdict_sub": "Jumping from low (1-10) to high (16+) ukeire raises the win-rate edge (+3.90 -> +10.42 pp Houou) while outer 8s avoids the central 4/5/6 cuts of options B (6s) and C (0p).",
+    "verdict_sub": "Jumping from low (1-10) to high (16+) ukeire raises the win rate edge (+3.90 -> +10.42 pp Houou) while outer 8s avoids the central 4/5/6 cuts of options B (6s) and C (0p).",
     "trap_label": "B (6s) & C (0p) give up 8-12 ukeire while cutting riskier central 4/5/6 musuji, and D (9m) drops to 2-shanten without any genbutsu.",
     "spotlights": [
       {
@@ -476,8 +477,8 @@
         "pin": 2,
         "seat": "kamicha",
         "pond_index": 7,
-        "title": "Dealer Ippatsu Nearly Doubles the 1-Shanten Loss, But Score & Value Tip Push",
-        "body": "Kamicha's Dealer Riichi lowers a generic good-shape 1-shanten push from −749 EV (vs a non-dealer) to −1,402 EV (vs the Dealer, Houou 7d–8d). Yet with 0 genbutsu, D (9m) still cuts a raw terminal musuji while breaking a 2 aka dora 20-live hand to 2-shanten at 25,500 vs 23,300–25,600."
+        "title": "Dealer Ippatsu Nearly Doubles the 1-Shanten Loss, But Value Tips Push",
+        "body": "Kamicha East Dealer Riichi on 4p[R] lowers good-shape 1-shanten push EV (-1,402 vs -749 in PF_H5); yet with 0 genbutsu, cutting terminal 9m still breaks a 2-aka 20-live hand to 2-shanten at 25,500."
       },
       {
         "pin": 3,
@@ -515,7 +516,7 @@
     "slide_title": "1-Shanten Ukeire Bands (Sacrifice Study) & Dealer Asymmetry (PF_H5) Across All 3 Rooms",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "+10.42 pp vs +3.90 pp Wins",
         "delta": "16+ raw win 13.34% (+14.51 pp deal-in)",
@@ -856,6 +857,7 @@
       ]
     },
     "legacy_id": "WWYD-97",
-    "legacy_file": "q97_no_genbutsu_1shanten_sacrifice_ev.json"
+    "legacy_file": "q97_no_genbutsu_1shanten_sacrifice_ev.json",
+    "log_url": "https://tenhou.net/0/?log=2024121514gm-00a9-0000-99c33c41&tw=3&ts=8"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Inward Suji-Step on 1s->4s Suppresses 2s (2s Over 2m)",
     "category": "INWARD SUJI-STEP",
-    "finding_ref": "new_discovery_2022_2026.json · inward suji-step",
+    "finding_ref": "new_discovery:R1A_05",
     "stat_family": "dr_suji_stepping_inward",
     "difficulty": "hard",
     "difficulty_score": 89,
@@ -18,7 +18,7 @@
     "date": "2022-01-23",
     "round_index": 1,
     "event_index": 92,
-    "log_url": "https://tenhou.net/0/?log=2022012320gm-00a9-0000-dcd58f02"
+    "log_url": "https://tenhou.net/0/?log=2022012320gm-00a9-0000-dcd58f02&tw=3&ts=1"
   },
   "board": {
     "header": {
@@ -527,14 +527,14 @@
   "question": {
     "brief": [
       "East 2, 0 Honba, Turn 12 (25 live tiles left). Player (West, 4th, 17,000) is open 1-shanten with no genbutsu, no suji, and no safe honors against Shimocha's Turn-11 Ippatsu Riichi (tedashi *2p).",
-      "Shimocha cut inward in Souzu by discarding 1s tedashi (Turn 1) and then 4s tedashi (Turn 8). Both 2s (3 out) and 2m (2 out) are non-dora (Dora is 3s).",
+      "Shimocha cut low-to-middle in Souzu by discarding 1s tedashi (Turn 1) and then 4s tedashi (Turn 8). Both 2s (3 out) and 2m (2 out) are non-dora (Dora is 3s).",
       "Both 2s and 2m drop to 2-shanten. Which same-rank tile is safer?"
     ],
     "guided_focus": {
       "target": "shimocha",
-      "tag": "INWARD STEP ON 1s->4s IN SOUZU"
+      "tag": "1s->4s STEP IN SOUZU"
     },
-    "guided_hint": "Look at the two tedashi in Souzu (1s then 4s): ask what inward order from terminal toward middle tells you about the blocks left in that suit.",
+    "guided_hint": "Look at the two tedashi moving from terminal 1 up to 4: ask what this discard order signals about middle waits.",
     "options": [
       {
         "id": "A",
@@ -592,8 +592,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 9m and passed cleanly. Shimocha won by Tsumo on 4m for 5,200 pts (Riichi, Tsumo, Pinfu, Aka dora).",
     "stat_preview": {
-      "headline": "Inward Suji-Step (1->4 / 9->6): 6.90% vs 8.96% Baseline (Houou)",
-      "sub": "0.77x risk across 423,722 Houou sequences (z = -39.0)"
+      "headline": "6.90% vs 8.96% (-2.06 pp (0.77x))",
+      "sub": "n = 423,722 (z = -39.0)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -923,6 +924,7 @@
       ]
     },
     "legacy_id": "WWYD-270",
-    "legacy_file": "q270_suji_step_1s_to_4s_2s_vs_2m.json"
+    "legacy_file": "q270_suji_step_1s_to_4s_2s_vs_2m.json",
+    "log_url": "https://tenhou.net/0/?log=2022012320gm-00a9-0000-dcd58f02&tw=3&ts=1"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Disarming the 4→*2 Shanpon Trap",
     "category": "REVERSE ORDER · 1-LIVE COUNTER",
-    "finding_ref": "Defense Family 1 (Twist B)",
+    "finding_ref": "replay-census:reverseOrder",
     "stat_family": "reverse_order_4_to_2",
     "difficulty": "hard",
     "difficulty_score": 78,
@@ -18,7 +18,7 @@
     "date": "2024-03-26",
     "round_index": 7,
     "event_index": 64,
-    "log_url": "https://tenhou.net/0/?log=2024032621gm-00a9-0000-c6755cf4"
+    "log_url": "https://tenhou.net/0/?log=2024032621gm-00a9-0000-c6755cf4&tw=3&ts=7"
   },
   "board": {
     "header": {
@@ -428,7 +428,7 @@
       "target": "kamicha",
       "tag": "4m → *2m WITH 3 OUT OF 1m (1 LIVE)"
     },
-    "guided_hint": "Compare near suji 1m (after 4m -> *2m, where most hits are 11m shanpon) against far suji 7m and 9p: count how many copies of 1m vs. 7m are already visible.",
+    "guided_hint": "Compare near suji (after reverse 4 -> *2 tedashi, heavily biased toward shanpon) against far suji in the other direction.",
     "options": [
       {
         "id": "A",
@@ -502,8 +502,9 @@
     ],
     "outcome_text": "Player immediately discarded 1m tsumogiri, avoiding Kamicha's 7m–8m wait. The round ended in an Exhaustive Draw.",
     "stat_preview": {
-      "headline": "4→*2 Trap Mechanism: 78.4% (138/176) Shanpon",
-      "sub": "When 3 copies of 1/9 are accounted for (1 live), shanpon = 0% → cut 1/9"
+      "headline": "78.4% Shanpon Share (138 / 176 hits removed)",
+      "sub": "Normal 4→*2: 9.31% vs 2.38% (n = 1,891)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -812,6 +813,7 @@
       ]
     },
     "legacy_id": "WWYD-12",
-    "legacy_file": "q12_4_to_2_three_known_counter.json"
+    "legacy_file": "q12_4_to_2_three_known_counter.json",
+    "log_url": "https://tenhou.net/0/?log=2024032621gm-00a9-0000-c6755cf4&tw=3&ts=7"
   }
 }

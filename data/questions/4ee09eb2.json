@@ -4,7 +4,7 @@
   "meta": {
     "title": "Turn 6 Break: Upgrade Yaku-Less Wait on 7s Into 29 Ukeire",
     "category": "OFFENSE",
-    "finding_ref": "Textbook Data (Yaku-Less Break)",
+    "finding_ref": "standard-theories:ryanEqual",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_yakuless_tenpai_break",
     "difficulty": "medium"
@@ -16,7 +16,7 @@
     "date": "2022-01-01",
     "round_index": 5,
     "event_index": 46,
-    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-e92ca3d7"
+    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-e92ca3d7&tw=1&ts=5"
   },
   "board": {
     "header": {
@@ -367,7 +367,7 @@
       "target": "player",
       "tag": "EARLY YAKU-LESS PENCHAN DECISION"
     },
-    "guided_hint": "Compare an early Turn 6 yaku-less bad wait against breaking tenpai for ryanmen and yaku upgrades.",
+    "guided_hint": "Compare an early yaku-less bad wait against breaking tenpai for wide ryanmen and yaku upgrades.",
     "options": [
       {
         "id": "A",
@@ -392,7 +392,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut 9s to break yaku-less wait on 7s",
-    "verdict_sub": "Option B takes an early yaku-less Penchan wait on 7s (Riichi + aka 5s only) while discarding 2567m Pinfu value. Cutting 9s (Option A) keeps 29 ukeire and upgrades cleanly to wide Pinfu + aka 5s ryanmen waits (plus Tanyao if 4s lets you discard 1s, +400 vs +100 EV).",
+    "verdict_sub": "Option B takes an early yaku-less Penchan wait on 7s (Riichi + aka 5s only) while discarding 2567m Pinfu value. Cutting 9s (Option A) keeps 29 ukeire and upgrades on 123058s cleanly with 4s (cutting 8s for 3s-6s ryanmen, with Tanyao available if later draws replace 1s and 2m; +400 vs +100 EV in Turn 8 or earlier benchmarks).",
     "trap_label": "Option B locks into an early yaku-less bad wait instead of 29-ukeire Pinfu",
     "spotlights": [
       {
@@ -411,112 +411,139 @@
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player declared Riichi discarding 2m. Kamicha (West) won by Tsumo on 5s (5 han / 30 fu, 8,000 pts [Riichi, Tsumo, dora, ura-dora]).",
+    "outcome_text": "In the real game, Player declared immediate Riichi on Turn 6 discarding 2m in 4th place (Option B) rather than breaking. Kamicha (West) won by Tsumo on 5s (5 han / 30 fu, 8,000 pts [Riichi, Tsumo, dora, ura-dora]).",
     "stat_preview": {
-      "headline": "+400 vs +100 pts EV (+300 gain)",
-      "sub": "Textbook EV Data (Turn 8 or earlier)"
+      "headline": "38.45% vs 34.11% Houou (50.05% at 6-8 live)",
+      "sub": "Standard Theories equal-out ryanmen vs bad wait/wide 6-8 vs 1-4 unseen ryanmen + Textbook Turn<=8 1,300 Break EV (+400 vs +100 pts)"
     },
     "speaker_notes": "Player chose Riichi 2m in the real game, yet breaking at Turn 6 yields +300 higher EV."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Early Yaku-Less Bad-Wait Break & Riichi Rate",
+    "slide_title": "Empirical Proof: Ryanmen vs Bad Wait at Equal Copies & Early Break EV",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "70.18% vs 38.20%",
-        "delta": "+31.99 pp",
+        "headline": "38.45% vs 34.11%",
+        "delta": "+4.34 pp win edge",
         "delta_good": true,
-        "sub": "2022-25 No-Yaku Equal Copies: n = 4,130 vs 146,650"
+        "sub": "2022-25 Ryanmen vs Kanchan/Penchan (1-4 unseen): n = 88,864 vs 862,390; 6-8 ryanmen: 50.05%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "72.36% vs 36.53%",
-        "delta": "+35.83 pp",
+        "headline": "40.06% vs 35.02%",
+        "delta": "+5.04 pp win edge",
         "delta_good": true,
-        "sub": "2022-25 No-Yaku Equal Copies: n = 4,404 vs 147,610"
+        "sub": "2022-25 Ryanmen vs Kanchan/Penchan (1-4 unseen): n = 97,300 vs 846,014; 6-8 ryanmen: 51.60%"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "73.31% vs 37.23%",
-        "delta": "+36.08 pp",
+        "headline": "41.54% vs 35.53%",
+        "delta": "+6.01 pp win edge",
         "delta_good": true,
-        "sub": "2022-25 No-Yaku Equal Copies: n = 20,473 vs 658,185"
+        "sub": "2022-25 Ryanmen vs Kanchan/Penchan (1-4 unseen): n = 441,375 vs 3,500,993; 6-8 ryanmen: 53.38%"
       }
     ],
     "svg": {
-      "title": "Early Turn (Turn 8 or Earlier) Yaku-Less 1,300 Tenpai EV (pts)",
-      "x_max": 500,
-      "x_ticks": [
-        0,
-        100,
-        200,
-        300,
-        400,
-        500
+      "title": "Hand Win Rate: Wide/Equal Ryanmen vs Kanchan or Penchan (%)",
+      "subtitle": "2022-2025 Standard Theories (equal-out ryanmen vs bad wait 1-4 unseen & wide 6-8 vs 1-4 unseen ryanmen 6-8 unseen); Textbook T<=8 break EV +400 vs +100 pts",
+      "unit": "%",
+      "x_max": 60,
+      "groups": [
+        {
+          "title": "Tenhou Houou (2022-25)",
+          "rows": [
+            {
+              "label": "Wide 6-8 unseen ryanmen",
+              "value": 50.05,
+              "highlight": true,
+              "color": "#34D399",
+              "display": "50.05%"
+            },
+            {
+              "label": "Ryanmen (1-4 unseen)",
+              "value": 38.45,
+              "color": "#38BDF8",
+              "display": "38.45%"
+            },
+            {
+              "label": "Kanchan / Penchan (1-4)",
+              "value": 34.11,
+              "color": "#F43F5E",
+              "display": "34.11%"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (2022-25)",
+          "rows": [
+            {
+              "label": "Wide 6-8 unseen ryanmen",
+              "value": 51.6,
+              "highlight": true,
+              "color": "#34D399",
+              "display": "51.60%"
+            },
+            {
+              "label": "Ryanmen (1-4 unseen)",
+              "value": 40.06,
+              "color": "#38BDF8",
+              "display": "40.06%"
+            },
+            {
+              "label": "Kanchan / Penchan (1-4)",
+              "value": 35.02,
+              "color": "#F43F5E",
+              "display": "35.02%"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (2022-25)",
+          "rows": [
+            {
+              "label": "Wide 6-8 unseen ryanmen",
+              "value": 53.38,
+              "highlight": true,
+              "color": "#34D399",
+              "display": "53.38%"
+            },
+            {
+              "label": "Ryanmen (1-4 unseen)",
+              "value": 41.54,
+              "color": "#38BDF8",
+              "display": "41.54%"
+            },
+            {
+              "label": "Kanchan / Penchan (1-4)",
+              "value": 35.53,
+              "color": "#F43F5E",
+              "display": "35.53%"
+            }
+          ]
+        }
       ],
-      "unit": " pts",
       "legend": [
         {
-          "label": "Break tenpai to upgrade wait and yaku",
+          "label": "Wide 6-8 unseen ryanmen",
           "color": "#34D399"
         },
         {
-          "label": "Lock into yaku-less 1,300 bad wait",
-          "color": "#F43F5E"
-        }
-      ],
-      "groups": [
-        {
-          "title": "Early Turn (Turn 8 or Earlier)",
-          "subtitle": "Textbook EV with wide ryanmen + yaku shapes",
-          "rows": [
-            {
-              "label": "Break tenpai",
-              "value": 400,
-              "display": "400 pts",
-              "color": "#34D399",
-              "highlight": true,
-              "bold": true,
-              "tag": "+300 EV",
-              "tag_color": "#34D399"
-            },
-            {
-              "label": "Keep 1,300",
-              "value": 100,
-              "display": "100 pts",
-              "color": "#F43F5E"
-            }
-          ]
+          "label": "Ryanmen (1-4 unseen)",
+          "color": "#38BDF8"
         },
         {
-          "title": "Houou Win Rate (2022-25)",
-          "subtitle": "n = 1,350,498 vs 179,971 (6-8 ryanmen vs penchan %)",
-          "rows": [
-            {
-              "label": "6-8 ryanmen",
-              "value": 50.05,
-              "display": "50.05%",
-              "color": "#34D399",
-              "highlight": true,
-              "bold": true
-            },
-            {
-              "label": "1-4 penchan",
-              "value": 37.25,
-              "display": "37.25%",
-              "color": "#F43F5E"
-            }
-          ]
+          "label": "Kanchan / Penchan (1-4)",
+          "color": "#F43F5E"
         }
       ]
     },
-    "controls": "2022-2025 Standard Theories no-yaku Riichi acceptance rate at equal copies (ryanmen vs kanchan/penchan) plus textbook EV data.",
+    "controls": "2022-2025 Standard Theories equal-out ryanmen vs bad wait (ryanmen vs kanchan/penchan matched at 1-4 unseen winning copies) and wide 6-8 vs 1-4 unseen ryanmen (6-8 unseen), paired with standard Turn <= 8 non-dealer 1,300 break-tenpai EV (+400 vs +100 pts).",
     "table_rule": "At Turn 8 or earlier, break a yaku-less 1,300 bad wait for wide 1-shanten ukeire draws.",
-    "caveat": "After Turn 9 or with extra dora/honba value, immediate Riichi overtakes breaking tenpai.",
-    "provenance": "Standard Theories (2022-2025) by room & Textbook EV Data."
+    "caveat": "After Turn 9 or with extra dora/honba/dealer value (2,900+ tenpai), immediate Riichi overtakes breaking tenpai; equal-out ryanmen vs bad wait holds in 2026 (+4.26 to +6.58 pp across all 3 rooms).",
+    "provenance": "Standard Theories (2022-2025 equal-out ryanmen vs bad wait & wide 6-8 vs 1-4 unseen ryanmen) & Textbook Turn-8 Break EV Benchmark."
   },
   "cheatsheet": {
     "rule": "At Turn 8 or earlier, break low-value yaku-less penchan when breaking leaves 28+ ukeire.",
@@ -744,6 +771,7 @@
       ]
     },
     "legacy_id": "WWYD-423",
-    "legacy_file": "q423_yakuless_penchan7_break_t6_29uk.json"
+    "legacy_file": "q423_yakuless_penchan7_break_t6_29uk.json",
+    "log_url": "https://tenhou.net/0/?log=2022010110gm-00a9-0000-e92ca3d7&tw=1&ts=5"
   }
 }

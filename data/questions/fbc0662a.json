@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Dealer Tenpai vs 1 Riichi: Ankan 8s to Keep 4-Out 5m Hatsu",
     "category": "KAN · TENPAI ANKAN EV",
-    "finding_ref": "1-Riichi tenpai Kan study (+1,386 vs +983 EV)",
+    "finding_ref": "standard-theories:ankAct01",
     "stat_family": "ck_ankan_tenpai_ev",
     "difficulty": "hard",
     "difficulty_score": 83,
@@ -18,7 +18,7 @@
     "date": "2026-11-28",
     "round_index": 0,
     "event_index": 74,
-    "log_url": "https://tenhou.net/0/?log=2026112822gm-00a9-0000-fcfbe4be"
+    "log_url": "https://tenhou.net/0/?log=2026112822gm-00a9-0000-fcfbe4be&tw=0&ts=0"
   },
   "board": {
     "header": {
@@ -462,7 +462,7 @@
       "target": "player",
       "tag": "DEALER TENPAI vs 1 RIICHI · ANKAN 8s"
     },
-    "guided_hint": "Check how many 5m outs remain, if 8s is genbutsu to Shimocha, and how an intact tenpai Ankan compares with discarding 8s or folding 6m.",
+    "guided_hint": "Count remaining live outs on your wait, check whether cutting the closed kan is genbutsu to Shimocha, and compare intact tenpai Ankan vs. skipping.",
     "options": [
       {
         "id": "A",
@@ -523,7 +523,7 @@
         "seat": "shimocha",
         "pond_index": 5,
         "title": "East 1 Dealer vs 1 Non-Dealer Riichi",
-        "body": "At 25,000 in East 1 against 1 non-dealer Riichi, Dealer pushes 4-out tenpai (plus 6m/7m/8m stay safe if needed later)."
+        "body": "At 25,000 in East 1 against Shimocha Turn-6 non-dealer Riichi on 3m, Dealer pushes 4-out tenpai cleanly."
       }
     ],
     "hidden_hands": [
@@ -562,10 +562,10 @@
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+2,640 vs +1,965 EV",
+        "headline": "+2,640 vs. +1,965 nf EV",
         "delta": "vs 1 Riichi: +1,359 vs +830",
         "delta_good": true,
-        "sub": "Sole-Riichi Ankan: +3,501.3 avg EV (39.79% win, n = 10,373)"
+        "sub": "Sole-Riichi Ankan: +3,436.0 avg EV (39.54% win, n = 16,768) | Jade covers nf EV"
       }
     ],
     "svg": {
@@ -656,30 +656,30 @@
         },
         {
           "title": "MahjongSoul / Jade",
-          "subtitle": "vs 1 Riichi: +1,359 vs +830 (+529 EV)",
+          "subtitle": "vs. 1 Riichi: +1,359 vs. +830 nf EV (+529 nf EV)",
           "rows": [
             {
               "label": "Ankan at Tenpai (0 Riichi)",
               "value": 2640,
-              "display": "+2,640 pts",
+              "display": "+2,640 nf EV",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+675 EV",
+              "tag": "+675 nf EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Skip Ankan (0 Riichi)",
               "value": 1965,
-              "display": "+1,965 pts",
+              "display": "+1,965 nf EV",
               "color": "#94A3B8"
             },
             {
               "label": "Ankan vs 1 Riichi",
               "value": 1359,
-              "display": "+1,359 pts",
+              "display": "+1,359 nf EV",
               "color": "#38BDF8",
-              "tag": "+529 EV",
+              "tag": "+529 nf EV",
               "tag_color": "#34D399"
             }
           ]
@@ -689,7 +689,7 @@
     },
     "controls": "Closed tenpai hands with an intact quad, grouped by 0 active opponent Riichi vs 1 opponent Riichi.",
     "table_rule": "At tenpai with an intact quad and a live wait, declare Ankan (both at 0 Riichi and when already pushing tenpai vs 1 Riichi): rinshan draw + fu + kan-dora win.",
-    "caveat": "Skip if holding a safe All-Last 1st-place lead (avoid handing kan-dora/ura-dora variance to trailing rivals) or folding.",
+    "caveat": "Skip if holding a safe All-Last 1st-place lead (avoid handing kan-dora/ura-dora variance to trailing rivals) or folding. Jade non-final EV (nf EV) omits final-round games without full final scores.",
     "provenance": "Source: standard-theories.json (2022-25) & docs/mahjong_theories_report.md (99,000 games)."
   },
   "cheatsheet": {
@@ -727,6 +727,7 @@
       ]
     },
     "legacy_id": "WWYD-550",
-    "legacy_file": "q550_tenpai_vs_1riichi_ankan_8s_keep_5m_hatsu.json"
+    "legacy_file": "q550_tenpai_vs_1riichi_ankan_8s_keep_5m_hatsu.json",
+    "log_url": "https://tenhou.net/0/?log=2026112822gm-00a9-0000-fcfbe4be&tw=0&ts=0"
   }
 }

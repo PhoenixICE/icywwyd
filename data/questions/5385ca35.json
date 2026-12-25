@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Cheap 1,000-Pt 2-Out Call With Genbutsu Discard",
     "category": "CALLING · OPEN OFFENSE",
-    "finding_ref": "Offense Family 12",
+    "finding_ref": "replay-census:offers",
     "stat_family": "open_call_vs_pass_ukeire",
     "difficulty": "easy",
     "difficulty_score": 24,
@@ -18,7 +18,7 @@
     "date": "2023-03-08",
     "round_index": 3,
     "event_index": 79,
-    "log_url": "https://tenhou.net/0/?log=2023030822gm-00a9-0000-9aefcb27"
+    "log_url": "https://tenhou.net/0/?log=2023030822gm-00a9-0000-9aefcb27&tw=1&ts=3"
   },
   "board": {
     "header": {
@@ -273,8 +273,8 @@
         "riichi": {
           "declared": true,
           "order": 1,
-          "turn": 9,
-          "declaration_tile": "2s",
+          "turn": 8,
+          "declaration_tile": "4s",
           "declaration_tsumogiri": false,
           "ippatsu_live": false
         },
@@ -356,7 +356,7 @@
             "turn": 9,
             "tile": "2s",
             "tsumogiri": true,
-            "is_riichi_tile": true,
+            "is_riichi_tile": false,
             "called_by": null
           },
           {
@@ -535,7 +535,7 @@
   "reveal": {
     "verdict_headline": "A: Chi 4s, Discard 2m (Genbutsu)",
     "verdict_sub": "Calling into genbutsu tenpai gains +553 to +1,063 pts EV even at ≤2,000 pts and 1–2 outs.",
-    "trap_label": "B (Pass): gives up +17 to +19 pp win rate and free noten bappu at almost zero extra risk.",
+    "trap_label": "B (Pass): gives up +17.2 to +18.3 pp win rate and free noten bappu at almost zero extra risk.",
     "spotlights": [
       {
         "pin": 1,
@@ -716,7 +716,7 @@
     },
     "controls": "Already-open 1-shanten facing 1 paid Riichi, first legal Chi/Pon into non-furiten tenpai with a genbutsu discard, matched on round, placement, melds, turn, dora, value, and wait.",
     "table_rule": "Always take a genbutsu-discard call into non-furiten tenpai against Riichi, even for a 1,000-pt 1–2 out bad wait (+553 to +1,063 pts EV).",
-    "caveat": "Only skip if passing preserves a major hand upgrade (e.g., Mangan closed/open chase) or zero safe tiles remain for later turns in All Last.",
+    "caveat": "2024 call and offer data (Houou, Throne, Jade; verify 2026 holdout match): skip only if passing preserves a major hand upgrade or zero safe tiles remain later in All Last.",
     "provenance": "Source: replay-census.json (2024 & 2026 call value & safety study) · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -761,9 +761,20 @@
         "D(S1:4p_)",
         "T(S2:1p)",
         "D(S2:1p_)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Chi",
+        "tile": "4s",
+        "consumed": [
+          "5s",
+          "6s"
+        ],
+        "post_call_discard": "2m",
+        "tsumogiri": null
+      }
     },
     "legacy_id": "WWYD-78",
-    "legacy_file": "q78_cheap_genbutsu_call_tenpai.json"
+    "legacy_file": "q78_cheap_genbutsu_call_tenpai.json",
+    "log_url": "https://tenhou.net/0/?log=2023030822gm-00a9-0000-9aefcb27&tw=1&ts=3"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Tanyao Half-Suji Cost Flip (6 vs. 9 After Earlier 3)",
     "category": "DEFENSE · COST PARADOX",
-    "finding_ref": "Offense Family 11",
+    "finding_ref": "replay-census:costPlace|pairedStudy",
     "stat_family": "tanyao_half_suji_cost_flip",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,7 @@
     "date": "2023-12-03",
     "round_index": 2,
     "event_index": 84,
-    "log_url": "https://tenhou.net/0/?log=2023120315gm-00a9-0000-bd3a6c11"
+    "log_url": "https://tenhou.net/0/?log=2023120315gm-00a9-0000-bd3a6c11&tw=1&ts=2"
   },
   "board": {
     "header": {
@@ -506,14 +506,14 @@
   "question": {
     "brief": [
       "East 3, Turn 11 (30 live tiles left). Player (North, 3rd, 20,000) is open tenpai (waiting 2p–5p) facing Toimen (South, 4th, 20,000) Riichi from Turn 8.",
-      "Genbutsu 8s (passed by Shimocha on Turn 9) breaks your open 2p–5p tenpai, while pushing 6s or 9s keeps tenpai. Toimen cut 3s before Riichi (Turn 5), making 6s half-suji while 9s is a musuji terminal.",
+      "Neither 8s nor 9s passed after Toimen's Turn-8 Riichi in turn order (Player's two calls shifted turn counts, so Shimocha's Turn-9 8s and Player's Turn-8 9s both came before *3m, and 8s breaks open 2p-5p tenpai). Toimen cut 3s before Riichi (Turn 5), making 6s half-suji while 9s is a musuji terminal.",
       "Both 6s and 9s are non-dora with equal visibility (2 out, 2 live each: 1 on table, 1 in hand). Which push loses fewer expected points?"
     ],
     "guided_focus": {
       "target": "toimen",
       "tag": "EARLIER 3s GENBUTSU · 6s VS 9s"
     },
-    "guided_hint": "Half-suji 6s hits slightly less often than musuji 9s, yet one of these two tiles adds an extra yaku whenever both lose to a 78s ryanmen.",
+    "guided_hint": "Half-suji 6 hits slightly less often than musuji 9, yet one of these two tiles adds an extra yaku han in nearly 24% of Rons.",
     "options": [
       {
         "id": "A",
@@ -550,15 +550,15 @@
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "9s",
-        "title": "Cut 9s to Deny Tanyao (+1 Han)",
+        "player_tile": "6s",
+        "title": "A (6s) Loses More EV Due to Tanyao (+1 Han)",
         "body": "Across 448,000+ hands, 4/6 deals in ~0.4 pp less than 1/9, yet expected cost flips completely (+22 to +30 pts cheaper for 1/9) because 4/6 adds Tanyao in 21–24% of shared Rons."
       },
       {
         "pin": 3,
-        "seat": "toimen",
-        "pond_index": 7,
-        "title": "Only 1,300 Instead of 2,600+ Tanyao",
+        "seat": "player",
+        "player_tile": "9s",
+        "title": "Toimen 78s Wait: 9s Pays 1,300 vs 2,600+ Tanyao",
         "body": "Toimen actually holds Tanyao-shaped 455667m 22444p 78s: 9s pays just 1,300 (Riichi 1 han 40 fu), whereas 6s adds Tanyao and doubles the cost to 2,600+."
       }
     ],
@@ -572,8 +572,9 @@
     ],
     "outcome_text": "Player cut 9s and dealt into Toimen's 6s–9s ryanmen for only 1,300 pts (Riichi, 1 han 40 fu), saving 1,300+ pts compared to half-suji 6s, which would have added Tanyao.",
     "stat_preview": {
-      "headline": "Expected Cost Flips: 1/9 (369.8 pts) Beats 4/6 (396.3 pts)",
-      "sub": "Houou +26.5 pts · Throne +29.6 pts · Jade +22.1 pts (Tanyao adds +524–+596/Ron)"
+      "headline": "369.8 vs 396.3 pts (−26.5 pts for 1/9)",
+      "sub": "Hit: 7.94% vs 7.50% (n = 76,579) · Per Ron: 4,632 vs 5,253",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -743,9 +744,15 @@
       "next_events_preview": [
         "D(S1:9s_)",
         "Hora(S3<-S1:9s)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "9s",
+        "tsumogiri": true
+      }
     },
     "legacy_id": "WWYD-75",
-    "legacy_file": "q75_tanyao_half_suji_cost_flip.json"
+    "legacy_file": "q75_tanyao_half_suji_cost_flip.json",
+    "log_url": "https://tenhou.net/0/?log=2023120315gm-00a9-0000-bd3a6c11&tw=1&ts=2"
   }
 }

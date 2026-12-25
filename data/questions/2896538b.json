@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "The 4-Out Suited Tile Illusion",
     "category": "DEFENSE · SEQUENCE TRAP",
-    "finding_ref": "Defense Catalog #15 (4-Out Sequence Study)",
+    "finding_ref": "replay-census:boardEvidence",
     "stat_family": "fourth_copy_sequence_trap",
     "difficulty": "easy",
     "difficulty_score": 22,
@@ -18,7 +18,7 @@
     "date": "2024-07-01",
     "round_index": 5,
     "event_index": 82,
-    "log_url": "https://tenhou.net/0/?log=2024070107gm-00a9-0000-ed05e42d"
+    "log_url": "https://tenhou.net/0/?log=2024070107gm-00a9-0000-ed05e42d&tw=0&ts=5"
   },
   "board": {
     "header": {
@@ -491,7 +491,7 @@
       "target": "player",
       "tag": "ALL 4 COPIES OF 6s OUT"
     },
-    "guided_hint": "Seeing all four 6s eliminates shanpon and tanki, but check how many 4s, 5s, 7s, and 8s are still live. Can 6s still deal into a sequence wait?",
+    "guided_hint": "Seeing all four copies eliminates shanpon and tanki, so check how many copies of the neighboring tiles remain live in the wall.",
     "options": [
       {
         "id": "A",
@@ -556,8 +556,9 @@
     ],
     "outcome_text": "Player ignored the 4-out 6s illusion and cut North, protecting the 39,000 lead. Two seats later Toimen cut 3s into Kamicha's 8,000 Ippatsu Mangan.",
     "stat_preview": {
-      "headline": "Houou 4-Out Simple Risk: 10.80% (2+ Seq Tiles Live) vs. 0.00% (0 Live)",
-      "sub": "n = 833,773 (Houou) · 10.97% Throne · 11.38% Jade"
+      "headline": "10.80% vs 0.00% (Still 10.80% if seq live)",
+      "sub": "n = 833,773 (2+ seq) · 0/60,434 (0 seq)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -915,6 +916,7 @@
       ]
     },
     "legacy_id": "WWYD-38",
-    "legacy_file": "q38_fourth_copy_sequence_trap.json"
+    "legacy_file": "q38_fourth_copy_sequence_trap.json",
+    "log_url": "https://tenhou.net/0/?log=2024070107gm-00a9-0000-ed05e42d&tw=0&ts=5"
   }
 }

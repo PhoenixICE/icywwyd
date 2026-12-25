@@ -6,7 +6,7 @@
     "title": "South 3rd-Place Pressure (Final Discard)",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Finding 12",
+    "finding_ref": "replay-census:placement",
     "stat_family": "south3_pressure",
     "difficulty": "easy",
     "difficulty_score": 34,
@@ -19,7 +19,7 @@
     "date": "2024-01-04",
     "round_index": 7,
     "event_index": 142,
-    "log_url": "https://tenhou.net/0/?log=2024010409gm-00a9-0000-cc4d5c9a"
+    "log_url": "https://tenhou.net/0/?log=2024010409gm-00a9-0000-cc4d5c9a&tw=0&ts=7"
   },
   "board": {
     "header": {
@@ -703,15 +703,15 @@
   },
   "question": {
     "brief": [
-      "South 3, Turn 18: 0 live tiles left (final discard / Houtei). Player (West, 3rd, 20,000) leads 4th-place Dealer Toimen (19,800, Riichi) by only +200 pts.",
-      "Player has open 1,000-pt Tanyao tenpai (waiting 7m). Cutting genbutsu 6m (from Kamicha T11) breaks tenpai.",
+      "South 3, Turn 18: 0 live tiles left (final discard / Houtei). You (West, 3rd, 20,000) leads 4th-place Dealer Toimen (19,800, Riichi) by only +200 pts.",
+      "You have open 1,000-pt Tanyao tenpai (waiting 7m). Cutting genbutsu 6m (from Kamicha T11) breaks tenpai.",
       "Pushing musuji 7s (3 out, 1 live; 4s unpassed) keeps 7m tenpai for Exhaustive Draw noten bappu."
     ],
     "guided_focus": {
       "target": "center",
       "tag": "0 LEFT · +200 LEAD OVER 4TH DEALER"
     },
-    "guided_hint": "This is the last discard before Exhaustive Draw, and 4th-place Dealer is guaranteed tenpai in Riichi. What happens to your +200-pt lead if you fold 6m and pay noten bappu?",
+    "guided_hint": "This is the last discard before Exhaustive Draw, and 4th-place Dealer is guaranteed tenpai in Riichi: compare the noten bappu swing against deal-in risk.",
     "options": [
       {
         "id": "A",
@@ -740,16 +740,16 @@
     "spotlights": [
       {
         "pin": 1,
-        "seat": "center",
-        "title": "Folding 6m = 99.77% Drop to 4th",
-        "body": "4th-place Dealer is guaranteed tenpai in Riichi. Folding 6m locks in a 2,000–4,000 pt noten bappu swing, turning Player's +200 lead into 4th place 99.77% of the time (into Dealer renchan)."
+        "seat": "kamicha",
+        "title": "6m Is Kamicha Genbutsu: Folding Drops 99.77% to 4th",
+        "body": "4th-place Dealer is guaranteed tenpai in Riichi. Folding 6m locks in a 2,000–4,000 pt noten bappu swing, turning Player's +200 lead into 4th place 99.77% of the time (into Dealer renchan).",
+        "pond_index": 10
       },
       {
         "pin": 2,
         "seat": "kamicha",
         "title": "Pushing 7s Saves 3rd Place >83% of the Time",
-        "body": "On the final discard, musuji 7s only drops Player to 4th if it actually deals in (16.35% average in Houou, and even lower here with 3 out on 7s).",
-        "pond_index": 10
+        "body": "On the final discard, musuji 7s only drops Player to 4th if it actually deals in (16.35% average in Houou, and even lower here with 3 out on 7s)."
       },
       {
         "pin": 3,
@@ -804,7 +804,7 @@
         "headline": "17.93% vs 99.09%",
         "delta": "−81.2 pp drop-4th",
         "delta_good": true,
-        "sub": "Final discard n = 4,048 · Any-turn fold: 62.63%"
+        "sub": "Final discard n = 4,048 · Any-turn fold: 62.63–63.77%"
       }
     ],
     "svg": {
@@ -926,8 +926,8 @@
             },
             {
               "label": "Any Turn: Fold vs 4th",
-              "value": 62.63,
-              "display": "62.63%",
+              "value": 63.2,
+              "display": "62.63–63.77%",
               "color": "#FB923C",
               "tag": "(50.77% indirect)",
               "tag_color": "#FBBF24"
@@ -964,6 +964,26 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-10",
-    "legacy_file": "q10_south3_endgame.json"
+    "legacy_file": "q10_south3_endgame.json",
+    "log_url": "https://tenhou.net/0/?log=2024010409gm-00a9-0000-cc4d5c9a&tw=0&ts=7",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "7s",
+        "tsumogiri": true
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "score_deltas": [
+        1000,
+        -3000,
+        1000,
+        1000
+      ],
+      "winning_hands": [],
+      "next_events_preview": [
+        "D(S0:7s_)",
+        "Ryukyoku(Sundefined)"
+      ]
+    }
   }
 }

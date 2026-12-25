@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 6s Over Pushing 6p",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "PF_H6 · Open 2-Meld Dora Threat",
+    "finding_ref": "new_discovery:PF_H6|2PlusDora|0_GoodWait",
     "stat_family": "pf_open_2meld_0dora_vs_2dora",
     "difficulty": "easy",
     "difficulty_score": 30,
@@ -18,7 +18,8 @@
     "date": "2022-07-09",
     "round_index": 14,
     "event_index": 60,
-    "log_url": "https://tenhou.net/0/?log=2022070913gm-00a9-0000-aa4493ab"
+    "log_url": "https://tenhou.net/0/?log=2022070913gm-00a9-0000-aa4493ab&tw=2&ts=14",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -427,7 +428,7 @@
   },
   "question": {
     "brief": [
-      "South 3, 1 Honba, 1 Kyotaku, Turn 9 (41 live tiles left). Facing Kamicha (2 open melds).",
+      "South 3, 1 Kyotaku, 1 Honba, Turn 9 (35 live left). Kamicha holds Pon South (South round wind + Dora = 3 visible Dora) plus 123p Chi (2 melds, Honitsu clues).",
       "You sit East Dealer, 4th at 20,400 at 1-shanten (0 Dora).",
       "Choose between A: Fold 6s, B: Push 6p."
     ],
@@ -459,7 +460,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 6s (2-shanten)",
-    "verdict_sub": "Option A (6s) is genbutsu vs Kamicha, protecting score EV instead of paying deal-in risk. Option B (6p) pushes musuji for 13-ukeire 1-shanten.",
+    "verdict_sub": "Option A (6s) is genbutsu against Kamicha (Pon South Dora 3 + 123p Honitsu/Ittsu threat). Option B (6p) deals in live musuji in souzu/pinzu (and in the actual replay, cutting 6p avoided 7p while Toimen dealt 12,300 Honitsu+Ittsu+South+Dora into Kamicha).",
     "trap_label": "Option B (6p): musuji · risks deal-in for weak return",
     "spotlights": [
       {
@@ -848,6 +849,7 @@
       ]
     },
     "legacy_id": "WWYD-704",
-    "legacy_file": "q704_pf_open_2meld_2dora_1sh_fold.json"
+    "legacy_file": "q704_pf_open_2meld_2dora_1sh_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022070913gm-00a9-0000-aa4493ab&tw=2&ts=14"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Pond Shape Cut Makes Suji Safer (3s Over 1s)",
     "category": "POND SHAPE CUTS · SUJI SAFETY",
-    "finding_ref": "standard-theories.json · pond adjacent shape cut",
+    "finding_ref": "standard-theories:pairSuji|kanchanSuji|adjacentSuji",
     "stat_family": "dr_shape_cuts_in_pond",
     "difficulty": "hard",
     "difficulty_score": 70,
@@ -18,7 +18,7 @@
     "date": "2022-01-13",
     "round_index": 5,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2022011300gm-00a9-0000-f2be52d4"
+    "log_url": "https://tenhou.net/0/?log=2022011300gm-00a9-0000-f2be52d4&tw=0&ts=5"
   },
   "board": {
     "header": {
@@ -481,7 +481,13 @@
         "seat": "kamicha",
         "pond_index": 7,
         "title": "Adjacent Tedashi Cut in Pond",
-        "body": "Discarding an adjacent two-tedashi cut lifts ryanmen rate from 59.69% to 62.06% Houou, making suji (3s) even safer (2.68% vs 3.75% ordinary suji)."
+        "body": "Discarding 6s (suji 3s) after adjacent hand cuts (3m/8p) lifts ryanmen rate from 59.69% to 62.06% Houou, making suji 3s even safer (2.68% vs 3.75% ordinary suji).",
+        "extra_targets": [
+          {
+            "seat": "kamicha",
+            "pond_index": 6
+          }
+        ]
       },
       {
         "pin": 2,
@@ -501,8 +507,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 3s and passed cleanly. The hand ended in an Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Adjacent Cut Suji: 2.68% vs Normal Suji 3.75% (Houou)",
-      "sub": "Ryanmen share rises 59.69% -> 62.06% Houou"
+      "headline": "2.68% vs 3.75% (-1.07 pp safer)",
+      "sub": "n = 20,143 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -630,7 +637,7 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "When Riichi cuts a pair or two adjacent tedashi, ryanmen share rises and suji is much safer.",
-    "caveat": "Meanwhile musuji after the same shape cut stays flat near 9.7%-10.0%.",
+    "caveat": "Meanwhile musuji after the same shape cut stays flat near 9.7%-10.0%. 2022-2025 & 2026 caveat: shape cuts improve suji (-1.07 to -1.14 pp), whereas all 9 shape-cut musuji splits contain zero.",
     "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
   },
   "cheatsheet": {
@@ -794,6 +801,7 @@
       ]
     },
     "legacy_id": "WWYD-245",
-    "legacy_file": "q245_shape_cut_suji_3s_vs_1s.json"
+    "legacy_file": "q245_shape_cut_suji_3s_vs_1s.json",
+    "log_url": "https://tenhou.net/0/?log=2022011300gm-00a9-0000-f2be52d4&tw=0&ts=5"
   }
 }

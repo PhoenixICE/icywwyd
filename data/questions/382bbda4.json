@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "2m Tenpai Push (2p-5p, 4 Live Outs)",
     "category": "PUSH / FOLD · 2-RIICHI GOOD-WAIT TENPAI",
-    "finding_ref": "PF_H8 · Two Riichis Good-Wait Push",
+    "finding_ref": "replay-census:twoRiichi",
     "stat_family": "pf_two_riichi_good_wait_push",
     "difficulty": "hard",
     "difficulty_score": 86,
@@ -18,7 +18,8 @@
     "date": "2022-01-05",
     "round_index": 1,
     "event_index": 86,
-    "log_url": "https://tenhou.net/0/?log=2022010500gm-00a9-0000-09a234b1"
+    "log_url": "https://tenhou.net/0/?log=2022010500gm-00a9-0000-09a234b1&tw=2&ts=1",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -508,7 +509,7 @@
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (1 Dora, 4 live outs on 2p-5p) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (1 Dora, 4 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -536,20 +537,29 @@
         "subtitle": "genbutsu vs Riichi · drops tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "2m",
+        "title": "Cut 2m & Stay Dama (cutting 2p-5p, 4 live, 1 Dora)",
+        "subtitle": "Actual replay line · +684 EV Safe-Keep Push in PF_H8 (keeps fold exits vs 2 Riichis)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 2m (2p-5p)",
-    "verdict_sub": "Option A (2m) keeps 2p-5p (4 live outs, 1 Dora), matching the positive EV push profile in the empirical data. Option B (5m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (8p) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (Riichi on 2m) declares Chase Riichi on 4-live 2p-5p (+561 EV in PF_H8), while Option D (cut 2m, played in the replay) stays Dama (+684 EV Safe-Keep Push in PF_H8) keeping fold exits against 2 Riichis. Options B (5m) and C (8p) fold good-wait tenpai.",
     "trap_label": "Option B (5m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 8,
-        "title": "Two Active Riichis Create Major Threat Pressure Alongside Kamicha (1 open meld)",
-        "body": "Toimen (Riichi T9) and Shimocha (Riichi T9) test Player's 4-live 2p-5p tenpai. Kamicha also holds 1 open meld."
+        "title": "Two Active Riichis Create Major Threat Pressure Alongside Open Kamicha",
+        "body": "Toimen discarded 1m to declare Riichi."
       },
       {
         "pin": 2,
@@ -955,6 +965,7 @@
       ]
     },
     "legacy_id": "WWYD-715",
-    "legacy_file": "q715_pf_two_riichi_good_wait_ev.json"
+    "legacy_file": "q715_pf_two_riichi_good_wait_ev.json",
+    "log_url": "https://tenhou.net/0/?log=2022010500gm-00a9-0000-09a234b1&tw=2&ts=1"
   }
 }

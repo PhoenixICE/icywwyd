@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "2s Tenpai Push (6p-9p, 6 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H5 · Closed Good-Wait Chase Riichi",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_closed_good_wait_low_chase",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -18,7 +18,8 @@
     "date": "2022-01-03",
     "round_index": 0,
     "event_index": 78,
-    "log_url": "https://tenhou.net/0/?log=2022010316gm-00a9-0000-3d18cf08"
+    "log_url": "https://tenhou.net/0/?log=2022010316gm-00a9-0000-3d18cf08&tw=2&ts=0",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -476,7 +477,7 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (1 Dora, 6 live outs on 6p-9p) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (1 Dora, 6 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -509,7 +510,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 2s (6p-9p)",
-    "verdict_sub": "Option A (2s) keeps 6p-9p (6 live outs, 1 Dora), matching the positive EV push profile in the empirical data. Option B (9m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (8p) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (2s) keeps 6p-9p (6 live outs, 1 Dora), matching the positive EV push profile in the empirical data. Option B (9m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (8p) drops tenpai to 1-shanten via genbutsu vs Riichi. In the actual replay, Player stayed Dama cutting 2s (2,000 Ron), whereas Chase Riichi adds Tsumo, Ippatsu, and Ura-dora upside (+1,346 EV in Houou PF_H5) with 6 live 6p-9p outs.",
     "trap_label": "Option B (9m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
@@ -892,6 +893,7 @@
       ]
     },
     "legacy_id": "WWYD-731",
-    "legacy_file": "q731_pf_closed_goodwait_low_chase_early.json"
+    "legacy_file": "q731_pf_closed_goodwait_low_chase_early.json",
+    "log_url": "https://tenhou.net/0/?log=2022010316gm-00a9-0000-3d18cf08&tw=2&ts=0"
   }
 }

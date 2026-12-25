@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "South 4 Below 30,000: Riichi Turns 4,200 Into 30,000+ Game-End Win",
     "category": "RIICHI VS DAMA · SOUTH 4 WEST THRESHOLD",
-    "finding_ref": "Standard Theories (South 4 <30,000 West Line: +7.8 pp Riichi)",
+    "finding_ref": "new_discovery:HE_2|GoodWait|Low|T9-12",
     "stat_family": "rd_south4_west_extension",
     "difficulty": "hard",
     "difficulty_score": 75,
@@ -19,7 +19,8 @@
     "date": "2022-01-04",
     "round_index": 7,
     "event_index": 62,
-    "log_url": "https://tenhou.net/0/?log=2022010415gm-00a9-0000-2b8b1977"
+    "log_url": "https://tenhou.net/0/?log=2022010415gm-00a9-0000-2b8b1977&tw=3&ts=7",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -474,91 +475,90 @@
         "pin": 1,
         "seat": "kamicha",
         "title": "1st Kamicha (29,700) Also Sits Below 30,000",
-        "body": "Nobody has 30,000 yet. A 4,200 Dama Ron leaves you at 27,700 (<30,000), whereas 8,000 Riichi moves you to 31,500 (or 36,800 on Tsumo), reaching 30,000 in 1st to close the game."
+        "body": "Nobody has 30,000 yet. A 4,200 Dama Ron leaves Player at 27,700 (<30,000), whereas 8,000 Riichi moves Player to 31,500 (or 36,800 on Tsumo), reaching 30,000 in 1st to close the game."
       },
       {
         "pin": 2,
         "seat": "toimen",
         "meld_index": 0,
-        "title": "+1,200 Cushion Keeps You Above 2-Meld 4th Toimen (22,300)",
-        "body": "Paying 1,000 drops you to 22,500, still ahead of 2-meld Toimen (22,300), while Houou 3rd seats declare Riichi +7.8 pp more often when a win risks West."
+        "title": "+1,200 Cushion Keeps Player Above 2-Meld 4th Toimen (22,300)",
+        "body": "Paying 1,000 drops Player to 22,500, still ahead of 2-meld Toimen (22,300), while Houou 3rd seats declare Riichi +7.8 pp more often when a win risks West."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Dealer Player declared Riichi cutting 9m on Turn 9 and drew 3m for a 4-han 30-fu 3,900-all Tsumo (Riichi, Tsumo, Tanyao, Aka 5; 11,700 + 300 honba + 1,000 stick = 13,000 total), rising to 36,800 to end the game in 1st.",
     "stat_preview": {
-      "headline": "Houou South 4 <30,000 West Line: +7.8 pp More Riichi When 1st Stays Below 30,000",
-      "sub": "West round only triggers if no seat reaches 30,000 · Check exact Tsumo/Ron scores first"
+      "headline": "+2,064 vs +749 EV",
+      "note": "Houou 7d/8d GoodWait | Low (T9-12): Riichi gains +1,315 EV over Dama (52.6% vs 53.5% win)."
     }
   },
   "chart": {
-    "slide_title": "South 4 West Threshold: Riichi Rises +7.8 pp to Reach 30,000 and Close the Game",
+    "slide_title": "South 4 2nd (<30,000): Riichi to Reach 30,000 & Lock 1st (HE_2 GoodWait | Low)",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "54.4% vs 46.6%",
-        "delta": "+7.8 pp Riichi difference",
+        "headline": "+2,064 vs +749 EV",
+        "delta": "+1,315 EV (52.6% vs 53.5% win)",
         "delta_good": true,
-        "sub": "n=1,055 vs 18,868 (matched 1,049 vs 15,595)"
+        "sub": "Riichi n=444,259 · Dama n=106,090 (4th: 23.72% vs 11.96%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "65.0% vs 55.1%",
-        "delta": "+9.9 pp Riichi difference",
+        "headline": "+2,104 vs +855 EV",
+        "delta": "+1,249 EV (53.7% vs 54.2% win)",
         "delta_good": true,
-        "sub": "n=1,021 vs 19,529 (matched 1,011 vs 17,101)"
+        "sub": "Riichi n=433,752 · Dama n=108,777 (4th: 23.04% vs 13.70%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "63.5% vs 58.8%",
-        "delta": "+4.7 pp Riichi difference",
+        "headline": "+2,246 vs +914 EV",
+        "delta": "+1,332 nf EV (55.4% vs 55.0% win)",
         "delta_good": true,
-        "sub": "n=4,278 vs 81,382 (matched 4,276 vs 78,672)"
+        "sub": "Riichi n=1,936,296 · Dama n=441,465 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "South 4 3rd/4th Riichi Rate (%): Tsumo Enters West vs Tsumo Ends Game",
-      "x_max": 80,
+      "title": "Uncontested GoodWait | Low (T9-12) Round EV (pts): Riichi vs. Dama",
+      "x_max": 3000,
       "x_ticks": [
         0,
-        20,
-        40,
-        60,
-        80
+        1000,
+        2000,
+        3000
       ],
-      "unit": "%",
+      "unit": " pts",
       "legend": [
         {
-          "label": "Dama Risks West Round",
+          "label": "Declare Riichi",
           "color": "#14B8A6"
         },
         {
-          "label": "All Wins End Game (>=30,000)",
+          "label": "Stay Dama",
           "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n=1,055 vs 18,868)",
-          "subtitle": "Matched 1,049 vs 15,595 hands",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=444,259 · Dama n=106,090)",
+          "subtitle": "Win rate 52.6% Riichi vs 53.5% Dama · 4th 23.72% vs 11.96%",
           "rows": [
             {
-              "label": "Dama Risks West (<30,000)",
-              "value": 54.39,
-              "display": "54.4%",
+              "label": "Riichi (GoodWait | Low | T9-12)",
+              "value": 2064,
+              "display": "+2,064",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+7.8 pp",
+              "tag": "+1,315 EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "All Wins End Game (>=30,000)",
-              "value": 46.59,
-              "display": "46.6%",
+              "label": "Dama (GoodWait | Low | T9-12)",
+              "value": 749,
+              "display": "+749",
               "color": "#64748B",
               "bold": false,
               "highlight": false
@@ -566,23 +566,23 @@
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n=1,021 vs 19,529)",
-          "subtitle": "Matched 1,011 vs 17,101 hands",
+          "title": "MahjongSoul / Throne (Riichi n=433,752 · Dama n=108,777)",
+          "subtitle": "Win rate 53.7% Riichi vs 54.2% Dama · 4th 23.04% vs 13.70%",
           "rows": [
             {
-              "label": "Dama Risks West (<30,000)",
-              "value": 64.98,
-              "display": "65.0%",
+              "label": "Riichi (GoodWait | Low | T9-12)",
+              "value": 2104,
+              "display": "+2,104",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+9.9 pp",
+              "tag": "+1,249 EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "All Wins End Game (>=30,000)",
-              "value": 55.08,
-              "display": "55.1%",
+              "label": "Dama (GoodWait | Low | T9-12)",
+              "value": 855,
+              "display": "+855",
               "color": "#64748B",
               "bold": false,
               "highlight": false
@@ -590,23 +590,23 @@
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=4,278 vs 81,382)",
-          "subtitle": "Matched 4,276 vs 78,672 hands",
+          "title": "MahjongSoul / Jade (Riichi n=1,936,296 · Dama n=441,465)",
+          "subtitle": "Win rate 55.4% Riichi vs 55.0% Dama (non-final EV only)",
           "rows": [
             {
-              "label": "Dama Risks West (<30,000)",
-              "value": 63.51,
-              "display": "63.5%",
+              "label": "Riichi (GoodWait | Low | T9-12)",
+              "value": 2246,
+              "display": "+2,246",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+4.7 pp",
+              "tag": "+1,332 nf EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "All Wins End Game (>=30,000)",
-              "value": 58.79,
-              "display": "58.8%",
+              "label": "Dama (GoodWait | Low | T9-12)",
+              "value": 914,
+              "display": "+914",
               "color": "#64748B",
               "bold": false,
               "highlight": false
@@ -614,16 +614,16 @@
           ]
         }
       ],
-      "footnote": "In Houou South 4, 3rd/4th declare Riichi +8.1 pp / +7.8 pp more when a win risks West (<30,000), while 2nd avoids extra Riichi risk if locking 2nd already ends the game."
+      "footnote": "Houou 7d/8d GoodWait | Low (T9-12): Riichi +2,064 EV (52.6% win, 23.72% 4th) vs Dama +749 EV (53.5% win, 11.96% 4th)."
     },
     "controls": "standard-theories.json (2022-2025): South 4 3rd/4th place hands around the 30,000-pt game-end line.",
-    "table_rule": "In South 4 when no seat has reached 30,000, check whether Dama leaves all seats below 30,000 (entering West) vs whether Riichi reaches 30,000 to lock 1st immediately.",
-    "caveat": "In Houou 2nd place, players declare 7.1 pp fewer Riichis when a win risks West rather than risking dropping below 2nd on a missed chase.",
+    "table_rule": "In South 4 from 2nd (<30,000) when Dama leaves all seats below 30,000 (entering West), declare Riichi if +1 han + Tsumo/Aka clears 30,000 to end the match in 1st (GoodWait | Low T9-12 +1,315 EV).",
+    "caveat": "Standard Theories 4th-place West Tsumo (+7.8 pp) measures 4th-place Riichi rate (more Riichi, not avoidance), while 2nd-place Ron from leader (-7.08 pp Houou 2022-25) reverses in Throne (+6.76 pp), Jade (+6.78 pp), and Houou 2026 (+4.30 pp). Score thresholds, not West-avoidance averages, control this spot.",
     "provenance": "Source: standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "South 4 <30,000 West line: Riichi +1 han if it reaches 30,000 to end in 1st; Dama if it locks 1st already.",
-    "metric": "+7.8 pp / +8.1 pp Riichi (Houou)"
+    "rule": "South 4 2nd (<30,000): declare Riichi when Dama stays <30,000 (West) while Riichi reaches 30,000 to end in 1st.",
+    "metric": "+2,064 vs +749 EV (Houou 7d/8d)"
   },
   "author_notes": {
     "actual_replay": {
@@ -683,6 +683,7 @@
       ]
     },
     "legacy_id": "WWYD-834",
-    "legacy_file": "q834_rd_south4_west_3rd_dealer.json"
+    "legacy_file": "q834_rd_south4_west_3rd_dealer.json",
+    "log_url": "https://tenhou.net/0/?log=2022010415gm-00a9-0000-2b8b1977&tw=3&ts=7"
   }
 }

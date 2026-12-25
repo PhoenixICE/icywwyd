@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "South 4 Dealer 2nd (27,900 vs 28,500): Riichi Unlocks Ron on 6m/9m Past 30,000",
     "category": "RIICHI VS DAMA · SOUTH 4 WEST THRESHOLD",
-    "finding_ref": "Standard Theories (South 4 <30,000 West Line: +7.8 pp Riichi)",
+    "finding_ref": "new_discovery:HE_2",
     "stat_family": "rd_south4_west_extension",
     "difficulty": "hard",
     "difficulty_score": 78,
@@ -19,7 +19,8 @@
     "date": "2022-01-03",
     "round_index": 8,
     "event_index": 112,
-    "log_url": "https://tenhou.net/0/?log=2022010321gm-00a9-0000-ceed6054"
+    "log_url": "https://tenhou.net/0/?log=2022010321gm-00a9-0000-ceed6054&tw=3&ts=8",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -615,7 +616,7 @@
       "target": "player",
       "tag": "SOUTH 4 DEALER 2ND (27,900) · 0 RON YAKU · <30,000 WEST LINE"
     },
-    "guided_hint": "Check what 0 Ron yaku Dama can do on Turn 14 (16 left) vs Chase Riichi for 6m/9m Ron to pass 28,500 and reach 30,000.",
+    "guided_hint": "Check what 0 Ron yaku Dama can do on Turn 14 (16 left) vs Chase Riichi for the tenpai wait Ron to pass 28,500 and reach 30,000.",
     "options": [
       {
         "id": "A",
@@ -656,91 +657,89 @@
         "seat": "player",
         "player_tile": "8m",
         "title": "0 Ron Yaku Makes Dama Tsumo-Only With 16 Left",
-        "body": "In Option B (Stay Dama), you cannot Ron Kamicha (already in Riichi), Shimocha (999s), or Toimen (234m). Cutting 8m (suji to Shimocha) with Chase Riichi unlocks 6 live Ron outs to beat 28,500 and chase 30,000."
+        "body": "In Option B (Stay Dama), Player cannot Ron Kamicha (already in Riichi), Shimocha (999s), or Toimen (234m). Cutting 8m (suji to Shimocha) with Chase Riichi unlocks 6 live Ron outs to beat 28,500 and chase 30,000."
       },
       {
         "pin": 2,
         "seat": "kamicha",
         "pond_index": 9,
-        "title": "Kamicha (20,800) Must Discard Drawn Tiles Into 6m/9m",
-        "body": "Kamicha declared Riichi at Turn 10 on 4s and has 20,800 (+7,100 behind). Even Option C (folding 1m) gives up a 6-live Dealer chase for 1st when 1 Ron ends the match."
+        "title": "Kamicha Declared Riichi on 4s (20,800 Trailing)",
+        "body": "Kamicha declared Riichi at Turn 10 on 4s and sits at 20,800 (+7,100 behind), so Kamicha must discard drawn tiles into the 6m/9m wait. Option C (folding 1m) gives up a 6-live Dealer chase for 1st when 1 Ron ends the match."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Dealer Player declared Chase Riichi cutting 8m on Turn 14 and immediately won on 6m from 1st-place Shimocha for an Ippatsu Ron with Ura 1 on 3m (3 han 40 fu, 7,700 + 2,000 sticks = 9,700 total), taking 1st at 37,600.",
     "stat_preview": {
-      "headline": "Houou South 4 <30,000 West Line: +7.8 pp More Riichi When 1st Stays Below 30,000",
-      "sub": "West round only triggers if no seat reaches 30,000 · Check exact Tsumo/Ron scores first"
+      "headline": "+1,537 vs +620 EV",
+      "note": "Houou 7d/8d GoodWait | Low (T13+): Riichi gains +917 EV over Dama (38.0% vs 39.5% win)."
     }
   },
   "chart": {
-    "slide_title": "South 4 West Threshold: Riichi Rises +7.8 pp to Reach 30,000 and Close the Game",
+    "slide_title": "South 4 2nd (0 Ron Yaku, <30,000): Chase Riichi EV (HE_2 GoodWait | Low T13+)",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "54.4% vs 46.6%",
-        "delta": "+7.8 pp Riichi difference",
+        "headline": "+1,537 vs +620 EV",
+        "delta": "+917 EV (38.0% vs 39.5% win)",
         "delta_good": true,
-        "sub": "n=1,055 vs 18,868 (matched 1,049 vs 15,595)"
+        "sub": "Riichi n=92,372 · Dama n=50,913 (4th: 27.09% vs 14.12%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "65.0% vs 55.1%",
-        "delta": "+9.9 pp Riichi difference",
+        "headline": "+1,598 vs +683 EV",
+        "delta": "+915 EV (39.2% vs 40.1% win)",
         "delta_good": true,
-        "sub": "n=1,021 vs 19,529 (matched 1,011 vs 17,101)"
+        "sub": "Riichi n=91,617 · Dama n=51,100 (4th: 26.32% vs 15.40%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "63.5% vs 58.8%",
-        "delta": "+4.7 pp Riichi difference",
+        "headline": "+1,727 vs +728 EV",
+        "delta": "+999 nf EV (41.2% vs 40.7% win)",
         "delta_good": true,
-        "sub": "n=4,278 vs 81,382 (matched 4,276 vs 78,672)"
+        "sub": "Riichi n=419,076 · Dama n=227,496 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "South 4 3rd/4th Riichi Rate (%): Tsumo Enters West vs Tsumo Ends Game",
-      "x_max": 80,
+      "title": "Uncontested GoodWait | Low (T13+) Round EV (pts): Riichi vs. Dama",
+      "x_max": 2000,
       "x_ticks": [
         0,
-        20,
-        40,
-        60,
-        80
+        1000,
+        2000
       ],
-      "unit": "%",
+      "unit": " pts",
       "legend": [
         {
-          "label": "Dama Risks West Round",
+          "label": "Declare Riichi",
           "color": "#14B8A6"
         },
         {
-          "label": "All Wins End Game (>=30,000)",
+          "label": "Stay Dama",
           "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n=1,055 vs 18,868)",
-          "subtitle": "Matched 1,049 vs 15,595 hands",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=92,372 · Dama n=50,913)",
+          "subtitle": "Win rate 38.0% Riichi vs 39.5% Dama · 4th 27.09% vs 14.12%",
           "rows": [
             {
-              "label": "Dama Risks West (<30,000)",
-              "value": 54.39,
-              "display": "54.4%",
+              "label": "Riichi (GoodWait | Low | T13+)",
+              "value": 1537,
+              "display": "+1,537",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+7.8 pp",
+              "tag": "+917 EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "All Wins End Game (>=30,000)",
-              "value": 46.59,
-              "display": "46.6%",
+              "label": "Dama (GoodWait | Low | T13+)",
+              "value": 620,
+              "display": "+620",
               "color": "#64748B",
               "bold": false,
               "highlight": false
@@ -748,23 +747,23 @@
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n=1,021 vs 19,529)",
-          "subtitle": "Matched 1,011 vs 17,101 hands",
+          "title": "MahjongSoul / Throne (Riichi n=91,617 · Dama n=51,100)",
+          "subtitle": "Win rate 39.2% Riichi vs 40.1% Dama · 4th 26.32% vs 15.40%",
           "rows": [
             {
-              "label": "Dama Risks West (<30,000)",
-              "value": 64.98,
-              "display": "65.0%",
+              "label": "Riichi (GoodWait | Low | T13+)",
+              "value": 1598,
+              "display": "+1,598",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+9.9 pp",
+              "tag": "+915 EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "All Wins End Game (>=30,000)",
-              "value": 55.08,
-              "display": "55.1%",
+              "label": "Dama (GoodWait | Low | T13+)",
+              "value": 683,
+              "display": "+683",
               "color": "#64748B",
               "bold": false,
               "highlight": false
@@ -772,23 +771,23 @@
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=4,278 vs 81,382)",
-          "subtitle": "Matched 4,276 vs 78,672 hands",
+          "title": "MahjongSoul / Jade (Riichi n=419,076 · Dama n=227,496)",
+          "subtitle": "Win rate 41.2% Riichi vs 40.7% Dama (non-final EV only)",
           "rows": [
             {
-              "label": "Dama Risks West (<30,000)",
-              "value": 63.51,
-              "display": "63.5%",
+              "label": "Riichi (GoodWait | Low | T13+)",
+              "value": 1727,
+              "display": "+1,727",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+4.7 pp",
+              "tag": "+999 nf EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "All Wins End Game (>=30,000)",
-              "value": 58.79,
-              "display": "58.8%",
+              "label": "Dama (GoodWait | Low | T13+)",
+              "value": 728,
+              "display": "+728",
               "color": "#64748B",
               "bold": false,
               "highlight": false
@@ -796,16 +795,16 @@
           ]
         }
       ],
-      "footnote": "In Houou South 4, 3rd/4th declare Riichi +8.1 pp / +7.8 pp more when a win risks West (<30,000), while 2nd avoids extra Riichi risk if locking 2nd already ends the game."
+      "footnote": "Houou 7d/8d GoodWait | Low (T13+): Riichi +1,537 EV (38.0% win, 27.09% 4th) vs Dama +620 EV (39.5% win, 14.12% 4th)."
     },
     "controls": "standard-theories.json (2022-2025): South 4 3rd/4th place hands around the 30,000-pt game-end line.",
-    "table_rule": "In South 4 when no seat has reached 30,000, check whether Dama leaves all seats below 30,000 (entering West) vs whether Riichi reaches 30,000 to lock 1st immediately.",
-    "caveat": "In Houou 2nd place, players declare 7.1 pp fewer Riichis when a win risks West rather than risking dropping below 2nd on a missed chase.",
+    "table_rule": "With 0 Ron yaku at Turn 14 in South 4 (<30,000), Chase Riichi unlocks Ron wins to overtake 1st and end the game (Houou 7d/8d GoodWait | Low T13+ +1,537 vs +620 EV).",
+    "caveat": "Standard Theories 4th-place West Tsumo (+7.8 pp) measures 4th-place Riichi rate, and 2nd-place Ron from leader (-7.08 pp Houou 2022-25) reverses in Throne (+6.76 pp) and Jade (+6.78 pp). Here 0 Ron yaku forces Chase Riichi either way.",
     "provenance": "Source: standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "South 4 <30,000 West line: Riichi +1 han if it reaches 30,000 to end in 1st; Dama if it locks 1st already.",
-    "metric": "+7.8 pp / +8.1 pp Riichi (Houou)"
+    "rule": "South 4 2nd (0 Ron yaku, <30,000): declare Chase Riichi to score Ron wins and beat 1st (+1,537 vs +620 EV).",
+    "metric": "+1,537 vs +620 EV (Houou 7d/8d)"
   },
   "author_notes": {
     "actual_replay": {
@@ -859,6 +858,7 @@
       ]
     },
     "legacy_id": "WWYD-836",
-    "legacy_file": "q836_rd_south4_west_2nd_noyaku.json"
+    "legacy_file": "q836_rd_south4_west_2nd_noyaku.json",
+    "log_url": "https://tenhou.net/0/?log=2022010321gm-00a9-0000-ceed6054&tw=3&ts=8"
   }
 }

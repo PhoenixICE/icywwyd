@@ -6,7 +6,7 @@
     "title": "All-Last 1st (+2,000) vs. 2nd's Riichi: Push Saves 1st +89 pp",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Offense Family 19",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "south_1st_2nd_draw_race",
     "difficulty": "easy",
     "difficulty_score": 29,
@@ -19,7 +19,7 @@
     "date": "2023-03-13",
     "round_index": 11,
     "event_index": 144,
-    "log_url": "https://tenhou.net/0/?log=2023031311gm-00a9-0000-293895c8"
+    "log_url": "https://tenhou.net/0/?log=2023031311gm-00a9-0000-293895c8&tw=2&ts=11"
   },
   "board": {
     "header": {
@@ -724,15 +724,15 @@
   },
   "question": {
     "brief": [
-      "South 4 (All Last), Turn 18: 0 live tiles left (final discard). Player (North, 1st, 29,100) leads 2nd-place Shimocha Dealer (East, 27,100, Riichi Turn 13) by only 2,000 pts, with a +12,600 cushion over 4th (16,500).",
-      "Player has Chi 234m and just drew 1p: cutting post-Riichi genbutsu 2s breaks tenpai, handing 2nd-place Dealer a 3,000–4,000 noten bappu swing and giving up 1st place.",
+      "South 4 (All Last), Turn 18: 0 live tiles left (final discard). You (North, 1st, 29,100) leads 2nd-place Shimocha Dealer (East, 27,100, Riichi Turn 13) by only 2,000 pts, with a +12,600 cushion over 4th (16,500).",
+      "You have Chi 234m and just drew 1p: cutting post-Riichi genbutsu 2s breaks tenpai, handing 2nd-place Dealer a 3,000–4,000 noten bappu swing and giving up 1st place.",
       "Notice 1p is both suji (4p passed post-Riichi by Toimen) and one-chance (3 out on 2p). Push suji + one-chance 1p or fold genbutsu 2s?"
     ],
     "guided_focus": {
       "target": "shimocha",
       "tag": "+2,000 OVER 2ND RIICHI · SUJI + ONE-CHANCE 1p"
     },
-    "guided_hint": "2nd-place Dealer is guaranteed tenpai in Riichi and trails by only 2,000 pts: compare your 1st-place survival when pushing suji + one-chance 1p vs folding genbutsu 2s.",
+    "guided_hint": "2nd-place Dealer is guaranteed tenpai in Riichi and trails by only 2,000 pts: compare pushing suji + one-chance vs. folding genbutsu.",
     "options": [
       {
         "id": "A",
@@ -764,7 +764,7 @@
         "seat": "shimocha",
         "pond_index": 12,
         "title": "2nd-Place Dealer Is Guaranteed Tenpai",
-        "body": "Folding genbutsu 2s guarantees paying at least −1,000/−1,500 while 2nd collects +1,000/+1,500/+3,000: erasing Player's +2,000 lead ~100% of the time."
+        "body": "With 2nd-place Dealer guaranteed tenpai after declaring Riichi on Chun, folding noten guarantees paying at least -1,000/-1,500 while 2nd collects +1,000/+1,500/+3,000, erasing Player's +2,000 lead ~100% of the time."
       },
       {
         "pin": 2,
@@ -936,9 +936,15 @@
       "next_events_preview": [
         "D(S2:1p_)",
         "Ryukyoku(Sundefined)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "1p",
+        "tsumogiri": true
+      }
     },
     "legacy_id": "WWYD-92",
-    "legacy_file": "q92_south_1st_vs_2nd_riichi.json"
+    "legacy_file": "q92_south_1st_vs_2nd_riichi.json",
+    "log_url": "https://tenhou.net/0/?log=2023031311gm-00a9-0000-293895c8&tw=2&ts=11"
   }
 }

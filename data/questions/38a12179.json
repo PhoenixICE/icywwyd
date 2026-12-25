@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "The 4 → *2 Riichi-Tile Trap",
     "category": "RIICHI READING",
-    "finding_ref": "Finding 2",
+    "finding_ref": "replay-census:reverseOrder",
     "stat_family": "reverse_order_4_to_2",
     "difficulty": "medium",
     "difficulty_score": 54,
@@ -18,7 +18,7 @@
     "date": "2024-04-10",
     "round_index": 5,
     "event_index": 46,
-    "log_url": "https://tenhou.net/0/?log=2024041016gm-00a9-0000-a8502194"
+    "log_url": "https://tenhou.net/0/?log=2024041016gm-00a9-0000-a8502194&tw=2&ts=5"
   },
   "board": {
     "header": {
@@ -365,7 +365,7 @@
       "target": "kamicha",
       "tag": "WATCH KAMICHA ROW 1"
     },
-    "guided_hint": "Look at Kamicha's turns 5–6 tedashi sequence (4p → *2p). What 3-tile shape cuts 4p then 2p on tenpai, and which suji end does it leave dangerous?",
+    "guided_hint": "Inspect Kamicha Turn 5-6 reverse-order tedashi (4 -> *2). Ask what 3-tile shape cuts 4 then 2 from hand and which suji end it traps.",
     "options": [
       {
         "id": "A",
@@ -431,10 +431,11 @@
         "value_badge": "Riichi · Ippatsu · 0s (5,200+)"
       }
     ],
-    "outcome_text": "Player read 4p → *2p and cut 7p. Two turns later on Ippatsu, East fell for suji 1p and dealt 5,200 pts into Kamicha's 1p/N shanpon (+6,200 to South).",
+    "outcome_text": "In the actual replay, Player read 4p -> *2p and cut 7p cleanly. Two turns later on Ippatsu, East fell for suji 1p and dealt 5,200 pts into Kamicha 1p/North shanpon (+6,200 with Kyotaku to South).",
     "stat_preview": {
-      "headline": "Houou Paired Risk: 9.31% (1p) vs. 2.38% (7p)",
-      "sub": "+6.93 pp reversal · 78.4% shanpon (n = 1,891)"
+      "headline": "2.38% vs 9.31% (−6.93 pp safer (3/7))",
+      "sub": "n = 1,891 paired hands · 78.4% shanpon",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -603,6 +604,26 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-01",
-    "legacy_file": "q01_4_to_2_trap.json"
+    "legacy_file": "q01_4_to_2_trap.json",
+    "log_url": "https://tenhou.net/0/?log=2024041016gm-00a9-0000-a8502194&tw=2&ts=5",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "7p",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "is_ron": true,
+          "loser_seat": 0,
+          "win_tile": "1p",
+          "ura_indicators": [
+            "2p"
+          ]
+        }
+      ]
+    }
   }
 }

@@ -5,11 +5,11 @@
     "section": "Riichi vs Dama",
     "title": "Aka 5p + 5,200 Kanchan (T9): Dama Keeps Ryanmen/Tsumo Upgrades",
     "category": "RIICHI VS DAMA · AKA 5 WAIT UPGRADE",
-    "finding_ref": "HE_2 (BadWait | Mid +949 -> GoodWait | Mid +3,244 EV Upgrade at T9-12)",
+    "finding_ref": "new_discovery:HE_2|BadWait|Mid|T9-12",
     "stat_family": "rd_aka5_dama_upgrade_keep",
     "difficulty": "medium",
     "difficulty_score": 48,
-    "difficulty_reason": "East 2 Turn 9 4th (24,000) holding 3-live 3s kanchan (5,200 Tanyao Dora 4s Aka 5p): drawing 3p/5p/7p/4s/1s upgrades into a +3,244 EV good wait in Dama."
+    "difficulty_reason": "East 2 Turn 9 4th (24,000) holding 3-live 3s kanchan (5,200 Tanyao Dora 4s Aka 5p): drawing 3p/5p/7p/4s/1s upgrades into a wide ryanmen while Dama cuts 4th rate (17.00% vs 27.64%)."
   },
   "source": {
     "platform": "Tenhou",
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 1,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-1fba30e6"
+    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-1fba30e6&tw=2&ts=1",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -439,7 +440,7 @@
       "target": "player",
       "tag": "T9 AKA 5p KANCHAN 3s · 5,200 DAMA + UPGRADES -> +3,244 EV"
     },
-    "guided_hint": "Check the +2,295 EV jump in HE_2 (T9-12) when a 5,200 BadWait (3-live kanchan) upgrades into a GoodWait with aka 5p + yaku.",
+    "guided_hint": "Check the +2,295 EV jump in HE_2 (T9-12) when a 5,200 BadWait (3-live kanchan) upgrades into a GoodWait with Aka + yaku.",
     "options": [
       {
         "id": "A",
@@ -463,7 +464,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 4m & Stay Dama",
-    "verdict_sub": "With 5,200 (2,000/4,000 Tsumo) already silent on a 3-live 3s kanchan, staying Dama preserves +2,295 EV good-wait shifts (on 5s, plus 2s/4s shanpon) and defense instead of locking 3 outs into Option B.",
+    "verdict_sub": "With Tanyao + aka 5 value already held and open shape to draw into a wide ryanmen upgrade, Option A stays Dama to cut Houou 7d/8d 4th-place risk (17.00% vs 27.64% on Option B Riichi) while keeping live ryanmen shift outs.",
     "trap_label": "B (Declare Riichi): locks a 3-live 3s kanchan at Turn 9 and gives up multi-tile ryanmen upgrades",
     "spotlights": [
       {
@@ -471,53 +472,53 @@
         "seat": "player",
         "player_tile": "0p",
         "title": "2s-4s + 8p-8p Keeps Ryanmen & Shanpon Upgrade Routes",
-        "body": "You already have Tanyao + Dora 4s + Aka 5p = 5,200 Ron / 8,000 Tsumo. Staying Dama keeps 5s (3s-6s ryanmen) and 2s/4s (8p shanpon with Dora 4s) live rather than locking a 3-live kanchan."
+        "body": "Player already have Tanyao + Dora 4s + Aka 5p = 5,200 Ron / 8,000 Tsumo. Staying Dama keeps 5s (3s-6s ryanmen) and 2s/4s (8p shanpon with Dora 4s) live rather than locking a 3-live kanchan."
       },
       {
         "pin": 2,
         "seat": "center",
-        "title": "HE_2 Shows +2,295 EV Upside From BadWait to GoodWait (T9-12)",
-        "body": "In HE_2 (T9-12), GoodWait | Mid (+3,244 EV) beats BadWait | Mid (+949 Dama / +1,501 Riichi) sharply when yaku + aka 5 give clean upgrades."
+        "title": "Dama Cuts 4th Risk (17.00% vs 27.64%) While Waiting for Upgrades",
+        "body": "Even though overall HE_2 BadWait | Mid (T9-12) Riichi averages +2,326 vs +1,873 EV in Houou 7d/8d (since Dama already includes hands that never improve), Dama lowers 4th-place finishes from 27.64% to 17.00% and keeps live shape shifts open."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player stayed Dama cutting 4m on Turn 9; Shimocha declared Riichi and won 6,200 off Dealer Kamicha on 6s.",
     "stat_preview": {
-      "headline": "Houou T9-12 Mid-Value: GoodWait Riichi +3,244 EV vs BadWait +1,501 EV",
-      "sub": "Keeping aka 5 and staying Dama preserves +1,743 to +2,295 EV ryanmen-upgrade upside"
+      "headline": "+1,873 vs +2,326 EV",
+      "note": "Houou 7d/8d BadWait | Mid (T9-12): Dama cuts 4th rate to 17.00% vs 27.64% Riichi (+1,873 vs +2,326 EV)."
     }
   },
   "chart": {
-    "slide_title": "Aka 5 & Shifting Kanchan (T9-12): Keeping Dama Value vs Locking Bad-Wait Riichi",
+    "slide_title": "Keeping BadWait | Mid (T9-12) Dama for Live Upgrades & 4th Control",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "+949 vs +1,501 EV",
-        "delta": "-552 EV (38.7% vs 33.8% win)",
+        "headline": "+1,873 vs +2,326 EV",
+        "delta": "-453 EV (37.8% vs 40.2% win)",
         "delta_good": true,
-        "sub": "Riichi n=267,294 · Dama n=474,024 (4th: 28.8% vs 16.5%)"
+        "sub": "Riichi n=271,004 · Dama n=279,907 (4th: 27.64% vs 17.00%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+998 vs +1,524 EV",
-        "delta": "-526 EV (39.5% vs 34.5% win)",
+        "headline": "+1,896 vs +2,430 EV",
+        "delta": "-534 EV (38.9% vs 40.6% win)",
         "delta_good": true,
-        "sub": "Riichi n=267,851 · Dama n=488,549 (4th: 27.5% vs 17.8%)"
+        "sub": "Riichi n=276,886 · Dama n=291,469 (4th: 26.49% vs 17.86%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+924 vs +1,684 EV",
-        "delta": "-760 non-final EV (40.4% vs 34.7% win)",
+        "headline": "+1,815 vs +2,506 EV",
+        "delta": "-691 nf EV (39.5% vs 40.6% win)",
         "delta_good": true,
-        "sub": "Riichi n=1,168,643 · Dama n=2,228,411 (non-final rounds)"
+        "sub": "Riichi n=1,205,290 · Dama n=1,314,152 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Uncontested BadWait | Mid (T9-12) vs GoodWait | Mid (T9-12) EV (pts)",
-      "x_max": 3800,
+      "title": "Uncontested BadWait | Mid (T9-12) Round EV (pts): Riichi vs. Dama",
+      "x_max": 3000,
       "x_ticks": [
         0,
         1000,
@@ -532,114 +533,91 @@
         },
         {
           "label": "Declare Riichi",
-          "color": "#F87171"
+          "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Riichi n=267,294 · Dama n=474,024)",
-          "subtitle": "Win rate 38.7% Riichi vs 33.8% Dama · 4th 28.8% vs 16.5%",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=271,004 · Dama n=279,907)",
+          "subtitle": "Win rate 37.8% Riichi vs 40.2% Dama · 4th 27.64% vs 17.00%",
           "rows": [
             {
               "label": "Dama (BadWait | Mid | T9-12)",
-              "value": 949,
-              "display": "+949",
+              "value": 1873,
+              "display": "+1,873",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "-552 EV",
+              "tag": "4th 17.00% vs 27.64%",
               "tag_color": "#34D399"
             },
             {
               "label": "Riichi (BadWait | Mid | T9-12)",
-              "value": 1501,
-              "display": "+1,501",
-              "color": "#F87171"
-            },
-            {
-              "label": "Riichi (GoodWait | Mid | T9-12)",
-              "value": 3244,
-              "display": "+3,244",
-              "color": "#34D399",
-              "bold": true,
-              "tag": "+2,295 vs Bad Dama",
-              "tag_color": "#34D399"
+              "value": 2326,
+              "display": "+2,326",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Riichi n=267,851 · Dama n=488,549)",
-          "subtitle": "Win rate 39.5% Riichi vs 34.5% Dama · 4th 27.5% vs 17.8%",
+          "title": "MahjongSoul / Throne (Riichi n=276,886 · Dama n=291,469)",
+          "subtitle": "Win rate 38.9% Riichi vs 40.6% Dama · 4th 26.49% vs 17.86%",
           "rows": [
             {
               "label": "Dama (BadWait | Mid | T9-12)",
-              "value": 998,
-              "display": "+998",
+              "value": 1896,
+              "display": "+1,896",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "-526 EV",
+              "tag": "4th 17.86% vs 26.49%",
               "tag_color": "#34D399"
             },
             {
               "label": "Riichi (BadWait | Mid | T9-12)",
-              "value": 1524,
-              "display": "+1,524",
-              "color": "#F87171"
-            },
-            {
-              "label": "Riichi (GoodWait | Mid | T9-12)",
-              "value": 3322,
-              "display": "+3,322",
-              "color": "#34D399",
-              "bold": true,
-              "tag": "+2,324 vs Bad Dama",
-              "tag_color": "#34D399"
+              "value": 2430,
+              "display": "+2,430",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Riichi n=1,168,643 · Dama n=2,228,411)",
-          "subtitle": "Win rate 40.4% Riichi vs 34.7% Dama (non-final EV)",
+          "title": "MahjongSoul / Jade (Riichi n=1,205,290 · Dama n=1,314,152)",
+          "subtitle": "Win rate 39.5% Riichi vs 40.6% Dama (non-final EV only)",
           "rows": [
             {
               "label": "Dama (BadWait | Mid | T9-12)",
-              "value": 924,
-              "display": "+924",
+              "value": 1815,
+              "display": "+1,815",
               "color": "#F59E0B",
               "bold": true,
-              "highlight": true,
-              "tag": "-760 EV",
-              "tag_color": "#34D399"
+              "highlight": true
             },
             {
               "label": "Riichi (BadWait | Mid | T9-12)",
-              "value": 1684,
-              "display": "+1,684",
-              "color": "#F87171"
-            },
-            {
-              "label": "Riichi (GoodWait | Mid | T9-12)",
-              "value": 3452,
-              "display": "+3,452",
-              "color": "#34D399",
-              "bold": true,
-              "tag": "+2,528 vs Bad Dama",
-              "tag_color": "#34D399"
+              "value": 2506,
+              "display": "+2,506",
+              "color": "#F87171",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Upgrading a 5,200 BadWait (+949 Dama EV) into a GoodWait (+3,244 Riichi EV) adds +2,295 EV when live upgrade draws remain and you hold yaku + aka 5."
+      "footnote": "Houou 7d/8d BadWait | Mid (T9-12): Riichi +2,326 EV (37.8% win, 27.64% 4th) vs Dama +1,873 EV (40.2% win, 17.00% 4th)."
     },
     "controls": "docs/new_discovery_2022_2026.json HE_2 (BadWait | Mid vs GoodWait | Mid, T9-12, 2022-2026): uncontested closed tenpai; Jade reports non-final EV.",
-    "table_rule": "When holding a 3,900-5,200 aka 5 bad wait with ryanmen or value upgrades, keep the aka 5 and stay Dama rather than locking a 3-live kanchan into Riichi.",
-    "caveat": "Once wait upgrades are gone or turns pass T9+ on a pure 1,300-2,600 bad wait, Riichi outperforms Dama.",
+    "table_rule": "With a 3,900-5,200 BadWait at T9-12 holding several live ryanmen/tanyao upgrade draws, Dama avoids locking into a weak wait and cuts Houou 7d/8d 4th-place rate (17.00% vs 27.64% Riichi).",
+    "caveat": "Overall in HE_2 BadWait | Mid (T9-12), Riichi shows higher round EV than Dama (+2,326 vs +1,873 Houou 7d/8d, +2,430 vs +1,896 Throne, +2,506 vs +1,815 nf EV Jade), and Dama already includes future upgrades. Dama counts on large 4th-rate reduction (17.00% vs 27.64%) plus specific wide upgrade shape here.",
     "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "3,900-5,200 aka 5 bad wait with ryanmen upgrades (T9-12): keep aka 5 and stay Dama for +2,295 EV upside.",
-    "metric": "+3,244 Good vs +1,501 Bad EV"
+    "rule": "3,900-5,200 BadWait (T9-12) with live ryanmen/yaku upgrades: Dama cuts 4th rate (17.00% vs 27.64%) while improving shape.",
+    "metric": "4th 17.00% vs 27.64% (Houou 7d/8d)"
   },
   "author_notes": {
     "actual_replay": {
@@ -699,6 +677,7 @@
       ]
     },
     "legacy_id": "WWYD-864",
-    "legacy_file": "q864_rd_aka5_dama_upgrade_keep_3s.json"
+    "legacy_file": "q864_rd_aka5_dama_upgrade_keep_3s.json",
+    "log_url": "https://tenhou.net/0/?log=2022010119gm-00a9-0000-1fba30e6&tw=2&ts=1"
   }
 }

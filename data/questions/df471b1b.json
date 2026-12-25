@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Betaori: Break Concealed 9m Triplet for 3 Safe Turns",
     "category": "DEFENSE · BETAORI ANKOU ORDER",
-    "finding_ref": "standard-theories.json (Betaori With Ankou) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:foldAnkoupooled|foldAnkououter",
     "stat_family": "def_betaori_ankou_order",
     "difficulty": "hard",
     "difficulty_score": 83,
@@ -18,7 +18,7 @@
     "date": "2022-01-08",
     "round_index": 3,
     "event_index": 60,
-    "log_url": "https://tenhou.net/0/?log=2022010816gm-00a9-0000-09a7467e"
+    "log_url": "https://tenhou.net/0/?log=2022010816gm-00a9-0000-09a7467e&tw=3&ts=3"
   },
   "board": {
     "header": {
@@ -447,8 +447,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 9m",
-    "verdict_sub": "Breaking concealed 9m (3 copies in hand) cuts full-hand deal-ins by −9.3 to −12.4 pp (8.47% vs 20.86% in Houou), even when it is 4–6.",
-    "trap_label": "B (5m): higher-risk choice compared with A (9m).",
+    "verdict_sub": "Breaking concealed 9m triplet (A, 3 copies in hand) cuts full-hand deal-ins by -9.3 to -12.4 pp (8.47% vs 20.86% Houou), beating single-tile cuts Option B (5m, single one-chance) and Option C (6m, half-suji via 3m).",
+    "trap_label": "B (5m, single 1C) & C (6m, half-suji via 3m): single-tile cuts (20.86%) lose to closed 9m triplet A (8.47%)",
     "spotlights": [
       {
         "pin": 1,
@@ -482,8 +482,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 9m. Cutting 5m deals into the active wait. Shimocha won by Ron off Toimen (Riichi / Pinfu, 2,000).",
     "stat_preview": {
-      "headline": "Houou Ankou vs. Single Tile: 8.47% vs. 20.86% (−12.39 pp)",
-      "sub": "n = 1,961 (equal) · Even 4–6 ankou vs 1–3 single: 12.79% vs 22.09%"
+      "headline": "8.47% vs 20.86% (−12.39 pp (Ankou))",
+      "sub": "n = 1,961 · 4–6 ankou vs 1–3 single: −9.30 pp",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -649,7 +650,7 @@
     },
     "controls": "Different suits, matched table copies, turn bands, open or closed status, and prior or post-cut shanten.",
     "table_rule": "Unlike pairs, a concealed ankou gives 3 full turns of genbutsu and cuts end-of-hand deal-ins by 9–12 pp, even on 4–6 vs 1–3 single tiles.",
-    "caveat": "Only break an ankou when folding (betaori): if pushing tenpai, keep the ankou intact.",
+    "caveat": "Only break an ankou when folding (betaori): if pushing tenpai, keep the ankou intact. 2022-2025 & 2026 caveat: full-hand betaori pair/triplet drops hold strongly (-9.3 to -15.5 pp), though small-n one-chance and middle splits in Houou/Throne can contain zero.",
     "provenance": "Source: standard-theories.json (Betaori With Ankou) · 2022–2025 · Rooms reported strictly separately."
   },
   "cheatsheet": {
@@ -835,6 +836,7 @@
       ]
     },
     "legacy_id": "WWYD-348",
-    "legacy_file": "q348_betaori_ankou_order.json"
+    "legacy_file": "q348_betaori_ankou_order.json",
+    "log_url": "https://tenhou.net/0/?log=2022010816gm-00a9-0000-09a7467e&tw=3&ts=3"
   }
 }

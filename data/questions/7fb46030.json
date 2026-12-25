@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Double One-Chance (2p) Beats Single One-Chance",
     "category": "DEFENSE · DOUBLE ONE-CHANCE",
-    "finding_ref": "standard-theories.json (Double One-Chance) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:doubleOne",
     "stat_family": "def_double_one_chance",
     "difficulty": "medium",
     "difficulty_score": 49,
@@ -18,7 +18,7 @@
     "date": "2022-01-03",
     "round_index": 6,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2022010316gm-00a9-0000-7b1a80e5"
+    "log_url": "https://tenhou.net/0/?log=2022010316gm-00a9-0000-7b1a80e5&tw=3&ts=6"
   },
   "board": {
     "header": {
@@ -499,14 +499,14 @@
   },
   "reveal": {
     "verdict_headline": "C: Discard 2p",
-    "verdict_sub": "Double one-chance 2p (3 visible of both connectors) drops ron risk to 7.22%–8.24% vs 8.85%–9.26% for single one-chance.",
-    "trap_label": "A (3p): higher-risk choice compared with C (2p).",
+    "verdict_sub": "Double one-chance 2p (C, 3 copies in hand + 3-out 4p connector) lowers deal-in risk to 7.22%-8.24% vs 8.85%-9.26% for single one-chance Option A (3p), central half-suji Option B (6m), and 3-live musuji Option D (7p).",
+    "trap_label": "A (3p, single one-chance), B (6m, half-suji + 1C), & D (7p, 3-live musuji): lose to double one-chance C (2p, 7.22%-8.24%)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 8,
-        "title": "Toimen's Riichi Board & Pond Clues",
+        "title": "Toimen's *9s Riichi & Double One-Chance 2p",
         "body": "Double one-chance 2p (3 visible of both connectors) drops ron risk to 7.22%–8.24% vs 8.85%–9.26% for single one-chance."
       },
       {
@@ -534,8 +534,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 2p. Toimen won by Tsumo (Riichi / Tsumo / Ura-dora, 8,000 Mangan).",
     "stat_preview": {
-      "headline": "Houou Double One-Chance: 7.70% vs. 9.26% (Single One-Chance)",
-      "sub": "−1.55 pp (n = 7,205 pairs) · 3-copy connectors lower ryanmen odds"
+      "headline": "7.70% vs 9.26% (−1.55 pp)",
+      "sub": "n = 7,205 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -823,6 +824,7 @@
       ]
     },
     "legacy_id": "WWYD-326",
-    "legacy_file": "q326_double_one_chance.json"
+    "legacy_file": "q326_double_one_chance.json",
+    "log_url": "https://tenhou.net/0/?log=2022010316gm-00a9-0000-7b1a80e5&tw=3&ts=6"
   }
 }

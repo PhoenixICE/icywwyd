@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "2 Kyotaku + 2 Honba (+2,600): Cut 9p to Keep Dora 6p & Declare Riichi",
     "category": "RIICHI VS DAMA · KYOTAKU & HONBA FLIP",
-    "finding_ref": "HE_2 (GoodWait | Low +2,639 EV + 2,600 Table Bonus)",
+    "finding_ref": "new_discovery:HE_2|GoodWait|Low|T9-12",
     "stat_family": "rd_kyotaku_honba_riichi_flip",
     "difficulty": "medium",
     "difficulty_score": 40,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 4,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2022010210gm-00a9-0000-03a66eb9"
+    "log_url": "https://tenhou.net/0/?log=2022010210gm-00a9-0000-03a66eb9&tw=1&ts=4",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -468,7 +469,7 @@
       "target": "player",
       "tag": "2 KYOTAKU + 2 HONBA (+2,600) · KEEP DORA 6p · 7-LIVE 3s/6s"
     },
-    "guided_hint": "Compare keeping Dora 6p vs cutting it (both wait 3s/6s), and weigh how +2,600 in table sticks and honba changes Riichi vs Dama EV.",
+    "guided_hint": "Compare keeping the Dora tile vs cutting it (both keep the exact same ryanmen wait), and weigh how +2,600 in table sticks and honba changes Riichi vs Dama EV.",
     "options": [
       {
         "id": "A",
@@ -484,7 +485,7 @@
         "action": "Dahai",
         "tile": "9p",
         "title": "Cut 9p & Stay Dama",
-        "subtitle": "2,000 + 2,600 (gives up +1,197 EV & Mangan Tsumo)",
+        "subtitle": "2,000 + 2,600 (gives up +1,315 EV & Mangan Tsumo)",
         "is_recommended": false,
         "is_trap": true
       },
@@ -501,8 +502,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 9p & Declare Riichi",
-    "verdict_sub": "Cutting 9p keeps Dora 6p (avoiding Option C loss of 1 han), and declaring Riichi on 7-live 3s/6s earns +1,197 more EV at T9-12 (+2,017 vs +820 on GoodWait | Low) than Option B while chasing the +2,600 table bonus.",
-    "trap_label": "B (Stay Dama) misses +1,197 EV and 7,800+ Mangan Tsumo; C (Cut 6p) discards Dora 6p",
+    "verdict_sub": "Cutting 9p keeps Dora 6p (avoiding Option C loss of 1 han), and declaring Riichi on 7-live 3s/6s earns +1,315 more EV at T9-12 (+2,064 vs +749 on GoodWait | Low) than Option B while chasing the +2,600 table bonus.",
+    "trap_label": "B (Stay Dama) misses +1,315 EV and 7,800+ Mangan Tsumo; C (Cut 6p) discards Dora 6p",
     "spotlights": [
       {
         "pin": 1,
@@ -514,47 +515,47 @@
       {
         "pin": 2,
         "seat": "center",
-        "title": "Option B Leaves +1,197 EV Behind With 2k + 2h on Table",
-        "body": "In HE_2 (GoodWait | Low | T9-12), Riichi beats Option B by +1,197 EV (+2,017 vs +820; +969 on Mid) while turning 2,000 Dama into 6,500-10,600+ with the 2 Riichi sticks and 2 honba."
+        "title": "Houou 7d/8d T9-12 Base +1,315 EV Plus Table Bonus",
+        "body": "In Houou 7d/8d GoodWait | Low (T9-12), Riichi earns +2,064 vs +749 EV (Throne +2,104 vs +855; Jade +2,246 vs +914 nf EV), and 1 Stick + 2 Honba (+1,600) raises payoff even further."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player declared Riichi cutting 9p on Turn 9 and drew 3s for a 4-han 20-fu Tsumo (Riichi, Tsumo, Pinfu, Dora; 1,300/2,600 = 5,200 + 600 honba + 4,000 sticks = 9,800 total).",
     "stat_preview": {
-      "headline": "Houou GoodWait | Low (T9-12): +2,017 Base EV (Riichi) vs +820 (Dama) + 2,600 Bonus",
-      "sub": "Kyotaku sticks boost win upside without raising deal-in cost across Houou, Throne, and Jade"
+      "headline": "+2,064 vs +749 EV",
+      "note": "Houou 7d/8d GoodWait | Low (T9-12): Riichi gains +1,315 EV over Dama (52.6% vs 53.5% win)."
     }
   },
   "chart": {
     "slide_title": "2+ Kyotaku / 4+ Honba Bonus: Free +2,000+ Table Bonus Lifts Riichi EV",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "+2,017 vs +820 EV",
-        "delta": "+1,197 EV (52.6% vs 53.5% win)",
+        "headline": "+2,064 vs +749 EV",
+        "delta": "+1,315 EV (52.6% vs 53.5% win)",
         "delta_good": true,
-        "sub": "Riichi n=313,880 · Dama n=191,914 (4th: 24.2% vs 11.5%)"
+        "sub": "Riichi n=444,259 · Dama n=106,090 (4th: 23.72% vs 11.96%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+2,051 vs +899 EV",
-        "delta": "+1,151 EV (53.7% vs 54.2% win)",
+        "headline": "+2,104 vs +855 EV",
+        "delta": "+1,249 EV (53.7% vs 54.2% win)",
         "delta_good": true,
-        "sub": "Riichi n=308,066 · Dama n=191,729 (4th: 23.6% vs 13.2%)"
+        "sub": "Riichi n=433,752 · Dama n=108,777 (4th: 23.04% vs 13.70%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+2,200 vs +952 EV",
-        "delta": "+1,249 non-final EV (55.4% vs 55.1% win)",
+        "headline": "+2,246 vs +914 EV",
+        "delta": "+1,332 nf EV (55.4% vs 55.0% win)",
         "delta_good": true,
-        "sub": "Riichi n=1,382,172 · Dama n=763,357 (non-final rounds)"
+        "sub": "Riichi n=1,936,296 · Dama n=441,465 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Uncontested GoodWait | Low Expected Value (pts) Before Adding 2+ Kyotaku Bonus",
+      "title": "Uncontested GoodWait | Low (T9-12) Round EV (pts): Riichi vs. Dama",
       "x_max": 3000,
       "x_ticks": [
         0,
@@ -575,73 +576,79 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Riichi n=313,880 · Dama n=191,914)",
-          "subtitle": "Win rate 52.6% Riichi vs 53.5% Dama · 4th 24.2% vs 11.5%",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=444,259 · Dama n=106,090)",
+          "subtitle": "Win rate 52.6% Riichi vs 53.5% Dama · 4th 23.72% vs 11.96%",
           "rows": [
             {
               "label": "Riichi (GoodWait | Low | T9-12)",
-              "value": 2017,
-              "display": "+2,017",
+              "value": 2064,
+              "display": "+2,064",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+1,197 EV",
+              "tag": "+1,315 EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (GoodWait | Low | T9-12)",
-              "value": 820,
-              "display": "+820",
-              "color": "#64748B"
+              "value": 749,
+              "display": "+749",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Riichi n=308,066 · Dama n=191,729)",
-          "subtitle": "Win rate 53.7% Riichi vs 54.2% Dama · 4th 23.6% vs 13.2%",
+          "title": "MahjongSoul / Throne (Riichi n=433,752 · Dama n=108,777)",
+          "subtitle": "Win rate 53.7% Riichi vs 54.2% Dama · 4th 23.04% vs 13.70%",
           "rows": [
             {
               "label": "Riichi (GoodWait | Low | T9-12)",
-              "value": 2051,
-              "display": "+2,051",
+              "value": 2104,
+              "display": "+2,104",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+1,152 EV",
+              "tag": "+1,249 EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (GoodWait | Low | T9-12)",
-              "value": 899,
-              "display": "+899",
-              "color": "#64748B"
+              "value": 855,
+              "display": "+855",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Riichi n=1,382,172 · Dama n=763,357)",
-          "subtitle": "Win rate 55.4% Riichi vs 55.1% Dama (non-final EV)",
+          "title": "MahjongSoul / Jade (Riichi n=1,936,296 · Dama n=441,465)",
+          "subtitle": "Win rate 55.4% Riichi vs 55.0% Dama (non-final EV only)",
           "rows": [
             {
               "label": "Riichi (GoodWait | Low | T9-12)",
-              "value": 2200,
-              "display": "+2,200",
+              "value": 2246,
+              "display": "+2,246",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+1,248 EV",
+              "tag": "+1,332 nf EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (GoodWait | Low | T9-12)",
-              "value": 952,
-              "display": "+952",
-              "color": "#64748B"
+              "value": 914,
+              "display": "+914",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Baseline GoodWait | Low Riichi already beats Dama by +1,422 EV; adding 2+ Kyotaku (+2,000+) raises win payoff without adding deal-in loss."
+      "footnote": "Houou 7d/8d GoodWait | Low (T9-12) Riichi beats Dama by +1,315 EV (+2,064 vs +749); table 1 Stick + 2 Honba (+1,600) adds direct win payoff."
     },
     "controls": "docs/new_discovery_2022_2026.json HE_2 (GoodWait | Low, 2022-2026) & Kyotaku/Honba EV thresholds.",
     "table_rule": "When 2+ Kyotaku (+2,000+) or 4+ Honba sit on the table, declare Riichi with a good wait: table sticks boost win payoff directly without raising deal-in loss.",
@@ -650,7 +657,7 @@
   },
   "cheatsheet": {
     "rule": "2+ Kyotaku (+2,000+) or 4+ Honba: declare Riichi on good waits (table bonus with zero extra deal-in risk).",
-    "metric": "+2,639 Base EV + 2,000+ Sticks"
+    "metric": "+2,064 vs +749 EV (T9-12) + bonus"
   },
   "author_notes": {
     "actual_replay": {
@@ -710,6 +717,7 @@
       ]
     },
     "legacy_id": "WWYD-869",
-    "legacy_file": "q869_rd_kyotaku_honba_riichi_flip_dora6p.json"
+    "legacy_file": "q869_rd_kyotaku_honba_riichi_flip_dora6p.json",
+    "log_url": "https://tenhou.net/0/?log=2022010210gm-00a9-0000-03a66eb9&tw=1&ts=4"
   }
 }

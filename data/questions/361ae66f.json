@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Chiitoi / Middle-Before-Honor Tell",
     "category": "OPENING TELL · CHIITOI",
-    "finding_ref": "Finding 6",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "chiitoitsu_row1_tell",
     "difficulty": "medium",
     "difficulty_score": 64,
@@ -18,7 +18,7 @@
     "date": "2024-01-25",
     "round_index": 5,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2024012501gm-00a9-0000-b085b79a"
+    "log_url": "https://tenhou.net/0/?log=2024012501gm-00a9-0000-b085b79a&tw=2&ts=5"
   },
   "board": {
     "header": {
@@ -463,7 +463,7 @@
       "target": "toimen",
       "tag": "INSPECT DEALER ROW 1"
     },
-    "guided_hint": "Count Dealer's Row-1 tedashi: 3s, 5m, *7p; three middle tiles across three suits with zero tedashi honors. What hand type discards middle tiles before honors?",
+    "guided_hint": "Count Dealer Row-1 tedashi across three suits with zero early honors, then compare nakasuji against a shonpai honor.",
     "options": [
       {
         "id": "A",
@@ -524,14 +524,14 @@
       {
         "pin": 2,
         "seat": "toimen",
-        "title": "Shonpai North Is a Top Tanki Target",
+        "title": "Row-1 5m Cut Flags North as Chiitoi Target",
         "body": "Shonpai honors (0 on table) are textbook Chiitoi tanki targets: rising to 4.49%–5.65% deal-in risk, often for 4,800–12,000 pts.",
         "pond_index": 1
       },
       {
         "pin": 3,
         "seat": "toimen",
-        "title": "Full Nakasuji 6s (2 Out) Beats A (North), B (9p), and D (8m)",
+        "title": "Full Nakasuji 6s (2 Out) Beats North, 9p, and 8m After 5m",
         "body": "Both 3s and 9s sit in Dealer's Row 1, eliminating every ryanmen on C (6s, 2.09%–2.68%). Under this Row-1 tell, shonpai A (North) rises to 4.49%–5.65% (9.39% honor-wait share), D (8m, suji 2/8 via T2 5m, 3 out / 1 live with dora indicator 8m) still leaves wide-open 79m dora-9m kanchan (3.74%–4.39% suji 2/8 under the tell), and 3-live B (9p) risks Chiitoi terminal tanki (3.57% terminal share vs 1.91% central).",
         "pond_index": 2,
         "extra_targets": [
@@ -552,8 +552,9 @@
     ],
     "outcome_text": "Even a 9d Player trusted the guest-wind pair instinct, cut North, and dealt into Dealer's 4,800-pt Chiitoi Ron (+5,800 to East, dropping Player to 4th). Nakasuji 6s passed.",
     "stat_preview": {
-      "headline": "Houou with Opening: 4.49% (Shonpai Honor) vs. 2.58% (Nakasuji)",
-      "sub": "+1.91 pp Houou · +3.56 pp (2.70×) Jade · 4.93× Chiitoi lift"
+      "headline": "2.58% vs 4.49% (+1.91 pp vs Shonpai Honor)",
+      "sub": "n = 2,982 · Chiitoi: 20.38% vs 4.13% (4.9×)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -734,6 +735,52 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-04",
-    "legacy_file": "q04_chiitoitsu_opening.json"
+    "legacy_file": "q04_chiitoitsu_opening.json",
+    "log_url": "https://tenhou.net/0/?log=2024012501gm-00a9-0000-b085b79a&tw=2&ts=5",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "N",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        5800,
+        0,
+        -4800,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 0,
+          "winner_wind": "E",
+          "winner_role": "toimen",
+          "target_seat": 2,
+          "target_wind": "W",
+          "target_role": "player",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "N",
+          "winning_turn": 10,
+          "winning_shape": "Chiitoitsu",
+          "han": 3,
+          "fu": 25,
+          "base_hand_points": 4800,
+          "actual_payment_received": 5800,
+          "deal_in_payment": 4800,
+          "yaku_names": [
+            "riichi",
+            "chiitoitsu"
+          ],
+          "ura_indicators": [
+            "7s"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "D(S2:N)",
+        "Hora(S0<-S2:N)"
+      ]
+    }
   }
 }

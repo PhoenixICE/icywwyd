@@ -4,7 +4,7 @@
   "meta": {
     "title": "Isolated 9s Beats Guest Wind West (+7 Ukeire, +50.89 pp)",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories (Isolated Tiles)",
+    "finding_ref": "standard-theories:eff12",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_isolated_tile_ukeire",
     "difficulty": "easy"
@@ -16,7 +16,7 @@
     "date": "2022-01-01",
     "round_index": 1,
     "event_index": 36,
-    "log_url": "https://tenhou.net/0/?log=2022010112gm-00a9-0000-ae022aee"
+    "log_url": "https://tenhou.net/0/?log=2022010112gm-00a9-0000-ae022aee&tw=0&ts=1"
   },
   "board": {
     "header": {
@@ -340,7 +340,7 @@
       "target": "player",
       "tag": "ISOLATED TERMINAL VS GUEST WIND"
     },
-    "guided_hint": "Count sequence and pair draws for isolated 9s vs a lone guest wind.",
+    "guided_hint": "Compare how many clean sequence and pair draws each isolated candidate can build from here.",
     "options": [
       {
         "id": "A",
@@ -365,7 +365,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut guest wind West (43 ukeire)",
-    "verdict_sub": "Although West is dora, keeping a lone guest wind only waits on the 3 remaining West tiles, whereas 9s keeps 7s, 8s, and 9s for 43 ukeire vs 36. In Standard Theories, isolated 1/9 beats guest wind by +50.89 pp across 2.26M Houou hands.",
+    "verdict_sub": "Although West is dora (so cutting West gives up 1 dora for +7 ukeire), keeping a lone guest wind only waits on 3 remaining West tiles, whereas 9s keeps 7s, 8s, and 9s for 43 ukeire vs 36. In Standard Theories, isolated 1/9 beats guest wind by +50.89 pp across 2.26M Houou hands (the real Houou player cut 9s in 1st place at 37,000 pts, keeping Dora West over speed).",
     "trap_label": "Option B holds a single dora guest wind at -7 ukeire cost",
     "spotlights": [
       {
@@ -384,7 +384,7 @@
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player discarded 9s (tsumogiri). Toimen (West) won by Ron on 8m from Kamicha (North) (1 han / 30 fu, 1,000 pts [Chun]).",
+    "outcome_text": "In the real game, Player discarded 9s (tsumogiri, keeping Dora West while leading in 1st place). Toimen (West) won by Ron on 8m from Kamicha (North) (1 han / 30 fu, 1,000 pts [Chun]).",
     "stat_preview": {
       "headline": "52.02% vs 1.12% (+50.89 pp Houou)",
       "sub": "Standard Theories (n=2,259,430)"
@@ -511,7 +511,7 @@
     },
     "controls": "2022-2025 comparison of isolated 1/9 terminal tiles against isolated guest winds (neither seat nor round wind).",
     "table_rule": "Discard an isolated guest wind before an isolated 1/9 terminal for speed.",
-    "caveat": "Only keep a guest wind over 1/9 when folding against an active threat or keeping a safe pair.",
+    "caveat": "Only keep a guest wind over 1/9 when folding against an active threat or keeping a safe pair. Note: Standard Theories isolated 1/9 vs wind measures overall isolated 1/9 vs guest-wind frequency (52.02% vs 1.12%) and does not separate cases where the guest wind is Dora (here West is Dora, dropping dora from 1 to 0, though 9s keeps +7 ukeire).",
     "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
@@ -699,6 +699,7 @@
       ]
     },
     "legacy_id": "WWYD-433",
-    "legacy_file": "q433_isolated_9s_over_guest_west_43uk.json"
+    "legacy_file": "q433_isolated_9s_over_guest_west_43uk.json",
+    "log_url": "https://tenhou.net/0/?log=2022010112gm-00a9-0000-ae022aee&tw=0&ts=1"
   }
 }

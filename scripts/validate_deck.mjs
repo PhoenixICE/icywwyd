@@ -27,6 +27,173 @@ const CYTODEV_CANDIDATES = [
   path.resolve(__dirname, '..', '..', '..', 'tools', 'WwydHandAudit', 'bin', 'Release', 'net11.0', 'WwydHandAudit.exe'),
 ];
 const CYTODEV_AUDIT_EXE = CYTODEV_CANDIDATES.find((p) => fs.existsSync(p)) || CYTODEV_CANDIDATES[0];
+const FINDING_REF_RE = /^(?:standard-theories|replay-census|new_discovery|sideways_ukeire|furiten_riichi_dama|mahjong_theories|discovery_full):[A-Za-z0-9_.|/-]+$/;
+
+function loadUpstreamSources(requireSources = false) {
+  const specs = [
+    ['std', 'tools/BuildHtmlReport/standard-theories.json'],
+    ['census', 'tools/BuildHtmlReport/replay-census.json'],
+    ['newDisc', 'docs/new_discovery_2022_2026.json'],
+    ['sideways', 'docs/sideways_ukeire_2022_2026.json'],
+    ['furiten', 'docs/furiten_riichi_dama_2022_2026.json'],
+    ['refStats', 'wwyd_questions/reference_stats.json'],
+  ];
+  const out = { errors: [], hasDiscoveryFull: false, hasMahjongTheories: false };
+  for (const [key, rel] of specs) {
+    const abs = path.join(ROOT, rel);
+    if (fs.existsSync(abs)) {
+      try {
+        out[key] = JSON.parse(fs.readFileSync(abs, 'utf8'));
+      } catch (e) {
+        out.errors.push(`[upstream] Failed to parse ${rel}: ${e.message}`);
+        out[key] = null;
+      }
+    } else {
+      out[key] = null;
+      if (requireSources) {
+        out.errors.push(`[upstream] Missing required upstream source JSON: ${rel}`);
+      }
+    }
+  }
+  out.hasDiscoveryFull = fs.existsSync(path.join(ROOT, 'docs', 'discovery_full_2024_2026.txt'));
+  if (!out.hasDiscoveryFull && requireSources) {
+    out.errors.push('[upstream] Missing required upstream source doc: docs/discovery_full_2024_2026.txt');
+  }
+  out.hasMahjongTheories = fs.existsSync(path.join(ROOT, 'docs', 'mahjong_theories_report.md'));
+  if (!out.hasMahjongTheories && requireSources) {
+    out.errors.push('[upstream] Missing required upstream source doc: docs/mahjong_theories_report.md');
+  }
+
+  // Precompute fast finding_ref lookup structures
+  if (out.newDisc) {
+    const ndKeys = new Set(['CORE_FIRST', 'interrupted_chi_study']);
+    const nd = out.newDisc;
+    for (const r of nd.r1_discard_theories || []) if (r?.id) ndKeys.add(r.id);
+    const r1bKeys = Object.keys(nd.r1_wait_reading_tells?.rooms?.Houou?.tedashi_vs_tsumogiri || {});
+    ndKeys.add('R1B');
+    ndKeys.add('R1B_tedashi_vs_tsumogiri');
+    ndKeys.add('R1B_wait_reading_tells');
+    for (const k of r1bKeys) ndKeys.add(`R1B_${k}`);
+    const r2Keys = Object.keys(nd.r2_playstyles?.rooms?.Houou || {});
+    ndKeys.add('R2');
+    for (const k of r2Keys) ndKeys.add(`R2_${k}`);
+    for (const p of nd.r3_push_fold_and_houou?.push_fold || []) if (p?.id) ndKeys.add(p.id);
+    for (const h of nd.r3_push_fold_and_houou?.houou_comparisons || []) if (h?.id) ndKeys.add(h.id);
+    for (const ck of nd.r3_push_fold_and_houou?.cohort_keys || []) ndKeys.add(ck);
+    for (const k of Object.keys(nd.r3_push_fold_and_houou?.pf_hypotheses || {})) ndKeys.add(k);
+    for (const k of Object.keys(nd.r3_push_fold_and_houou?.houou_edge_contrasts || {})) ndKeys.add(k);
+    const addRowKey = (rowKey) => {
+      if (!rowKey || typeof rowKey !== 'string') return;
+      const addWithActionTrim = (rk) => {
+        ndKeys.add(rk);
+        const lastBar = rk.lastIndexOf('|');
+        if (lastBar > 0) ndKeys.add(rk.slice(0, lastBar));
+      };
+      addWithActionTrim(rowKey);
+      const bar = rowKey.indexOf('|');
+      if (bar > 0) addWithActionTrim(rowKey.slice(bar + 1));
+    };
+    for (const row of nd.r3_push_fold_and_houou?.push_fold_core_matrix || []) addRowKey(row?.key);
+    for (const arr of Object.values(nd.r3_push_fold_and_houou?.pf_hypotheses || {})) {
+      if (Array.isArray(arr)) for (const row of arr) addRowKey(row?.key);
+    }
+    for (const arr of Object.values(nd.r3_push_fold_and_houou?.houou_edge_contrasts || {})) {
+      if (Array.isArray(arr)) for (const row of arr) addRowKey(row?.key);
+    }
+    out.ndKeys = ndKeys;
+  }
+  if (out.sideways?.rooms?.houou_8d_10d) {
+    const swKeys = new Set(Object.keys(out.sideways.rooms.houou_8d_10d));
+    for (const bg of Object.keys(out.sideways.rooms.houou_8d_10d.by_group || {})) {
+      swKeys.add(bg);
+      swKeys.add(`by_group/${bg}`);
+    }
+    out.swKeys = swKeys;
+  }
+  return out;
+}
+
+function resolveObjPath(root, pathStr) {
+  let cur = root;
+  for (const seg of pathStr.split('/')) {
+    if (!cur || typeof cur !== 'object' || !(seg in cur)) return undefined;
+    cur = cur[seg];
+  }
+  return cur;
+}
+
+function validateFindingRefAgainstUpstream(findingRef, upstream) {
+  const colon = findingRef.indexOf(':');
+  if (colon <= 0) return null;
+  const ns = findingRef.slice(0, colon);
+  const rest = findingRef.slice(colon + 1);
+  const parts = rest.split('|');
+
+  if (ns === 'standard-theories') {
+    if (!upstream?.std) return null;
+    for (const p of parts) {
+      const ok = Boolean(
+        upstream.std.bank?.[p]
+        || upstream.std.annex?.[p]
+        || upstream.std.categories?.[p]
+        || (p.includes('/') && resolveObjPath(upstream.std, p) !== undefined)
+      );
+      if (!ok) return `standard-theories key "${p}" not found in standard-theories.json (bank/annex/categories)`;
+    }
+    return null;
+  }
+  if (ns === 'replay-census') {
+    if (!upstream?.census) return null;
+    for (const p of parts) {
+      const ok = (p in upstream.census) || (p.includes('/') && resolveObjPath(upstream.census, p) !== undefined);
+      if (!ok) return `replay-census key "${p}" not found in replay-census.json`;
+    }
+    return null;
+  }
+  if (ns === 'new_discovery') {
+    if (!upstream?.newDisc || !upstream?.ndKeys) return null;
+    if (upstream.ndKeys.has(rest)) return null;
+    if (rest.includes('/') && resolveObjPath(upstream.newDisc, rest) !== undefined) return null;
+    if (parts.length > 1 && parts.every((p) => upstream.ndKeys.has(p))) return null;
+    return `new_discovery key "${rest}" not found in new_discovery_2022_2026.json`;
+  }
+  if (ns === 'sideways_ukeire') {
+    if (!upstream?.sideways) return null;
+    for (const p of parts) {
+      const ok = upstream.swKeys?.has(p)
+        || (p.includes('/') && resolveObjPath(upstream.sideways.rooms?.houou_8d_10d, p) !== undefined);
+      if (!ok) return `sideways_ukeire key "${p}" not found in sideways_ukeire_2022_2026.json`;
+    }
+    return null;
+  }
+  if (ns === 'furiten_riichi_dama') {
+    if (!upstream?.furiten?.rooms?.Houou) return null;
+    for (const p of parts) {
+      const ok = resolveObjPath(upstream.furiten.rooms.Houou, p) !== undefined;
+      if (!ok) return `furiten_riichi_dama path "${p}" not found in furiten_riichi_dama_2022_2026.json (rooms.Houou)`;
+    }
+    return null;
+  }
+  if (ns === 'discovery_full') {
+    if (!upstream?.hasDiscoveryFull) return null;
+    for (const p of parts) {
+      if (!/^(?:[1-9]|1[0-2]|sec(?:[1-9]|1[0-2])|C1b?|C[2-4])$/.test(p)) {
+        return `discovery_full section "${p}" must be 1..12 or C1..C4 (incl. C1b) in discovery_full_2024_2026.txt`;
+      }
+    }
+    return null;
+  }
+  if (ns === 'mahjong_theories') {
+    if (!upstream?.hasMahjongTheories) return null;
+    for (const p of parts) {
+      if (!/^(?:sec)?(?:1|2|2b|2c|3|4|5|5b|6)$/i.test(p)) {
+        return `mahjong_theories section "${p}" must be a valid section (sec1..sec6, sec2b, sec2c, sec5b) in mahjong_theories_report.md`;
+      }
+    }
+    return null;
+  }
+  return null;
+}
 
 function resolveQuestionFile(deckDir, relFile) {
   const direct = path.resolve(deckDir, relFile);
@@ -254,11 +421,183 @@ function calcShanten(concealedRaw, openMeldCount) {
   );
 }
 
-export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
+const ORPHAN_SET_CODES = new Set(['1m', '9m', '1p', '9p', '1s', '9s', 'E', 'S', 'W', 'N', 'P', 'F', 'C']);
+
+function hasRonYaku(concealedRaw, melds, winTile, roundWind, seatWind) {
+  const winIdx = CODE_TO_IDX.get(BASE_TILE(winTile));
+  if (winIdx === undefined) return false;
+  const c14 = new Int32Array(34);
+  for (const t of concealedRaw || []) {
+    const ci = CODE_TO_IDX.get(BASE_TILE(t));
+    if (ci === undefined) return false;
+    c14[ci]++;
+  }
+  if (c14[winIdx] >= 4) return false;
+  c14[winIdx]++;
+
+  const openGroups = [];
+  const all14 = Int32Array.from(c14);
+  let isClosed = true;
+  for (const m of melds || []) {
+    const mt = m.type || '';
+    const open = mt !== 'Ankan' && mt !== 'ClosedKan';
+    if (open) isClosed = false;
+    const idxs = (m.tiles || []).map((t) => CODE_TO_IDX.get(BASE_TILE(t))).filter((i) => i !== undefined);
+    for (const i of idxs) all14[i]++;
+    if (idxs.length >= 3) {
+      const sorted = [...idxs].sort((a, b) => a - b);
+      if (mt === 'Chi') {
+        openGroups.push({ kind: 'seq', baseIdx: sorted[0], open: true });
+      } else if (/kan/i.test(mt)) {
+        openGroups.push({ kind: 'kan', baseIdx: sorted[0], open });
+      } else {
+        openGroups.push({ kind: 'tri', baseIdx: sorted[0], open });
+      }
+    }
+  }
+
+  if ((melds || []).length === 0) {
+    let pairs = 0;
+    for (let i = 0; i < 34; i++) if (c14[i] === 2) pairs++;
+    if (pairs === 7) return true; // Chiitoitsu
+    let kokUni = 0;
+    let kokSum = 0;
+    for (const oi of ORPHAN_IDX) {
+      if (c14[oi] >= 1) kokUni++;
+      kokSum += c14[oi];
+    }
+    if (kokUni === 13 && kokSum === 14) return true; // Kokushi Musou
+  }
+
+  const windMap = { E: 27, S: 28, W: 29, N: 30 };
+  const rwIdx = windMap[roundWind] ?? 27;
+  const swIdx = windMap[seatWind] ?? 27;
+  const isTermOrHonorIdx = (i) => i >= 27 || i % 9 === 0 || i % 9 === 8;
+
+  let isTanyaoAll = true;
+  let numSuitsMask = 0;
+  let hasHonorsAll = false;
+  for (let i = 0; i < 34; i++) {
+    if (all14[i] <= 0) continue;
+    if (isTermOrHonorIdx(i)) isTanyaoAll = false;
+    if (i < 27) numSuitsMask |= (1 << Math.floor(i / 9));
+    else hasHonorsAll = true;
+  }
+  const singleSuitOrAllHonor = numSuitsMask === 0 || numSuitsMask === 1 || numSuitsMask === 2 || numSuitsMask === 4;
+
+  const evalDecomp = (cGroups, pairIdx) => {
+    if (isTanyaoAll) return true;
+    if (singleSuitOrAllHonor) return true; // Honitsu / Chinitsu / Tsuuiisou
+    const groups = [...cGroups, ...openGroups];
+    if (groups.length !== 4) return false;
+
+    for (const g of groups) {
+      if ((g.kind === 'tri' || g.kind === 'kan') && (g.baseIdx >= 31 || g.baseIdx === rwIdx || g.baseIdx === swIdx)) {
+        return true; // Yakuhai
+      }
+    }
+    if (groups.every((g) => g.kind !== 'seq')) return true; // Toitoi
+    if (groups.filter((g) => g.kind === 'kan').length >= 3) return true; // Sankantsu
+
+    let dragonTris = 0;
+    for (const d of [31, 32, 33]) {
+      if (groups.some((g) => (g.kind === 'tri' || g.kind === 'kan') && g.baseIdx === d)) dragonTris++;
+    }
+    if (dragonTris >= 3 || (dragonTris === 2 && pairIdx >= 31)) return true; // Shousangen / Daisangen
+
+    let windTris = 0;
+    for (const w of [27, 28, 29, 30]) {
+      if (groups.some((g) => (g.kind === 'tri' || g.kind === 'kan') && g.baseIdx === w)) windTris++;
+    }
+    if (windTris >= 4 || (windTris === 3 && pairIdx >= 27 && pairIdx <= 30)) return true; // Suushii
+
+    const seqs = groups.filter((g) => g.kind === 'seq');
+    if (isClosed) {
+      // Pinfu
+      if (seqs.length === 4 && pairIdx < 31 && pairIdx !== rwIdx && pairIdx !== swIdx) {
+        const pinfuWait = cGroups.some((g) =>
+          g.kind === 'seq' && ((winIdx === g.baseIdx && g.baseIdx % 9 <= 5) || (winIdx === g.baseIdx + 2 && g.baseIdx % 9 >= 1))
+        );
+        if (pinfuWait) return true;
+      }
+      // Iipeikou / Ryanpeikou
+      const seqCounts = new Map();
+      for (const s of cGroups) {
+        if (s.kind === 'seq') seqCounts.set(s.baseIdx, (seqCounts.get(s.baseIdx) || 0) + 1);
+      }
+      for (const cnt of seqCounts.values()) if (cnt >= 2) return true;
+    }
+
+    // Sanshoku Doujun
+    for (let r = 0; r <= 6; r++) {
+      if ([0, 9, 18].every((off) => seqs.some((s) => s.baseIdx === off + r))) return true;
+    }
+    // Sanshoku Doukou
+    for (let r = 0; r <= 8; r++) {
+      if ([0, 9, 18].every((off) => groups.some((g) => g.kind !== 'seq' && g.baseIdx === off + r))) return true;
+    }
+    // Ittsu
+    for (const off of [0, 9, 18]) {
+      if ([0, 3, 6].every((r) => seqs.some((s) => s.baseIdx === off + r))) return true;
+    }
+    // Chanta / Junchan
+    if (isTermOrHonorIdx(pairIdx) && groups.every((g) => (g.kind === 'seq' ? (g.baseIdx % 9 === 0 || g.baseIdx % 9 === 6) : isTermOrHonorIdx(g.baseIdx)))) {
+      return true;
+    }
+    // Sanankou
+    const concealedTris = cGroups.filter((g) => !g.open && (g.kind === 'tri' || g.kind === 'kan'));
+    const winFitsPairOrSeq = pairIdx === winIdx || cGroups.some((g) => g.kind === 'seq' && winIdx >= g.baseIdx && winIdx <= g.baseIdx + 2);
+    const ankouCount = winFitsPairOrSeq
+      ? concealedTris.length
+      : concealedTris.length - (concealedTris.some((g) => g.baseIdx === winIdx) ? 1 : 0);
+    if (ankouCount >= 3) return true;
+
+    void hasHonorsAll;
+    return false;
+  };
+
+  const cGroups = [];
+  const tryMelds = (c, idx, pairIdx) => {
+    while (idx < 34 && c[idx] === 0) idx++;
+    if (idx === 34) return evalDecomp(cGroups, pairIdx);
+    if (c[idx] >= 3) {
+      c[idx] -= 3;
+      cGroups.push({ kind: 'tri', baseIdx: idx, open: false });
+      const ok = tryMelds(c, idx, pairIdx);
+      cGroups.pop();
+      c[idx] += 3;
+      if (ok) return true;
+    }
+    if (idx < 27 && idx % 9 <= 6 && c[idx + 1] > 0 && c[idx + 2] > 0) {
+      c[idx]--; c[idx + 1]--; c[idx + 2]--;
+      cGroups.push({ kind: 'seq', baseIdx: idx, open: false });
+      const ok = tryMelds(c, idx, pairIdx);
+      cGroups.pop();
+      c[idx]++; c[idx + 1]++; c[idx + 2]++;
+      if (ok) return true;
+    }
+    return false;
+  };
+
+  for (let p = 0; p < 34; p++) {
+    if (c14[p] < 2) continue;
+    c14[p] -= 2;
+    const ok = tryMelds(c14, 0, p);
+    c14[p] += 2;
+    if (ok) return true;
+  }
+  return false;
+}
+
+export function validateQuestion(q, fileLabel = q?.id || 'unknown', options = {}) {
   const errors = [];
   const warnings = [];
   const err = (msg) => errors.push(`[${fileLabel}] ${msg}`);
   const warn = (msg) => warnings.push(`[${fileLabel}] ${msg}`);
+  const upstream = options?._upstream || loadUpstreamSources(Boolean(options?.requireSources));
+  if (!options?._upstream && upstream.errors.length > 0) {
+    for (const ue of upstream.errors) errors.push(`[${fileLabel}] ${ue}`);
+  }
 
   // Hard em-dash ban across the entire question JSON (zero U+2014 allowed anywhere, checked before early returns)
   const allQuestionStrings = collectStrings(q).join('\n');
@@ -302,11 +641,50 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
   if (q.meta.difficulty_reason !== undefined && typeof q.meta.difficulty_reason !== 'string') {
     err('meta.difficulty_reason must be a string when provided');
   }
+  if (typeof q.meta.finding_ref !== 'string' || !FINDING_REF_RE.test(q.meta.finding_ref)) {
+    err(`meta.finding_ref must match canonical format ${FINDING_REF_RE}, got ${JSON.stringify(q.meta.finding_ref)}`);
+  } else {
+    const refErr = validateFindingRefAgainstUpstream(q.meta.finding_ref, upstream);
+    if (refErr) err(`Invalid meta.finding_ref "${q.meta.finding_ref}": ${refErr}`);
+  }
+  const baseHex = path.basename(String(fileLabel || ''), '.json');
+  if (/^[0-9a-f]{8}$/i.test(baseHex) && q.id !== baseHex) {
+    err(`q.id ("${q.id}") must match <8-hex>.json filename ("${baseHex}")`);
+  }
+  const actualRep = q.author_notes?.actual_replay;
+  const padVal = actualRep?.player_actual_decision;
+  const padOk = typeof padVal === 'string'
+    ? padVal.trim().length > 0
+    : Boolean(padVal && typeof padVal === 'object' && !Array.isArray(padVal) && typeof padVal.action === 'string' && padVal.action.trim().length > 0);
+  if (!actualRep || typeof actualRep !== 'object' || Array.isArray(actualRep) || !padOk) {
+    err('author_notes.actual_replay must be a non-null object with non-empty player_actual_decision');
+  }
   if (resolveQuestionSection(q) === 'Push/Fold Judgement') {
     const cat = String(q.meta?.category || '');
     if (/^DEFENSE\b/i.test(cat) && !/PUSH|OFFENSE|OPEN|KEEP|TENPAI|1-SHANTEN/i.test(cat)) {
       err(`Push/Fold Judgement question must not have pure-defense meta.category "${cat}" (include PUSH / 1-SHANTEN / TENPAI)`);
     }
+  }
+
+  // P5 source.log_url, author_notes.log_url, and speaker_notes null-safety invariants
+  if (q.source?.platform === 'Tenhou') {
+    const expLogUrl = `https://tenhou.net/0/?log=${q.source.game_id}&tw=${q.board?.header?.player_seat}&ts=${q.source.round_index}`;
+    if (q.source.log_url !== expLogUrl) {
+      err(`Tenhou source.log_url must equal "${expLogUrl}", got ${JSON.stringify(q.source.log_url)}`);
+    }
+    if (!q.author_notes || q.author_notes.log_url !== q.source.log_url) {
+      err(`Tenhou author_notes.log_url must equal source.log_url (${JSON.stringify(q.source.log_url)}), got ${JSON.stringify(q.author_notes?.log_url)}`);
+    }
+  } else if (q.source?.platform === 'MahjongSoul') {
+    if (q.source.log_url !== null) {
+      err(`MahjongSoul source.log_url must be null, got ${JSON.stringify(q.source.log_url)}`);
+    }
+    if (!q.author_notes || q.author_notes.log_url !== null) {
+      err(`MahjongSoul author_notes.log_url must be null, got ${JSON.stringify(q.author_notes?.log_url)}`);
+    }
+  }
+  if (typeof q.reveal?.speaker_notes === 'string' && /\|\s*null\s*\|/i.test(q.reveal.speaker_notes)) {
+    err('reveal.speaker_notes must not contain literal "| null |"');
   }
 
   // Board header & 4 seats
@@ -402,6 +780,23 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
       // Uncalled discards are physically in the pond; called discards are already counted in caller's meld
       if (p.called_by === null || p.called_by === undefined) {
         countPhysical(p.tile, `seat ${s.seat} pond turn ${p.turn}`);
+      }
+    }
+    const riichiPondTiles = (s.pond || []).filter((p) => p.is_riichi_tile === true);
+    if (riichiPondTiles.length > 1) {
+      err(`Seat ${s.seat} (${s.role}) pond has ${riichiPondTiles.length} tiles with is_riichi_tile: true (at most 1 allowed)`);
+    }
+    if (s.riichi?.declared === true) {
+      if (riichiPondTiles.length !== 1) {
+        err(`Seat ${s.seat} (${s.role}) has riichi.declared=true, but pond has ${riichiPondTiles.length} is_riichi_tile: true tile(s)`);
+      } else {
+        const rp = riichiPondTiles[0];
+        if (s.riichi.declaration_tile && rp.tile !== s.riichi.declaration_tile) {
+          err(`Seat ${s.seat} (${s.role}) pond is_riichi_tile "${rp.tile}" does not match riichi.declaration_tile "${s.riichi.declaration_tile}"`);
+        }
+        if (Number.isInteger(s.riichi.turn) && Number.isInteger(rp.turn) && rp.turn !== s.riichi.turn) {
+          err(`Seat ${s.seat} (${s.role}) pond is_riichi_tile turn ${rp.turn} does not match riichi.turn ${s.riichi.turn}`);
+        }
       }
     }
     // Note: Kan adds a 4th tile inside meld.tiles already counted above; kanCount tracked for sanity
@@ -896,9 +1291,53 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
           }
           return false;
         };
+        const isSanshokuWin = (c) => {
+          const tryM = (a, i, seqs, tris) => {
+            while (i < 34 && a[i] === 0) i++;
+            if (i === 34) {
+              for (let r = 0; r <= 6; r++) if (seqs.has(r) && seqs.has(9 + r) && seqs.has(18 + r)) return true;
+              for (let r = 0; r <= 8; r++) if (tris.has(r) && tris.has(9 + r) && tris.has(18 + r)) return true;
+              return false;
+            }
+            if (a[i] >= 3) {
+              a[i] -= 3; const had = tris.has(i); tris.add(i);
+              const ok = tryM(a, i, seqs, tris);
+              if (!had) tris.delete(i); a[i] += 3;
+              if (ok) return true;
+            }
+            if (i < 27 && i % 9 <= 6 && a[i + 1] > 0 && a[i + 2] > 0) {
+              a[i]--; a[i + 1]--; a[i + 2]--; const had = seqs.has(i); seqs.add(i);
+              const ok = tryM(a, i, seqs, tris);
+              if (!had) seqs.delete(i); a[i]++; a[i + 1]++; a[i + 2]++;
+              if (ok) return true;
+            }
+            return false;
+          };
+          for (let p = 0; p < 34; p++) {
+            if (c[p] < 2) continue;
+            c[p] -= 2;
+            const ok = tryM(c, 0, new Set(), new Set());
+            c[p] += 2;
+            if (ok) return true;
+          }
+          return false;
+        };
+        const isTanyaoWin = (c) => {
+          for (let i = 0; i < 34; i++) {
+            if (c[i] > 0 && (i >= 27 || i % 9 === 0 || i % 9 === 8)) return false;
+          }
+          return true;
+        };
+        const hasYakuhaiWin = (c) => {
+          for (const yi of [31, 32, 33, rwIdx, swIdx]) {
+            if (c[yi] >= 3) return true;
+          }
+          return false;
+        };
         const doraBaseSetQ = new Set((bh.dora_tiles || []).map(BASE_TILE));
         const eval1shTrade = (cutTile) => {
-          const ci = CODE_TO_IDX.get(BASE_TILE(cutTile));
+          const cutBt = BASE_TILE(cutTile);
+          const ci = CODE_TO_IDX.get(cutBt);
           const c = Int32Array.from(hand34);
           c[ci]--;
           let isolated = hand34[ci] === 1;
@@ -916,17 +1355,18 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
             if (AKA_KEY(t)) doraCnt++;
             for (const dt of bh.dora_tiles || []) if (BASE_TILE(t) === BASE_TILE(dt)) doraCnt++;
           }
-          const isDora = Boolean(AKA_KEY(cutTile) || doraBaseSetQ.has(BASE_TILE(cutTile)));
-          let uk = 0, multiUk = 0, goodLiveUk = 0, pinfuUk = 0;
+          const isDora = Boolean(AKA_KEY(cutTile) || doraBaseSetQ.has(cutBt));
+          const isGuestWind = ci >= 27 && ci <= 30 && ci !== rwIdx && ci !== swIdx;
+          let uk = 0, multiUk = 0, goodLiveUk = 0, pinfuUk = 0, sanshokuUk = 0, tanyaoUk = 0, yakuhaiUk = 0;
           for (let i = 0; i < 34; i++) {
             const rem = 4 - vis34[i];
             if (rem <= 0) continue;
             c[i]++;
-            let bestW = 0, bestLive = 0, hasPinfu = false;
+            let bestW = 0, bestLive = 0, hasPinfu = false, hasSan = false, hasTan = false, hasYak = false;
             for (let d = 0; d < 34; d++) {
               if (c[d] <= 0) continue;
               c[d]--;
-              let ws = 0, liveW = 0, pf = false;
+              let ws = 0, liveW = 0, pf = false, san = false, tan = false, yak = false;
               for (let w = 0; w < 34; w++) {
                 if (c[w] >= 4) continue;
                 c[w]++;
@@ -934,12 +1374,15 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
                   ws++;
                   liveW += Math.max(0, 4 - vis34[w] - (w === i ? 1 : 0));
                   if (!pf && isPinfuWin(c, w)) pf = true;
+                  if (!san && isSanshokuWin(c)) san = true;
+                  if (!tan && isTanyaoWin(c)) tan = true;
+                  if (!yak && hasYakuhaiWin(c)) yak = true;
                 }
                 c[w]--;
               }
               c[d]++;
               if (ws > bestW || (ws === bestW && liveW > bestLive)) {
-                bestW = ws; bestLive = liveW; hasPinfu = pf;
+                bestW = ws; bestLive = liveW; hasPinfu = pf; hasSan = san; hasTan = tan; hasYak = yak;
               }
             }
             if (bestW > 0) {
@@ -947,10 +1390,13 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
               if (bestW >= 2) multiUk += rem;
               if (bestLive >= 5) goodLiveUk += rem;
               if (hasPinfu) pinfuUk += rem;
+              if (hasSan) sanshokuUk += rem;
+              if (hasTan) tanyaoUk += rem;
+              if (hasYak) yakuhaiUk += rem;
             }
             c[i]--;
           }
-          return { tile: cutTile, uk, multiUk, goodLiveUk, pinfuUk, doraCnt, isolated, isDora };
+          return { tile: cutTile, uk, multiUk, goodLiveUk, pinfuUk, sanshokuUk, tanyaoUk, yakuhaiUk, doraCnt, isolated, isDora, isGuestWind };
         };
 
         const rT = eval1shTrade(recOpt.tile);
@@ -971,6 +1417,32 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
         }
         if (fam.startsWith('su_pinfu_') && rT.pinfuUk === 0) {
           err(`Check (q) Pinfu family "${fam}" recommended cut ${rT.tile} has 0 Pinfu draws`);
+        }
+        const optExactTiles = new Set((qSec.options || []).map((o) => o.tile));
+        for (const uCut of new Set(pHandForSh)) {
+          if (optExactTiles.has(uCut)) continue;
+          const uT = eval1shTrade(uCut);
+          if (uT.uk === 0) continue;
+          const keepsOrBeats = uT.uk >= rT.uk
+            && uT.multiUk >= rT.multiUk
+            && uT.goodLiveUk >= rT.goodLiveUk
+            && uT.doraCnt >= rT.doraCnt
+            && uT.pinfuUk >= rT.pinfuUk
+            && uT.sanshokuUk >= rT.sanshokuUk
+            && uT.tanyaoUk >= rT.tanyaoUk
+            && uT.yakuhaiUk >= rT.yakuhaiUk;
+          const strictlyBetter = uT.uk > rT.uk
+            || uT.multiUk > rT.multiUk
+            || uT.goodLiveUk > rT.goodLiveUk
+            || uT.doraCnt > rT.doraCnt
+            || uT.pinfuUk > rT.pinfuUk
+            || uT.sanshokuUk > rT.sanshokuUk
+            || uT.tanyaoUk > rT.tanyaoUk
+            || (uT.isGuestWind && !rT.isGuestWind && !uT.isDora);
+          if (keepsOrBeats && strictlyBetter) {
+            err(`Check (q) Unlisted Dominator in Ukeire Sacrifices: unlisted cut ${uCut} (uk=${uT.uk}, multi=${uT.multiUk}, dora=${uT.doraCnt}, san=${uT.sanshokuUk}, tan=${uT.tanyaoUk}) dominates/ties recommended ${recOpt.tile} (uk=${rT.uk}, multi=${rT.multiUk}, dora=${rT.doraCnt}, san=${rT.sanshokuUk}, tan=${rT.tanyaoUk})`);
+            break;
+          }
         }
       }
     }
@@ -1395,6 +1867,68 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
     }
     const unlistedHandEvals = [...unlistedByBase.values()];
 
+    // 4-visible / 0-unseen dead-tile guard & Per-Wait Ron Yaku Parity (kata-agari & 0-Ron-yaku Dahai/Dama)
+    const isKokushiDeadTilePossible = (bt) => {
+      if (!ORPHAN_SET_CODES.has(bt)) return false;
+      const deadOtherOrphan = [...ORPHAN_SET_CODES].some((o) => o !== bt && (visCounts.get(o) || 0) >= 4);
+      if (deadOtherOrphan) return false;
+      const closedThreats = riichiSeats.length > 0
+        ? riichiSeats.filter((r) => (r.melds || []).length === 0 && !genByRole.get(r.role).has(bt))
+        : seats.filter((s) => !s.is_player && (s.melds || []).length === 0 && !(s.pond || []).some((p) => BASE_TILE(p.tile) === bt));
+      return closedThreats.length > 0;
+    };
+
+    if (!isCallOffer && Array.isArray(qSec.options)) {
+      const deadTileRiskRe = /\b(?:risky|deals?\s+in(?:to)?|not\s+safe|unsafe|leaves?\s+houtei\s+live|deals?\s+houtei\s+into|not\s+genbutsu)\b/i;
+      for (const opt of qSec.options) {
+        if (opt.action !== 'Dahai' && opt.action !== 'Reach') continue;
+        const optBt = BASE_TILE(opt.tile);
+        const vis4 = (visCounts.get(optBt) || 0) >= 4;
+        const optCopy = `${opt.title || ''} ${opt.subtitle || ''}`;
+        if (vis4 && !isKokushiDeadTilePossible(optBt) && deadTileRiskRe.test(optCopy)) {
+          err(`4-visible (0-unseen) option ${opt.id} (${opt.tile}) is falsely labeled risky/unsafe/not genbutsu ("${optCopy.slice(0, 90)}")`);
+        }
+        if (opt.action === 'Dahai') {
+          const dInfo = getDiscInfo(opt.tile);
+          const rem = postDiscardRem(opt.tile);
+          if (dInfo.sh === 0 && dInfo.waits.length > 0 && rem) {
+            const legalWaits = dInfo.waits.filter((w) => hasRonYaku(rem, pSeat?.melds || [], w, bh.round_wind, pSeat?.wind));
+            const deadWaits = dInfo.waits.filter((w) => !legalWaits.includes(w));
+            const totalLiveOuts = dInfo.waits.reduce((acc, w) => acc + Math.max(0, 4 - (visCounts.get(w) || 0)), 0);
+            const legalLiveOuts = legalWaits.reduce((acc, w) => acc + Math.max(0, 4 - (visCounts.get(w) || 0)), 0);
+            const hasTsumoDisclosure = /\b(?:tsumo[-\s]*only|no\s+ron\s+yaku|0\s+ron\s+yaku|yaku[-\s]*less|keiten|\d[\d,]*(?:-all|\/\d[\d,]*)\s*tsumo)\b|(?<!non[-\s])\bfuriten\b/i.test(optCopy);
+            if (legalWaits.length === 0 && !hasTsumoDisclosure) {
+              const claimsRonVal = /\b[1-9],?\d{3}\b/.test(optCopy) || /\bnon-furiten\b/i.test(optCopy) || (/\b(?:push|dama|stay\s+dama)\b/i.test(optCopy) && /\b\d+\s+live\s+outs?\b/i.test(optCopy)) || (opt.is_recommended && !/\bfold\b/i.test(optCopy));
+              if (claimsRonVal) {
+                err(`0-Ron-yaku Dahai option ${opt.id} (${opt.tile}, waits=[${dInfo.waits.join(',')}]) claims value/push without Tsumo-only / no-Ron-yaku disclosure ("${optCopy.slice(0, 90)}")`);
+              }
+            } else if (dInfo.waits.length >= 2 && legalWaits.length > 0 && legalWaits.length < dInfo.waits.length) {
+              const liveOutM = /\b(\d+)\s+live\s+outs?\b/i.exec(optCopy);
+              const mentionsKata = /\b(?:kata[-\s]?agari|no\s+(?:ron\s+)?yaku|tsumo[-\s]?only\s+on)\b/i.test(optCopy);
+              if (liveOutM && Number(liveOutM[1]) === totalLiveOuts && Number(liveOutM[1]) !== legalLiveOuts && !mentionsKata) {
+                err(`Kata-agari live-out parity mismatch on Dahai ${opt.id} (${opt.tile}): waits [${dInfo.waits.join(',')}] include 0-Ron-yaku wait(s) [${deadWaits.join(',')}]; quoted ${liveOutM[1]} live outs instead of ${legalLiveOuts} Ron-legal outs`);
+              }
+            }
+          }
+        }
+      }
+
+      if ((riichiSeats.length > 0 || openSeats.length > 0) && qSec.options.length < 6) {
+        const dahaiReachOpts = qSec.options.filter((o) => o.action === 'Dahai' || o.action === 'Reach');
+        const nonZeroRiskOpts = dahaiReachOpts.filter((o) => {
+          const obt = BASE_TILE(o.tile);
+          return (visCounts.get(obt) || 0) < 4 && evalTileSafety(o.tile).worstTier > 1;
+        });
+        if (nonZeroRiskOpts.length > 0) {
+          const maxOptSh = Math.max(...dahaiReachOpts.map((o) => postDiscardShanten(o.tile)));
+          const deadUnlisted = unlistedHandEvals.find((u) => u.vis >= 4 && !isKokushiDeadTilePossible(u.bt) && u.sh <= maxOptSh);
+          if (deadUnlisted) {
+            err(`Omitted 4-visible (0-unseen) 0% safe tile ${deadUnlisted.tile} (post_discard_shanten=${deadUnlisted.sh}) while non-0% options are offered`);
+          }
+        }
+      }
+    }
+
     // Conservative suji / double-suji claim check & live-ukeire claim check on Dahai/Reach options
     if (!isCallOffer && Array.isArray(qSec.options)) {
       const threatGenSets = riichiSeats.length > 0
@@ -1706,13 +2240,18 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
         return false;
       };
 
+      const dahaiOptsForN = qSec.options.filter((o) => o.action === 'Dahai' || o.action === 'Reach');
+      const allOptsBreakIntoRawMusuji = dahaiOptsForN.length > 0 && dahaiOptsForN.every((o) =>
+        getDiscInfo(o.tile).sh > playerCurShanten && evalTileSafety(o.tile).worstTier >= 11
+      );
       for (const opt of qSec.options) {
         if (opt.action !== 'Dahai' && opt.action !== 'Reach') continue;
         if (!opt.is_recommended && opt.is_trap === true) continue;
         const oi = evalTileSafety(opt.tile);
         const oInfo = getDiscInfo(opt.tile);
         const dom = unlistedHandEvals.find((u) => {
-          if (u.worstTier > 8.5) return false;
+          const allowShonpaiHonor = allOptsBreakIntoRawMusuji && HONORS.has(u.bt) && !doraSet.has(u.bt) && u.worstTier <= 9.5;
+          if (u.worstTier > 8.5 && !allowShonpaiHonor) return false;
           if (!isStrictlySaferTier(u.worstTier, oi.worstTier)) return false;
           if (!isSuperset(u.openRoles, oi.openRoles)) return false;
           if (!(u.sh < oInfo.sh || (u.sh === oInfo.sh && u.ukeire >= oInfo.ukeire))) return false;
@@ -2458,6 +2997,24 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
   const rev = q.reveal;
   if (!rev.verdict_headline) err('Missing reveal.verdict_headline');
   if (!rev.outcome_text) err('Missing reveal.outcome_text');
+  if (typeof rev.trap_label !== 'string' || !rev.trap_label.trim()) {
+    err('reveal.trap_label must be a non-empty string');
+  } else if (/\bhigher-risk\s+choice\s+compared\s+with\b/i.test(rev.trap_label)) {
+    err('reveal.trap_label uses banned boilerplate "higher-risk choice compared with"');
+  }
+  if (typeof rev.verdict_sub === 'string' && rev.verdict_sub.trim()) {
+    const vSents = rev.verdict_sub
+      .replace(/\bvs\./gi, 'vs__')
+      .split(/(?<!\d)\.\s+(?=[A-Z0-9(])/)
+      .map((s) => s.replace(/vs__/g, 'vs.').replace(/\.+$/, '').replace(/\s+/g, ' ').trim())
+      .filter((s) => s.length >= 15);
+    for (let si = 1; si < vSents.length; si++) {
+      if (vSents[si].toLowerCase() === vSents[si - 1].toLowerCase()) {
+        err(`reveal.verdict_sub contains consecutive duplicate sentence: "${vSents[si].slice(0, 80)}"`);
+        break;
+      }
+    }
+  }
   if (!Array.isArray(rev.hidden_hands)) err('reveal.hidden_hands must be an array');
   else {
     for (const hh of rev.hidden_hands) {
@@ -2467,6 +3024,11 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
   if (!Array.isArray(rev.spotlights) || rev.spotlights.length === 0) {
     err('Missing reveal.spotlights');
   } else {
+    for (let spi = 0; spi < rev.spotlights.length; spi++) {
+      if (typeof rev.spotlights[spi]?.pin !== 'number' || !Number.isFinite(rev.spotlights[spi].pin)) {
+        err(`reveal.spotlights[${spi}].pin must be a finite number, got ${JSON.stringify(rev.spotlights[spi]?.pin)}`);
+      }
+    }
     const seenCoords = new Map();
     const usedPlayerCopies = new Map();
     const playerHand = seatByRole.player?.concealed_hand || [];
@@ -2534,6 +3096,29 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
       }
     };
 
+    const extractSpotNamedTiles = (txt) => {
+      const scrubbed = String(txt || '')
+        .replace(/\b(?:East|South|West|North)\s+(?:[1-4]|Dealer|round|seat)\b/gi, ' ')
+        .replace(/\bOptions?\s+[A-F](?:\s*(?:,|\/|and|or|vs\.?)\s*[A-F])*\b/gi, ' ')
+        .replace(/\b[A-F]\s*(?=:|\()/g, ' ')
+        .replace(/\b[A-F]\s*(?:\/|vs\.?)\s*[A-F]\b/g, ' ');
+      const res = new Set();
+      const honorWords = [
+        [/\b(?:\*?East)\b/gi, 'E'], [/\b(?:\*?South)\b/gi, 'S'], [/\b(?:\*?West)\b/gi, 'W'], [/\b(?:\*?North)\b/gi, 'N'],
+        [/\bhaku\b|\bwhite\s+(?:dragon|tile|pair|triplet)\b/gi, 'P'],
+        [/\bhatsu\b|\bgreen\s+(?:dragon|tile|pair|triplet)\b/gi, 'F'],
+        [/\bchun\b|\bred\s+(?:dragon|tile|pair|triplet)\b/gi, 'C'],
+      ];
+      for (const [re, code] of honorWords) {
+        if (re.test(scrubbed)) res.add(code);
+      }
+      for (const m of scrubbed.matchAll(/\b([0-9][mps]|[ESWNPFC])\b/g)) {
+        res.add(BASE_TILE(m[1]));
+      }
+      return [...res];
+    };
+    const spotSuitOrCode = (bt) => (/[mps]$/.test(bt) ? bt.slice(-1) : bt);
+
     for (const sp of rev.spotlights) {
       validateSpotTarget(sp, sp.pin, false);
       if (sp.extra_targets !== undefined) {
@@ -2545,6 +3130,36 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
           }
           for (const et of sp.extra_targets) {
             validateSpotTarget(et, sp.pin, true);
+          }
+        }
+      }
+      const pondTgts = [sp, ...(Array.isArray(sp.extra_targets) ? sp.extra_targets : [])]
+        .filter((t) => t && t.seat && t.seat !== 'player' && t.seat !== 'center' && Number.isInteger(t.pond_index));
+      if (pondTgts.length > 0) {
+        const spTitle = String(sp.title || '');
+        const spBody = String(sp.body || '');
+        const pinnedEntries = pondTgts.map((t) => seatByRole[t.seat]?.pond?.[t.pond_index]).filter(Boolean);
+        if (pinnedEntries.length > 0 && !/\b(?:untouched\s+suit|off-?suit)\b/i.test(`${spTitle} ${spBody}`)) {
+          const riichiTitleM = /\bRiichi\s+Tile\s*\(\*?([0-9][mps]|[ESWNPFC]|East|South|West|North|Haku|Hatsu|Chun)\)/i.exec(spTitle);
+          const fourCopM = /\bFour\s+Copies\s+of\s+([0-9][mps]|[ESWNPFC]|East|South|West|North|Haku|Hatsu|Chun)\b/i.exec(spTitle);
+          const namedInTitle = extractSpotNamedTiles(spTitle);
+          const namedInScope = namedInTitle.length > 0 ? namedInTitle : extractSpotNamedTiles(spBody);
+          if (riichiTitleM) {
+            const exp = extractSpotNamedTiles(riichiTitleM[1])[0];
+            if (exp && !pinnedEntries.some((pe) => BASE_TILE(pe.tile) === exp && pe.is_riichi_tile)) {
+              err(`Spotlight #${sp.pin} title names Riichi tile "${riichiTitleM[1]}", but pinned pond tile(s) [${pinnedEntries.map((pe) => pe.tile).join(',')}] do not match`);
+            }
+          } else if (fourCopM) {
+            const exp = extractSpotNamedTiles(fourCopM[1])[0];
+            if (exp && !pinnedEntries.some((pe) => BASE_TILE(pe.tile) === exp)) {
+              err(`Spotlight #${sp.pin} title names "Four Copies of ${fourCopM[1]}", but pinned pond tile(s) [${pinnedEntries.map((pe) => pe.tile).join(',')}] do not match`);
+            }
+          } else if (namedInScope.length > 0) {
+            const namedKeys = new Set(namedInScope.map(spotSuitOrCode));
+            const matchesAnySuit = pinnedEntries.some((pe) => namedKeys.has(spotSuitOrCode(BASE_TILE(pe.tile))));
+            if (!matchesAnySuit) {
+              err(`Spotlight #${sp.pin} tile-identity mismatch: title/body names [${namedInScope.join(',')}], but pinned pond tile(s) [${pinnedEntries.map((pe) => pe.tile).join(',')}] share neither tile nor suit`);
+            }
           }
         }
       }
@@ -2583,6 +3198,22 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
   if (!ch.slide_title || !Array.isArray(ch.kpis) || ch.kpis.length !== 3) {
     err('chart.slide_title and exactly 3 chart.kpis are required');
   } else {
+    for (let ki = 0; ki < ch.kpis.length; ki++) {
+      const kpi = ch.kpis[ki];
+      if (!kpi || typeof kpi !== 'object') {
+        err(`chart.kpis[${ki}] must be an object`);
+        continue;
+      }
+      if (typeof kpi.headline !== 'string' || !kpi.headline.trim()) {
+        err(`chart.kpis[${ki}] requires non-empty string "headline" (do not use "value")`);
+      }
+      if (typeof kpi.color !== 'string' || !kpi.color.trim()) {
+        err(`chart.kpis[${ki}] requires non-empty string "color"`);
+      }
+      if (typeof kpi.delta_good !== 'boolean') {
+        err(`chart.kpis[${ki}] requires boolean "delta_good"`);
+      }
+    }
     const isWave0Legacy = /^q(?:0?\d{1,2}|100|101)_/i.test(path.basename(q.author_notes?.legacy_file || fileLabel));
     const isExplicitlyPooled = /\b(?:pooled|combined|all\s+3\s+rooms?|99k|2\.60m|2\.6m)\b|\[c[1-4]\]/i.test(JSON.stringify([ch, q.meta?.finding_ref]));
     if (!isWave0Legacy && !isExplicitlyPooled) {
@@ -2613,6 +3244,9 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
       }
       for (const row of grp.rows || []) {
         totalChartRows++;
+        if (typeof row.color !== 'string' || !row.color.trim()) {
+          err(`chart.svg.groups ("${grp.title || ''}") row "${row.label || ''}" requires non-empty string "color"`);
+        }
         if (row.highlight === true) hasChartHighlight = true;
         const rv = Math.abs(Number(row.value) || 0);
         if (rv > maxAbsRowVal) maxAbsRowVal = rv;
@@ -2637,6 +3271,102 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
     const has4thFold = /\b(?:4th|fourth)\b/i.test(pfChartText) && /\bfold(?:_betaori|\s+betaori|\s+4th)?\b/i.test(pfChartText);
     if (!has4thFold) {
       err('PF_H6 chart must report Fold / Fold_Betaori 4th-place rate across Houou/Throne');
+    }
+  }
+
+  // Chart-data consistency & standalone-safe upstream JSON cross-checks
+  {
+    const chartRefStr = JSON.stringify([q.meta?.finding_ref, ch.provenance, ch.slide_title, ch.kpis, ch.table_rule, ch.caveat]);
+    for (const grp of ch.svg?.groups || []) {
+      const rows = grp.rows || [];
+      const rowVals = rows.map((r) => Number(r.value));
+      if (rowVals.includes(60) && rowVals.includes(39)) {
+        err(`Chart SVG group "${grp.title || ''}" uses hardcoded 60/39 dummy bar values`);
+      }
+      for (const r of rows) {
+        const disp = String(r.display || '');
+        if (/^\s*-\s*\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:pp|pts?|%|EV))?(?:\s|$)/i.test(disp) && Number(r.value) > 0) {
+          err(`Chart SVG row "${r.label || ''}" plots negative display "${disp}" as positive bar magnitude (${r.value})`);
+        }
+        if (/\[\s*-?\d[^,\]]*,\s*(?:\.{2,}|\?|N\/A)?\s*\]|\(\s*-?\d[^,\)]*,\s*\)/.test(disp)) {
+          err(`Chart SVG row "${r.label || ''}" has truncated lower-bound interval "${disp}"`);
+        }
+      }
+    }
+    if (/\b(?:PF_H4|PF_H5|PF_H6|HE_2)\b/.test(JSON.stringify([q.meta?.finding_ref, ch.provenance, ch.slide_title]))) {
+      const disclosed7d8d = /\b(?:7d\/8d|7-8d|7–8d|7\/8d|7d–8d|7d-8d)\b/i.test(JSON.stringify([ch.table_rule, ch.caveat, ch.kpis, ch.provenance]));
+      if (!disclosed7d8d) {
+        err('Houou_7d8d metric (PF_H4/PF_H5/PF_H6/HE_2) lacks explicit 7d/8d cohort label in chart table_rule/caveat/kpis');
+      }
+    }
+    const isJadeNonFinalStudy = /\b(?:new_discovery|sideways_ukeire|furiten_riichi_dama|PF_H4|PF_H5|PF_H6|HE_2)\b/i.test(JSON.stringify([q.meta?.finding_ref, ch.provenance]));
+    if (isJadeNonFinalStudy) {
+      const jadeKpi = (ch.kpis || []).find((k) => /\bjade\b/i.test(k.room || ''));
+      if (jadeKpi) {
+        const jkStr = `${jadeKpi.headline || ''} ${jadeKpi.delta || ''} ${jadeKpi.sub || ''}`;
+        if (/\bEV\b/i.test(jkStr) && !/\b(?:N\/A|n\/a)\b/.test(jkStr)) {
+          const hasNfLabel = /\b(?:nf\s*EV|non-final(?:-round)?(?:\s*EV)?)\b/i.test(`${jkStr} ${ch.table_rule || ''} ${ch.caveat || ''}`);
+          if (!hasNfLabel) {
+            err(`Jade KPI reports EV ("${jadeKpi.headline}") on non-final-round dataset without "nf EV" / "non-final-round" disclosure`);
+          }
+        }
+      }
+    }
+
+    if (upstream?.census) {
+      const rcOffers = upstream.census.offers;
+      if (rcOffers && /\b(?:offers|13\+\s*ukeire|-5\.64|-8\.54|-8\.09)\b/i.test(chartRefStr)) {
+        const callRates = ['Houou', 'Throne', 'Jade']
+          .map((rm) => rcOffers[rm]?.['2024']?.natural?.win?.p?.[3])
+          .filter(Number.isFinite);
+        for (const r of (ch.svg?.groups || []).flatMap((g) => g.rows || [])) {
+          const txt = `${r.label || ''} ${r.display || ''}`;
+          if (/\bpass\b/i.test(txt)) {
+            const pctM = /(\d+(?:\.\d+)?)%/.exec(txt);
+            if (pctM && callRates.some((cr) => Math.abs(cr - Number(pctM[1])) <= 0.15)) {
+              err(`replay-census offers p[3] (Call rate ${pctM[1]}%) mislabeled as "Pass" in row "${txt}"`);
+            }
+          }
+        }
+      }
+      const rcCallPrice = upstream.census.callPrice;
+      if (rcCallPrice && /\bgenbutsu\b/i.test(chartRefStr) && /\b(?:callPrice|tenpai\s+call|632|605|656|694|842)\b/i.test(chartRefStr)) {
+        const badOtherEv = ['Houou', 'Throne', 'Jade']
+          .flatMap((rm) => [rcCallPrice[rm]?.['2024']?.main?.[12]?.net?.d?.[0], rcCallPrice[rm]?.['2024']?.main?.[15]?.net?.d?.[0]])
+          .filter(Number.isFinite)
+          .map((v) => Math.round(v));
+        const goodGenEv = ['Houou', 'Throne', 'Jade']
+          .flatMap((rm) => [rcCallPrice[rm]?.['2024']?.main?.[0]?.net?.d?.[0], rcCallPrice[rm]?.['2024']?.main?.[3]?.net?.d?.[0]])
+          .filter(Number.isFinite)
+          .map((v) => Math.round(v));
+        const hlNums = (ch.kpis || []).flatMap((k) => [...String(k.headline || '').matchAll(/\b(\d+)\b/g)].map((m) => Number(m[1])));
+        if (hlNums.some((n) => badOtherEv.includes(n)) && !hlNums.some((n) => goodGenEv.includes(n))) {
+          err(`callPrice chart claims Genbutsu cohort while plotting main[12]/[15] "Other discard" EV [${hlNums.join(',')}] instead of main[0]/[3] Genbutsu EV [${goodGenEv.join(',')}]`);
+        }
+      }
+    }
+    if (upstream?.std?.bank?.yakSouthThirdClose && /\byakSouthThirdClose\b/i.test(String(q.meta?.finding_ref || ''))) {
+      for (const kpi of ch.kpis || []) {
+        if (/\b4th\b/i.test(`${kpi.headline || ''} ${kpi.delta || ''}`) && /\+\d+(?:\.\d+)?\s*pp\b/.test(String(kpi.headline || ''))) {
+          err(`yakSouthThirdClose sign inversion: 4th-place rate change headline "${kpi.headline}" must not claim positive increase for Pon`);
+        }
+      }
+    }
+    if (upstream?.sideways && /\bsideways_ukeire\b/i.test(String(q.meta?.finding_ref || ''))) {
+      for (const rm of ['Throne', 'Jade']) {
+        const kpi = (ch.kpis || []).find((k) => new RegExp(`\\b${rm}\\b`, 'i').test(k.room || ''));
+        if (kpi && /^\s*[+-]?0(?:\.0+)?\s*(?:%|pp|pts|EV)\b/i.test(String(kpi.headline || ''))) {
+          err(`sideways_ukeire stale sentinel: ${rm} KPI headline "${kpi.headline}" prints 0 instead of N/A or measured value`);
+        }
+      }
+    }
+    if (upstream?.furiten && /\bfuriten_riichi_dama\b/i.test(String(q.meta?.finding_ref || ''))) {
+      for (const rm of ['Throne', 'Jade']) {
+        const kpi = (ch.kpis || []).find((k) => new RegExp(`\\b${rm}\\b`, 'i').test(k.room || ''));
+        if (kpi && /^\s*[+-]?0(?:\.0+)?\s*(?:%|pp|pts|EV)\b/i.test(String(kpi.headline || ''))) {
+          err(`furiten_riichi_dama stale sentinel: ${rm} KPI headline "${kpi.headline}" prints 0 instead of N/A or measured value`);
+        }
+      }
     }
   }
 
@@ -2697,6 +3427,115 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
     });
     if (badSpPps.length > 0) {
       err(`reveal.stat_preview.headline ("${spHl}") cites pp delta(s) [${badSpPps.join(', ')} pp] absent from chart.kpis/svg`);
+    }
+  }
+
+  // Extended Check (o): Cross-slide cohort/metric consistency (verdict_sub, trap_label, cheatsheet, difficulty_reason, HE_2 turn bands, Fold-vs-Push EV)
+  if (ch && rev) {
+    const chAllNumsExt = [...JSON.stringify([ch.kpis, ch.svg, ch.table_rule, ch.caveat, rev.stat_preview]).matchAll(/-?\d+(?:,\d{3})*(?:\.\d+)?/g)]
+      .map((m) => Number(m[0].replace(/,/g, '')))
+      .filter(Number.isFinite);
+    const svgValsExt = (ch.svg?.groups || []).flatMap((g) => (g.rows || []).map((r) => Number(r.value)).filter(Number.isFinite));
+    const hasChartNum = (target, tol) => {
+      if (chAllNumsExt.some((cn) => Math.abs(Math.abs(cn) - Math.abs(target)) <= tol)) return true;
+      for (let i = 0; i < svgValsExt.length; i++) {
+        for (let j = i + 1; j < svgValsExt.length; j++) {
+          if (Math.abs(Math.abs(svgValsExt[i] - svgValsExt[j]) - Math.abs(target)) <= tol) return true;
+        }
+      }
+      return false;
+    };
+
+    // 1. HE_2 turn-band alignment across finding_ref, chart, reveal, and cheatsheet
+    const isHe2Context = /\bHE_2\b/.test(JSON.stringify([q.meta?.finding_ref, ch.provenance, ch.slide_title, ch.svg?.title]));
+    if (isHe2Context) {
+      const extractSingleBand = (str) => {
+        const s = String(str || '');
+        if (/every\s+turn\s+band|all\s+(?:3|4)\s+turn\s+bands|across\s+T1-4/i.test(s)) return [];
+        const norm = s.replace(/\bT13Plus\b/g, 'T13+');
+        const matches = [...new Set([...norm.matchAll(/\b(T(?:1-4|5-8|9-12|13\+))/g)].map((m) => m[1]))];
+        return matches.length === 1 ? matches : [];
+      };
+      const bandEntries = [
+        ['meta.finding_ref', extractSingleBand(q.meta?.finding_ref)],
+        ['chart.title/footnote', extractSingleBand(`${ch.slide_title || ''} ${ch.svg?.title || ''} ${ch.svg?.footnote || ''}`)],
+        ['reveal.verdict_sub/trap_label', extractSingleBand(`${rev.verdict_sub || ''} ${rev.trap_label || ''}`)],
+        ['cheatsheet.metric', extractSingleBand(q.cheatsheet?.metric || '')],
+      ].filter(([, b]) => b.length === 1);
+      const distinctBands = [...new Set(bandEntries.map(([, b]) => b[0]))];
+      if (distinctBands.length > 1) {
+        const detail = bandEntries.map(([lbl, b]) => `${lbl}=${b[0]}`).join(', ');
+        err(`Check (o) HE_2 turn-band cohort mismatch (${detail})`);
+      }
+    }
+
+    // 2. Signed EV, signed pp, and empirical % cross-check across verdict_sub, trap_label, cheatsheet.metric, difficulty_reason
+    const proseTargets = [
+      ['reveal.verdict_sub', rev.verdict_sub || ''],
+      ['reveal.trap_label', rev.trap_label || ''],
+      ['cheatsheet.metric', q.cheatsheet?.metric || ''],
+      ['meta.difficulty_reason', q.meta?.difficulty_reason || ''],
+    ];
+    for (const [srcName, srcText] of proseTargets) {
+      if (!srcText) continue;
+      for (const m of srcText.matchAll(/(?<![0-9.])([+-]\s*\d{1,3}(?:,\d{3})+|[+-]\s*\d{3,5})\s*(?:pts?\s*)?(?:nf\s*)?EV\b/gi)) {
+        const v = Number(m[1].replace(/[\s,]/g, ''));
+        if (Number.isFinite(v) && !hasChartNum(v, 5)) {
+          err(`Check (o) ${srcName} quotes "${m[0]}" absent from chart.kpis/svg/caveat`);
+          break;
+        }
+      }
+      for (const m of srcText.matchAll(/(?<![0-9.])([+-]\s*\d+(?:\.\d+)?)\s*pp\b/gi)) {
+        const v = Number(m[1].replace(/\s/g, ''));
+        if (Number.isFinite(v) && !hasChartNum(v, 0.25)) {
+          err(`Check (o) ${srcName} quotes "${m[0]}" absent from chart.kpis/svg/caveat`);
+          break;
+        }
+      }
+      for (const m of srcText.matchAll(/(\d+(?:\.\d+)?)%\s+(?:vs\.?\s*\d+(?:\.\d+)?%\s+)?(?:win|4th|fourth|deal-in|DI|fold|push|kan|pon|chi|riichi|dama)\b/gi)) {
+        const v = Number(m[1]);
+        if (Number.isFinite(v) && !hasChartNum(v, 0.25)) {
+          err(`Check (o) ${srcName} quotes "${m[0]}" absent from chart.kpis/svg/caveat`);
+          break;
+        }
+      }
+    }
+
+    // 3. Stale difficulty_reason contradictions on Pon/Call EV and negative 4th-place reductions
+    const diffReason = String(q.meta?.difficulty_reason || '');
+    if (diffReason) {
+      const recKpiHl = String(ch.kpis?.[0]?.headline || '');
+      if (/-\d+(?:\.\d+)?\s*pp\s*(?:4th|fourth)/i.test(recKpiHl) && /\b(?:costing|loses?|drops?|gives?\s+up)\b[^.\n]{0,40}-\d+(?:\.\d+)?\s*pp/i.test(diffReason)) {
+        err(`Check (o) meta.difficulty_reason inverts negative 4th-place reduction ("costing ... -pp") vs chart KPI "${recKpiHl}"`);
+      }
+      if (/\+\d+\s*EV\s*\(Pon\s*-\s*Pass\)/i.test(recKpiHl) && /\b(?:opening|calling|pon)\b[^.\n]{0,40}\byields?\s*-\d[\d,]*\s*EV\b/i.test(diffReason) && !/\bvs\.?\s*-\d|\bover\s+pass/i.test(diffReason)) {
+        err(`Check (o) meta.difficulty_reason cites raw negative self-selected EV ("yields -EV") while chart KPI "${recKpiHl}" recommends Pon - Pass`);
+      }
+    }
+
+    // 4. Highlighted Fold row showing worse EV than Push row without 4th-place / selection-bias justification
+    const foldPushJustification = /\b(?:4th[-\s]?place|fourth[-\s]?place|4th\s+rate|selection\s+bias|self[-\s]?selected)\b/i.test(`${ch.table_rule || ''} ${ch.caveat || ''} ${ch.svg?.footnote || ''}`);
+    if (!foldPushJustification) {
+      for (const grp of ch.svg?.groups || []) {
+        const rows = grp.rows || [];
+        const extractRowEv = (r) => {
+          const txt = `${r.display || ''} ${r.tag || ''}`;
+          const em = /(-?\d[\d,]*)\s*(?:nf\s*)?EV\b/i.exec(txt);
+          if (em) return Number(em[1].replace(/,/g, ''));
+          if (/\b(?:EV|pts)\b/i.test(String(ch.svg?.unit || '')) && Number.isFinite(Number(r.value))) return Number(r.value);
+          return null;
+        };
+        const foldRow = rows.find((r) => r.highlight === true && /\bfold\b/i.test(r.label || ''));
+        const pushRow = rows.find((r) => r.highlight !== true && /\bpush\b/i.test(r.label || ''));
+        if (foldRow && pushRow) {
+          const fEv = extractRowEv(foldRow);
+          const pEv = extractRowEv(pushRow);
+          if (fEv !== null && pEv !== null && fEv < pEv) {
+            err(`Check (o) chart.svg ("${grp.title || ''}") highlights Fold (${fEv} EV) below Push (${pEv} EV) without 4th-place rate or selection-bias justification`);
+            break;
+          }
+        }
+      }
     }
   }
 
@@ -2954,12 +3793,23 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
       err(`Editorial hygiene lint failed: raw study schema key "${skm[0]}" in user-facing slide copy ("${s.slice(0, 80)}")`);
     }
   }
-  const editorialStrings = collectStrings([q.meta, q.question, q.reveal, q.chart, q.cheatsheet]);
+  const editorialStrings = collectStrings([q.meta.title, q.meta.category, q.meta.difficulty_reason, q.question, q.reveal, q.chart, q.cheatsheet]);
   const leakedCodeRe = /\b(?:callWall|oneSource|pushShow|boardEvidence|waitStudy|smallerPush|costPlace|openSource|twoRiichi|earlyOpp)\b|\b(?:ranks|outer|m|p)\[[^\]]+\]/;
   for (const s of editorialStrings) {
     const cm = leakedCodeRe.exec(s);
     if (cm) {
       err(`Editorial hygiene lint failed: leaked code token "${cm[0]}" in "${s.slice(0, 80)}"`);
+    }
+    const badSujiM = /\bsuji\s+(?:7\/9|8\/9|2\/9|3\/9|9\/9)(?![0-9/])|\b(?:7\/9|8\/9|2\/9|3\/9|9\/9)[-\s]+suji\b/i.exec(s);
+    if (badSujiM) {
+      err(`Invalid suji notation "${badSujiM[0]}" (valid suji pairs are 1/4, 2/5, 3/6, 4/7, 5/8, 6/9, 1/9, 2/8, 3/7 only) in "${s.slice(0, 80)}"`);
+    }
+    const zeroDrawM = /\b0\s+(?:Pinfu|Tanyao|Sanshoku|Ittsu|Iipeikou|Yakuhai|Toitoi|Chiitoi)\s+draws?\b/i.exec(s);
+    if (zeroDrawM) {
+      err(`Template garble "${zeroDrawM[0]}" in "${s.slice(0, 80)}"`);
+    }
+    if (/\bchanges\s+ukeire\s+or\s+risk\s+vs\b/i.test(s) || /\bTable\s+cue\s+at\b/.test(s) || /\(that\s+tile\)/i.test(s)) {
+      err(`Template-garble / placeholder phrase in "${s.slice(0, 80)}"`);
     }
     if (/\b1-suji\b/i.test(s)) {
       err(`Editorial hygiene lint failed: non-standard "1-suji" (use "half-suji") in "${s.slice(0, 80)}"`);
@@ -2987,6 +3837,29 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
       err(`Editorial hygiene lint failed: unbalanced parentheses in "${s.slice(0, 80)}"`);
     }
   }
+  const revealProseStrings = collectStrings([
+    q.reveal?.verdict_headline,
+    q.reveal?.verdict_sub,
+    q.reveal?.trap_label,
+    q.reveal?.outcome_text,
+    (q.reveal?.spotlights || []).map((sp) => [sp.title, sp.body]),
+    q.reveal?.stat_preview,
+  ]);
+  for (const rs of revealProseStrings) {
+    const ym = /\b(?:you|your|you're|you've|you'll)\b/i.exec(rs);
+    if (ym) {
+      err(`Editorial voice lint failed: Reveal prose uses "${ym[0]}" instead of "Player" in "${rs.slice(0, 80)}"`);
+    }
+  }
+  if (typeof qSec.guided_hint === 'string') {
+    const scrubbedHint = qSec.guided_hint
+      .replace(/\bOptions?\s+[A-F](?:\s*(?:,|\/|and|or|vs\.?)\s*[A-F])*\b/gi, '')
+      .replace(/\b[A-F]\s*(?:\/|vs\.?)\s*[A-F]\b/g, '');
+    const hintTileM = /\b[0-9][mps]\b|\b[SWNP]\b(?!\s*=)|\b(?:cut|discard|hold|keep|push|fold|compare|between|on|at)\s+[EFC]\b/.exec(scrubbedHint);
+    if (hintTileM) {
+      err(`question.guided_hint leaks specific tile code "${hintTileM[0]}" ("${qSec.guided_hint.slice(0, 90)}")`);
+    }
+  }
   if (Array.isArray(qSec.brief) && qSec.brief.length > 0) {
     const b0 = String(qSec.brief[0] || '');
     const rLabel = String(bh.round_label || '');
@@ -3002,15 +3875,16 @@ export function validateQuestion(q, fileLabel = q?.id || 'unknown') {
   return { errors, warnings };
 }
 
-export function validateDeck(deckPath = path.join(ROOT, 'wwyd_questions', 'deck.json'), { runCytodev = true } = {}) {
+export function validateDeck(deckPath = path.join(ROOT, 'wwyd_questions', 'deck.json'), { runCytodev = true, requireSources = false } = {}) {
   const absDeck = path.resolve(deckPath);
   if (!fs.existsSync(absDeck)) {
     throw new Error(`Deck manifest not found: ${absDeck}`);
   }
+  const upstream = loadUpstreamSources(requireSources);
   const deckDir = path.dirname(absDeck);
   const rawManifestText = fs.readFileSync(absDeck, 'utf8');
   const manifest = JSON.parse(rawManifestText);
-  const allErrors = [];
+  const allErrors = [...upstream.errors];
   const allWarnings = [];
   const questions = [];
 
@@ -3113,7 +3987,7 @@ export function validateDeck(deckPath = path.join(ROOT, 'wwyd_questions', 'deck.
         prevFile = relFile;
       }
 
-      const res = validateQuestion(q, relFile);
+      const res = validateQuestion(q, relFile, { _upstream: upstream });
       allErrors.push(...res.errors);
       allWarnings.push(...res.warnings);
       questions.push({ file: relFile, data: q });
@@ -3194,7 +4068,7 @@ export function validateDeck(deckPath = path.join(ROOT, 'wwyd_questions', 'deck.
   return { manifest, questions, errors: allErrors, warnings: allWarnings, cytodevSummary, ok: allErrors.length === 0 };
 }
 
-export function validateSingleFile(filePath, { runCytodev = true } = {}) {
+export function validateSingleFile(filePath, { runCytodev = true, requireSources = false } = {}) {
   const absFile = path.resolve(filePath);
   if (!fs.existsSync(absFile)) {
     throw new Error(`Question file not found: ${absFile}`);
@@ -3212,7 +4086,7 @@ export function validateSingleFile(filePath, { runCytodev = true } = {}) {
       ok: false,
     };
   }
-  const res = validateQuestion(q, fileLabel);
+  const res = validateQuestion(q, fileLabel, { requireSources });
   const allErrors = [...res.errors];
   const allWarnings = [...res.warnings];
 
@@ -3246,6 +4120,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
   const fileIdx = process.argv.indexOf('--file');
   const deckIdx = process.argv.indexOf('--deck');
   const runCytodev = !process.argv.includes('--skip-cytodev');
+  const requireSources = process.argv.includes('--require-sources');
 
   if (fileIdx >= 0) {
     const fileArg = process.argv[fileIdx + 1];
@@ -3253,7 +4128,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
       console.error('ERROR: --file requires a path argument');
       process.exit(1);
     }
-    const res = validateSingleFile(fileArg, { runCytodev });
+    const res = validateSingleFile(fileArg, { runCytodev, requireSources });
     for (const w of res.warnings) console.warn('WARN:', w);
     for (const e of res.errors) console.error('ERROR:', e);
     if (res.cytodevSummary) console.log(`Cytodev.RiichiMahjong.Net: ${res.cytodevSummary}`);
@@ -3261,7 +4136,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
     if (!res.ok) process.exit(1);
   } else {
     const deckArg = deckIdx >= 0 ? process.argv[deckIdx + 1] : path.join(ROOT, 'wwyd_questions', 'deck.json');
-    const res = validateDeck(deckArg, { runCytodev });
+    const res = validateDeck(deckArg, { runCytodev, requireSources });
     for (const w of res.warnings) console.warn('WARN:', w);
     for (const e of res.errors) console.error('ERROR:', e);
     if (res.cytodevSummary) console.log(`Cytodev.RiichiMahjong.Net: ${res.cytodevSummary}`);

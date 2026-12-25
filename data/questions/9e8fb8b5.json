@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 9m Over Pushing 4p",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H6 · Open 2-Meld Dora Threat",
+    "finding_ref": "new_discovery:PF_H6|2PlusDora|0_GoodWait",
     "stat_family": "pf_open_2meld_0dora_vs_2dora",
     "difficulty": "hard",
     "difficulty_score": 75,
@@ -18,7 +18,8 @@
     "date": "2022-01-17",
     "round_index": 5,
     "event_index": 82,
-    "log_url": "https://tenhou.net/0/?log=2022011701gm-00a9-0000-4029b7ec"
+    "log_url": "https://tenhou.net/0/?log=2022011701gm-00a9-0000-4029b7ec&tw=3&ts=5",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -509,7 +510,7 @@
   },
   "question": {
     "brief": [
-      "South 2, Turn 10 (31 live tiles left). Facing Shimocha (3 open melds).",
+      "South 2, 0 Kyotaku, Turn 10 (29 live left). Shimocha holds 3 open melds (0s6s7s Chi, 0m5m5m Pon, 8s8s8s Pon = 2+ visible Dora).",
       "You sit 4th at 13,800 at tenpai (0 Dora).",
       "Choose between A: Fold 9m, B: Push 4p, C: Push 6p."
     ],
@@ -533,7 +534,7 @@
         "action": "Dahai",
         "tile": "4p",
         "title": "Push 4p (tenpai 6p-7p)",
-        "subtitle": "one-chance · 4 live outs",
+        "subtitle": "One-chance (0 Ron yaku in Dama, Tsumo-only) · 4 live outs on 6p-7p",
         "is_recommended": false,
         "is_trap": true
       },
@@ -542,7 +543,7 @@
         "action": "Dahai",
         "tile": "6p",
         "title": "Push 6p (tenpai)",
-        "subtitle": "musuji · also risks live musuji",
+        "subtitle": "Musuji (0 Ron yaku in Dama, Tsumo-only) · risks live musuji into 3-meld Shimocha",
         "is_recommended": false,
         "is_trap": true
       }
@@ -550,7 +551,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 9m (1-shanten)",
-    "verdict_sub": "Option A (9m) is genbutsu vs Shimocha, protecting score EV instead of paying deal-in risk. Option B (4p) pushes one-chance for tenpai (6p-7p); Option C (6p) pushes musuji for tenpai (5p).",
+    "verdict_sub": "Option A (9m) is genbutsu vs 3-meld Shimocha (21.95% 4th rate vs 34.66% Chase in PF_H6). Both Option B (cut 4p) and Option C (cut 6p) have 0 Ron yaku in Dama (Tsumo-only) and deal in into a 3-meld 2-Dora caller. In the actual replay, Player cut safe 7m (Shimocha 1-meld? keeping 1-shanten) and later won a 1,100 Tanyao Tsumo.",
     "trap_label": "Option B (4p): one-chance · 4 live outs",
     "spotlights": [
       {
@@ -951,6 +952,7 @@
       ]
     },
     "legacy_id": "WWYD-706",
-    "legacy_file": "q706_pf_open_2meld_2dora_badwait_fold.json"
+    "legacy_file": "q706_pf_open_2meld_2dora_badwait_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022011701gm-00a9-0000-4029b7ec&tw=3&ts=5"
   }
 }

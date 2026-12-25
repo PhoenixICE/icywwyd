@@ -5,11 +5,11 @@
     "section": "Calling & Kan",
     "title": "Sole-Riichi Ankan Adds +3,501 pts (Kan-Dora + Extra Ura)",
     "category": "KAN · EV DISCIPLINE",
-    "finding_ref": "Offense Family 14",
+    "finding_ref": "mahjong_theories:sec4",
     "stat_family": "kan_ev_discipline",
     "difficulty": "easy",
     "difficulty_score": 20,
-    "difficulty_reason": "Straightforward sole-Riichi isolated Ankan (+3,501 pts EV, highest-EV Kan) with only two legal actions."
+    "difficulty_reason": "Straightforward sole-Riichi isolated Ankan (+3,436.0 pts avg EV, highest-EV Kan) with only two legal actions."
   },
   "source": {
     "platform": "Tenhou",
@@ -18,7 +18,7 @@
     "date": "2023-01-04",
     "round_index": 3,
     "event_index": 54,
-    "log_url": "https://tenhou.net/0/?log=2023010417gm-00a9-0000-ba79b826"
+    "log_url": "https://tenhou.net/0/?log=2023010417gm-00a9-0000-ba79b826&tw=0&ts=3"
   },
   "board": {
     "header": {
@@ -417,7 +417,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Declare Ankan South",
-    "verdict_sub": "Sole-Riichi Ankan is the highest-EV Kan (+3,501.3 pts, 39.79% win rate).",
+    "verdict_sub": "Sole-Riichi Ankan is the highest-EV Kan (+3,436.0 pts, 39.54% win rate).",
     "trap_label": "B (South tsumogiri): gives up an immediate rinshan draw, +32 fu, and extra ura-dora (only Riichi players score ura-dora)",
     "spotlights": [
       {
@@ -444,36 +444,36 @@
     "hidden_hands": [],
     "outcome_text": "Player declared Ankan South and won by Tsumo on 5p for a 6-han 60-fu 12,000 Haneman (Riichi + Tsumo + Sanshoku + aka 5 + Extra Ura 3p = +15,000 pts, moving from 4th to 1st).",
     "stat_preview": {
-      "headline": "Ankan Self-In-Riichi: +3,501.3 pts EV (39.79% Win, 9.62% Deal-In)",
-      "sub": "n = 10,373 across 99,000 balanced games, vs −248.1 pts when facing opponent Riichi"
+      "headline": "Ankan Self-In-Riichi: +3,436.0 pts EV (39.54% Win, 10.23% Deal-In)",
+      "sub": "n = 16,768 EV hands (17,078 cases) across 99,000 balanced games, vs. -291.7 pts when facing opponent Riichi"
     }
   },
   "chart": {
-    "slide_title": "Sole-Riichi Ankan Averages +3,501 pts EV (39.8% Win): Complete Opposite of Ankan vs. Riichi",
+    "slide_title": "Sole-Riichi Ankan Averages +3,436 pts EV (39.5% Win): Complete Opposite of Ankan vs. Riichi",
     "kpis": [
       {
         "room": "Ankan Self-In-Riichi",
         "color": "#14B8A6",
-        "headline": "+3,501.3 pts",
-        "delta": "39.79% win",
+        "headline": "+3,436.0 pts",
+        "delta": "39.54% win",
         "delta_good": true,
-        "sub": "n = 10,373 · Deal-in only 9.62%"
+        "sub": "n = 17,078 (16,768 EV) · Deal-in 10.23%"
       },
       {
         "room": "Ankan (No Riichi)",
         "color": "#818CF8",
-        "headline": "+1,214.8 pts",
-        "delta": "28.13% win",
+        "headline": "+1,195.4 pts",
+        "delta": "27.80% win",
         "delta_good": true,
-        "sub": "n = 30,853 · Deal-in 13.87%"
+        "sub": "n = 51,093 (49,822 EV) · Deal-in 14.03%"
       },
       {
         "room": "Ankan vs. Riichi",
         "color": "#F59E0B",
-        "headline": "−248.1 pts",
-        "delta": "14.58% win",
+        "headline": "-291.7 pts",
+        "delta": "14.42% win",
         "delta_good": false,
-        "sub": "n = 7,509 · −3,749 pt swing vs Self-In-Riichi"
+        "sub": "n = 12,349 (12,096 EV) · -3,728 pt swing vs. Self-In-Riichi"
       }
     ],
     "svg": {
@@ -504,37 +504,37 @@
           "rows": [
             {
               "label": "Ankan: Self in Riichi",
-              "value": 39.79,
-              "display": "39.79%",
+              "value": 39.54,
+              "display": "39.54%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+3,501 pts",
+              "tag": "+3,436 pts",
               "tag_color": "#34D399"
             },
             {
               "label": "Shouminkan: No Riichi",
-              "value": 35.44,
-              "display": "35.44%",
+              "value": 35.13,
+              "display": "35.13%",
               "color": "#38BDF8",
-              "tag": "+1,481 pts",
+              "tag": "+1,516 pts",
               "tag_color": "#38BDF8"
             },
             {
               "label": "Ankan: No Riichi",
-              "value": 28.13,
-              "display": "28.13%",
+              "value": 27.8,
+              "display": "27.80%",
               "color": "#818CF8",
-              "tag": "+1,215 pts",
+              "tag": "+1,195 pts",
               "tag_color": "#CBD5E1"
             },
             {
               "label": "Ankan: vs. Opponent Riichi",
-              "value": 14.58,
-              "display": "14.58%",
+              "value": 14.42,
+              "display": "14.42%",
               "color": "#DC2626",
               "bold": true,
-              "tag": "−248 pts",
+              "tag": "-292 pts",
               "tag_color": "#F87171"
             }
           ]
@@ -543,13 +543,13 @@
       "footnote": "When you are the sole Riichi with a strong wait, Kan-dora + extra ura-dora (only Riichi players score ura-dora) + extra fu + rinshan draw heavily favor Ankan."
     },
     "controls": "99,000 balanced games (1,051,891 rounds across Houou, Throne & Jade) grouped by Kan type and active Riichi status.",
-    "table_rule": "When you are the sole Riichi player with a strong wait and ample draws left, declare legal Ankan: Kan-dora + extra ura-dora (only Riichi players score ura-dora) and extra fu drive +3,501 pts average EV.",
-    "caveat": "Skip sole-Riichi Ankan if you already have a large safe All-Last 1st-place lead (don't create variance) or a 0–1 out dead wait late against dangerous open pushers.",
+    "table_rule": "When you are the sole Riichi player with a strong wait and ample draws left, declare legal Ankan: Kan-dora + extra ura-dora (only Riichi players score ura-dora) and extra fu drive +3,436 pts average EV.",
+    "caveat": "Raw spot averages across declared Kans in 99,000 balanced games (not matched against skipped Kans); skip sole-Riichi Ankan if you already hold a safe All-Last 1st-place lead or a 0-1 out dead wait late against dangerous open pushers.",
     "provenance": "Source: docs/mahjong_theories_report.md (Sec 4: Kan EV) · 99,000 balanced games across Houou, Throne & Jade."
   },
   "cheatsheet": {
-    "rule": "Sole Riichi with a good wait: declare legal Ankan for Kan-dora + extra ura-dora (+3,501 pts avg EV).",
-    "metric": "+3,501 pts · 39.8% win"
+    "rule": "Sole Riichi with a good wait: declare legal Ankan for Kan-dora + extra ura-dora (+3,436 pts avg EV).",
+    "metric": "+3,436 pts · 39.5% win"
   },
   "author_notes": {
     "actual_replay": {
@@ -596,9 +596,15 @@
         "Reach(S3)",
         "D(S3:3s_)",
         "ReachAccepted(S3)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Ankan",
+        "tile": null,
+        "tsumogiri": null
+      }
     },
     "legacy_id": "WWYD-84",
-    "legacy_file": "q84_sole_riichi_ankan_ev.json"
+    "legacy_file": "q84_sole_riichi_ankan_ev.json",
+    "log_url": "https://tenhou.net/0/?log=2023010417gm-00a9-0000-ba79b826&tw=0&ts=3"
   }
 }

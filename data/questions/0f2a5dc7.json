@@ -1,0 +1,683 @@
+{
+  "schema": "wwyd-question-v2",
+  "id": "0f2a5dc7",
+  "meta": {
+    "section": "Push/Fold Judgement",
+    "title": "Declare Dealer Riichi Cutting North (6 Live 1m-4m, 7,700+) vs Pon Dora 3",
+    "category": "PUSH / FOLD · PON DORA 3 TENPAI",
+    "finding_ref": "new_discovery:PF_H6",
+    "stat_family": "pf_pon_dora3_open",
+    "difficulty": "medium",
+    "difficulty_score": 50,
+    "difficulty_reason": "Weigh a 6-live 1m-4m Dealer Riichi worth 7,700+ against 2-meld Kamicha (Pon South Dora 3) when genbutsu 4s exists."
+  },
+  "source": {
+    "platform": "Tenhou",
+    "room": "Houou",
+    "game_id": "2025010100gm-00a9-0000-e7ddb318",
+    "date": "2025-01-01",
+    "round_index": 2,
+    "event_index": 32,
+    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-e7ddb318&tw=1&ts=2",
+    "player_seat": 1
+  },
+  "board": {
+    "header": {
+      "round_wind": "E",
+      "round_number": 2,
+      "round_label": "East 2",
+      "honba": 1,
+      "riichi_sticks": 0,
+      "dealer_seat": 1,
+      "player_seat": 1,
+      "turn": 5,
+      "live_wall_remaining": 55,
+      "dora_indicators": [
+        "E"
+      ],
+      "dora_tiles": [
+        "S"
+      ]
+    },
+    "seats": [
+      {
+        "seat": 0,
+        "role": "kamicha",
+        "wind": "N",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "8d",
+        "score": 20100,
+        "rank": 4,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3p",
+          "4p",
+          "5p",
+          "6p",
+          "7p",
+          "E",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [
+          {
+            "type": "Chi",
+            "tiles": [
+              "7p",
+              "8p",
+              "9p"
+            ],
+            "called_tile": "9p",
+            "from_seat": 3
+          },
+          {
+            "type": "Pon",
+            "tiles": [
+              "S",
+              "S",
+              "S"
+            ],
+            "called_tile": "S",
+            "from_seat": 3
+          }
+        ],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "4s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "7s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "1s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 1,
+        "waits": []
+      },
+      {
+        "seat": 1,
+        "role": "player",
+        "wind": "E",
+        "is_dealer": true,
+        "is_player": true,
+        "dan_label": "8d",
+        "score": 28000,
+        "rank": 1,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "2m",
+          "3m",
+          "3m",
+          "4m",
+          "0m",
+          "2p",
+          "3p",
+          "4p",
+          "3s",
+          "4s",
+          "0s",
+          "N",
+          "P",
+          "P"
+        ],
+        "drawn_tile": "2p",
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "9m",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "8s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "3s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 0,
+        "waits": []
+      },
+      {
+        "seat": 2,
+        "role": "shimocha",
+        "wind": "S",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "7d",
+        "score": 24000,
+        "rank": 3,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "5m",
+          "5m",
+          "6p",
+          "2s",
+          "2s",
+          "3s",
+          "4s",
+          "5s",
+          "6s",
+          "8s",
+          "9s",
+          "W",
+          "N"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 2,
+            "tile": "1p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "1m",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 4,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      },
+      {
+        "seat": 3,
+        "role": "toimen",
+        "wind": "W",
+        "is_dealer": false,
+        "is_player": false,
+        "dan_label": "9d",
+        "score": 27900,
+        "rank": 2,
+        "riichi": {
+          "declared": false,
+          "order": null,
+          "turn": null,
+          "declaration_tile": null,
+          "declaration_tsumogiri": null,
+          "ippatsu_live": false
+        },
+        "concealed_hand": [
+          "3m",
+          "6m",
+          "7m",
+          "7m",
+          "1p",
+          "3p",
+          "3p",
+          "4p",
+          "6p",
+          "1s",
+          "1s",
+          "1s",
+          "8s"
+        ],
+        "drawn_tile": null,
+        "melds": [],
+        "pond": [
+          {
+            "turn": 1,
+            "tile": "9p",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 2,
+            "tile": "C",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          },
+          {
+            "turn": 3,
+            "tile": "S",
+            "tsumogiri": true,
+            "is_riichi_tile": false,
+            "called_by": 0
+          },
+          {
+            "turn": 4,
+            "tile": "2s",
+            "tsumogiri": false,
+            "is_riichi_tile": false,
+            "called_by": null
+          }
+        ],
+        "shanten": 3,
+        "waits": []
+      }
+    ]
+  },
+  "question": {
+    "brief": [
+      "East 2 (1 Honba, 0 sticks), Turn 5 (55 live left), Dealer in 1st (28,000), closed tenpai.",
+      "Kamicha (4th, 20,100) has 2 open melds: Pon South (Dora is South, 3 Dora visible) plus Chi 7p-8p-9p.",
+      "Cutting North (1-gire) enters 6-live 1m-4m Dealer Riichi for 7,700+ (with Haku pair, Dama has 0 Ron yaku), while 4s is genbutsu vs Kamicha."
+    ],
+    "options": [
+      {
+        "id": "A",
+        "action": "Reach",
+        "tile": "N",
+        "title": "Cut North & Declare Dealer Riichi (1m-4m)",
+        "subtitle": "6 live outs · Riichi + 2 aka = 7,700+ before Tsumo/Ippatsu/Ura",
+        "is_recommended": true,
+        "is_trap": false
+      },
+      {
+        "id": "B",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Fold genbutsu 4s (8-ukeire 1-shanten)",
+        "subtitle": "Genbutsu vs Kamicha Pon Dora 3 · gives up +2,063 EV Dealer ryanmen",
+        "is_recommended": false,
+        "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "N",
+        "title": "Cut North & Stay Dama (Tsumo-only, 0 Ron yaku)",
+        "subtitle": "Haku pair rules out Pinfu & Tanyao · forfeits 7,700+ Ron wins",
+        "is_recommended": false,
+        "is_trap": false
+      }
+    ],
+    "guided_focus": "Check both Player yaku in Dama and the empirical EV of declaring Riichi with a 6-live Dealer ryanmen against a 2-meld Dora-3 caller.",
+    "guided_hint": "Do not fold a 6-live 2-aka Dealer ryanmen at Turn 5 or leave it without Ron yaku; declare Riichi to give 7,700+ Ron."
+  },
+  "reveal": {
+    "verdict_headline": "A: Declare Dealer Riichi Cutting North (6-Live 1m-4m, 7,700+)",
+    "verdict_sub": "A (Riichi on N) unlocks Riichi + 2 aka (7,700+ Dealer) on 6-live 1m-4m, matching PF_H6 where declaring Riichi with a good-wait tenpai averages +2,063 nf EV vs -1,139 for B (genbutsu fold 4s). C (cut N) has 0 Ron yaku because the Haku pair blocks both Pinfu and Tanyao.",
+    "trap_label": "Trap B (4s): Folds a +2,063 EV 6-live Dealer ryanmen at Turn 5 against a 2-meld caller.",
+    "stat_preview": {
+      "headline": "+2063 nf EV Riichi vs -1139 Fold (Houou 7d/8d PF_H6)",
+      "note": "PF_H6 2+ Dora Open Threat Good-Wait Houou 7d/8d"
+    },
+    "outcome_text": "In the real game, Player declared Dealer Riichi cutting North and won 9,000 (7,700 + 300 Honba + 1,000 stick) by Ron on 1m off Kamicha on Turn 7.",
+    "wait_label": "1m-4m Dealer Riichi (6 live, 7,700+)",
+    "spotlights": [
+      {
+        "pin": 1,
+        "seat": "player",
+        "player_tile": "N",
+        "title": "A (Riichi on N) Unlocks 7,700+ Dealer Ryanmen",
+        "body": "With 0m and 0s plus Haku pair, cutting North in Dama leaves 0 Ron yaku. Declaring Riichi makes 1m-4m (6 live) worth 7,700+ at Turn 5."
+      },
+      {
+        "pin": 2,
+        "seat": "kamicha",
+        "pond_index": 0,
+        "title": "B (4s) folds on Genbutsu Over a Large +EV Good Wait",
+        "body": "Even against Kamicha Pon South (Dora 3) + 789p Chi, PF_H6 good-wait Riichi scores +2,063 nf EV in Houou 7d/8d vs -1,139 folding (Fold 4th: 19.75% vs Riichi 27.44%)."
+      }
+    ],
+    "hidden_hands": []
+  },
+  "chart": {
+    "slide_title": "Good-Wait Tenpai vs 2+ Meld Open Threat (2+ Visible Dora, PF_H6)",
+    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H6) · 2022-2026 · Rooms strictly separate.",
+    "kpis": [
+      {
+        "room": "Tenhou / Houou (7d-8d)",
+        "color": "#14B8A6",
+        "headline": "Fold 4th: 19.75% vs 20.04%–27.44%",
+        "delta": "Riichi +2063 / Push +450 vs Fold -1139 nf EV",
+        "delta_good": true,
+        "sub": "Fold n=876 (DI 8.90%) vs Riichi n=5,819 (50.95% win)"
+      },
+      {
+        "room": "MahjongSoul / Throne",
+        "color": "#818CF8",
+        "headline": "Fold 4th: 18.05% vs 25.92%",
+        "delta": "Riichi +1961 / Push +441 vs Fold -1229 nf EV",
+        "delta_good": true,
+        "sub": "Fold n=759 vs Riichi n=6,096 (51.61% win)"
+      },
+      {
+        "room": "MahjongSoul / Jade",
+        "color": "#F59E0B",
+        "headline": "52.27% vs 9.62% Win",
+        "delta": "Riichi +2089 vs Fold -1028 nf EV",
+        "delta_good": true,
+        "sub": "Jade non-final EV only (no 4th rate): Riichi n=24,941 vs Fold n=2,743"
+      }
+    ],
+    "svg": {
+      "title": "Non-Final Round EV (pts): Good-Wait Tenpai vs 2+ Visible Dora Threat (PF_H6)",
+      "unit": "nf EV (pts)",
+      "x_max": 2400,
+      "groups": [
+        {
+          "title": "Tenhou / Houou (7d-8d)",
+          "rows": [
+            {
+              "label": "Declare Riichi (50.95% win)",
+              "value": 2063,
+              "display": "+2063 nf EV (27.44% 4th)",
+              "highlight": true,
+              "color": "#14B8A6"
+            },
+            {
+              "label": "Push Aggressive (44.98% win)",
+              "value": 450,
+              "display": "+450 nf EV (20.98% 4th)",
+              "highlight": false,
+              "color": "#60A5FA"
+            },
+            {
+              "label": "Fold Betaori (7.08% win)",
+              "value": -1139,
+              "display": "-1139 nf EV (19.75% Fold 4th)",
+              "highlight": false,
+              "color": "#F59E0B"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul / Throne",
+          "rows": [
+            {
+              "label": "Declare Riichi (51.61% win)",
+              "value": 1961,
+              "display": "+1961 nf EV (25.92% 4th)",
+              "highlight": true,
+              "color": "#818CF8"
+            },
+            {
+              "label": "Fold Betaori (8.70% win)",
+              "value": -1229,
+              "display": "-1229 nf EV (18.05% Fold 4th)",
+              "highlight": false,
+              "color": "#F59E0B"
+            }
+          ]
+        }
+      ]
+    },
+    "controls": "PF_H6 (2022-2026) good-wait tenpai vs 2+ meld open threat holding 2+ visible Dora (0 active Riichis).",
+    "table_rule": "Against a 2-meld open threat with 2+ visible Dora, push and declare Riichi with an early good-wait tenpai (+2,063 vs -1,139 nf EV in Houou 7d/8d) instead of folding.",
+    "caveat": "Houou Fold Betaori 4th-place rate is 19.75% (8.90% DI, -1,139 nf EV) vs 27.44% Riichi (15.81% DI, +2,063 nf EV); Throne Fold 4th is 18.05% vs 25.92% Riichi. Jade reports non-final EV only (+2,089 vs -1,028)."
+  },
+  "cheatsheet": {
+    "rule": "Vs 2-meld Dora 2+ threat: push/Riichi good-wait tenpai (+2,063 vs -1,139 nf EV in Houou 7d/8d); fold 1-shanten.",
+    "metric": "+2,063 vs -1,139 nf EV (Houou)"
+  },
+  "author_notes": {
+    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-e7ddb318&tw=1&ts=2",
+    "candidate_tiles": [
+      {
+        "tile": "2m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3m",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0m",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "2p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4p",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "3s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "4s",
+        "public_visible": 1,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [
+          "kamicha"
+        ],
+        "is_suji_vs": [
+          "kamicha"
+        ],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "0s",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "N",
+        "public_visible": 0,
+        "total_visible": 1,
+        "unseen": 3,
+        "post_discard_shanten": 0,
+        "post_discard_waits": [
+          "1m",
+          "4m"
+        ],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      },
+      {
+        "tile": "P",
+        "public_visible": 0,
+        "total_visible": 2,
+        "unseen": 2,
+        "post_discard_shanten": 1,
+        "post_discard_waits": [],
+        "is_genbutsu_vs": [],
+        "is_suji_vs": [],
+        "deals_in_vs": []
+      }
+    ],
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Reach",
+        "tile": "N",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "score_deltas": [
+        -8000,
+        9000,
+        0,
+        0
+      ],
+      "winning_hands": [
+        {
+          "winner_seat": 1,
+          "winner_wind": "E",
+          "winner_role": "player",
+          "target_seat": 0,
+          "target_wind": "N",
+          "target_role": "kamicha",
+          "is_ron": true,
+          "is_riichi": true,
+          "winning_tile": "1m",
+          "winning_turn": 7,
+          "winning_shape": "Ryanmen",
+          "han": 3,
+          "fu": 40,
+          "base_hand_points": 7700,
+          "actual_payment_received": 9000,
+          "deal_in_payment": 8000,
+          "yaku_names": [
+            "riichi",
+            "akadora"
+          ],
+          "ura_indicators": [
+            "9s"
+          ]
+        }
+      ],
+      "next_events_preview": [
+        "Reach(S1)",
+        "D(S1:N)",
+        "ReachAccepted(S1)",
+        "T(S2:6m)",
+        "D(S2:N)",
+        "T(S3:8p)",
+        "D(S3:1p)",
+        "T(S0:1m)",
+        "D(S0:N)",
+        "T(S1:5s)",
+        "D(S1:5s_)",
+        "T(S2:E)"
+      ]
+    }
+  }
+}

@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Zero-Gap Cut on 4s->*2s Is NOT the Gap Trap (1s Over 3p)",
     "category": "ZERO-GAP VS GAP 4->2 ORDER",
-    "finding_ref": "standard-theories.json · 0-gap vs gap 4->2 order",
+    "finding_ref": "standard-theories:orderNext",
     "stat_family": "dr_nonconsecutive_4_to_2_order",
     "difficulty": "hard",
     "difficulty_score": 78,
@@ -18,7 +18,7 @@
     "date": "2022-10-24",
     "round_index": 9,
     "event_index": 74,
-    "log_url": "https://tenhou.net/0/?log=2022102419gm-00a9-0000-584e1000"
+    "log_url": "https://tenhou.net/0/?log=2022102419gm-00a9-0000-584e1000&tw=2&ts=9"
   },
   "board": {
     "header": {
@@ -478,7 +478,7 @@
       "target": "toimen",
       "tag": "ZERO-GAP CUT ON 4s->*2s"
     },
-    "guided_hint": "Compare the timing between 4s and *2s: did other discards sit between them, or did they come straight in order?",
+    "guided_hint": "Check the timing between the 4-rank and *2-rank discards: did intervening discards separate them, or did they come two in a row?",
     "options": [
       {
         "id": "A",
@@ -536,8 +536,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 1s and passed cleanly. Toimen won by Tsumo on 6s for 2,700 pts (Riichi, Tsumo, Pinfu).",
     "stat_preview": {
-      "headline": "Zero-Gap 4->*2 (3.27%) vs Gap 4...*2 (7.6%)",
-      "sub": "-4.33 pp Houou (-5.32 pp Throne, -4.08 pp Jade)"
+      "headline": "3.27% vs 7.60% (-4.33 pp safer)",
+      "sub": "n = 4,710 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -823,6 +824,7 @@
       ]
     },
     "legacy_id": "WWYD-250",
-    "legacy_file": "q250_consecutive_order_4s_to_2s_1s_vs_3p.json"
+    "legacy_file": "q250_consecutive_order_4s_to_2s_1s_vs_3p.json",
+    "log_url": "https://tenhou.net/0/?log=2022102419gm-00a9-0000-584e1000&tw=2&ts=9"
   }
 }

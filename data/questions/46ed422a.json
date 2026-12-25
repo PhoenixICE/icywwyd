@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "All Four 2s Visible: Call 5s on 3s4s to Lock 5p-8p",
     "category": "CALLING · DEAD RYANMEN",
-    "finding_ref": "dead-end-ryanmen study",
+    "finding_ref": "standard-theories:chiitenRyanmenExhausted",
     "stat_family": "ck_chiiten_exhausted_ryanmen",
     "difficulty": "medium",
     "difficulty_score": 54,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 10,
     "event_index": 81,
-    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-eb81f1a4"
+    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-eb81f1a4&tw=3&ts=10"
   },
   "board": {
     "header": {
@@ -525,7 +525,7 @@
       "target": "kamicha",
       "tag": "ALL FOUR 2s ACCOUNTED FOR · 5s ONLY"
     },
-    "guided_hint": "Count all visible 2s across Kamicha's Pon 2s and your own hand to see how many copies remain for 3s4s.",
+    "guided_hint": "Count all visible copies of the low end across Kamicha open Pon and your own hand to see whether your ryanmen only has one live side.",
     "options": [
       {
         "id": "A",
@@ -560,7 +560,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Chi 5s, Discard 6m (5p-8p, 2s Is Dead)",
-    "verdict_sub": "When the opposite end of your ryanmen (2s) is dead, calling Chi wins 62.50% vs 20.00% passing (Houou; 67.12% vs 27.40% Throne).",
+    "verdict_sub": "When the opposite end of the ryanmen (2s) is dead, calling Chi wins 62.50% vs. 20.00% passing (Houou; 67.12% vs. 27.40% Throne), though closed 1-shanten with dora retains Riichi EV (-472.5 EV Houou gap).",
     "trap_label": "Options B/C: Option B swaps 6-out 5p-8p for 3-out 6m tanki; Option C passes 5s when all four 2s are gone.",
     "spotlights": [
       {
@@ -614,7 +614,7 @@
         "headline": "62.50% vs 20.00%",
         "delta": "+42.50 pp win",
         "delta_good": true,
-        "sub": "Dead-end ryanmen (2022-25): Call n = 722 / Pass n = 414"
+        "sub": "Dead-end ryanmen (2022-25): Call n=722 / Pass n=414; pooled Houou EV +273 vs +745 (-473 EV)"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -630,7 +630,7 @@
         "headline": "51.42% vs 25.61%",
         "delta": "+25.81 pp win",
         "delta_good": true,
-        "sub": "Dead-end ryanmen (2022-25): Call n = 3,872 / Pass n = 3,108"
+        "sub": "Dead-end ryanmen (2022-25): Call n=3,872 / Pass n=3,108 (+343 nf EV)"
       }
     ],
     "svg": {
@@ -658,7 +658,7 @@
       "groups": [
         {
           "title": "Tenhou / Houou (n = 722 call / 414 pass)",
-          "subtitle": "All 4 copies of the other end are already visible, turning a ryanmen into a one-side wait",
+          "subtitle": "Win rate +42.50 pp, yet pooled Houou EV is +273 vs +745 (-473 EV) from closed Riichi value",
           "rows": [
             {
               "label": "Call Chi into tenpai",
@@ -727,7 +727,7 @@
     },
     "controls": "Chi offers into tenpai on a ryanmen block where all 4 copies of the opposite end are visible.",
     "table_rule": "Call Chi when all 4 copies of the opposite ryanmen end are visible: your ryanmen only has one live side left, so passing hurts your odds badly.",
-    "caveat": "Pass only if staying closed keeps unrelated 4-out ryanmen draws in early turns.",
+    "caveat": "Important closed-hand caveat: matched Houou EV favors Pass by -472.5 pts (+272.5 vs. +745.0 EV; Throne -31.5 EV, Jade +342.5 nf EV) because closed 1-shanten hands with dora (like this replay 9,000 Riichi) keep high closed value; prefer Call when already open or late.",
     "provenance": "Source: standard-theories.json (2022-25 dead-end ryanmen). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -794,6 +794,7 @@
       ]
     },
     "legacy_id": "WWYD-519",
-    "legacy_file": "q519_chi_5s_when_all_four_2s_visible.json"
+    "legacy_file": "q519_chi_5s_when_all_four_2s_visible.json",
+    "log_url": "https://tenhou.net/0/?log=2022010115gm-00a9-0000-eb81f1a4&tw=3&ts=10"
   }
 }

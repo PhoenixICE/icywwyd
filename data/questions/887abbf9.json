@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 8s Over Pushing 3m",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H8 · Two Riichis Bad-Wait & 1-Shanten Fold",
+    "finding_ref": "replay-census:twoRiichi",
     "stat_family": "pf_two_riichi_bad_wait_fold",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 2,
     "event_index": 81,
-    "log_url": "https://tenhou.net/0/?log=2022010205gm-00a9-0000-fed58dc4"
+    "log_url": "https://tenhou.net/0/?log=2022010205gm-00a9-0000-fed58dc4&tw=3&ts=2",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -503,18 +504,27 @@
       },
       {
         "id": "B",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "3m",
-        "title": "Push 3m (tenpai 7s)",
-        "subtitle": "musuji · 3 live outs",
+        "title": "Chase Riichi cutting 3m (tenpai 7s, 3 live)",
+        "subtitle": "Musuji into 2 Riichis (0 Ron yaku in Dama) · -940 EV & 36.72% 4th rate",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "2m",
+        "title": "Fold 4-visible 2m (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks 222m down to 1-shanten)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 8s (1-shanten)",
-    "verdict_sub": "Option A (8s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (3m) pushes musuji for tenpai (7s).",
+    "verdict_sub": "Option A (8s) is genbutsu against Kamicha and Shimocha. Option B (Riichi on 3m) deals in raw musuji into 2 active Riichis for a 3-live 7s kanchan (-940 EV, 26.3% deal-in, 36.72% 4th rate in PF_H8); cut 3m has 0 Ron yaku in Dama. Option C (2m) is 4-visible 0.00% safe too, breaking 222m.",
     "trap_label": "Option B (3m): musuji · 3 live outs",
     "spotlights": [
       {
@@ -556,7 +566,7 @@
     "outcome_text": "In the real game, Player discarded 8s. Shimocha won by Ron off Toimen on 4p for 1,300 pts (3,300 with table sticks) (1 han 40 fu (Riichi)).",
     "stat_preview": {
       "headline": "PF_H8 2-Riichi Bad-Wait Tenpai: Deal-In Rises 4.1% to 15.6% / 26.3% Chase (Houou)",
-      "sub": "Houou Bad-Wait Push -734 EV / Chase -940 EV (26.3% deal-in) vs Safe Cut -179 EV"
+      "sub": "Houou Bad-Wait Push -734 EV / Chase -940 EV (26.3% deal-in) vs Safe Cut -179 EV | Houou 4th: 18.87% Fold vs 24.07% Push / 36.72% Chase% Push"
     }
   },
   "chart": {
@@ -566,9 +576,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "4.1% vs 15.6% Deal-In",
-        "delta": "-791 pts EV (-1,525 vs -734)",
+        "delta": "-791 pts all-EV (-1,525 vs -734)",
         "delta_good": false,
-        "sub": "n=19,712 vs 31,470 | deal-in 4.1% vs 15.6% | Chase Riichi 26.3% DI (-940 EV) | Safe Cut -179 EV"
+        "sub": "n=19,712 vs 31,470 | deal-in 4.1% vs 15.6% | Chase Riichi 26.3% DI (-940 EV) | Safe Cut -179 EV | 4th rate: Fold 18.87% vs Push 24.07% Push / 36.72% Chase%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -694,7 +704,7 @@
     },
     "controls": "PF_H8 (2022-2026) two-Riichi defense (2+ active Riichis) when holding a common safe tile.",
     "table_rule": "Against 2 active Riichis, fold 1-shanten automatically and fold bad-wait tenpai unless holding 4+ han Mangan. If no common genbutsu exists, cut safe vs the Dealer or higher threat.",
-    "caveat": "Against 2 Riichis, even good 1-shanten wins only 6.0% in Houou (vs 12.1% deal-in), and bad-wait Chase Riichi deals in 26.3% (-940 EV).",
+    "caveat": "Descriptive PF_H8 2-Riichi Bad-Wait Tenpai sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (18.87% vs 24.07% Push / 36.72% Chase%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -869,6 +879,7 @@
       ]
     },
     "legacy_id": "WWYD-711",
-    "legacy_file": "q711_pf_two_riichi_cheap_badwait_fold.json"
+    "legacy_file": "q711_pf_two_riichi_cheap_badwait_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010205gm-00a9-0000-fed58dc4&tw=3&ts=2"
   }
 }

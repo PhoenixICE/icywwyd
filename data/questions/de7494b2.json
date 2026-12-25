@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Betaori: Break Outer Pair 8m Over 4–6 Single 4m",
     "category": "DEFENSE · BETAORI PAIR ORDER",
-    "finding_ref": "standard-theories.json (Betaori Pair Order) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:foldToitsupooled|foldToitsuouter",
     "stat_family": "def_betaori_toitsu_order",
     "difficulty": "hard",
     "difficulty_score": 82,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 4,
     "event_index": 64,
-    "log_url": "https://tenhou.net/0/?log=2022010122gm-00a9-0000-6e10ae35"
+    "log_url": "https://tenhou.net/0/?log=2022010122gm-00a9-0000-6e10ae35&tw=3&ts=4"
   },
   "board": {
     "header": {
@@ -461,14 +461,14 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 8m",
-    "verdict_sub": "Cutting from an outer 1–3/7–9 pair (8m) cuts full-hand deal-ins to 17.05% vs 26.35% (−9.30 pp) against a 4–6 single tile (4m).",
-    "trap_label": "B (4m): higher-risk choice compared with A (8m).",
+    "verdict_sub": "Cutting from outer 8m pair (A, 17.05% full-hand deal-ins) saves -9.30 pp over cutting single central 4m (Option B, 26.35%) or single 2m (Option C, leaves 88m pair spare).",
+    "trap_label": "B (4m, central single at 26.35%) & C (2m, single tile): lose to breaking outer 8m pair A (17.05%, -9.30 pp)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 5,
-        "title": "Toimen's Riichi Board & Pond Clues",
+        "title": "Toimen's *7s Riichi & Outer Pair Order (8m vs. 4m)",
         "body": "Cutting from an outer 1–3/7–9 pair (8m) cuts full-hand deal-ins to 17.05% vs 26.35% (−9.30 pp) against a 4–6 single tile (4m)."
       },
       {
@@ -496,8 +496,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 8m. Kamicha won by Tsumo (Riichi / Tsumo / Tanyao / Ura-dora, 7,900).",
     "stat_preview": {
-      "headline": "Houou Betaori Pair Order: 17.05% vs 26.35% (1–3/7–9 Pair vs 4–6 Single) · 13.87% vs 18.58% (Equal)",
-      "sub": "1–3/7–9 pair vs 4–6 single −9.30 pp · Equal rank −4.71 pp · Exception: 4–6 pair vs 1–3 single +2.24 pp"
+      "headline": "17.05% vs 26.35% (−9.30 pp (1–3/7–9 Pair))",
+      "sub": "n = 2,968 · Equal rank: 13.87% vs 18.58% (−4.71 pp)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -666,7 +667,7 @@
     },
     "controls": "Different suits, matched table copies, turn bands, open or closed status, and prior or post-cut shanten.",
     "table_rule": "Break equal-rank or outer 1–3/7–9 pairs early when folding (gain 2 turns, −4.7 to −9.3 pp), but cut an outer 1–3/7–9 single tile before cutting a dangerous 4–6 pair (+1.9 to +2.2 pp).",
-    "caveat": "If the 4–6 tile is already nakasuji or kabe-protected, it can still be cut safely in pairs.",
+    "caveat": "If the 4–6 tile is already nakasuji or kabe-protected, it can still be cut safely in pairs. 2022-2025 & 2026 caveat: full-hand betaori pair/triplet drops hold strongly (-9.3 to -15.5 pp), though small-n one-chance and middle splits in Houou/Throne can contain zero.",
     "provenance": "Source: standard-theories.json (Betaori Pair Order) · 2022–2025 · Rooms reported strictly separately."
   },
   "cheatsheet": {
@@ -859,6 +860,7 @@
       ]
     },
     "legacy_id": "WWYD-345",
-    "legacy_file": "q345_betaori_toitsu_order.json"
+    "legacy_file": "q345_betaori_toitsu_order.json",
+    "log_url": "https://tenhou.net/0/?log=2022010122gm-00a9-0000-6e10ae35&tw=3&ts=4"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Ippatsu Break Trap: Pass 2-Shanten 6s With 0 Dora",
     "category": "CALLING · IPPATSU BREAK TRAP",
-    "finding_ref": "weak-shape study (+3.8-4.7 pp deal)",
+    "finding_ref": "replay-census:offers",
     "stat_family": "ck_ippatsu_keshi_trap",
     "difficulty": "easy",
     "difficulty_score": 31,
@@ -18,7 +18,7 @@
     "date": "2026-11-30",
     "round_index": 4,
     "event_index": 73,
-    "log_url": "https://tenhou.net/0/?log=2026113022gm-00a9-0000-062084fa"
+    "log_url": "https://tenhou.net/0/?log=2026113022gm-00a9-0000-062084fa&tw=1&ts=4"
   },
   "board": {
     "header": {
@@ -465,7 +465,7 @@
       "target": "shimocha",
       "tag": "IPPATSU LIVE · 2-SHANTEN 0 DORA TRAP"
     },
-    "guided_hint": "Check your own shanten and dora count if you Chi 6s: does erasing Ippatsu outweigh losing 3 safe fold tiles against active Riichi?",
+    "guided_hint": "Check your own shanten and dora count: does erasing Ippatsu outweigh losing 3 safe fold tiles at 2-shanten?",
     "options": [
       {
         "id": "A",
@@ -490,7 +490,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Pass 6s (Never Break Ippatsu With 2-Shanten Junk)",
-    "verdict_sub": "Opening a 2+ shanten 0-dora hand with weak shapes sacrifices 3 safe fold tiles, raises deal-in risk +2.98 to +4.65 pp, and gives the Riichi player extra draws.",
+    "verdict_sub": "Calling a non-genbutsu 2-3 shanten Chi just to break Ippatsu (~30-40 EV) rises immediate deal-in to 10.41-11.36% and total deal-in from 7.36% to 20.83% (Houou) while giving up 3 fold tiles.",
     "trap_label": "Option B (Chi 6s): drops 4s5s6s just to erase Ippatsu, leaving 12599m 334p 23s at 2-shanten and cutting risky 4p/5m into Riichi.",
     "spotlights": [
       {
@@ -498,7 +498,7 @@
         "seat": "shimocha",
         "pond_index": 8,
         "title": "Shimocha Riichi Just Declared on 6s",
-        "body": "Erasing Ippatsu is NOT worth cutting from 13 to 10 tiles when your own hand is 2-shanten with 0 dora."
+        "body": "Erasing Ippatsu (~30-40 EV) is NOT worth cutting from 13 to 10 tiles when Player is 2-shanten with 0 dora."
       },
       {
         "pin": 2,
@@ -531,138 +531,160 @@
     ],
     "outcome_text": "Player passed 6s and folded cleanly with safe tiles into an exhaustive draw (+0 deal-in).",
     "stat_preview": {
-      "headline": "2+ Shanten 0-Dora Weak-Shape Calls: +3.8-4.7 pp Deal-In",
-      "sub": "Ippatsu break with 2-shanten junk hurts defense far more than it helps"
+      "headline": "Active-Riichi Non-Genbutsu Calls: 20.83% vs. 7.36% Deal-In (Houou)",
+      "sub": "10.41% immediate DI (Houou) | 10.86% (Throne) | 11.36% (Jade) vs. ~30-40 EV Ippatsu cancel"
     }
   },
   "chart": {
-    "slide_title": "2+ Shanten 0-Dora Calls Against Riichi Drop 3 Safe Tiles and Raise Deal-In +3.0 to +4.7 pp",
+    "slide_title": "Active-Riichi Non-Genbutsu Calls Jump Deal-In From 7-9% to 21-22% vs. ~30-40 EV Ippatsu Break",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "+4.13 pp deal-in",
-        "delta": "-245 EV (0 dora, 2+ shanten)",
+        "headline": "20.83% vs. 7.36% DI",
+        "delta": "10.41% immediate deal-in",
         "delta_good": false,
-        "sub": "Weak shape (+4.13 pp deal, n = 30,488) & 0 dora (+2.98 pp)"
+        "sub": "2024 offers vs. Riichi (N = 57,872): +13.47 pp total DI vs. ~30-40 EV Ippatsu break"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+4.65 pp deal-in",
-        "delta": "-223 EV (0 dora, 2+ shanten)",
+        "headline": "21.52% vs. 8.11% DI",
+        "delta": "10.86% immediate deal-in",
         "delta_good": false,
-        "sub": "Weak shape (+4.65 pp deal, n = 31,378 / 12,708): Pass keeps defense"
+        "sub": "2024 offers vs. Riichi (N = 98,124): +13.41 pp total DI"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+3.84 pp deal-in",
-        "delta": "-181 EV (0 dora, 2+ shanten)",
+        "headline": "22.14% vs. 9.27% DI",
+        "delta": "11.36% immediate deal-in",
         "delta_good": false,
-        "sub": "Weak shape (+3.84 pp deal, n = 136,293 / 54,972): Pass vs Ippatsu"
+        "sub": "2024 offers vs. Riichi (N = 357,092): +12.87 pp total DI"
       }
     ],
     "svg": {
-      "title": "Deal-In Penalty (pp) & Negative EV of Slow 0-Dora / Weak-Shape Calls (2022-25)",
-      "x_max": 6,
+      "title": "Deal-In Rate (%) Against Active Riichi: Non-Genbutsu Call vs. Pass (2024)",
+      "x_max": 26,
       "x_ticks": [
         0,
-        1,
-        2,
-        3,
-        4,
-        5
+        5,
+        10,
+        15,
+        20,
+        25
       ],
-      "unit": " pp",
+      "unit": "% DI",
       "legend": [
         {
-          "label": "Deal-In Rise (<=12 Ukeire 2+ Shanten)",
+          "label": "Non-Genbutsu Call Total Deal-In (%)",
           "color": "#F87171"
         },
         {
-          "label": "Deal-In Rise (0 Dora 2+ Shanten)",
+          "label": "Immediate Deal-In on Call Discard (%)",
           "color": "#F59E0B"
+        },
+        {
+          "label": "Pass Total Deal-In (%)",
+          "color": "#14B8A6"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n = 30,488 / 682,965)",
-          "subtitle": "Opening at 2+ shanten shrinks hand from 13 to 10 tiles & raises deal-in +2.98 to +4.13 pp",
+          "title": "Tenhou / Houou (n = 57,872 vs. Riichi)",
+          "subtitle": "Immediate DI 10.41% + later DI 10.42% = 20.83% vs. 7.36% Pass (+13.47 pp)",
           "rows": [
             {
-              "label": "Weak-shape (<=12 ukeire) deal-in",
-              "value": 4.13,
-              "display": "+4.13 pp deal",
+              "label": "Non-genbutsu call (total DI)",
+              "value": 20.83,
+              "display": "20.83% DI",
               "color": "#F87171",
               "bold": true,
               "highlight": true,
-              "tag": "PASS",
+              "tag": "+13.47 pp",
               "tag_color": "#F87171"
             },
             {
-              "label": "0-dora deal-in",
-              "value": 2.98,
-              "display": "+2.98 pp deal",
+              "label": "Immediate DI on call",
+              "value": 10.41,
+              "display": "10.41% now",
               "color": "#F59E0B"
+            },
+            {
+              "label": "Pass (keep 13 fold tiles)",
+              "value": 7.36,
+              "display": "7.36% DI",
+              "color": "#14B8A6"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne",
-          "subtitle": "Weak-shape deal-in rises +4.65 pp; 0-dora EV -223 pts",
+          "title": "MahjongSoul / Throne (n = 98,124 vs. Riichi)",
+          "subtitle": "Immediate DI 10.86% + later DI 10.65% = 21.52% vs. 8.11% Pass (+13.41 pp)",
           "rows": [
             {
-              "label": "Weak-shape (<=12 ukeire) deal-in",
-              "value": 4.65,
-              "display": "+4.65 pp deal",
+              "label": "Non-genbutsu call (total DI)",
+              "value": 21.52,
+              "display": "21.52% DI",
               "color": "#F87171",
               "bold": true,
               "highlight": true,
-              "tag": "PASS",
+              "tag": "+13.41 pp",
               "tag_color": "#F87171"
             },
             {
-              "label": "0-dora deal-in",
-              "value": 2.96,
-              "display": "+2.96 pp deal",
+              "label": "Immediate DI on call",
+              "value": 10.86,
+              "display": "10.86% now",
               "color": "#F59E0B"
+            },
+            {
+              "label": "Pass (keep 13 fold tiles)",
+              "value": 8.11,
+              "display": "8.11% DI",
+              "color": "#14B8A6"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade",
-          "subtitle": "Weak-shape deal-in rises +3.84 pp; 0-dora EV -181 pts",
+          "title": "MahjongSoul / Jade (n = 357,092 vs. Riichi)",
+          "subtitle": "Immediate DI 11.36% + later DI 10.78% = 22.14% vs. 9.27% Pass (+12.87 pp)",
           "rows": [
             {
-              "label": "Weak-shape (<=12 ukeire) deal-in",
-              "value": 3.84,
-              "display": "+3.84 pp deal",
+              "label": "Non-genbutsu call (total DI)",
+              "value": 22.14,
+              "display": "22.14% DI",
               "color": "#F87171",
               "bold": true,
               "highlight": true,
-              "tag": "PASS",
+              "tag": "+12.87 pp",
               "tag_color": "#F87171"
             },
             {
-              "label": "0-dora deal-in",
-              "value": 2.79,
-              "display": "+2.79 pp deal",
+              "label": "Immediate DI on call",
+              "value": 11.36,
+              "display": "11.36% now",
               "color": "#F59E0B"
+            },
+            {
+              "label": "Pass (keep 13 fold tiles)",
+              "value": 9.27,
+              "display": "9.27% DI",
+              "color": "#14B8A6"
             }
           ]
         }
       ],
-      "footnote": "Opening a 2-3 shanten 0-dora hand just to erase Ippatsu drops 3 safe tiles and hands the Riichi player an extra draw far from tenpai."
+      "footnote": "Source: Replay Census (2024 active-Riichi offer deal-in risk vs. Pass). Breaking Ippatsu alone saves ~30-40 EV."
     },
-    "controls": "2+ shanten call offers with 0 dora or <=12 ukeire against active Riichi Ippatsu.",
-    "table_rule": "Never make a dead-end 2+ shanten call just to erase an opponent Ippatsu: you lose 3 safe tiles, raise deal-in risk +3.0 to +4.7 pp, and stay far from tenpai.",
-    "caveat": "Only break Ippatsu if the call truly puts your hand into tenpai (or fast high-value 1-shanten with genbutsu cuts).",
-    "provenance": "Source: standard-theories.json (2022-25 slow 0-dora call study). Rooms strictly separate."
+    "controls": "Open call offers against an active Riichi (2024 risk cohort), compared with ~30-40 pts EV of Ippatsu breaking.",
+    "table_rule": "Never open a slow 2-3 shanten 0-dora hand just to erase Ippatsu (~30-40 EV): you lose 3 fold tiles and raise deal-in risk from 7.4% to 20.8% on non-genbutsu cuts.",
+    "caveat": "Only break Ippatsu when the call puts your hand directly into tenpai (or fast high-value 1-shanten with genbutsu cuts).",
+    "provenance": "Source: replay-census.json (2024 active-Riichi offer risk study). Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "Never make a 2-shanten 0-dora call just to break Ippatsu: keep 13 fold tiles and avoid +3.0-4.7 pp deal-in.",
-    "metric": "+3.8 to +4.7 pp deal"
+    "metric": "20.8% vs. 7.4% DI"
   },
   "author_notes": {
     "actual_replay": {
@@ -695,6 +717,7 @@
       ]
     },
     "legacy_id": "WWYD-555",
-    "legacy_file": "q555_pass_ippatsu_keshi_6s_2shanten_0dora.json"
+    "legacy_file": "q555_pass_ippatsu_keshi_6s_2shanten_0dora.json",
+    "log_url": "https://tenhou.net/0/?log=2026113022gm-00a9-0000-062084fa&tw=1&ts=4"
   }
 }

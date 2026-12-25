@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "South 1 +11,400 Lead: Safe 2p Dama vs. 5p Cut or Riichi",
     "category": "RIICHI VS DAMA · SOUTH LEADER PINFU",
-    "finding_ref": "Standard Theories (South Leader +8,000+ Pinfu)",
+    "finding_ref": "standard-theories:firstLeaderPinfu",
     "stat_family": "rd_south_leader_pinfu_dama",
     "difficulty": "medium",
     "difficulty_score": 45,
@@ -19,7 +19,8 @@
     "date": "2022-01-04",
     "round_index": 7,
     "event_index": 74,
-    "log_url": "https://tenhou.net/0/?log=2022010401gm-00a9-0000-b651a1f2"
+    "log_url": "https://tenhou.net/0/?log=2022010401gm-00a9-0000-b651a1f2&tw=1&ts=7",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -468,7 +469,7 @@
       "target": "player",
       "tag": "SOUTH 1 +11,400 · 3p/6p PINFU · GENBUTSU 2p vs 5p"
     },
-    "guided_hint": "First choose Dama vs Riichi with a +11,400 South 1 lead, then compare the pond safety of 2p vs 5p.",
+    "guided_hint": "First choose Dama vs Riichi with a +11,400 South 1 lead, then compare the pond safety between the two tenpai cuts.",
     "options": [
       {
         "id": "A",
@@ -514,15 +515,15 @@
       {
         "pin": 2,
         "seat": "center",
-        "title": "Option B Drops Win Rate and Locks +11,400 Lead",
-        "body": "In Standard Theories (South Leader +8,000+ Pinfu), Dama wins 72.1% vs 64.7% Riichi in Houou while letting you fold if Dealer Kamicha declares Riichi."
+        "title": "South Leader Pinfu-Only Dama Wins 72.1% vs 64.6%",
+        "body": "In Standard Theories (South Leader Pinfu 2022-25), South 1st-place hands staying Dama on Pinfu win 72.1% vs 64.6% in Houou, 71.3% vs 65.2% in Throne, and 70.8% vs 65.5% in Jade, ending threats cleanly without paying a Riichi stick."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player chose Option B (Reach cutting 2p) on Turn 10 and saw 2nd-place Dealer Kamicha draw 4s for a 4,300 Tsumo while Player was locked in.",
     "stat_preview": {
-      "headline": "Houou South Leader Pinfu: 72.1% Win in Dama vs 64.6% Riichi (-7.5 pp)",
-      "sub": "Riichi rate drops from 51.9% (lead <=3,000) to 25.8% (lead >=8,000); replicated in Throne and Jade"
+      "headline": "72.1% vs 64.6% win",
+      "note": "Standard Theories (Houou 2022-25): South leader Pinfu Dama wins 72.1% vs 64.6% on Riichi (Throne 71.3% vs 65.2%; Jade 70.8% vs 65.5%)."
     }
   },
   "chart": {
@@ -532,7 +533,7 @@
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
         "headline": "64.6% vs 72.1%",
-        "delta": "Dama +7.5 pp win rate (Riichi drops to 25.8%)",
+        "delta": "7.5 pp Dama win rate edge (+1,451 pts Riichi EV)",
         "delta_good": true,
         "sub": "n=1,942 vs 5,681 (matched 1,851 vs 4,190)"
       },
@@ -540,7 +541,7 @@
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
         "headline": "65.2% vs 71.3%",
-        "delta": "Dama +6.0 pp win rate (Riichi drops to 25.7%)",
+        "delta": "6.0 pp Dama win rate edge (+1,269 pts Riichi EV)",
         "delta_good": true,
         "sub": "n=2,016 vs 5,669 (matched 1,929 vs 4,708)"
       },
@@ -548,7 +549,7 @@
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
         "headline": "65.5% vs 70.8%",
-        "delta": "Dama +5.3 pp win rate (Riichi drops to 32.8%)",
+        "delta": "5.3 pp Dama win rate edge (+1,147 pts Riichi EV)",
         "delta_good": true,
         "sub": "n=11,226 vs 22,197 (matched 11,127 vs 20,770)"
       }
@@ -581,15 +582,7 @@
           "subtitle": "Matched 1,851 vs 4,190 hands",
           "rows": [
             {
-              "label": "Declare Riichi (South Leader)",
-              "value": 64.65,
-              "display": "64.6%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (South Leader)",
+              "label": "Stay Dama (South Leader Pinfu)",
               "value": 72.1,
               "display": "72.1%",
               "color": "#14B8A6",
@@ -597,6 +590,12 @@
               "highlight": true,
               "tag": "+7.5 pp",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Declare Riichi (South Leader Pinfu)",
+              "value": 64.65,
+              "display": "64.6%",
+              "color": "#64748B"
             }
           ]
         },
@@ -605,15 +604,7 @@
           "subtitle": "Matched 1,929 vs 4,708 hands",
           "rows": [
             {
-              "label": "Declare Riichi (South Leader)",
-              "value": 65.23,
-              "display": "65.2%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (South Leader)",
+              "label": "Stay Dama (South Leader Pinfu)",
               "value": 71.26,
               "display": "71.3%",
               "color": "#818CF8",
@@ -621,6 +612,12 @@
               "highlight": true,
               "tag": "+6.0 pp",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Declare Riichi (South Leader Pinfu)",
+              "value": 65.23,
+              "display": "65.2%",
+              "color": "#64748B"
             }
           ]
         },
@@ -629,15 +626,7 @@
           "subtitle": "Matched 11,127 vs 20,770 hands",
           "rows": [
             {
-              "label": "Declare Riichi (South Leader)",
-              "value": 65.45,
-              "display": "65.5%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "Stay Dama (South Leader)",
+              "label": "Stay Dama (South Leader Pinfu)",
               "value": 70.8,
               "display": "70.8%",
               "color": "#F59E0B",
@@ -645,6 +634,12 @@
               "highlight": true,
               "tag": "+5.3 pp",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "Declare Riichi (South Leader Pinfu)",
+              "value": 65.45,
+              "display": "65.5%",
+              "color": "#64748B"
             }
           ]
         }
@@ -658,7 +653,7 @@
   },
   "cheatsheet": {
     "rule": "South 1-3 leader (+8,000+) with Pinfu-only: stay Dama (72.1% win rate, preserves fold exit).",
-    "metric": "72.1% vs 64.7% win (Houou)"
+    "metric": "72.1% vs 64.6% win (Houou)"
   },
   "author_notes": {
     "actual_replay": {
@@ -714,6 +709,7 @@
       ]
     },
     "legacy_id": "WWYD-818",
-    "legacy_file": "q818_rd_south_leader_pinfu_dama_genbutsu.json"
+    "legacy_file": "q818_rd_south_leader_pinfu_dama_genbutsu.json",
+    "log_url": "https://tenhou.net/0/?log=2022010401gm-00a9-0000-b651a1f2&tw=1&ts=7"
   }
 }

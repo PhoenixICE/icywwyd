@@ -3,13 +3,13 @@
   "id": "158e2738",
   "meta": {
     "section": "Calling & Kan",
-    "title": "Turn 2 (3-Shanten, 0 Dora): Pass 1st Hatsu to Keep 13 Defensive Tiles",
+    "title": "Turn 2 (0-Dora 3-Pair Hand): Pon Hatsu (+447 EV Over Pass)",
     "category": "CALLING · SLOW YAKUHAI RULE",
-    "finding_ref": "0-dora study / weak-shape study",
+    "finding_ref": "standard-theories:yakDistant0",
     "stat_family": "ck_yakuhai_distant_dora_gate",
     "difficulty": "medium",
     "difficulty_score": 53,
-    "difficulty_reason": "With 0 dora (dora 1p) and isolated 1346m 6s South West at 3-shanten, opening Hatsu yields -245 EV and +3.0-4.7 pp deal-in risk while losing 3 safe fold tiles."
+    "difficulty_reason": "With 0 dora (dora 1p) and 1346m 6s S W at 3-shanten, Pon Hatsu beats passing by +447 EV in Houou (-245 vs -692 EV) while cutting 4th rate -1.08 pp."
   },
   "source": {
     "platform": "Tenhou",
@@ -18,7 +18,7 @@
     "date": "2026-11-30",
     "round_index": 3,
     "event_index": 3,
-    "log_url": "https://tenhou.net/0/?log=2026113023gm-00a9-0000-64427768"
+    "log_url": "https://tenhou.net/0/?log=2026113023gm-00a9-0000-64427768&tw=2&ts=3"
   },
   "board": {
     "header": {
@@ -215,8 +215,8 @@
   "question": {
     "brief": [
       "East 3, Turn 2 (68 live tiles left, 2 honba). Player (East Dealer, 3rd, 22,000) holds 1346m 6s South West North-North Haku-Haku Hatsu-Hatsu (0 dora: dora is 1p).",
-      "Shimocha discarded the first Hatsu. Opening Pon Hatsu shrinks the hand to 10 tiles at 2-shanten with 0 dora and awkward 1346m + isolated 6s shapes.",
-      "Passing keeps 13 tiles to build Haku/North/Honitsu/Chiitoi or fold safely (and 2nd Hatsu still appears ~36% of the time). Call Pon Hatsu or Pass?"
+      "Shimocha discarded the first Hatsu. Opening Pon Hatsu shrinks the hand to 10 tiles at 2-shanten with 0 dora, yet keeps Haku-Haku, North-North, and Honitsu routes.",
+      "Because matched 0-dora 2+ shanten Pon beats passing by +447 EV in Houou (+457 Throne, +468 nf EV Jade), should you Pon Hatsu or Pass?"
     ],
     "guided_focus": {
       "target": "player",
@@ -226,49 +226,43 @@
     "options": [
       {
         "id": "A",
-        "action": "Pass",
+        "action": "Pon",
         "tile": "F",
-        "title": "Pass 1st Hatsu (build shapes & defense)",
-        "subtitle": "0 dora 3-shanten: avoids cutting to 10 tiles for a 1,500-pt hand",
+        "discard_tile": "6s",
         "is_recommended": true,
-        "is_trap": false
+        "is_trap": false,
+        "title": "Pon Hatsu (cut isolated 6s)",
+        "subtitle": "+447 EV over Pass (-245 vs. -692 EV Houou, +14.4 pp win, -1.08 pp 4th)"
       },
       {
         "id": "B",
-        "action": "Pon",
+        "action": "Pass",
         "tile": "F",
-        "title": "Pon Hatsu (cut 6s or West)",
-        "subtitle": "0-dora 2-shanten open hand (-245 EV, +3-4.7 pp deal-in)",
         "is_recommended": false,
         "is_trap": true,
-        "discard_tile": "6s"
+        "title": "Pass 1st Hatsu (keep 13 tiles)",
+        "subtitle": "Loses +14.41 pp win rate and -447 EV (-692 vs. -245 EV in Houou)"
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Pass 1st Hatsu (0-Dora 3-Shanten Fold)",
-    "verdict_sub": "At 2+ shanten with 0 dora and weak shapes (<=12 ukeire), opening loses safe fold tiles and adds +2.98 to +4.65 pp deal-in for -245 to -20 EV.",
-    "trap_label": "Option B (Pon Hatsu): strips 3 safe/live tiles at Turn 2 for a 0-dora 2-shanten hand with bad shapes (1346m + isolated 6s).",
+    "verdict_headline": "A: Pon Hatsu, Discard 6s (+447 EV Over Pass)",
+    "verdict_sub": "At 2+ shanten with 0 dora and 0 active Riichis, calling Pon beats passing by +447 EV in Houou (-245 vs. -692 EV, 29.73% vs. 15.32% win rate, -1.08 pp 4th rate), +457 EV in Throne, and +468 nf EV in Jade.",
+    "trap_label": "Option B (Pass Hatsu): passes Dealer speed on a 3-pair yakuhai/Honitsu holding 1346m + N-N + P-P + F-F and loses +14.4 pp win rate and +447 EV.",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 0,
-        "title": "Turn-2 1st Hatsu Trap",
-        "body": "On Turn 2 with 0 dora, passing the 1st copy keeps 13 tiles and lets you see if Haku, North, or m-suit works."
+        "title": "Turn-2 1st Hatsu Unlocks 3-Pair Speed",
+        "body": "With 0 active Riichis on Turn 2, calling Hatsu helps Player Dealer hand (Haku-Haku, North-North, and 1346m Honitsu)."
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "1m",
-        "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "6s"
-          }
-        ],
-        "title": "Zero Dora & Awkward 1346m + Isolated 6s",
-        "body": "Opening leaves 2-shanten with 0 dora, zero ryanmen, and high risk of being hit pushing into Riichi."
+        "player_tile": "6s",
+        "title": "Cut Isolated 6s First",
+        "body": "6s is completely isolated from 1346m + 3 honor pairs; cutting 6s also opens Dealer Honitsu / Yakuhai x2."
       },
       {
         "pin": 3,
@@ -280,150 +274,144 @@
             "player_tile": "N"
           }
         ],
-        "title": "Keep 13 Tiles for Double-Back or Fold",
-        "body": "If South/West/6s miss, North-North and Haku-Haku also give safe exit pairs or Chiitoi/Honitsu routes."
+        "title": "Pon Beats Pass Across All Three Rooms",
+        "body": "Even though 0-dora 2-shanten hands average -245 EV after calling, passing averages -692 EV (+447 EV gain for Pon, -1.08 pp 4th)."
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "Player actually called Pon Hatsu (and Pon Haku later), was stuck far behind, and Toimen won a 2,000+600 Tsumo on Turn 14.",
+    "outcome_text": "In the real game, Player called Pon Hatsu (and Pon Haku later), though Toimen won a 2,000+600 Tsumo on Turn 14; structurally Pon gains +447 EV over passing.",
     "stat_preview": {
-      "headline": "0-Dora 2+ Shanten Pon: -245 EV & +3.0-4.7 pp Deal-In",
-      "sub": "Wait for dora or shape upgrades before opening slow 0-dora pairs"
+      "headline": "0-Dora 2+ Shanten Pon vs. Pass: +447 EV (Houou)",
+      "sub": "Pon (-245 EV) vs. Pass (-692 EV) | Throne +457 EV | Jade +468 nf EV"
     }
   },
   "chart": {
-    "slide_title": "2+ Shanten Yakuhai Pon Gains +982 pts EV With 2+ Dora vs -245 EV & +3-4.7 pp Deal-In at 0 Dora",
+    "slide_title": "2+ Shanten 0-Dora Yakuhai Pon Beats Pass by +447 to +468 EV Across All Rooms",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "+982 vs -245 pts",
-        "delta": "+4.13 pp deal (weak shapes)",
+        "headline": "+447 EV (Pon - Pass)",
+        "delta": "+14.41 pp win, -1.08 pp 4th",
         "delta_good": true,
-        "sub": "2+ dora (n = 258,199) vs 0 dora (n = 682,965) & <=12 ukeire"
+        "sub": "2022-25 (n=682,965/237,319): -245 vs. -692 EV | 2026: +427 EV"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+1,038 vs -223 pts",
-        "delta": "+4.65 pp deal (weak shapes)",
+        "headline": "+457 EV (Pon - Pass)",
+        "delta": "+14.33 pp win, -1.34 pp 4th",
         "delta_good": true,
-        "sub": "2+ dora (n = 266,315) vs 0 dora (n = 683,052) & <=12 ukeire negative"
+        "sub": "2022-25 (n=683,052/276,493): -223 vs. -680 EV | 2026: +488 EV"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+970 vs -181 pts",
-        "delta": "+3.84 pp deal (weak shapes)",
+        "headline": "+468 nf EV (Pon - Pass)",
+        "delta": "+14.50 pp win",
         "delta_good": true,
-        "sub": "2+ dora (n = 1,174,800) vs 0 dora (n = 2,984,470) decides 2+ shanten"
+        "sub": "2022-25 (n=2,984,470/1,217,948): -181 vs. -648 nf EV | 2026: +433 nf EV"
       }
     ],
     "svg": {
-      "title": "Net Call EV (pts): 2+ Shanten Yakuhai Pon With 2+ Dora vs 0 Dora (2022-25)",
-      "x_max": 1200,
+      "title": "Matched 2+ Shanten 0-Dora Yakuhai: Pon - Pass Net EV Gain (pts, 2022-25)",
+      "x_max": 600,
       "x_ticks": [
-        -400,
         0,
-        400,
-        800,
-        1200
+        150,
+        300,
+        450,
+        600
       ],
-      "unit": " pts",
+      "unit": " pts EV",
       "legend": [
         {
-          "label": "2+ Shanten Pon With 2+ Dora (Call)",
+          "label": "Pon - Pass EV Gain (0-Dora 2+ Shanten)",
           "color": "#14B8A6"
         },
         {
-          "label": "2+ Shanten Pon With 0 Dora (Negative EV / Deal-In Trap)",
-          "color": "#F87171"
+          "label": "2026 Holdout EV Gain",
+          "color": "#38BDF8"
         }
       ],
       "groups": [
         {
           "title": "Tenhou / Houou",
-          "subtitle": "2+ dora beats Pass +982 vs -7 EV; 0 dora stays -245 EV and <=12 ukeire adds +4.13 pp deal-in",
+          "subtitle": "Pon -245 vs. Pass -692 EV (29.73% vs. 15.32% win; 2+ dora: +989 EV)",
           "rows": [
             {
-              "label": "2+ dora (call)",
-              "value": 982,
-              "display": "+982 pts",
+              "label": "2022-25 Pon - Pass EV",
+              "value": 447,
+              "display": "+447 EV",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "CLEAR CALL",
+              "tag": "-1.08 pp 4th",
               "tag_color": "#34D399"
             },
             {
-              "label": "0 dora (negative EV)",
-              "value": -245,
-              "display": "-245 pts",
-              "color": "#F87171",
-              "tag": "+2.98 pp deal",
-              "tag_color": "#F87171"
+              "label": "2026 Holdout EV gain",
+              "value": 427,
+              "display": "+427 EV",
+              "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul / Throne",
-          "subtitle": "2+ dora +1,038 vs +6 EV; <=12 ukeire adds +4.65 pp deal-in",
+          "subtitle": "Pon -223 vs. Pass -680 EV (30.24% vs. 15.91% win)",
           "rows": [
             {
-              "label": "2+ dora (call)",
-              "value": 1038,
-              "display": "+1,038 pts",
+              "label": "2022-25 Pon - Pass EV",
+              "value": 457,
+              "display": "+457 EV",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "CLEAR CALL",
+              "tag": "-1.34 pp 4th",
               "tag_color": "#34D399"
             },
             {
-              "label": "0 dora (negative EV)",
-              "value": -223,
-              "display": "-223 pts",
-              "color": "#F87171",
-              "tag": "+4.65 pp deal",
-              "tag_color": "#F87171"
+              "label": "2026 Holdout EV gain",
+              "value": 488,
+              "display": "+488 EV",
+              "color": "#38BDF8"
             }
           ]
         },
         {
           "title": "MahjongSoul / Jade",
-          "subtitle": "2+ dora +970 vs +37 EV; <=12 ukeire adds +3.84 pp deal-in",
+          "subtitle": "Pon -181 vs. Pass -648 nf EV (30.61% vs. 16.11% win)",
           "rows": [
             {
-              "label": "2+ dora (call)",
-              "value": 970,
-              "display": "+970 pts",
+              "label": "2022-25 Pon - Pass nf EV",
+              "value": 468,
+              "display": "+468 nf EV",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "CLEAR CALL",
+              "tag": "+14.5 pp win",
               "tag_color": "#34D399"
             },
             {
-              "label": "0 dora (negative EV)",
-              "value": -181,
-              "display": "-181 pts",
-              "color": "#F87171",
-              "tag": "+3.84 pp deal",
-              "tag_color": "#F87171"
+              "label": "2026 Holdout nf EV gain",
+              "value": 433,
+              "display": "+433 nf EV",
+              "color": "#38BDF8"
             }
           ]
         }
       ],
-      "footnote": "Opening a 2+ shanten yakuhai hand without dora or shapes costs 3 safe fold tiles for a 1,000-pt hand while adding deal-in risk."
+      "footnote": "Source: Standard Theories (first-yakuhai matched 2+ shanten 0-dora pon vs. pass, 2022-25 & 2026)."
     },
     "controls": "2+ shanten hands with a yakuhai pair, split by held dora count (2+ dora vs 0 dora) and post-pon ukeire (<=12).",
-    "table_rule": "Call a 2+ shanten yakuhai pair when holding 2+ dora or Double-Wind + dora (+970 to +1,038 EV); pass 0-dora / weak-shape pairs.",
-    "caveat": "In South when trailing closely or chasing 2+ han Honitsu or Toitoi, even 1-dora 2-shanten pairs can become strong.",
+    "table_rule": "At 2+ shanten with 0 active Riichis, Pon a first yakuhai pair (+447 to +468 EV over passing, -1.08 pp 4th in Houou) unless protecting a wide late-South lead.",
+    "caveat": "Self-selected Pon EV averages -245 pts in Houou (+2.98 pp deal-in) because 0-dora 2-shanten hands start behind (-692 Pass EV); never open slow 0-dora hands against active Riichi.",
     "provenance": "Source: standard-theories.json (2022-25 2+ shanten yakuhai). Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "Pass early Turn 1-3 yakuhai at 3-shanten when holding 0 dora and weak side shapes (-245 EV, +3-4.7 pp deal-in).",
-    "metric": "-245 EV · +4.1 pp deal"
+    "rule": "At Turn 2 with 0 active Riichis and 3 honor pairs/Honitsu, Pon Hatsu (+447 EV over passing).",
+    "metric": "+447 EV (-245 vs -692)"
   },
   "author_notes": {
     "actual_replay": {
@@ -484,6 +472,7 @@
       ]
     },
     "legacy_id": "WWYD-530",
-    "legacy_file": "q530_distant_3shanten_0dora_pass_hatsu.json"
+    "legacy_file": "q530_distant_3shanten_0dora_pass_hatsu.json",
+    "log_url": "https://tenhou.net/0/?log=2026113023gm-00a9-0000-64427768&tw=2&ts=3"
   }
 }

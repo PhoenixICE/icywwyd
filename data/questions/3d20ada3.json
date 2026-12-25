@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Order Check: Normal 2→*5 Contrast",
     "category": "DISCARD ORDER · NORMAL 2→5 CONTRAST",
-    "finding_ref": "Defense Family 7 (Twist 3)",
+    "finding_ref": "replay-census:reverseOrder",
     "stat_family": "reverse_order_5_to_2",
     "difficulty": "easy",
     "difficulty_score": 30,
@@ -18,7 +18,7 @@
     "date": "2024-04-27",
     "round_index": 9,
     "event_index": 44,
-    "log_url": "https://tenhou.net/0/?log=2024042712gm-00a9-0000-14472ee4"
+    "log_url": "https://tenhou.net/0/?log=2024042712gm-00a9-0000-14472ee4&tw=3&ts=9"
   },
   "board": {
     "header": {
@@ -358,7 +358,7 @@
       "target": "kamicha",
       "tag": "CHECK ORDER: 2m (T3) -> *5m (T5)"
     },
-    "guided_hint": "Compare 1m and 4m against Toimen's Manzu tedashi (2m on Turn 3 vs. *5m on Turn 5): does normal order 2m -> *5m flip 1/9 vs. 4/6 safety the way reverse order (5m -> *2m) does?",
+    "guided_hint": "Compare a terminal and a central tile against Toimen hand cuts: does normal early-to-late order push terminal danger higher or keep the terminal safer?",
     "options": [
       {
         "id": "A",
@@ -426,8 +426,9 @@
     ],
     "outcome_text": "In the real game, Player misread the pond and discarded 7m instead of discarding 1m tsumogiri, dealing into Dealer's 4m–7m for 3,900 + 600 honba (Riichi, aka dora). Discarding 1m tsumogiri passes.",
     "stat_preview": {
-      "headline": "Normal Order 2→5 / 8→5: Terminal 1/9 2.43% vs. Central 4/6 4.60%",
-      "sub": "Order reversal: 2→5 is −2.17 pp safer on 1/9; 5→*2 is +5.91 pp worse on 1/9"
+      "headline": "1/9: 2.43% vs 4/6: 4.60% (−2.17 pp (1.9× safer))",
+      "sub": "n = 10,335 matched hands (vs 5→*2: 18.21%)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -727,6 +728,7 @@
       ]
     },
     "legacy_id": "WWYD-22",
-    "legacy_file": "q22_normal_order_2_to_5_contrast.json"
+    "legacy_file": "q22_normal_order_2_to_5_contrast.json",
+    "log_url": "https://tenhou.net/0/?log=2024042712gm-00a9-0000-14472ee4&tw=3&ts=9"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Endgame & Placement",
     "title": "Final Discard: Forced Suji/Kabe Push Earns +1,850 pts",
     "category": "ENDGAME · LAST WALL",
-    "finding_ref": "Offense Family 17",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "last_wall_tenpai_discipline",
     "difficulty": "hard",
     "difficulty_score": 72,
@@ -18,7 +18,7 @@
     "date": "2023-01-01",
     "round_index": 1,
     "event_index": 144,
-    "log_url": "https://tenhou.net/0/?log=2023010106gm-00a9-0000-a79219a2"
+    "log_url": "https://tenhou.net/0/?log=2023010106gm-00a9-0000-a79219a2&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -715,8 +715,8 @@
   },
   "question": {
     "brief": [
-      "East 2, Turn 19: 0 live tiles left (final discard). Neutral scores (Player 1st 26,000; Shimocha/Kamicha 25,000; Toimen 4th 23,000, Riichi Turn 14).",
-      "Player just drew 7s and holds closed tenpai. Cutting genbutsu 8p (Toimen's Riichi tile) breaks tenpai cleanly.",
+      "East 2, Turn 19: 0 live tiles left (final discard). Neutral scores (you 1st 26,000; Shimocha/Kamicha 25,000; Toimen 4th 23,000, Riichi Turn 14).",
+      "You just drew 7s and holds closed tenpai. Cutting genbutsu 8p (Toimen's Riichi tile) breaks tenpai cleanly.",
       "Cutting non-dora 7s (full suji to Toimen's three 4s discards) keeps closed tenpai (6m tanki) for Exhaustive Draw. Push suji 7s or fold genbutsu 8p?"
     ],
     "guided_focus": {
@@ -748,7 +748,7 @@
         "action": "Dahai",
         "tile": "7s",
         "title": "Push suji 7s",
-        "subtitle": "Non-dora suji to 4s · keeps closed tenpai",
+        "subtitle": "Non-dora suji to 4s · keeps closed Keiten (no Ron yaku)",
         "is_recommended": true,
         "is_trap": false
       }
@@ -952,9 +952,15 @@
       "next_events_preview": [
         "D(S2:7s)",
         "Ryukyoku(Sundefined)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "7s",
+        "tsumogiri": false
+      }
     },
     "legacy_id": "WWYD-88",
-    "legacy_file": "q88_last_wall_forced_suji_push.json"
+    "legacy_file": "q88_last_wall_forced_suji_push.json",
+    "log_url": "https://tenhou.net/0/?log=2023010106gm-00a9-0000-a79219a2&tw=2&ts=1"
   }
 }

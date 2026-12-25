@@ -8,12 +8,12 @@
     "date": "2026-11-05",
     "round_index": 3,
     "event_index": 80,
-    "log_url": "https://tenhou.net/0/?log=2026110523gm-00a9-0000-3be6de7d"
+    "log_url": "https://tenhou.net/0/?log=2026110523gm-00a9-0000-3be6de7d&tw=2&ts=3"
   },
   "meta": {
     "title": "Cut 9s Over 7s to Shift to Tanyao",
     "category": "UKEIRE SACRIFICE · TANYAO",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (Tanyao)",
+    "finding_ref": "sideways_ukeire:by_group/tanyao",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_tanyao_dora_kuitan",
     "difficulty": "medium",
@@ -504,14 +504,14 @@
   "question": {
     "brief": [
       "East 3, Turn 10 (32 live left). Holding 34m, 406p, 224667789s (drawn 2s; Dora 6s).",
-      "At 1-shanten with 0 opponent Riichis, you are #2 (25,300 pts). Toimen holds 1 open meld; Kamicha holds 1 open meld; Shimocha holds 1 open meld.",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #2 (25,300 pts). Toimen holds 1 open meld; Kamicha holds 1 open meld; Shimocha holds 1 open meld.",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Check whether cutting a terminal edge at 1-shanten shifts the hand into Tanyao.",
+    "guided_hint": "Compare cutting a terminal edge for Tanyao and open speed against holding raw ukeire.",
     "options": [
       {
         "id": "A",
@@ -527,7 +527,7 @@
         "action": "Dahai",
         "tile": "7s",
         "title": "Cut 7s",
-        "subtitle": "1-shanten (18 live ukeire); max acceptance, 0 Tanyao draws",
+        "subtitle": "1-shanten (18 live ukeire); max acceptance, no Tanyao draws",
         "is_recommended": false,
         "is_trap": true
       },
@@ -545,7 +545,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut 9s (12 live ukeire) for Tanyao shift",
-    "verdict_sub": "Option B (cut 7s) holds 18 live ukeire (+6 outs) but keeps a terminal or honor that caps Tanyao at 0 draws. Option A (cut 9s) stays 1-shanten with 12 live ukeire where 12 of 12 live draws give Tanyao (+1 han plus open Chi and Pon speed with 3 Dora). Option C (cut 4s, 16 live ukeire) also stays 1-shanten but does not match Option A's value and wait-quality edge.",
+    "verdict_sub": "Option B (cut 7s) holds 18 live ukeire (+6 outs) but keeps a terminal or honor that caps Tanyao at 0 draws. Option A (cut 9s) stays 1-shanten with 12 live ukeire where 12 of 12 live draws give Tanyao (+1 han plus open Chi and Pon speed with 3 Dora). Option C (cut 4s, 16 live ukeire) has no Tanyao draws (vs 12) and has fewer Iipeikou draws (0 vs 9).",
     "trap_label": "Option B chases 18 raw ukeire instead of keeping Tanyao (12 of 12 draws)",
     "spotlights": [
       {
@@ -560,146 +560,129 @@
         "seat": "player",
         "player_tile": "7s",
         "title": "Option B: higher ukeire loses Tanyao yaku",
-        "body": "Cutting 7s reaches 18 live ukeire but leaves only 0 Tanyao draws."
+        "body": "Cutting 7s reaches 18 live ukeire but leaves no Tanyao draws."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "4s",
-        "title": "Option C: alternative cut (16 live ukeire)",
-        "body": "Cutting 4s stays 1-shanten without matching Option A's primary upgrade."
+        "title": "Option C: cut 4s (16 ukeire)",
+        "body": "Cutting 4s has no Tanyao draws (vs 12) and has fewer Iipeikou draws (0 vs 9)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 9s. Player (East) won by Tsumo on 2m (7 han / 20 fu, 18,000 pts [Tsumo, Pinfu, Iipeikou, Tanyao, Dora, Aka Dora]).",
     "speaker_notes": "Option B (cut 7s) holds 18 live ukeire (+6 outs) but keeps a terminal or honor that caps Tanyao at 0 draws. Option A (cut 9s) stays 1-shanten with 12 live ukeire where 12 of 12 live draws give Tanyao (+1 han plus open Chi and Pon speed with 3 Dora). Option C (cut 4s, 16 live ukeire) also stays 1-shanten but does not match Option A's value and wait-quality edge.",
     "stat_preview": {
-      "headline": "+1,484 vs +718 pts Throne",
-      "sub": "Tanyao shift net EV (Houou 6,168 pts avg win)"
+      "headline": "Houou 26.28% vs 24.45% (+421 vs +348 EV)",
+      "sub": "Houou +421 vs +348 EV (26.28% vs 24.45% win); Jade +245 vs +320 non-final EV"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: Tanyao Shift at 1-Shanten (3-Room Study)",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "24.10% win (6,168 pts)",
-        "delta": "-2.98 pp",
-        "delta_good": false,
-        "sub": "8d-10d: n = 166 | avg +140 pts (often from 0-Dora starts)"
+        "headline": "26.28% vs 24.45%",
+        "delta": "+1.83 pp",
+        "delta_good": true,
+        "sub": "n=1,366 | EV +421 vs +348 | 4th 23.28%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "+1,484 vs +718 pts",
-        "delta": "+766 pts",
-        "delta_good": true,
-        "sub": "Throne: n = 131 | win rate 27.48% vs 26.80%"
+        "headline": "24.31% vs 24.58%",
+        "delta": "-0.27 pp",
+        "delta_good": false,
+        "sub": "n=1,312 | EV +375 vs +368"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "13.02% vs 13.97% DI",
-        "delta": "-0.95 pp",
+        "headline": "25.00% vs 24.55%",
+        "delta": "+0.45 pp",
         "delta_good": true,
-        "sub": "Jade deal-in: n = 192 | win rate 23.44%"
+        "sub": "n=1,456 | +245 vs +320 non-final EV"
       }
     ],
     "svg": {
-      "title": "1-Shanten Win Rate: Tanyao Shift vs Max-Ukeire Baseline (%)",
-      "x_max": 35,
-      "x_ticks": [
-        0,
-        10,
-        20,
-        30,
-        35
-      ],
+      "title": "1-Shanten Net EV & Win Rate: Tanyao Shift vs Max-Ukeire Matched Control",
       "unit": "%",
-      "legend": [
-        {
-          "label": "Tanyao shift",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "x_max": 40,
       "groups": [
         {
-          "title": "MahjongSoul Throne",
-          "subtitle": "n = 131 vs 35,224 | net +1484 vs +718 pts",
+          "title": "Tenhou Houou (8d-10d)",
+          "subtitle": "n = 1,366 vs 138,869 | CI [24.02, 28.68]",
           "rows": [
             {
-              "label": "Tanyao shift",
-              "value": 27.48,
-              "display": "27.48%",
+              "label": "Tanyao Shift",
+              "value": 26.28,
+              "display": "26.28%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+0.68 pp",
+              "tag": "+1.83 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 26.8,
-              "display": "26.80%",
+              "label": "Max-ukeire matched",
+              "value": 24.45,
+              "display": "24.45%",
               "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 166 vs 50,639 | avg win 6,168 pts",
+          "title": "MahjongSoul Throne",
+          "subtitle": "n = 1,312 vs 118,798 | CI [22.07, 26.71]",
           "rows": [
             {
-              "label": "Tanyao shift",
-              "value": 24.1,
-              "display": "24.10%",
-              "color": "#38BDF8",
+              "label": "Tanyao Shift",
+              "value": 24.31,
+              "display": "24.31%",
+              "color": "#F59E0B",
               "highlight": true,
               "bold": true,
-              "tag": "-2.98 pp",
-              "tag_color": "#38BDF8"
+              "tag": "-0.27 pp",
+              "tag_color": "#F59E0B"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.08,
-              "display": "27.08%",
+              "label": "Max-ukeire matched",
+              "value": 24.58,
+              "display": "24.58%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 192 vs 48,580 | deal-in 13.02% vs 13.97%",
+          "subtitle": "n = 1,456 vs 115,063 | CI [22.84, 27.29]",
           "rows": [
             {
-              "label": "Tanyao shift",
-              "value": 23.44,
-              "display": "23.44%",
-              "color": "#38BDF8",
+              "label": "Tanyao Shift",
+              "value": 25,
+              "display": "25.00%",
+              "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "-3.92 pp",
-              "tag_color": "#38BDF8"
+              "tag": "+0.45 pp",
+              "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.36,
-              "display": "27.36%",
+              "label": "Max-ukeire matched",
+              "value": 24.55,
+              "display": "24.55%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; cutting a terminal or honor at 1-shanten to shift into Tanyao vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "Cut a terminal edge at 1-shanten when this cut turns almost every live draw into Tanyao (+1 han plus open Chi/Pon speed).",
-    "caveat": "Houou 8d-10d Tanyao shifts start from weaker 0-Dora hands (24.10% win rate, 6,168 avg win pts), while Throne reached +1484 net pts; keep >= 10 live outs.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Houou Tanyao shifts hit 26.28% [24.02, 28.68] win & +421 [158, 684] EV (Throne 24.31%, +375 EV; Jade 25.00%, +245 [-15, 506] non-final EV); cut a terminal edge mostly on 0-Dora or open-speed hands with >= 10 live outs. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "Cut a terminal edge at 1-shanten when this cut shifts nearly every draw into Tanyao.",
@@ -898,6 +881,7 @@
         "D(S3:6p_)",
         "T(S0:8p)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026110523gm-00a9-0000-3be6de7d&tw=2&ts=3"
   }
 }

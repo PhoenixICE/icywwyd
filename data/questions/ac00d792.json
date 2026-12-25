@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "3-Out Honor (Haku) Beats 1-Known Suji 1/9 (1s)",
     "category": "DEFENSE · 3-OUT HONOR VS DOUBLE-KABE & SUJI",
-    "finding_ref": "replay-census.json (Defense Show Pairs) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "replay-census:defenseShow",
     "stat_family": "def_3out_honor_vs_suji_and_doublekabe",
     "difficulty": "hard",
     "difficulty_score": 73,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 2,
     "event_index": 52,
-    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-630bef24"
+    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-630bef24&tw=2&ts=2"
   },
   "board": {
     "header": {
@@ -411,7 +411,7 @@
         "action": "Dahai",
         "tile": "7m",
         "title": "Discard 7m",
-        "subtitle": "suji 7/9, 2 in hand",
+        "subtitle": "suji 3/7, 2 in hand",
         "is_recommended": false,
         "is_trap": false
       },
@@ -420,7 +420,7 @@
         "action": "Dahai",
         "tile": "7s",
         "title": "Discard 7s",
-        "subtitle": "suji 7/9, 2 in hand",
+        "subtitle": "suji 3/7, 2 in hand",
         "is_recommended": false,
         "is_trap": false
       },
@@ -429,7 +429,7 @@
         "action": "Dahai",
         "tile": "8s",
         "title": "Discard 8s",
-        "subtitle": "suji 8/9, one-chance",
+        "subtitle": "suji 2/8, one-chance",
         "is_recommended": false,
         "is_trap": false
       }
@@ -437,14 +437,14 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard Haku",
-    "verdict_sub": "3-out honor Haku (0.38%–0.48%) beats 1-known suji 1/9 (1s, 1.73%–3.43%) by 4x–8x.",
-    "trap_label": "B (1s): higher-risk choice compared with A (Haku).",
+    "verdict_sub": "3-out honor Haku (A, 0.38%-0.48%) beats Option B (1s, 1-known suji 1/9 at 1.73%-3.43%), Option C (7m, suji 3/7, 2 in hand), Option D (7s, suji 3/7, 2 in hand), and Option E (8s, suji 2/8, one-chance) by 4x-8x.",
+    "trap_label": "B (1s, 1.73%-3.43%), C/D (3/7 suji), & E (2/8 suji): 4x-8x riskier than 3-out honor A (Haku, 0.38%-0.48%)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 4,
-        "title": "Toimen's Riichi Board & Pond Clues",
+        "title": "Toimen's *1p Riichi: 3-Out Haku vs. 1s Suji",
         "body": "3-out honor Haku (0.38%–0.48%) beats 1-known suji 1/9 (1s, 1.73%–3.43%) by 4x–8x."
       },
       {
@@ -452,7 +452,7 @@
         "seat": "player",
         "player_tile": "P",
         "title": "A (Haku) Is the Lowest-Risk Cut",
-        "body": "A (Haku) is the recommended cut here, beating Option B (1s: suji 1/9), Option C (7m: suji 7/9, 2 in hand), Option D (7s: suji 7/9, 2 in hand), Option E (8s: suji 8/9, one-chance)."
+        "body": "A (Haku) is the recommended cut here, beating Option B (1s: suji 1/9), Option C (7m: suji 3/7, 2 in hand), Option D (7s: suji 3/7, 2 in hand), Option E (8s: suji 2/8, one-chance)."
       },
       {
         "pin": 3,
@@ -472,8 +472,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut Haku. Toimen won by Tsumo (Riichi / Tsumo / Pinfu, 2,700).",
     "stat_preview": {
-      "headline": "Houou 3-Out Honor: 0.46% vs 3.16% (1k Suji) · 0.90% vs 0.21% (Double-Kabe)",
-      "sub": "n = 48,072 (1k suji 1/9) · n = 72,251 (2k suji 1/9) · n = 15,331 (double-kabe)"
+      "headline": "0.46% vs 3.16% (6.9× safer vs 1k Suji)",
+      "sub": "n = 48,072 · Double-Kabe simple: 0.21% vs 0.90%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -854,6 +855,7 @@
       ]
     },
     "legacy_id": "WWYD-355",
-    "legacy_file": "q355_3out_honor_vs_suji_and_doublekabe.json"
+    "legacy_file": "q355_3out_honor_vs_suji_and_doublekabe.json",
+    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-630bef24&tw=2&ts=2"
   }
 }

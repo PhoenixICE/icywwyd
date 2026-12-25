@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Suji 1/9 (1p) Beats Suji 3/7 (3m)",
     "category": "DEFENSE · SUJI RANK",
-    "finding_ref": "standard-theories.json (Suji 1/9, 2/8, 3/7) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:suji19|suji28|suji37",
     "stat_family": "def_suji_rank_hierarchy",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 6,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022010218gm-00a9-0000-58ba6f3f"
+    "log_url": "https://tenhou.net/0/?log=2022010218gm-00a9-0000-58ba6f3f&tw=2&ts=6"
   },
   "board": {
     "header": {
@@ -471,7 +471,7 @@
         "action": "Dahai",
         "tile": "3m",
         "title": "Discard 3m",
-        "subtitle": "suji 3/9, 2 in hand",
+        "subtitle": "suji 3/7, 2 in hand",
         "is_recommended": false,
         "is_trap": true
       },
@@ -488,8 +488,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 1p",
-    "verdict_sub": "Suji 1/9 (1p) cuts deal-in risk to 1.64%–2.03%, roughly 3x safer than suji 3/7 (3m, 4.83%–5.22%).",
-    "trap_label": "B (3m): higher-risk choice compared with A (1p).",
+    "verdict_sub": "Suji 1/9 (A: 1p, 1.64%-2.03%) cuts deal-in risk roughly 3x below Option B (3m, suji 3/7 at 4.83%-5.22%) and avoids Option C (4m, half-suji via 1m leaving 56m live at ~8.5%).",
+    "trap_label": "B (3m, 3/7 suji at 4.83%-5.22%) & C (4m, half-suji via 1m): far riskier than 1/9 suji A (1p, 1.64%-2.03%)",
     "spotlights": [
       {
         "pin": 1,
@@ -503,14 +503,14 @@
         "seat": "player",
         "player_tile": "1p",
         "title": "A (1p) Is the Lowest-Risk Cut",
-        "body": "A (1p) is the recommended cut here, beating Option B (3m: suji 3/9, 2 in hand), Option C (4m: half-suji, 1 genbutsu)."
+        "body": "A (1p) is the recommended cut here, beating Option B (3m: suji 3/7, 2 in hand), Option C (4m: half-suji, 1 genbutsu)."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "3m",
         "title": "Why B (3m) Loses to A",
-        "body": "Cutting B (3m) carries higher risk (suji 3/9, 2 in hand) compared with A (1p)."
+        "body": "Cutting B (3m) carries higher risk (suji 3/7, 2 in hand) compared with A (1p)."
       }
     ],
     "hidden_hands": [
@@ -523,8 +523,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 1p. Kamicha won by Tsumo (Riichi / Tsumo / Tanyao / Aka dora, 7,900).",
     "stat_preview": {
-      "headline": "Houou Suji Risk: 1.64% (1/9) vs. 4.83% (3/7)",
-      "sub": "n = 7,626 (1/9) vs. 56,841 (3/7) · Musuji 7.26%–9.20%"
+      "headline": "1.64% vs 4.83% (−3.19 pp (1/9 vs 3/7))",
+      "sub": "n = 7,626 (1/9) · n = 56,841 (3/7)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -868,6 +869,7 @@
       ]
     },
     "legacy_id": "WWYD-303",
-    "legacy_file": "q303_suji_rank_hierarchy.json"
+    "legacy_file": "q303_suji_rank_hierarchy.json",
+    "log_url": "https://tenhou.net/0/?log=2022010218gm-00a9-0000-58ba6f3f&tw=2&ts=6"
   }
 }

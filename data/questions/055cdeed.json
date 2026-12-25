@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "3p Tenpai Push (3s-6s, 8 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H3 · First Tsumogiri vs Tedashi Riichi",
+    "finding_ref": "new_discovery:PF_H3",
     "stat_family": "pf_riichi_tsumogiri_vs_tedashi_push",
     "difficulty": "medium",
     "difficulty_score": 54,
@@ -18,7 +18,8 @@
     "date": "2022-01-16",
     "round_index": 6,
     "event_index": 103,
-    "log_url": "https://tenhou.net/0/?log=2022011619gm-00a9-0000-77e54760"
+    "log_url": "https://tenhou.net/0/?log=2022011619gm-00a9-0000-77e54760&tw=2&ts=6",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -556,7 +557,7 @@
   },
   "question": {
     "brief": [
-      "South 2, 1 Kyotaku, Turn 13 (19 live tiles left). Facing Kamicha (East Dealer) (Riichi T10).",
+      "South 2, 0 Kyotaku, Turn 13 (20 live tiles left). Facing East Dealer Kamicha (Riichi T10 + Ankan 7s, 2 Dora indicator 3m & 2m).",
       "You sit 3rd at 23,800 at tenpai (2 Dora).",
       "Choose between A: Push 3p, B: Fold 5s, C: Fold 5m."
     ],
@@ -564,7 +565,7 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (2 Dora, 8 live outs on 3s-6s) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (2 Dora, 8 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -592,20 +593,29 @@
         "subtitle": "genbutsu vs Riichi · drops tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Reach",
+        "tile": "3p",
+        "title": "Chase Riichi cutting 3p (3s-6s)",
+        "subtitle": "Actual replay line · locks hand for Riichi + Tsumo + Ura upside (8 live outs)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 3p (3s-6s)",
-    "verdict_sub": "Option A (3p) keeps 3s-6s (8 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (5s) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (5m) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (cut 3p) keeps 8-live 3s-6s Pinfu + Dora 2 (3,900 Dama) with late-turn fold freedom against Kamicha Ankan 7s + East Dealer Riichi. Option D (Riichi on 3p, played in the replay to an Exhaustive Draw) locks the 1,000-pt stick and blocks late safety exits; B (5s) and C (5m) fold +EV good-wait tenpai.",
     "trap_label": "Option B (5s): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 9,
-        "title": "East Dealer Kamicha Declared Riichi",
-        "body": "Kamicha (East Dealer) (Riichi T10) tests Player's 8-live 3s-6s tenpai."
+        "title": "East Dealer Kamicha Declared Riichi With 2m + Ankan 7s (2 Dora)",
+        "body": "Kamicha discarded 2m to declare Riichi."
       },
       {
         "pin": 2,
@@ -622,6 +632,10 @@
           {
             "seat": "player",
             "player_tile": "5m"
+          },
+          {
+            "seat": "player",
+            "player_tile": "3p"
           }
         ],
         "title": "Why Option B (5s), Option C (5m) Lose EV",
@@ -775,7 +789,7 @@
     },
     "controls": "PF_H3 (2022-2026) T13+ cohort splits tsumogiri Riichi vs tedashi Riichi; First vs Chase tsumogiri splits kara-dama vs 4+ han prior Dama.",
     "table_rule": "First tsumogiri Riichi is only 24.1% ryanmen and 39.1% kara-dama (11.0% 4+ han): push good-wait tenpai cleanly rather than freezing.",
-    "caveat": "Keep First tsumogiri Riichi (weak kara-dama) separate from Chase tsumogiri Riichi (26.4% 4+ han in Houou, 36.5% ryanmen).",
+    "caveat": "Keep First tsumogiri Riichi (weak kara-dama) separate from Chase tsumogiri Riichi (26.4% 4+ han in Houou, 36.5% ryanmen). Note: Kamicha holds Ankan 7s (extra kan-dora 2m) as East Dealer, so Dama cutting 3p preserves fold exits at Turn 13.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -966,6 +980,7 @@
       ]
     },
     "legacy_id": "WWYD-776",
-    "legacy_file": "q776_pf_first_tsumogiri_tenpai_push.json"
+    "legacy_file": "q776_pf_first_tsumogiri_tenpai_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022011619gm-00a9-0000-77e54760&tw=2&ts=6"
   }
 }

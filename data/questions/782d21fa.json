@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "1-Shanten (0 Riichi): Declare Intact Ankan 4s",
     "category": "KAN · 1-SHANTEN ANKAN",
-    "finding_ref": "0-Riichi 1-shanten Kan study (+827 vs +504 EV)",
+    "finding_ref": "standard-theories:ankAct10",
     "stat_family": "ck_ankan_1shanten_no_riichi",
     "difficulty": "easy",
     "difficulty_score": 33,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 0,
     "event_index": 52,
-    "log_url": "https://tenhou.net/0/?log=2022010201gm-00a9-0000-62ea8f3f"
+    "log_url": "https://tenhou.net/0/?log=2022010201gm-00a9-0000-62ea8f3f&tw=2&ts=0"
   },
   "board": {
     "header": {
@@ -390,14 +390,14 @@
       "target": "player",
       "tag": "1-SHANTEN (0 RIICHI) · ANKAN 4s (+323 EV)"
     },
-    "guided_hint": "Check how many opponents have declared Riichi, if the 4s quad is isolated from your 1-shanten blocks, and what Ankan adds at 0 Riichi.",
+    "guided_hint": "Check how many opponents have declared Riichi, whether the quad is isolated from your 1-shanten blocks, and what Ankan adds at 0 Riichi.",
     "options": [
       {
         "id": "A",
         "action": "Ankan",
         "tile": "4s",
         "title": "Declare Ankan 4s (then cut 8s)",
-        "subtitle": "Intact 1-shanten · +16 fu + rinshan + kan/ura-dora (+323 EV)",
+        "subtitle": "Intact 1-shanten · +16 fu + rinshan + kan/ura-dora (+322 EV)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -406,15 +406,15 @@
         "action": "Dahai",
         "tile": "8s",
         "title": "Skip Ankan & cut 8s",
-        "subtitle": "Gives up rinshan draw, +16 fu, and +239-323 EV at 0 Riichi",
+        "subtitle": "Gives up rinshan draw, +16 fu, and +238-322 EV at 0 Riichi",
         "is_recommended": false,
         "is_trap": true
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Declare Ankan 4s (+239 to +323 EV at 0 Riichi)",
-    "verdict_sub": "Intact 1-shanten Ankan with 0 opponent Riichi gains +323 EV (Houou: +827 vs +504), +259 (Throne), and +239 (Jade), unlike 1-shanten vs active Riichi.",
+    "verdict_headline": "A: Declare Ankan 4s (+238 to +322 EV at 0 Riichi)",
+    "verdict_sub": "Intact 1-shanten Ankan with 0 opponent Riichi gains +322 EV (Houou: +827 vs. +504), +259 (Throne), and +238 nf EV (Jade).",
     "trap_label": "Option B (Cut 8s Only): passes a free rinshan draw and +16 fu / extra ura-dora at Turn 7 when no opponent has declared Riichi.",
     "spotlights": [
       {
@@ -448,12 +448,12 @@
     "hidden_hands": [],
     "outcome_text": "Player declared Ankan 4s, drew 1p on rinshan to reach immediate Riichi on 1p-4p, though Toimen Dealer later won 12,600 off Player's 5s.",
     "stat_preview": {
-      "headline": "1-Shanten Intact Ankan (0R): +827 vs +504 EV (Houou)",
+      "headline": "1-Shanten Intact Ankan (0R): +827 vs. +504 EV (+322 EV Houou)",
       "sub": "Gain +239 to +323 EV at 0 Riichi; hold 1-shanten Ankan only vs Riichi"
     }
   },
   "chart": {
-    "slide_title": "1-Shanten Intact Ankan Gains +239 to +323 EV at 0 Riichi, but Costs +3.2-3.4 pp Deal-In vs Riichi",
+    "slide_title": "1-Shanten Intact Ankan Gains +238 to +322 EV at 0 Riichi, but Costs +3.2-3.4 pp Deal-In vs. Riichi",
     "kpis": [
       {
         "room": "Tenhou / Houou",
@@ -474,7 +474,7 @@
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+821 vs +582 EV (0R)",
+        "headline": "+821 vs. +582 nf EV (0R)",
         "delta": "+3.35 pp deal vs Riichi",
         "delta_good": true,
         "sub": "0R (n = 338,237/375,846) vs 1R (n = 54,415/169,197; 16.00% vs 12.65%)"
@@ -504,7 +504,7 @@
       "groups": [
         {
           "title": "Tenhou / Houou (n = 72,189 / 81,398)",
-          "subtitle": "Win 25.19% vs 23.74% (+1.45 pp), +323 EV; vs 1 Riichi deal-in rises +3.29 pp",
+          "subtitle": "Win 25.19% vs. 23.74% (+1.45 pp), +322 EV; vs. 1 Riichi deal-in rises +3.29 pp",
           "rows": [
             {
               "label": "Ankan at 1-shanten (0 Riichi)",
@@ -513,7 +513,7 @@
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+323 EV",
+              "tag": "+322 EV",
               "tag_color": "#34D399"
             },
             {
@@ -548,22 +548,22 @@
         },
         {
           "title": "MahjongSoul / Jade",
-          "subtitle": "Ankan +821 vs +582 EV (+239 EV); vs 1 Riichi deal-in +3.35 pp",
+          "subtitle": "Ankan +821 vs. +582 nf EV (+238 nf EV); vs. 1 Riichi deal-in +3.35 pp",
           "rows": [
             {
               "label": "Ankan at 1-shanten (0 Riichi)",
               "value": 821,
-              "display": "+821 pts",
+              "display": "+821 nf EV",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+239 EV",
+              "tag": "+238 nf EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Skip Ankan (0 Riichi)",
               "value": 582,
-              "display": "+582 pts",
+              "display": "+582 nf EV",
               "color": "#94A3B8"
             }
           ]
@@ -572,8 +572,8 @@
       "footnote": "Before any opponent declares Riichi, an intact 1-shanten Ankan helps reach tenpai via rinshan and lifts closed value; against Riichi, kan-dora and losing 4 safe tiles flip EV negative."
     },
     "controls": "Closed 1-shanten hands with an intact quad at 0 active Riichi vs 1 opponent Riichi.",
-    "table_rule": "Declare an intact 1-shanten Ankan when no opponent has declared Riichi (+239 to +323 pts EV), but hold 1-shanten Ankan against active Riichi (+3.2-3.4 pp deal-in).",
-    "caveat": "Hold even at 0 Riichi if you are 1st in late South protecting a big lead, or if the quad is your safest fold stock.",
+    "table_rule": "Declare an intact 1-shanten Ankan when no opponent has declared Riichi (+238 to +322 pts EV), but hold 1-shanten Ankan against active Riichi (+3.2-3.4 pp deal-in).",
+    "caveat": "Hold even at 0 Riichi if you are 1st in late South protecting a big lead, or if the quad is your safest fold stock. Jade EV is non-final round EV (nf EV).",
     "provenance": "Source: standard-theories.json (2022-25 1-shanten Ankan). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -636,6 +636,7 @@
       ]
     },
     "legacy_id": "WWYD-551",
-    "legacy_file": "q551_1shanten_0riichi_ankan_4s_before_cut_8s.json"
+    "legacy_file": "q551_1shanten_0riichi_ankan_4s_before_cut_8s.json",
+    "log_url": "https://tenhou.net/0/?log=2022010201gm-00a9-0000-62ea8f3f&tw=2&ts=0"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "West Tenpai Push (5m-8m, 6 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H5 · Dealer Renchan Push Edge",
+    "finding_ref": "new_discovery:PF_H5|DefDealer_AtkChild|0_GoodWait",
     "stat_family": "pf_dealer_vs_child_renchan_push",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 0,
     "event_index": 50,
-    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-40a90c2f"
+    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-40a90c2f&tw=0&ts=0",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -372,21 +373,21 @@
   "question": {
     "brief": [
       "East 1, 1 Kyotaku, Turn 7 (45 live tiles left). Facing Kamicha (Riichi T6, Ippatsu live).",
-      "You sit East Dealer, 1st at 25,000 (leading 1st) at tenpai (1 Dora).",
+      "You sit East Dealer, 1st at 25,000 at tenpai (0 Dora).",
       "Choose between A: Chase Riichi cutting West, B: Fold 6m, C: Fold 7m."
     ],
     "guided_focus": {
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (0 Dora, 6 live outs on 5m-8m) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (0 Dora, 6 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
         "action": "Reach",
         "tile": "W",
         "title": "Chase Riichi cutting West (5m-8m)",
-        "subtitle": "1 out (3 live) · 6 live outs",
+        "subtitle": "Shonpai honor (3 live) · 6 live outs on 5m-8m",
         "is_recommended": true,
         "is_trap": false
       },
@@ -395,7 +396,7 @@
         "action": "Dahai",
         "tile": "6m",
         "title": "Fold 6m (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · gives up +EV tenpai",
+        "subtitle": "Genbutsu vs Riichi · drops tenpai and leaves furiten 6m/7m 1-shanten",
         "is_recommended": false,
         "is_trap": true
       },
@@ -404,7 +405,7 @@
         "action": "Dahai",
         "tile": "7m",
         "title": "Fold 7m (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · drops tenpai",
+        "subtitle": "Genbutsu vs Riichi · cleaner non-furiten fold than B (6m), still gives up +EV tenpai",
         "is_recommended": false,
         "is_trap": false
       }
@@ -412,15 +413,15 @@
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting West (5m-8m)",
-    "verdict_sub": "Option A (West) keeps 5m-8m (6 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (6m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (7m) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (Riichi on West) pushes a shonpai honor (0 on table, 3 live) to lock in a 6-live 5m-8m Dealer Riichi (+2,389 EV declaring Chase Riichi vs +896 Stay Dama and -1,468 Fold). Option B (6m) breaks tenpai into furiten with lower ukeire than Option C (7m, non-furiten genbutsu), and both fold away large Dealer EV.",
     "trap_label": "Option B (6m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 5,
-        "title": "Kamicha Declared Riichi on Turn 6",
-        "body": "Kamicha (Riichi T6, Ippatsu live) tests Player's 6-live 5m-8m tenpai."
+        "title": "Kamicha Declared Turn-6 Riichi With 7s (Ippatsu Live)",
+        "body": "Kamicha discarded 7s to declare Riichi."
       },
       {
         "pin": 2,
@@ -590,7 +591,7 @@
       "footnote": "Dealer scores 1.5x on every win plus ~600-700 EV for retaining East, while Dealer betaori averages -1,449 to -1,575 EV."
     },
     "controls": "PF_H5 (2022-2026) East Dealer defender facing non-dealer Riichi (1.5x win score + ~600-700 pt renchan equity).",
-    "table_rule": "East Dealer pushes ~2 tiers more often than Child in Row 1-2: chase good-wait tenpai (+896 EV), push bad-wait tenpai (+38 to +382 EV), and push strong 2+ Dora 1-shanten on safe cuts (+134 EV).",
+    "table_rule": "As Dealer vs a non-dealer Riichi, declaring Chase Riichi on a 5+ live good wait averages +2,389 EV (Dama/Open Push +896 EV) vs -1,468 EV folding.",
     "caveat": "Dealer renchan edge drops in Row 3 (Turn 12+) and reverses when holding a large South 3/4 lead.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
@@ -806,6 +807,7 @@
       ]
     },
     "legacy_id": "WWYD-719",
-    "legacy_file": "q719_pf_dealer_goodwait_renchan_push.json"
+    "legacy_file": "q719_pf_dealer_goodwait_renchan_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-40a90c2f&tw=0&ts=0"
   }
 }

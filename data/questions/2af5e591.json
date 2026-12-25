@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "The 0s Half-Suji Read (Aka-Soba)",
     "category": "DEFENSE · AKA DORA",
-    "finding_ref": "Finding 3",
+    "finding_ref": "replay-census:sotoRed",
     "stat_family": "aka5_half_suji",
     "difficulty": "medium",
     "difficulty_score": 52,
@@ -18,7 +18,7 @@
     "date": "2024-01-18",
     "round_index": 7,
     "event_index": 92,
-    "log_url": "https://tenhou.net/0/?log=2024011817gm-00a9-0000-3d6fa367"
+    "log_url": "https://tenhou.net/0/?log=2024011817gm-00a9-0000-3d6fa367&tw=1&ts=7"
   },
   "board": {
     "header": {
@@ -548,7 +548,7 @@
       "target": "shimocha",
       "tag": "WATCH SHIMOCHA RIVER"
     },
-    "guided_hint": "Compare Shimocha's earlier suji (7m, 9m) against half-suji 4s (in the 0s tedashi suit) and shonpai Haku: what does cutting aka 0s right after 1s remove?",
+    "guided_hint": "Compare early suji options against a half-suji central tile sitting in the Riichi aka 5 tedashi suit with outer 1/9 genbutsu.",
     "options": [
       {
         "id": "A",
@@ -625,8 +625,9 @@
     ],
     "outcome_text": "9d Player made the aka-soba read and cut 4s, avoiding West's 12,300-pt 7m Haneman. Two turns later East dealt 4m into North's 3,900 open hand; Player lost 0 points.",
     "stat_preview": {
-      "headline": "Houou Paired Risk: 1.00% (4s) vs. 5.26% (Suji 3/7)",
-      "sub": "−4.26 pp · beats Nakasuji (3.04%) & Suji 1/9 (2.70%)"
+      "headline": "1.00% vs 5.26% (−4.26 pp vs Suji 3/7)",
+      "sub": "n = 4,486 paired hands · 5.3× safer",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -848,6 +849,24 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-02",
-    "legacy_file": "q02_aka5_half_suji.json"
+    "legacy_file": "q02_aka5_half_suji.json",
+    "log_url": "https://tenhou.net/0/?log=2024011817gm-00a9-0000-3d6fa367&tw=1&ts=7",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "4s",
+        "tsumogiri": false
+      },
+      "round_outcome": "Win",
+      "winning_hands": [
+        {
+          "winner_seat": 3,
+          "is_ron": true,
+          "loser_seat": 0,
+          "win_tile": "4m",
+          "ura_indicators": []
+        }
+      ]
+    }
   }
 }

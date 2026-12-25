@@ -6,7 +6,7 @@
     "title": "South 2nd (<3,000 Behind) vs. 1st's Riichi: 0.00% Catch",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Offense Family 19",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "south_1st_2nd_draw_race",
     "difficulty": "medium",
     "difficulty_score": 46,
@@ -19,7 +19,7 @@
     "date": "2023-10-04",
     "round_index": 7,
     "event_index": 140,
-    "log_url": "https://tenhou.net/0/?log=2023100422gm-00a9-0000-6af644b1"
+    "log_url": "https://tenhou.net/0/?log=2023100422gm-00a9-0000-6af644b1&tw=3&ts=7"
   },
   "board": {
     "header": {
@@ -687,15 +687,15 @@
   },
   "question": {
     "brief": [
-      "South 3, Turn 18: 0 live tiles left (final discard). Player (South, 2nd, 27,000) trails 1st-place Kamicha Dealer (East, 27,400, Riichi Turn 10) by only 400 pts, while 3rd (22,600) and 4th (22,000) sit just 4,400–5,000 behind.",
-      "Player just drew 7m into closed tenpai: pushing musuji 6m keeps furiten 3p–6p–9p tenpai, while cutting genbutsu 8m (Toimen Turn 17 post-Riichi) breaks tenpai.",
+      "South 3, Turn 18: 0 live tiles left (final discard). You (South, 2nd, 27,000) trails 1st-place Kamicha Dealer (East, 27,400, Riichi Turn 10) by only 400 pts, while 3rd (22,600) and 4th (22,000) sit just 4,400–5,000 behind.",
+      "You just drew 7m into closed tenpai: pushing musuji 6m keeps furiten 3p–6p–9p tenpai, while cutting genbutsu 8m (Toimen Turn 17 post-Riichi) breaks tenpai.",
       "Trailing 1st by only 400 pts on the final discard, should you push 6m to try to pass 1st, or fold genbutsu 8m?"
     ],
     "guided_focus": {
       "target": "kamicha",
       "tag": "0 LEFT · 1ST DECLARED RIICHI · −400 GAP"
     },
-    "guided_hint": "1st place is already tenpai in Riichi, if you push 6m and reach Exhaustive Draw, how often can noten bappu let you overtake 1st?",
+    "guided_hint": "When 1st place is already tenpai in Riichi on the final discard, check how often draw tenpai can overtake 1st vs. protecting 2nd place.",
     "options": [
       {
         "id": "A",
@@ -714,13 +714,31 @@
         "subtitle": "100% safe (post-Riichi), protects 2nd over tight 3rd/4th",
         "is_recommended": true,
         "is_trap": false
+      },
+      {
+        "action": "Dahai",
+        "tile": "7m",
+        "title": "Fold 7m (0-Unseen Safe)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks furiten tenpai like B",
+        "is_recommended": false,
+        "is_trap": false,
+        "id": "C"
+      },
+      {
+        "action": "Dahai",
+        "tile": "8p",
+        "title": "Fold 8p (0-Unseen Safe)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks furiten tenpai like B",
+        "is_recommended": false,
+        "is_trap": false,
+        "id": "D"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Fold Genbutsu 8m",
     "verdict_sub": "When 1st declared Riichi, pushing tenpai on the final discard catches 1st exactly 0.00% of the time.",
-    "trap_label": "A (6m): 0.00% chance to catch 1st and deals into 1st Dealer's 3m–6m Houtei, dropping to 4th.",
+    "trap_label": "A (6m): 0.00% chance to catch 1st and deals into 1st Dealer's 3m–6m Houtei, dropping to 4th. Options C (7m) and D (8p) are 0-unseen safe folds just like B (8m).",
     "spotlights": [
       {
         "pin": 1,
@@ -893,7 +911,7 @@
   },
   "cheatsheet": {
     "rule": "South <3,000 final discard: 2nd vs 1st's Riichi = 0.00% catch (fold); 2nd vs 3rd/4th = +67 pp (push); 1st vs 2nd = +89 pp (push).",
-    "metric": "0.00% vs +66–+69 pp 1st"
+    "metric": "0.00% vs +65.9–+68.6 pp 1st"
   },
   "author_notes": {
     "actual_replay": {
@@ -908,9 +926,15 @@
       "next_events_preview": [
         "D(S3:8m)",
         "Ryukyoku(Sundefined)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "8m",
+        "tsumogiri": false
+      }
     },
     "legacy_id": "WWYD-90",
-    "legacy_file": "q90_south_2nd_vs_leader_riichi.json"
+    "legacy_file": "q90_south_2nd_vs_leader_riichi.json",
+    "log_url": "https://tenhou.net/0/?log=2023100422gm-00a9-0000-6af644b1&tw=3&ts=7"
   }
 }

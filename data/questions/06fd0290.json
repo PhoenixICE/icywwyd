@@ -6,7 +6,7 @@
     "category": "SOUTH PLACEMENT · CHASE STICK",
     "section": "Riichi vs Dama",
     "placement_context": true,
-    "finding_ref": "Catalog Offense #6 (chase 2medium/2some)",
+    "finding_ref": "replay-census:chase",
     "stat_family": "chase_stick_placement",
     "difficulty": "medium",
     "difficulty_score": 45,
@@ -19,7 +19,8 @@
     "date": "2025-01-10",
     "round_index": 9,
     "event_index": 68,
-    "log_url": "https://tenhou.net/0/?log=2025011022gm-00a9-0000-5ed9383e"
+    "log_url": "https://tenhou.net/0/?log=2025011022gm-00a9-0000-5ed9383e&tw=2&ts=9",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -52,8 +53,8 @@
         "riichi": {
           "declared": true,
           "order": 1,
-          "turn": 7,
-          "declaration_tile": "5p",
+          "turn": 6,
+          "declaration_tile": "8m",
           "declaration_tsumogiri": false,
           "ippatsu_live": false
         },
@@ -121,7 +122,7 @@
             "turn": 7,
             "tile": "5p",
             "tsumogiri": true,
-            "is_riichi_tile": true,
+            "is_riichi_tile": false,
             "called_by": null
           },
           {
@@ -451,7 +452,7 @@
       "target": "center",
       "tag": "ALL-LAST · 7,000 BEHIND 1ST · 2,000 DAMA LOCKS 2ND"
     },
-    "guided_hint": "You have a +18,900 buffer over 4th place and trail 1st by 7,000 in All-Last. What does staying Dama achieve vs. declaring Chase Riichi on 4p–7p?",
+    "guided_hint": "You hold a +18,900 buffer over 4th place and trail 1st by 7,000 in All-Last. Ask whether staying Dama can ever catch 1st when Chase Riichi unlocks Mangan.",
     "options": [
       {
         "id": "A",
@@ -488,12 +489,21 @@
         "subtitle": "Suji vs Toimen & safe vs open Shimocha (drops tenpai)",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "E",
+        "action": "Dahai",
+        "tile": "4s",
+        "title": "Fold 4-visible 4s",
+        "subtitle": "0.00% safe (4 visible), but settles for 2nd behind 1st",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "C: Cut Suji 7m & Declare Chase Riichi",
-    "verdict_sub": "From Medium 2nd (3,100–8,000 behind 1st), Chase Riichi adds +15.1 pp net 1st (+18.5 pp when some wins clear), beating Option A (Dama) and folding (Options B and D).",
+    "verdict_sub": "From Medium 2nd (3,100–8,000 behind 1st), Chase Riichi adds +15.1 pp net 1st (+18.5 pp when some wins clear), beating Option A (Dama) and folding (Options B and D). E (4s) is 0.00% safe (4 visible) but also gives up the 1st-place comeback.",
     "trap_label": "A (Stay Dama at 2,000): gives up +15 to +18 pp of 1st-place equity while 4th is 18,900 pts away.",
     "spotlights": [
       {
@@ -856,6 +866,7 @@
       ]
     },
     "legacy_id": "WWYD-66",
-    "legacy_file": "q66_medium2nd_chase_riichi.json"
+    "legacy_file": "q66_medium2nd_chase_riichi.json",
+    "log_url": "https://tenhou.net/0/?log=2025011022gm-00a9-0000-5ed9383e&tw=2&ts=9"
   }
 }

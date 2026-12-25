@@ -6,7 +6,7 @@
     "title": "South 3 Dealer (+700 Over 3rd Riichi): Chase With Riichi 8s",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Standard Theories (in South 2nd chase & stick)",
+    "finding_ref": "standard-theories:afterGenSecond",
     "stat_family": "eg_south4_stick_chase_tie",
     "difficulty": "hard",
     "difficulty_score": 76,
@@ -19,7 +19,7 @@
     "date": "2022-01-05",
     "round_index": 8,
     "event_index": 58,
-    "log_url": "https://tenhou.net/0/?log=2022010519gm-00a9-0000-c1168808"
+    "log_url": "https://tenhou.net/0/?log=2022010519gm-00a9-0000-c1168808&tw=2&ts=8"
   },
   "board": {
     "header": {
@@ -457,7 +457,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Riichi (Discard 8s)",
-    "verdict_sub": "Houou 2nd chases 39.13% when stick risks 2nd vs. 32.46% (n = 1,269 / 2,608); chasing wins 34.64% vs. 3.85% fold.",
+    "verdict_sub": "Houou 2nd chasing vs. 3rd Riichi after genbutsu wins 34.64% vs. 3.85% folding (+30.80 pp, +1,148 EV, n = 4,296 / 3,590).",
     "trap_label": "Option B (Dama, cut 8s): cannot win without Riichi; C (1p) drops win rate to 3.85% and lets 3rd take Dealer/pts.",
     "spotlights": [
       {
@@ -465,7 +465,7 @@
         "seat": "toimen",
         "pond_index": 4,
         "title": "NO-YAKU TENPAI · CHASE 39.13%",
-        "body": "Table cue at toimen Riichi (#3) (23,300 pts vs. your 24,000 pts)."
+        "body": "Toimen sits Riichi (3rd, 23,300 pts) against Player's 24,000 pts (2nd place) in South 3."
       },
       {
         "pin": 2,
@@ -485,131 +485,116 @@
     ],
     "outcome_text": "In the real game, Player declared Riichi discarding 8s. Toimen (West) won by Ron on 2p from Shimocha (South) (2 han / 40 fu, 2,600 pts [Riichi, Aka dora]).",
     "stat_preview": {
-      "headline": "39.13% vs. 32.46% (Tenhou Houou)",
-      "sub": "n = 1,269 vs. 2,608 | Throne 44.97% vs. 40.18% | Jade 41.77% vs. 39.27%"
+      "headline": "34.64% vs. 3.85% (+30.80 pp)",
+      "sub": "Houou South 2nd Chase Riichi vs. fold after genbutsu (+1,148 EV)"
     },
     "speaker_notes": "Option A (Riichi 8s) cuts genbutsu 8s against Toimen Riichi for Dealer Mangan upside (2h/40f+ with aka dora). Option B (Dama) has no yaku; Option C (1p) folds."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Riichi Stick Rank-Flip & Table-Stick Chase Math in South",
+    "slide_title": "Empirical Proof: Chasing With No-Yaku Tenpai From 2nd Place",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou / Houou",
+        "delta": "+30.80 pp win rate · +1,148 EV",
+        "sub": "n = 4,296 Chase vs. 3,590 Fold",
+        "headline": "34.64% vs. 3.85% win",
         "color": "#38BDF8",
-        "headline": "39.13% vs. 32.46%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 1,269 vs. 2,608"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Throne",
+        "room": "MahjongSoul / Throne",
+        "delta": "+33.08 pp win rate · +1,358 EV",
+        "sub": "n = 4,883 Chase vs. 2,951 Fold",
+        "headline": "37.19% vs. 4.11% win",
         "color": "#A78BFA",
-        "headline": "44.97% vs. 40.18%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 1,309 vs. 2,498"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Jade",
+        "room": "MahjongSoul / Jade",
+        "delta": "+27.64 pp win rate · +811 nf EV",
+        "sub": "n = 21,640 Chase vs. 13,476 Fold",
+        "headline": "32.41% vs. 4.78% win",
         "color": "#34D399",
-        "headline": "41.77% vs. 39.27%",
-        "delta": "Chase when stick risks 2nd vs. keeps 2nd",
-        "delta_good": true,
-        "sub": "n = 5,649 vs. 10,791"
+        "delta_good": true
       }
     ],
     "svg": {
-      "title": "South 2nd-place chase rate after genbutsu by whether stick costs 2nd (%)",
-      "x_max": 60,
-      "x_ticks": [
-        0,
-        20,
-        40,
-        60
-      ],
-      "unit": "% chase rate",
-      "legend": [
-        {
-          "label": "Paying 1,000 stick drops below 3rd",
-          "color": "#38BDF8"
-        },
-        {
-          "label": "Paying 1,000 stick keeps 2nd",
-          "color": "#F59E0B"
-        }
-      ],
+      "title": "South 2nd Win Rate (%): Chase Riichi vs. Genbutsu Fold (2022–25)",
+      "unit": "% Win rate",
+      "x_min": 0,
+      "x_max": 45,
       "groups": [
         {
-          "title": "Tenhou Houou",
-          "subtitle": "n = 1,269 vs. 2,608",
+          "title": "Tenhou / Houou (n = 4,296 vs. 3,590)",
+          "subtitle": "+30.80 pp win rate, +1,148 pts EV",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 39.13,
-              "display": "39.13%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "Chase Riichi (2nd)",
+              "value": 34.64,
+              "display": "34.64% (+1,148 EV)",
+              "highlight": true,
+              "color": "#38BDF8"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 32.46,
-              "display": "32.46%",
-              "color": "#F59E0B"
+              "label": "Genbutsu Fold (2nd)",
+              "value": 3.85,
+              "display": "3.85%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Throne",
-          "subtitle": "n = 1,309 vs. 2,498",
+          "title": "MahjongSoul / Throne (n = 4,883 vs. 2,951)",
+          "subtitle": "+33.08 pp win rate, +1,358 pts EV",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 44.97,
-              "display": "44.97%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "Chase Riichi (2nd)",
+              "value": 37.19,
+              "display": "37.19% (+1,358 EV)",
+              "highlight": true,
+              "color": "#A78BFA"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 40.18,
-              "display": "40.18%",
-              "color": "#F59E0B"
+              "label": "Genbutsu Fold (2nd)",
+              "value": 4.11,
+              "display": "4.11%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Jade",
-          "subtitle": "n = 5,649 vs. 10,791",
+          "title": "MahjongSoul / Jade (n = 21,640 vs. 13,476)",
+          "subtitle": "+27.64 pp win rate, +811 nf EV (non-final)",
           "rows": [
             {
-              "label": "When stick risks 2nd",
-              "value": 41.77,
-              "display": "41.77%",
-              "color": "#38BDF8",
-              "bold": true,
-              "highlight": true
+              "label": "Chase Riichi (2nd)",
+              "value": 32.41,
+              "display": "32.41% (+811 nf EV)",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "When stick keeps 2nd",
-              "value": 39.27,
-              "display": "39.27%",
-              "color": "#F59E0B"
+              "label": "Genbutsu Fold (2nd)",
+              "value": 4.78,
+              "display": "4.78%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 2nd-place chase & stick study, 2022–2025)."
+      "footnote": "Source: Standard Theories (2022–2025 South 2nd chase study); Jade EV reports non-final rounds only (nf EV)."
     },
     "controls": "South 2nd-place chase spots matched by turn, dealer, wait, and table sticks.",
-    "table_rule": "Count every 1,000-pt table stick and deposit: stay Dama when a table stick already puts your Dama win over 1st.",
-    "caveat": "Against an active 3rd-place Riichi without a yaku, chase to protect win equity.",
-    "provenance": "tools/BuildHtmlReport/standard-theories.json"
+    "table_rule": "When trailing 1st by 8,600 as 2nd-place Dealer holding no-yaku tenpai with a genbutsu declaration tile vs. 3rd Riichi, declare Chase Riichi (+30.80 pp win rate, +1,148 EV in Houou).",
+    "caveat": "Only stay Dama when you hold a full Dama yaku that already overtakes 1st without warning the table.",
+    "provenance": "Source: Standard Theories (2022–2025 South 2nd chase vs. fold after genbutsu)."
   },
   "cheatsheet": {
     "rule": "Count table sticks and 1,000-pt Riichi sticks before choosing Riichi vs. Dama.",
-    "metric": "+6.67 pp chase diff (Houou)"
+    "metric": "+30.80 pp win (+1,148 EV)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -828,6 +813,7 @@
       ]
     },
     "legacy_id": "WWYD-645",
-    "legacy_file": "q645_south3_2nd_dealer_700_lead_chase_8s.json"
+    "legacy_file": "q645_south3_2nd_dealer_700_lead_chase_8s.json",
+    "log_url": "https://tenhou.net/0/?log=2022010519gm-00a9-0000-c1168808&tw=2&ts=8"
   }
 }

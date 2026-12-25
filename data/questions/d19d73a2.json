@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Aka-Soba Reversal: Musuji 3 Over 1",
     "category": "AKA 5 EVIDENCE · MUSUJI 3 VS 1",
-    "finding_ref": "Defense Family 8 (Twist 1)",
+    "finding_ref": "replay-census:sotoRed",
     "stat_family": "aka5_musuji_3_vs_1",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -18,7 +18,7 @@
     "date": "2024-03-15",
     "round_index": 8,
     "event_index": 52,
-    "log_url": "https://tenhou.net/0/?log=2024031505gm-00a9-0000-c8dbe829"
+    "log_url": "https://tenhou.net/0/?log=2024031505gm-00a9-0000-c8dbe829&tw=0&ts=8"
   },
   "board": {
     "header": {
@@ -401,7 +401,7 @@
       "target": "toimen",
       "tag": "0s TEDASHI (T4) -> COMPARE 3s VS 1s"
     },
-    "guided_hint": "Compare terminal 1s vs. musuji 3s in the aka 0s tedashi suit (and matagi 7m): after cutting aka 0s from hand, which Souzu shapes remain live?",
+    "guided_hint": "Compare the terminal versus the rank-3 tile inside the aka 5 tedashi suit (and a matagi cut straddling the Riichi tile).",
     "options": [
       {
         "id": "A",
@@ -446,10 +446,10 @@
       },
       {
         "pin": 2,
-        "seat": "toimen",
-        "pond_index": 5,
+        "seat": "player",
         "title": "Meanwhile 23s Ryanmen Needs No 5s",
-        "body": "Because Toimen couldn't hold 456s with the discarded 0s, remaining Souzu shapes skew toward 23s ryanmen, raising terminal 1s to 8.23%–8.67% (higher than normal 1s)."
+        "body": "Because Toimen couldn't hold 456s with the discarded 0s, remaining Souzu shapes skew toward 23s ryanmen, raising terminal 1s to 8.23%–8.67% (higher than normal 1s).",
+        "player_tile": "1s"
       },
       {
         "pin": 3,
@@ -467,10 +467,11 @@
         "value_badge": "1s–4s Wait (1s deals in for 5,200; 3s passes)"
       }
     ],
-    "outcome_text": "Player avoided 1s (discarding 7m tsumogiri); Kamicha later dealt 1s into Toimen for 5,200 (Riichi + 2 Dora; 7,200 with sticks).",
+    "outcome_text": "In the actual replay, Player avoided 1s and cut tsumogiri 7m instead of C (3s) to hold pinzu and manzu hand shape; Kamicha later dealt 1s into Toimen for 5,200 (Riichi + 2 Dora; 7,200 with sticks).",
     "stat_preview": {
-      "headline": "After Aka 5 Tedashi: Musuji 3/7 3.61% vs. Terminal 1/9 8.23%",
-      "sub": "3/7 ryanmen falls to 0.04%–0.13%, while 1/9 rises above normal 1/9"
+      "headline": "3/7: 3.61% vs 1/9: 8.23% (−4.62 pp (2.3× safer))",
+      "sub": "3/7 n = 116,861 (base 9.26%) · 1/9 n = 19,815 (base 7.25%)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -746,6 +747,7 @@
       ]
     },
     "legacy_id": "WWYD-23",
-    "legacy_file": "q23_aka5_musuji_3_vs_1.json"
+    "legacy_file": "q23_aka5_musuji_3_vs_1.json",
+    "log_url": "https://tenhou.net/0/?log=2024031505gm-00a9-0000-c8dbe829&tw=0&ts=8"
   }
 }

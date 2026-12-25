@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "5p Tenpai Push (4p-7p, 8 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H5 · Honba & Kyotaku EV Shifts",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_honba_kyotaku_ev_shift",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -18,7 +18,8 @@
     "date": "2022-01-19",
     "round_index": 4,
     "event_index": 65,
-    "log_url": "https://tenhou.net/0/?log=2022011909gm-00a9-0000-1449bc88"
+    "log_url": "https://tenhou.net/0/?log=2022011909gm-00a9-0000-1449bc88&tw=1&ts=4",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -348,8 +349,8 @@
         "riichi": {
           "declared": true,
           "order": 1,
-          "turn": 6,
-          "declaration_tile": "5m",
+          "turn": 5,
+          "declaration_tile": "6m",
           "declaration_tsumogiri": false,
           "ippatsu_live": false
         },
@@ -410,7 +411,7 @@
             "turn": 6,
             "tile": "5m",
             "tsumogiri": true,
-            "is_riichi_tile": true,
+            "is_riichi_tile": false,
             "called_by": null
           },
           {
@@ -431,7 +432,7 @@
   },
   "question": {
     "brief": [
-      "East 1, 4 Honba, 1 Kyotaku, Turn 9 (40 live tiles left). Facing Toimen (Riichi T6).",
+      "East 1, 4 Honba, 1 Kyotaku, Turn 9 (40 live tiles left). Facing Toimen (Riichi T5).",
       "You sit 4th at 13,000 at tenpai (5 Dora).",
       "Choose between A: Push 5p, B: Fold 3m, C: Push 6p, D: Fold 5m."
     ],
@@ -439,7 +440,7 @@
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (5 Dora, 8 live outs on 4p-7p) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare your 5-Dora good-wait tenpai value and live outs against the lone Riichi threat before folding.",
     "options": [
       {
         "id": "A",
@@ -488,8 +489,8 @@
         "pin": 1,
         "seat": "toimen",
         "pond_index": 4,
-        "title": "Toimen Declared Riichi on Turn 6",
-        "body": "Toimen (Riichi T6) tests Player's 8-live 4p-7p tenpai."
+        "title": "Toimen Declared Riichi on Turn 5 With Called 6m",
+        "body": "Toimen declared Riichi on Turn 5 with 6m (called by Player/table) and tests Player 8-live good-wait tenpai."
       },
       {
         "pin": 2,
@@ -660,10 +661,10 @@
           ]
         }
       ],
-      "footnote": "Kyotaku sticks boost only wins (+2,000+); Honba counters add +300 per honba to both wins and deal-ins, helping higher win-rate hands."
+      "footnote": "Kyotaku sticks boost only wins (+2,000+); Honba counters add +300 per honba to both wins and deal-ins, helping higher win rate hands."
     },
     "controls": "PF_H5 (2022-2026) baseline combined with table-bonus EV shifts: Kyotaku (2+ sticks = +2,000+ win-only) vs Honba (4+ honba = +1,200+ on both win and deal-in).",
-    "table_rule": "With 4+ Honba (+1,200+ on wins and deal-ins), fast high-win-rate good-wait tenpai (41.6% win vs 21.4% deal-in) gains net EV.",
+    "table_rule": "With 4+ Honba (+1,200+ on wins and deal-ins), fast high-win rate good-wait tenpai (41.6% win vs 21.4% deal-in) gains net EV.",
     "caveat": "Honba adds symmetrically to deal-ins (unlike Kyotaku sticks): fast tenpai gains net EV under high honba, whereas slow 0-1 Dora 1-shanten gets hurt.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
@@ -803,6 +804,7 @@
       ]
     },
     "legacy_id": "WWYD-780",
-    "legacy_file": "q780_pf_honba_4plus_fast_tenpai_push.json"
+    "legacy_file": "q780_pf_honba_4plus_fast_tenpai_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022011909gm-00a9-0000-1449bc88&tw=1&ts=4"
   }
 }

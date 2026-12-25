@@ -3,14 +3,14 @@
   "id": "c674f404",
   "meta": {
     "section": "Endgame & Placement",
-    "title": "All-Last 3rd (+3,600 Over 4th Riichi): Push Half-Suji 2p",
+    "title": "South 3 (+3,600 vs. 4th Riichi): Full-Suji Push at Bappu Cliff (-62.50 pp 4th)",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Endgame Census (last-wall 3,100–3,900 gap)",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "eg_haitei_3100_3900_zone",
     "difficulty": "hard",
     "difficulty_score": 78,
-    "difficulty_reason": "With +3,600 over 4th Riichi and Shimocha open noten, folding drops 4,000 net into 4th (-62.50 pp 4th saved)."
+    "difficulty_reason": "With +3,600 over 4th Riichi and Shimocha open noten, folding loses 4,000 net into 4th, whereas pushing cuts 4th finishes by -62.50 pp."
   },
   "source": {
     "platform": "Tenhou",
@@ -19,7 +19,7 @@
     "date": "2022-06-03",
     "round_index": 7,
     "event_index": 148,
-    "log_url": "https://tenhou.net/0/?log=2022060318gm-00a9-0000-d1da1bd1"
+    "log_url": "https://tenhou.net/0/?log=2022060318gm-00a9-0000-d1da1bd1&tw=2&ts=7"
   },
   "board": {
     "header": {
@@ -771,8 +771,8 @@
         "id": "B",
         "action": "Dahai",
         "tile": "2p",
-        "title": "Discard 2p (Push Half-Suji Tenpai)",
-        "subtitle": "3s wait; half-suji vs. Kamicha Riichi (8p) and suji vs. Shimocha (5p cut)",
+        "title": "Discard 2p (Push Full-Suji Tenpai)",
+        "subtitle": "3s wait; full suji vs. Kamicha Riichi (post-Riichi 5p) and Shimocha (5p cut)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -788,7 +788,7 @@
     ]
   },
   "reveal": {
-    "verdict_headline": "B: Discard 2p (Push Half-Suji Tenpai)",
+    "verdict_headline": "B: Discard 2p (Push Full-Suji Tenpai)",
     "verdict_sub": "Houou 3rd (+3,100–3,900 over 4th) pushing vs. 4th Riichi cuts 4th rate by -62.50 pp (n = 152).",
     "trap_label": "Option A (4p): folding loses 3rd whenever Shimocha open hand is noten (18,400 vs. 18,800); C (3s) is furiten.",
     "spotlights": [
@@ -797,14 +797,14 @@
         "seat": "kamicha",
         "pond_index": 4,
         "title": "+3,600 VS. 4TH RIICHI",
-        "body": "Table cue at kamicha Riichi (#4) (15,800 pts vs. your 19,400 pts)."
+        "body": "Kamicha sits Riichi (4th, 15,800 pts) against Player's 19,400 pts (3rd place) in South 4."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "2p",
-        "title": "Recommended B: Discard 2p (Push Half-Suji Tenpai)",
-        "body": "Option B (2p) is half-suji vs. Kamicha Riichi (8p in pond, no 5p) and full suji vs. Shimocha 2-meld seat (via 5p), locking 3rd. Option A (4p) loses -62.50 pp extra 4th finishes across Houou; Option C (3s) is furiten."
+        "title": "Recommended B: Discard 2p (Push Full-Suji Tenpai)",
+        "body": "Option B (2p) is full suji vs. Kamicha Riichi (Shimocha discarded 5p on Turns 14–15 after Kamicha Turn 4 Riichi) and suji to Shimocha 2-meld seat, locking 3rd. Option A (4p) loses -62.50 pp extra 4th finishes across Houou; Option C (3s) is furiten."
       }
     ],
     "hidden_hands": [
@@ -826,34 +826,34 @@
       "headline": "-62.50 pp (Tenhou Houou)",
       "sub": "n = 152 direct / 147 other | Throne -66.02 pp | Jade -59.26 pp"
     },
-    "speaker_notes": "Option B (2p) is half-suji vs. Kamicha Riichi (8p in pond, no 5p) and full suji vs. Shimocha 2-meld seat (via 5p), locking 3rd. Option A (4p) loses -62.50 pp extra 4th finishes across Houou; Option C (3s) is furiten."
+    "speaker_notes": "2p is full suji against Kamicha Riichi (post-Riichi 5p cut by Shimocha on Turns 14–15) and against Shimocha, keeping 3s tenpai cleanly."
   },
   "chart": {
     "slide_title": "Empirical Proof: The 3,100–3,900 Haitei Bappu Cliff (Direct vs. Other)",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou / Houou",
+        "delta": "3rd vs. 4th · +19.50 pp 1st (2nd vs. other, n = 159)",
+        "sub": "3rd n = 152 · 2nd n = 159",
+        "headline": "-62.50 pp 4th (n = 152)",
         "color": "#38BDF8",
-        "headline": "-62.50 pp",
-        "delta": "4th-place drop vs. +11.56 pp when other",
-        "delta_good": true,
-        "sub": "n = 152 direct / 147 other"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Throne",
+        "room": "MahjongSoul / Throne",
+        "delta": "3rd vs. 4th · +18.58 pp 1st (2nd vs. other, n = 113)",
+        "sub": "3rd n = 103 · 2nd n = 113",
+        "headline": "-66.02 pp 4th (n = 103)",
         "color": "#A78BFA",
-        "headline": "-66.02 pp",
-        "delta": "4th-place drop vs. +6.90 pp when other",
-        "delta_good": true,
-        "sub": "n = 103 direct / 116 other"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Jade",
+        "room": "MahjongSoul / Jade",
+        "delta": "3rd vs. 4th · +20.22 pp 1st (2nd vs. other, n = 450)",
+        "sub": "3rd n = 405 · 2nd n = 450",
+        "headline": "-59.26 pp 4th (n = 405)",
         "color": "#34D399",
-        "headline": "-59.26 pp",
-        "delta": "4th-place drop vs. +7.97 pp when other",
-        "delta_good": true,
-        "sub": "n = 405 direct / 602 other"
+        "delta_good": true
       }
     ],
     "svg": {
@@ -883,7 +883,7 @@
           "rows": [
             {
               "label": "3rd vs. 4th Riichi (4th saved)",
-              "value": 62.5,
+              "value": -62.5,
               "display": "-62.50 pp 4th",
               "color": "#34D399",
               "bold": true,
@@ -903,7 +903,7 @@
           "rows": [
             {
               "label": "3rd vs. 4th Riichi (4th saved)",
-              "value": 66.02,
+              "value": -66.02,
               "display": "-66.02 pp 4th",
               "color": "#34D399",
               "bold": true,
@@ -923,7 +923,7 @@
           "rows": [
             {
               "label": "3rd vs. 4th Riichi (4th saved)",
-              "value": 59.26,
+              "value": -59.26,
               "display": "-59.26 pp 4th",
               "color": "#34D399",
               "bold": true,
@@ -938,7 +938,8 @@
           ]
         }
       ],
-      "footnote": "Source: Endgame Census (last-wall 3,100–3,900 gap direct vs. other Riichi, 2022–2026)."
+      "footnote": "Source: Endgame Census (last-wall 3,100–3,900 gap direct vs. other Riichi, 2022–2026).",
+      "x_min": -70
     },
     "controls": "South 3/4 Haitei with an exact 3,100–3,900 rank gap and single-tenpai 4,000-pt bappu swing.",
     "table_rule": "A 1-vs-3 noten bappu swings 4,000 points: at 3,100–3,900 gap against 4th Riichi or behind 1st, push tenpai.",
@@ -1042,6 +1043,7 @@
       ]
     },
     "legacy_id": "WWYD-607",
-    "legacy_file": "q607_south4_haitei_3rd_3600_lead_push_2p.json"
+    "legacy_file": "q607_south4_haitei_3rd_3600_lead_push_2p.json",
+    "log_url": "https://tenhou.net/0/?log=2022060318gm-00a9-0000-d1da1bd1&tw=2&ts=7"
   }
 }

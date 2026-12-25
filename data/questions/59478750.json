@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 1s Over Pushing 8p",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "PF_H5 · Child vs Dealer Riichi",
+    "finding_ref": "new_discovery:PF_H5|DefChild_AtkDealer|0_GoodWait",
     "stat_family": "pf_child_vs_dealer_riichi_fold",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 1,
     "event_index": 94,
-    "log_url": "https://tenhou.net/0/?log=2022010113gm-00a9-0000-9d1af9d5"
+    "log_url": "https://tenhou.net/0/?log=2022010113gm-00a9-0000-9d1af9d5&tw=3&ts=1",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -551,12 +552,21 @@
         "subtitle": "one-chance · risks deal-in for weak return",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "9s",
+        "title": "Fold 4-visible 9s (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks 999s triplet to 2-shanten)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 1s (2-shanten)",
-    "verdict_sub": "Option A (1s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (8p) pushes one-chance for 1-shanten.",
+    "verdict_sub": "Option A (1s) is genbutsu vs East Dealer Toimen Ippatsu Riichi at Turn 12 where 0-Dora 16-ukeire 1-shanten loses -1,402 EV in PF_H5 (18.0% deal-in, 33.21% 4th rate). Option B (8p) pushes one-chance into Dealer Ippatsu. Option C (9s, played in replay) is 4-visible 0.00% safe too.",
     "trap_label": "Option B (8p): one-chance · risks deal-in for weak return",
     "spotlights": [
       {
@@ -592,7 +602,7 @@
     "outcome_text": "In the real game, Player discarded 9s. Toimen won by Tsumo on 8m for 13,000 pts (5 han 30 fu (Riichi, Ippatsu, Tsumo, Aka)).",
     "stat_preview": {
       "headline": "PF_H5 Child vs Dealer Riichi: Good 1-Shanten Push Drops to -1,402 EV (18.0% Deal-In Houou)",
-      "sub": "Houou 1-Shanten Push -1,402 vs Fold -1,771 EV (vs -749 vs Child) | Throne -1,508 | Jade -1,453 nf EV"
+      "sub": "Houou 1-Shanten Push -1,402 vs Fold -1,771 EV | 4th: Fold 21.84% vs Push 33.21% | Throne -1,508 | Jade -1,453 nf EV"
     }
   },
   "chart": {
@@ -604,7 +614,7 @@
         "headline": "7.2% vs 18.0% Deal-In",
         "delta": "-369 pts EV (-1,771 vs -1,402)",
         "delta_good": false,
-        "sub": "n=39,875 vs 106,402 | deal-in 7.2% vs 18.0%"
+        "sub": "n=39,875 vs 106,402 | deal-in 7.2% vs 18.0% | 4th: Fold 21.84% vs Push 33.21%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -730,7 +740,7 @@
     },
     "controls": "PF_H5 (2022-2026) Child defender facing East Dealer Riichi (1.5x deal-in cost, ~7,200 avg Ron vs ~4,800 vs Child).",
     "table_rule": "Against an East Dealer Riichi, deal-in penalties are 1.5x costlier: fold low-value 1-shanten and cheap bad-wait tenpai when genbutsu exists.",
-    "caveat": "Against Dealer Riichi in Houou, Child good 1-shanten push loses -1,402 EV (vs -749 vs Child) and bad-wait push drops to -597 EV (vs -164 vs Child).",
+    "caveat": "Against Dealer Riichi in Houou 7d/8d, Child good 1-shanten push loses -1,402 EV (18.0% DI, 33.21% 4th rate vs 21.84% Fold Betaori), compared with -749 EV vs Child Riichi.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -944,6 +954,7 @@
       ]
     },
     "legacy_id": "WWYD-718",
-    "legacy_file": "q718_pf_child_2dora_1sh_vs_dealer_fold.json"
+    "legacy_file": "q718_pf_child_2dora_1sh_vs_dealer_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010113gm-00a9-0000-9d1af9d5&tw=3&ts=1"
   }
 }

@@ -10,9 +10,9 @@
  *      or on the full deck when --verify-db is passed)
  *
  * Usage:
- *   node validate_all.mjs [--deck wwyd_questions/deck.json] [--skip-cytodev] [--verify-db]
- *   node validate_all.mjs --file wwyd_questions/<id>.json [--skip-cytodev]
- *   node validate_all.mjs --files <a.json> <b.json> ... [--skip-cytodev]
+ *   node validate_all.mjs [--deck wwyd_questions/deck.json] [--skip-cytodev] [--verify-db] [--require-sources]
+ *   node validate_all.mjs --file wwyd_questions/<id>.json [--skip-cytodev] [--require-sources]
+ *   node validate_all.mjs --files <a.json> <b.json> ... [--skip-cytodev] [--require-sources]
  */
 
 import fs from 'node:fs';
@@ -45,12 +45,18 @@ function runBoardCheck(filePaths) {
   const tmpOut = path.join(os.tmpdir(), `wwyd-board-check-${Date.now()}.json`);
   try {
     const basenames = filePaths.map((fp) => path.basename(fp));
-    execFileSync(process.execPath, [BOARD_CHECK_SCRIPT, tmpOut, ...basenames], {
-      encoding: 'utf8',
-      stdio: ['pipe', 'pipe', 'pipe'],
-      timeout: 120000,
-    });
-    const results = JSON.parse(fs.readFileSync(tmpOut, 'utf8'));
+    const CHUNK_SIZE = 250;
+    const results = [];
+    for (let i = 0; i < basenames.length; i += CHUNK_SIZE) {
+      const chunk = basenames.slice(i, i + CHUNK_SIZE);
+      execFileSync(process.execPath, [BOARD_CHECK_SCRIPT, tmpOut, ...chunk], {
+        encoding: 'utf8',
+        stdio: ['pipe', 'pipe', 'pipe'],
+        timeout: 300000,
+      });
+      const chunkResults = JSON.parse(fs.readFileSync(tmpOut, 'utf8'));
+      results.push(...chunkResults);
+    }
     const issues = [];
     for (const r of results) {
       if (r.error) {
@@ -77,6 +83,7 @@ function main() {
   const args = process.argv.slice(2);
   const runCytodev = !args.includes('--skip-cytodev');
   const verifyDb = args.includes('--verify-db');
+  const requireSources = args.includes('--require-sources');
   const fileIdx = args.indexOf('--file');
   const filesIdx = args.indexOf('--files');
   const deckIdx = args.indexOf('--deck');
@@ -97,7 +104,7 @@ function main() {
     if (targets.length === 0) { console.error('ERROR: no question files provided'); process.exit(1); }
 
     for (const fp of targets) {
-      const val = validateSingleFile(fp, { runCytodev });
+      const val = validateSingleFile(fp, { runCytodev, requireSources });
       for (const w of val.warnings) console.warn('WARN:', w);
       for (const e of val.errors) { console.error('ERROR:', e); totalErrors++; }
       const terms = checkTermsFile(fp);
@@ -131,7 +138,7 @@ function main() {
     : (defaultDeckCandidates.find((p) => fs.existsSync(p)) || defaultDeckCandidates[0]);
 
   // 1 & 2. Full deck validator + Cytodev.RiichiMahjong.Net
-  const val = validateDeck(deckPath, { runCytodev });
+  const val = validateDeck(deckPath, { runCytodev, requireSources });
   for (const w of val.warnings) console.warn('WARN:', w);
   for (const e of val.errors) { console.error('ERROR:', e); totalErrors++; }
   if (val.cytodevSummary) {
@@ -152,7 +159,7 @@ function main() {
   console.log(terms.ok ? 'check_terms.mjs: Terminology check passed.' : `check_terms.mjs: FAILED with ${terms.findings.length} finding(s).`);
 
   // 4. Optional full-deck DB replay diff
-  if (verifyDb && totalErrors === 0) {
+  if (verifyDb) {
     const deckDir = path.dirname(deckPath);
     const qPaths = val.questions.map((q) => {
       const p1 = path.resolve(deckDir, q.file);

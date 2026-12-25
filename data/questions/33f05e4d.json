@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "3p Tenpai Push (2m-5m-8m, 10 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H5 · Closed Good-Wait Chase Riichi",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_closed_good_wait_low_chase",
     "difficulty": "easy",
     "difficulty_score": 34,
@@ -18,7 +18,8 @@
     "date": "2022-01-03",
     "round_index": 1,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2022010319gm-00a9-0000-1cc75c4e"
+    "log_url": "https://tenhou.net/0/?log=2022010319gm-00a9-0000-1cc75c4e&tw=2&ts=1",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -472,7 +473,7 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (0 Dora, 10 live outs on 2m-5m-8m) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (0 Dora, 10 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -488,7 +489,7 @@
         "action": "Dahai",
         "tile": "3m",
         "title": "Fold 3m (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · gives up +EV tenpai",
+        "subtitle": "Genbutsu vs Riichi · breaks 10-live 2m-5m-8m tenpai to 4m-7m 1-shanten",
         "is_recommended": false,
         "is_trap": true
       },
@@ -497,7 +498,7 @@
         "action": "Dahai",
         "tile": "4m",
         "title": "Fold 4m (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · drops tenpai",
+        "subtitle": "Genbutsu vs Riichi · breaks 3m-4m-5m down to 2-shanten/narrower 1-shanten than 3m",
         "is_recommended": false,
         "is_trap": false
       }
@@ -505,15 +506,15 @@
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 3p (2m-5m-8m)",
-    "verdict_sub": "Option A (3p) keeps 2m-5m-8m (10 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (4m) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (Riichi on 3p) locks in a 10-live 2m-5m-8m Chase Riichi (+1,346 EV in Houou PF_H5). Option B (3m) and Option C (4m) are redundant genbutsu folds that break a 3-sided ryanmen.",
     "trap_label": "Option B (3m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 8,
-        "title": "Shimocha Declared Riichi on Turn 9",
-        "body": "Shimocha (Riichi T9, Ippatsu live) tests Player's 10-live 2m-5m-8m tenpai."
+        "title": "Shimocha Declared Turn-9 Ippatsu Riichi With 2s",
+        "body": "Shimocha discarded 2s to declare Riichi."
       },
       {
         "pin": 2,
@@ -913,6 +914,7 @@
       ]
     },
     "legacy_id": "WWYD-733",
-    "legacy_file": "q733_pf_closed_goodwait_pinfu_chase.json"
+    "legacy_file": "q733_pf_closed_goodwait_pinfu_chase.json",
+    "log_url": "https://tenhou.net/0/?log=2022010319gm-00a9-0000-1cc75c4e&tw=2&ts=1"
   }
 }

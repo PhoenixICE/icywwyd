@@ -8,12 +8,12 @@
     "date": "2026-11-01",
     "round_index": 2,
     "event_index": 28,
-    "log_url": "https://tenhou.net/0/?log=2026110122gm-00a9-0000-95bc5311"
+    "log_url": "https://tenhou.net/0/?log=2026110122gm-00a9-0000-95bc5311&tw=0&ts=2"
   },
   "meta": {
     "title": "Cut 4s Over 7p for Good-Wait Pinfu",
     "category": "UKEIRE SACRIFICE · GOOD-WAIT PINFU",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (Good-Wait Pinfu)",
+    "finding_ref": "sideways_ukeire:by_group/pinfu_good_wait",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_pinfu_kanchan_break",
     "difficulty": "medium",
@@ -306,14 +306,14 @@
   "question": {
     "brief": [
       "East 3, Turn 4 (56 live left). Holding 45667m, 2345677p, 24s (drawn 6p; Dora 9m).",
-      "At 1-shanten with 0 opponent Riichis, you are #3 (23,500 pts). Kamicha holds 1 open meld.",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #3 (23,500 pts). Kamicha holds 1 open meld.",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Count how many live draws reach a good-wait Pinfu tenpai rather than raw ukeire alone.",
+    "guided_hint": "Compare raw ukeire against good-wait Pinfu draws when breaking a weak block at 1-shanten.",
     "options": [
       {
         "id": "A",
@@ -347,7 +347,7 @@
   "reveal": {
     "recommended_option": "C",
     "verdict_headline": "C: Cut 4s (16 live ukeire) for good-wait Pinfu",
-    "verdict_sub": "Option A (cut 7p) reaches max 1-shanten ukeire at 28 outs (+12), yet only 10 of those draws reach a good ryanmen or better wait (18 reach weak single, kanchan, or penchan tenpais). Option C (cut 4s) cuts the weak block now so good-wait draws climb from 10 to 16 (16 Pinfu draws out of 16). Option B (cut 6m, 17 live ukeire) also stays 1-shanten but does not match Option C's value and wait-quality edge.",
+    "verdict_sub": "Option A (cut 7p) reaches max 1-shanten ukeire at 28 outs (+12), yet only 10 of those draws reach a good ryanmen or better wait (18 reach weak single, kanchan, or penchan tenpais). Option C (cut 4s) cuts the weak block now so good-wait draws climb from 10 to 16 (16 Pinfu draws out of 16). Option B (cut 6m, 17 live ukeire) has fewer good waits (4 vs 16), wide-wait draws (4 vs 16), and Pinfu draws (4 vs 16).",
     "trap_label": "Option A chases 28 raw ukeire instead of 16 good-wait and 16 Pinfu draws",
     "spotlights": [
       {
@@ -368,140 +368,123 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "6m",
-        "title": "Option B: alternative cut (17 live ukeire)",
-        "body": "Cutting 6m stays 1-shanten without matching Option C's primary upgrade."
+        "title": "Option B: cut 6m (17 ukeire)",
+        "body": "Cutting 6m has fewer good waits (4 vs 16), wide-wait draws (4 vs 16), and Pinfu draws (4 vs 16)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 4s. Player (West) won by Tsumo on 8m (4 han / 20 fu, 5,200 pts [Riichi, Tsumo, Pinfu, Tanyao]).",
     "speaker_notes": "Option A (cut 7p) reaches max 1-shanten ukeire at 28 outs (+12), yet only 10 of those draws reach a good ryanmen or better wait (18 reach weak single, kanchan, or penchan tenpais). Option C (cut 4s) cuts the weak block now so good-wait draws climb from 10 to 16 (16 Pinfu draws out of 16). Option B (cut 6m, 17 live ukeire) also stays 1-shanten but does not match Option C's value and wait-quality edge.",
     "stat_preview": {
-      "headline": "32.22% vs 27.08% Houou",
-      "sub": "Good-Wait Pinfu Sacrifice win rate (avg win 6,839 pts)"
+      "headline": "Houou 20.70% vs 24.45%",
+      "sub": "Good-Wait Pinfu win rate, avg win 7,992 vs 7,035 & 4th 17.19% vs 24.18%"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: Good-Wait Pinfu Sacrifice vs Max-Ukeire 1-Shanten",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "32.22% vs 27.08%",
-        "delta": "+5.14 pp",
-        "delta_good": true,
-        "sub": "8d-10d: n = 360 vs 50,639 (avg 6,839 pts)"
+        "headline": "20.70% vs 24.45%",
+        "delta": "-3.75 pp",
+        "delta_good": false,
+        "sub": "n=285 | EV +152 vs +348 | 4th 17.19%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "32.33% vs 26.80%",
-        "delta": "+5.53 pp",
-        "delta_good": true,
-        "sub": "Throne: n = 232 vs 35,224 (net +1252 pts)"
+        "headline": "21.71% vs 24.58%",
+        "delta": "-2.87 pp",
+        "delta_good": false,
+        "sub": "n=327 | EV +342 vs +368"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "28.05% vs 27.36%",
-        "delta": "+0.69 pp",
+        "headline": "27.49% vs 24.55%",
+        "delta": "+2.94 pp",
         "delta_good": true,
-        "sub": "Jade: n = 303 vs 48,580"
+        "sub": "n=422 | +754 vs +320 non-final EV"
       }
     ],
     "svg": {
-      "title": "1-Shanten Win Rate: Good-Wait Pinfu Sacrifice vs Max-Ukeire Baseline (%)",
-      "x_max": 40,
-      "x_ticks": [
-        0,
-        10,
-        20,
-        30,
-        40
-      ],
+      "title": "1-Shanten Win Rate & 4th-Place Avoidance: Good-Wait Pinfu Sacrifice (%)",
       "unit": "%",
-      "legend": [
-        {
-          "label": "Good-Wait Pinfu Sacrifice",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "x_max": 40,
       "groups": [
         {
           "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 360 vs 50,639 | avg +1810 vs +801 pts",
+          "subtitle": "n = 285 vs 138,869 | CI [16.4, 25.78]",
           "rows": [
             {
               "label": "Good-Wait Pinfu Sacrifice",
-              "value": 32.22,
-              "display": "32.22%",
-              "color": "#34D399",
+              "value": 20.7,
+              "display": "20.70%",
+              "color": "#38BDF8",
               "highlight": true,
               "bold": true,
-              "tag": "+5.14 pp",
-              "tag_color": "#34D399"
+              "tag": "-3.75 pp",
+              "tag_color": "#38BDF8"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.08,
-              "display": "27.08%",
+              "label": "Max-ukeire matched",
+              "value": 24.45,
+              "display": "24.45%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 232 vs 35,224 | avg +1252 vs +718 pts",
+          "subtitle": "n = 327 vs 118,798 | CI [17.59, 26.5]",
           "rows": [
             {
               "label": "Good-Wait Pinfu Sacrifice",
-              "value": 32.33,
-              "display": "32.33%",
-              "color": "#34D399",
+              "value": 21.71,
+              "display": "21.71%",
+              "color": "#F59E0B",
               "highlight": true,
               "bold": true,
-              "tag": "+5.53 pp",
-              "tag_color": "#34D399"
+              "tag": "-2.87 pp",
+              "tag_color": "#F59E0B"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 26.8,
-              "display": "26.80%",
+              "label": "Max-ukeire matched",
+              "value": 24.58,
+              "display": "24.58%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 303 vs 48,580",
+          "subtitle": "n = 422 vs 115,063 | CI [23.45, 31.94]",
           "rows": [
             {
               "label": "Good-Wait Pinfu Sacrifice",
-              "value": 28.05,
-              "display": "28.05%",
+              "value": 27.49,
+              "display": "27.49%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+0.69 pp",
+              "tag": "+2.94 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.36,
-              "display": "27.36%",
+              "label": "Max-ukeire matched",
+              "value": 24.55,
+              "display": "24.55%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; sideways 1-shanten cuts losing >= 4 live outs vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "Give up raw ukeire at 1-shanten when cutting a weak block removes kanchan or penchan draws and lifts good-wait Pinfu outs.",
-    "caveat": "Houou 8d-10d also cut deal-in rate from 13.60% down to 9.72% and reached 6,839 pts avg win value (vs 6,194 pts); only cut weak blocks when >= 10 live outs remain.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Houou good-wait Pinfu sacrifices raise avg win (7,992 vs 7,035) and lower 4th place (17.19% vs 24.18%), though Houou net EV (+152 [-410, 713] vs +348) spans zero due to small sample (n=285) and awkward early shapes. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "Cut a weak kanchan or penchan at 1-shanten when good-wait Pinfu routes jump sharply.",
@@ -699,6 +682,7 @@
         "D(S2:2s)",
         "T(S3:E)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026110122gm-00a9-0000-95bc5311&tw=0&ts=2"
   }
 }

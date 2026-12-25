@@ -5,7 +5,7 @@
     "title": "The 1–2 Out Cheap Open Tenpai Risk Cliff",
     "category": "OPEN OFFENSE · PUSH / FOLD",
     "section": "Push/Fold Judgement",
-    "finding_ref": "Catalog Offense #7 (2024 Route-Fit Census)",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "cheap_open_tenpai_push",
     "difficulty": "easy",
     "difficulty_score": 32,
@@ -18,7 +18,8 @@
     "date": "2025-02-04",
     "round_index": 8,
     "event_index": 108,
-    "log_url": "https://tenhou.net/0/?log=2025020417gm-00a9-0000-3e7ea854"
+    "log_url": "https://tenhou.net/0/?log=2025020417gm-00a9-0000-3e7ea854&tw=0&ts=8",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -590,7 +591,7 @@
       "target": "kamicha",
       "tag": "1,000 OPEN · ONLY 1 OUT · RAW CENTRAL 4s VS DEALER IPPATSU"
     },
-    "guided_hint": "Check the two key thresholds: only 1 live out (three 8m already in Shimocha & Toimen's ponds), and 4s is an unrestricted central musuji on Dealer Ippatsu (≥16% risk). Where does Push EV cross below zero?",
+    "guided_hint": "Check the two key thresholds: only 1 live out (three copies already visible in opponents' ponds), and the push tile is an unrestricted central musuji on Dealer Ippatsu (≥16% risk). Where does Push EV cross below zero?",
     "options": [
       {
         "id": "A",
@@ -609,12 +610,21 @@
         "subtitle": "Raw musuji (both sides live) · keeps 1,000-pt 1-out Kanchan 8m",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "2m",
+        "title": "Fold 4-visible 2m (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks 222m triplet to 8-ukeire 1-shanten)",
+        "is_recommended": false,
+        "is_trap": true
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold Genbutsu 6p (Unrestricted 4s Puts EV Below Zero)",
-    "verdict_sub": "On ≤2,000 open tenpai with 1–2 outs, pushing ≥8–16% risk turns negative (−322 to −967 Houou; −2,595 Jade).",
+    "verdict_sub": "On ≤2,000 open tenpai with 1–2 outs, pushing ≥8–16% risk turns negative (−322 to −967 Houou; −2,595 Jade). Option C (2m) is also 0.00% safe (4 visible) while breaking the 222m triplet (8 ukeire vs 16 on 6p).",
     "trap_label": "B (Push 4s): deals into Dealer's 4s–7s Ippatsu Riichi for 12,000+.",
     "spotlights": [
       {
@@ -939,6 +949,7 @@
       ]
     },
     "legacy_id": "WWYD-69",
-    "legacy_file": "q69_cheap_open_musuji_fold.json"
+    "legacy_file": "q69_cheap_open_musuji_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2025020417gm-00a9-0000-3e7ea854&tw=0&ts=8"
   }
 }

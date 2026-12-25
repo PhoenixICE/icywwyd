@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 2s Over Pushing 2m",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "PF_H5 · Honba & Kyotaku EV Shifts",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_honba_kyotaku_ev_shift",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,8 @@
     "date": "2022-07-10",
     "round_index": 7,
     "event_index": 38,
-    "log_url": "https://tenhou.net/0/?log=2022071016gm-00a9-0000-0f0c857e"
+    "log_url": "https://tenhou.net/0/?log=2022071016gm-00a9-0000-0f0c857e&tw=0&ts=7",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -378,7 +379,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 2s (2-shanten)",
-    "verdict_sub": "Option A (2s) is genbutsu vs Riichi and safe vs Toimen, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji for 31-ukeire 1-shanten; Option C (8p) pushes suji for 30-ukeire 1-shanten, still not safe vs Toimen's open Pon Chun and costlier at 6 Honba.",
+    "verdict_sub": "Option A (2s) is genbutsu vs Riichi and safe vs Toimen, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji for 31-ukeire 1-shanten; Option C (8p) pushes suji for 30-ukeire 1-shanten, still not safe vs Toimen's open Pon Chun and costlier at 6 Honba. In the actual replay, Player pushed C (8p suji vs Kamicha) and won an 11,800 Tsumo; though 8p remains live against 1-meld Toimen with 6 Honba (+1,800 extra deal-in risk).",
     "trap_label": "Option B (2m): musuji · risks deal-in for weak return",
     "spotlights": [
       {
@@ -420,7 +421,7 @@
     "outcome_text": "In the real game, Player discarded 8p. Player won by Tsumo on 0m for 11,800 pts (5 han 20 fu (Riichi, Tsumo, Pinfu, Dora, Aka)).",
     "stat_preview": {
       "headline": "4+ Honba Penalty on Slow 1-Shanten: 18.5% Deal-In vs 6.5% Fold (+1,200+ Extra Loss)",
-      "sub": "PF_H5 Houou Non-Dealer Riichi: n=56,747 vs 180,219 (Throne & Jade match)"
+      "sub": "PF_H5 Houou Non-Dealer Riichi: n=56,747 vs 180,219 (Throne & Jade match) | Houou 4th: 20.03% Fold vs 31.65% Push"
     }
   },
   "chart": {
@@ -430,9 +431,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "6.5% vs 18.5% Deal-In",
-        "delta": "-455 pts EV (-1,204 vs -749)",
+        "delta": "-455 pts all-EV (-1,204 vs -749)",
         "delta_good": false,
-        "sub": "n=56,747 vs 180,219 | deal-in 6.5% vs 18.5%"
+        "sub": "n=56,747 vs 180,219 | deal-in 6.5% vs 18.5% | 4th rate: Fold 20.03% vs Push 31.65%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -554,11 +555,11 @@
           ]
         }
       ],
-      "footnote": "Kyotaku sticks boost only wins (+2,000+); Honba counters add +300 per honba to both wins and deal-ins, helping higher win-rate hands."
+      "footnote": "Kyotaku sticks boost only wins (+2,000+); Honba counters add +300 per honba to both wins and deal-ins, helping higher win rate hands."
     },
     "controls": "PF_H5 (2022-2026) Non-Dealer Riichi baseline combined with table-bonus EV shifts: Kyotaku (2+ sticks = +2,000+ win-only) vs Honba (4+ honba = +1,200+ on both win and deal-in).",
     "table_rule": "With 4+ Honba (+1,200+ on both wins and deal-ins), low-Dora 1-shanten takes major deal-in costs (18.5% vs 6.5%): fold genbutsu.",
-    "caveat": "Honba adds symmetrically to deal-ins (unlike Kyotaku sticks): fast tenpai gains net EV under high honba, whereas slow 0-1 Dora 1-shanten gets hurt.",
+    "caveat": "Descriptive PF_H5 Child vs Child Good 1-Shanten sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (20.03% vs 31.65%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -791,6 +792,7 @@
       ]
     },
     "legacy_id": "WWYD-781",
-    "legacy_file": "q781_pf_honba_4plus_slow_1sh_fold.json"
+    "legacy_file": "q781_pf_honba_4plus_slow_1sh_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022071016gm-00a9-0000-0f0c857e&tw=0&ts=7"
   }
 }

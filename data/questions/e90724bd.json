@@ -5,7 +5,7 @@
     "title": "Cheap Open Tenpai: Push When All Ryanmen Are Limited",
     "category": "OPEN OFFENSE · PUSH / FOLD",
     "section": "Push/Fold Judgement",
-    "finding_ref": "Catalog Offense #7 (2024 Replay Census)",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "cheap_open_tenpai_push",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -18,7 +18,8 @@
     "date": "2025-01-01",
     "round_index": 3,
     "event_index": 106,
-    "log_url": "https://tenhou.net/0/?log=2025010122gm-00a9-0000-b6a1e7fe"
+    "log_url": "https://tenhou.net/0/?log=2025010122gm-00a9-0000-b6a1e7fe&tw=2&ts=3",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -598,7 +599,7 @@
       "target": "shimocha",
       "tag": "CHECK 6p SAFETY: 3p SUJI + 7p ONE-CHANCE"
     },
-    "guided_hint": "Check how Shimocha's Pon of 7p and Kamicha's 3p affect ryanmen risk on 6p vs. 7m for a 1,000-pt 3-out open tenpai.",
+    "guided_hint": "Check how Shimocha's Pon and Kamicha's discards affect ryanmen risk across the candidate cuts for a 1,000-pt 3-out open tenpai.",
     "options": [
       {
         "id": "A",
@@ -617,12 +618,21 @@
         "subtitle": "Keeps 1,000-pt (+1,900 bonus) 3-out 7s wait",
         "is_recommended": true,
         "is_trap": false
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "N",
+        "title": "Fold 4-visible N (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks North pair down to 1-shanten)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Push 6p (All-Ryanmen-Limited Cheap Push = +496 to +781 EV)",
-    "verdict_sub": "When every ryanmen on your discard is limited (suji/kabe/one-chance), even a ≤2,000 1–4 out open tenpai beats folding by +500–+780 pts.",
+    "verdict_sub": "When every ryanmen on Player discard is limited (suji/kabe/one-chance), even a ≤2,000 1–4 out open tenpai beats folding by +500–+780 pts. Option C (North) is 4-visible (0.00% safe) and breaks tenpai to 1-shanten, giving up the +496 to +781 pt All-Ryanmen-Limited push.",
     "trap_label": "A (Fold genbutsu 7m): gives up +500 to +780 EV (plus 1,900 stick/honba)",
     "spotlights": [
       {
@@ -1004,6 +1014,7 @@
       ]
     },
     "legacy_id": "WWYD-68",
-    "legacy_file": "q68_cheap_open_limited_push.json"
+    "legacy_file": "q68_cheap_open_limited_push.json",
+    "log_url": "https://tenhou.net/0/?log=2025010122gm-00a9-0000-b6a1e7fe&tw=2&ts=3"
   }
 }

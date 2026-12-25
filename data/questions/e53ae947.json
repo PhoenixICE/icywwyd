@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "2-Shanten Dealer: Always Pon Double-East With Aka 5m",
     "category": "CALLING · SLOW YAKUHAI RULE",
-    "finding_ref": "2+ dora study (+982 EV)",
+    "finding_ref": "standard-theories:yakDistantFew",
     "stat_family": "ck_yakuhai_distant_dora_gate",
     "difficulty": "easy",
     "difficulty_score": 32,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 15,
-    "log_url": "https://tenhou.net/0/?log=2022010117gm-00a9-0000-a2ac8af3"
+    "log_url": "https://tenhou.net/0/?log=2022010117gm-00a9-0000-a2ac8af3&tw=0&ts=0"
   },
   "board": {
     "header": {
@@ -266,7 +266,7 @@
       "target": "player",
       "tag": "DOUBLE-EAST + AKA 5m = 5,800 · PON"
     },
-    "guided_hint": "Check how many han Double-East (2 han) plus aka 5m (1 han) already guarantees, and compare 2+ shanten yakuhai EV with 2+ dora vs 0 dora.",
+    "guided_hint": "Check how many han Double-East (2 han) plus aka dora (1 han) already guarantees, and compare 2+ shanten yakuhai EV with 2+ dora vs. 0 dora.",
     "options": [
       {
         "id": "A",
@@ -351,7 +351,7 @@
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+970 vs -181 pts",
+        "headline": "+970 vs. -181 nf EV",
         "delta": "+3.84 pp deal (weak shapes)",
         "delta_good": true,
         "sub": "2+ dora (n = 1,174,800) vs 0 dora (n = 2,984,470) decides 2+ shanten"
@@ -429,12 +429,12 @@
         },
         {
           "title": "MahjongSoul / Jade",
-          "subtitle": "2+ dora +970 vs +37 EV; <=12 ukeire adds +3.84 pp deal-in",
+          "subtitle": "2+ dora +970 vs. +37 nf EV (+933 nf EV diff); <=12 ukeire adds +3.84 pp deal-in",
           "rows": [
             {
               "label": "2+ dora (call)",
               "value": 970,
-              "display": "+970 pts",
+              "display": "+970 nf EV",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
@@ -444,7 +444,7 @@
             {
               "label": "0 dora (negative EV)",
               "value": -181,
-              "display": "-181 pts",
+              "display": "-181 nf EV",
               "color": "#F87171",
               "tag": "+3.84 pp deal",
               "tag_color": "#F87171"
@@ -456,7 +456,7 @@
     },
     "controls": "2+ shanten hands with a yakuhai pair, split by held dora count (2+ dora vs 0 dora) and post-pon ukeire (<=12).",
     "table_rule": "Call a 2+ shanten yakuhai pair when holding 2+ dora or Double-Wind + dora (+970 to +1,038 EV); pass 0-dora / weak-shape pairs.",
-    "caveat": "In South when trailing closely or chasing 2+ han Honitsu or Toitoi, even 1-dora 2-shanten pairs can become strong.",
+    "caveat": "In South when trailing closely or chasing 2+ han Honitsu or Toitoi, even 1-dora 2-shanten pairs can become strong. Jade EV rates report non-final round EV (nf EV).",
     "provenance": "Source: standard-theories.json (2022-25 2+ shanten yakuhai). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -528,6 +528,7 @@
       ]
     },
     "legacy_id": "WWYD-529",
-    "legacy_file": "q529_distant_2shanten_double_east_aka5_pon.json"
+    "legacy_file": "q529_distant_2shanten_double_east_aka5_pon.json",
+    "log_url": "https://tenhou.net/0/?log=2022010117gm-00a9-0000-a2ac8af3&tw=0&ts=0"
   }
 }

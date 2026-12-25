@@ -5,11 +5,11 @@
     "section": "Riichi vs Dama",
     "title": "5-Han Kanchan (T5): Riichi Lifts Ron From 8,000 to 12,000",
     "category": "RIICHI VS DAMA · MANGAN BAD WAIT",
-    "finding_ref": "HE_2 (BadWait | High | T5-8)",
+    "finding_ref": "new_discovery:HE_2|BadWait|High|T5-8",
     "stat_family": "rd_he2_badwait_high_riichi",
     "difficulty": "medium",
     "difficulty_score": 48,
-    "difficulty_reason": "East 2, Turn 5 (5-han kanchan 7s, 4 live): declaring Riichi upgrades even Ron from 8,000 Mangan to 12,000 Haneman (+3,741 vs +3,561 EV)."
+    "difficulty_reason": "East 2, Turn 5 (5-han kanchan 7s, 4 live): declaring Riichi upgrades even Ron from 8,000 Mangan to 12,000 Haneman (+5,391 vs +4,984 EV, +407 EV)."
   },
   "source": {
     "platform": "Tenhou",
@@ -18,7 +18,8 @@
     "date": "2022-01-05",
     "round_index": 1,
     "event_index": 36,
-    "log_url": "https://tenhou.net/0/?log=2022010500gm-00a9-0000-cf50408c"
+    "log_url": "https://tenhou.net/0/?log=2022010500gm-00a9-0000-cf50408c&tw=3&ts=1",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -366,8 +367,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 7m & Declare Riichi",
-    "verdict_sub": "At 5 han, Riichi upgrades even a Ron win from 8,000 to 12,000 Haneman and outperforms Option B (Stay Dama) on BadWait | High at T5-8 (+3,741 vs +3,561 Houou EV).",
-    "trap_label": "B (Stay Dama): holds a 4-live Turn 5 kanchan at 8,000 Ron instead of claiming 12,000 Haneman and +180/+398 EV",
+    "verdict_sub": "At 5 han, Riichi upgrades even a Ron win from 8,000 to 12,000 Haneman and outperforms Option B (Stay Dama) on BadWait | High at T5-8 (+5,391 vs +4,984 Houou 7d/8d EV).",
+    "trap_label": "B (Stay Dama): holds a 4-live Turn 5 kanchan at 8,000 Ron instead of claiming 12,000 Haneman and +407 EV",
     "spotlights": [
       {
         "pin": 1,
@@ -379,54 +380,51 @@
       {
         "pin": 2,
         "seat": "center",
-        "title": "HE_2 BadWait | High T5-8 Favors Early Riichi",
-        "body": "All 4 copies of 7s are live at Turn 5. In HE_2 (BadWait | High | T5-8), Riichi adds +180 EV in Houou and +398 EV in Throne (+4,149 vs +3,751)."
+        "title": "Houou 7d/8d BadWait | High T5-8 Favors Riichi (+5,391 vs +4,984 EV)",
+        "body": "Unlike GoodWait Mangan, early BadWait | High (T5-8) Riichi increases EV across all 3 rooms: Houou 7d/8d +5,391 vs +4,984 (+407), Throne +5,457 vs +5,033 (+424), and Jade +5,263 vs +4,718 nf EV."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player stayed Dama (Option B) cutting 7m and drew 7s for a 6-han Tsumo (12,000, 3,000/6,000). Declaring Riichi secures that 12,000 Haneman payout on Ron too.",
     "stat_preview": {
-      "headline": "Houou BadWait | High | T5-8: +3,741 vs +3,561 EV",
-      "sub": "Win rate 49.1% vs 50.1% · replicated in Throne and Jade"
+      "headline": "+5,391 vs +4,984 EV",
+      "note": "Houou 7d/8d BadWait | High (T5-8): Riichi gains +407 EV over Dama (47.8% vs 53.4% win)."
     }
   },
   "chart": {
     "slide_title": "Early Mangan Bad Wait (T5-8): Unlike Good Waits, Riichi Outperforms Dama EV",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "+3,741 vs +3,561 EV",
-        "delta": "+180 EV (49.1% vs 50.1% win)",
+        "headline": "+5,391 vs +4,984 EV",
+        "delta": "+407 EV (47.8% vs 53.4% win)",
         "delta_good": true,
-        "sub": "Riichi n=267,154 · Dama n=409,114 (4th: 22.9% vs 15.9%)"
+        "sub": "Riichi n=39,445 · Dama n=76,269 (4th: 23.22% vs 15.96%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+3,869 vs +3,563 EV",
-        "delta": "+305 EV (50.4% vs 50.2% win)",
+        "headline": "+5,457 vs +5,033 EV",
+        "delta": "+424 EV (48.6% vs 53.3% win)",
         "delta_good": true,
-        "sub": "Riichi n=255,668 · Dama n=416,783 (4th: 22.1% vs 16.6%)"
+        "sub": "Riichi n=40,541 · Dama n=75,666 (4th: 22.43% vs 16.21%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+3,873 vs +3,392 EV",
-        "delta": "+481 non-final EV (50.9% vs 49.6% win)",
+        "headline": "+5,263 vs +4,718 EV",
+        "delta": "+545 nf EV (49.1% vs 52.9% win)",
         "delta_good": true,
-        "sub": "Riichi n=1,077,481 · Dama n=1,847,322 (non-final rounds)"
+        "sub": "Riichi n=176,824 · Dama n=329,883 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Uncontested BadWait | High (Mangan+) at T5-8 Expected Value (pts): Riichi vs. Dama",
-      "x_max": 5000,
+      "title": "Uncontested BadWait | High (T5-8) Round EV (pts): Riichi vs. Dama",
+      "x_max": 7000,
       "x_ticks": [
         0,
-        1000,
-        2000,
-        3000,
-        4000,
+        2500,
         5000
       ],
       "unit": " pts",
@@ -442,82 +440,88 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Riichi n=267,154 · Dama n=409,114)",
-          "subtitle": "Win rate 49.1% Riichi vs 50.1% Dama · 4th 22.9% vs 15.9%",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=39,445 · Dama n=76,269)",
+          "subtitle": "Win rate 47.8% Riichi vs 53.4% Dama · 4th 23.22% vs 15.96%",
           "rows": [
             {
               "label": "Riichi (BadWait | High | T5-8)",
-              "value": 3741,
-              "display": "+3,741",
+              "value": 5391,
+              "display": "+5,391",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+180 EV",
+              "tag": "+407 EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (BadWait | High | T5-8)",
-              "value": 3561,
-              "display": "+3,561",
-              "color": "#64748B"
+              "value": 4984,
+              "display": "+4,984",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Riichi n=255,668 · Dama n=416,783)",
-          "subtitle": "Win rate 50.4% Riichi vs 50.2% Dama · 4th 22.1% vs 16.6%",
+          "title": "MahjongSoul / Throne (Riichi n=40,541 · Dama n=75,666)",
+          "subtitle": "Win rate 48.6% Riichi vs 53.3% Dama · 4th 22.43% vs 16.21%",
           "rows": [
             {
               "label": "Riichi (BadWait | High | T5-8)",
-              "value": 3869,
-              "display": "+3,869",
+              "value": 5457,
+              "display": "+5,457",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+306 EV",
+              "tag": "+424 EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (BadWait | High | T5-8)",
-              "value": 3563,
-              "display": "+3,563",
-              "color": "#64748B"
+              "value": 5033,
+              "display": "+5,033",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Riichi n=1,077,481 · Dama n=1,847,322)",
-          "subtitle": "Win rate 50.9% Riichi vs 49.6% Dama (non-final EV)",
+          "title": "MahjongSoul / Jade (Riichi n=176,824 · Dama n=329,883)",
+          "subtitle": "Win rate 49.1% Riichi vs 52.9% Dama (non-final EV only)",
           "rows": [
             {
               "label": "Riichi (BadWait | High | T5-8)",
-              "value": 3873,
-              "display": "+3,873",
+              "value": 5263,
+              "display": "+5,263",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+481 EV",
+              "tag": "+545 nf EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Dama (BadWait | High | T5-8)",
-              "value": 3392,
-              "display": "+3,392",
-              "color": "#64748B"
+              "value": 4718,
+              "display": "+4,718",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Reversal vs GoodWait Mangan: on a kanchan/penchan Mangan at T5-8, Riichi raises EV (+3,741 vs +3,561 Houou) via Haneman/Baiman upside."
+      "footnote": "Houou 7d/8d BadWait | High (T5-8): Riichi +5,391 EV (47.8% win, 23.22% 4th) vs Dama +4,984 EV (53.4% win, 15.96% 4th)."
     },
     "controls": "docs/new_discovery_2022_2026.json HE_2 (BadWait | High | T5-8): uncontested closed 4+ han bad-wait tenpai at Turns 5-8; Jade reports non-final EV.",
-    "table_rule": "At Turns 5-8 with an uncontested 4+ han bad wait, Riichi beats Dama on raw EV (+3,741 vs +3,561 in Houou) because Tsumo/Ippatsu/Ura jump 8,000 to 12,000-16,000.",
-    "caveat": "In avoid-4th South 3/4 spots or by T13+, Riichi raises 4th-place rate (+7.0 pp at T5-8, +12.4 pp at T13+), making Dama safer when holding a lead.",
+    "table_rule": "At Turns 5-8 with an uncontested 4+ han bad wait, Riichi beats Dama on raw EV (+5,391 vs +4,984 in Houou) because Tsumo/Ippatsu/Ura jump 8,000 to 12,000-16,000.",
+    "caveat": "In avoid-4th South 3/4 spots or by T13+, Riichi raises 4th-place rate (23.22% vs 15.96% at T5-8, 35.36% vs 20.57% at T13+), making Dama safer when holding a lead.",
     "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "Early T5-8 Mangan bad wait: Riichi edges Dama EV (+3,741 vs +3,561), unlike good-wait Mangan.",
-    "metric": "+3,741 vs +3,561 EV (Houou T5-8)"
+    "rule": "Early T5-8 Mangan bad wait: Riichi edges Dama EV (+5,391 vs +4,984), unlike late T13+ Mangan.",
+    "metric": "+5,391 vs +4,984 EV (T5-8)"
   },
   "author_notes": {
     "actual_replay": {
@@ -575,6 +579,7 @@
       ]
     },
     "legacy_id": "WWYD-805",
-    "legacy_file": "q805_rd_he2_badwait_high_riichi_haneman.json"
+    "legacy_file": "q805_rd_he2_badwait_high_riichi_haneman.json",
+    "log_url": "https://tenhou.net/0/?log=2022010500gm-00a9-0000-cf50408c&tw=3&ts=1"
   }
 }

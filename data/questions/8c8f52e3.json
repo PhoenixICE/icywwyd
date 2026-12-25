@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Push 3p (14 Ukeire, 3 Dora 1-Shanten)",
     "category": "PUSH / FOLD · 1-SHANTEN PUSH",
-    "finding_ref": "Sacrifice · 11-15 Ukeire Dora Split",
+    "finding_ref": "new_discovery:PF_H1",
     "stat_family": "pf_1shanten_mid_ukeire_dora_threshold",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,8 @@
     "date": "2022-07-12",
     "round_index": 8,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2022071201gm-00a9-0000-3d8fb3b5"
+    "log_url": "https://tenhou.net/0/?log=2022071201gm-00a9-0000-3d8fb3b5&tw=2&ts=8",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -463,8 +464,8 @@
         "id": "A",
         "action": "Dahai",
         "tile": "3p",
-        "title": "Push 3p (14 ukeire)",
-        "subtitle": "musuji · keeps 3-Dora 1-shanten",
+        "title": "Push 3p (14 ukeire, 3-Dora 1-shanten)",
+        "subtitle": "Musuji · keeps 14-ukeire 3-Dora 1-shanten (+701 vs -1,182 EV in PF_H1)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -472,26 +473,17 @@
         "id": "B",
         "action": "Dahai",
         "tile": "8m",
-        "title": "Fold 8m (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · gives up strong 1-shanten",
+        "title": "Fold genbutsu 8m (2-shanten)",
+        "subtitle": "Genbutsu vs Riichi · breaks 678m down to 2-shanten",
         "is_recommended": false,
         "is_trap": true
       },
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "6s",
-        "title": "Fold 6s (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · drops to 2-shanten",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
         "tile": "7s",
-        "title": "Fold 7s (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · drops to 2-shanten",
+        "title": "Fold genbutsu 7s (2-shanten)",
+        "subtitle": "Genbutsu vs Riichi · breaks 678s down to 2-shanten (small shape drop)",
         "is_recommended": false,
         "is_trap": false
       }
@@ -499,7 +491,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 3p (14 ukeire)",
-    "verdict_sub": "Option A (3p) keeps 14 ukeire (musuji) and protects winning speed for the 3-Dora hand. Option B (8m) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (6s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option D (7s) drops 1-shanten to 2-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (3p) keeps a 14-ukeire 3-Dora 1-shanten (+701 vs -1,182 EV in PF_H1 High T1-8). Option B (8m) breaks 678m and Option C (7s) breaks 678s to 2-shanten. In the actual replay, Player cut another 1p (keeping 33077p 1-shanten without pushing 3p).",
     "trap_label": "Option B (8m): genbutsu vs Riichi · gives up strong 1-shanten",
     "spotlights": [
       {
@@ -523,15 +515,11 @@
         "extra_targets": [
           {
             "seat": "player",
-            "player_tile": "6s"
-          },
-          {
-            "seat": "player",
             "player_tile": "7s"
           }
         ],
-        "title": "Why Option B (8m), Option C (6s), Option D (7s) Lose EV",
-        "body": "Option B (8m) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (6s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option D (7s) drops 1-shanten to 2-shanten via genbutsu vs Riichi."
+        "title": "Why Option B (8m) and Option C (7s) Lose EV",
+        "body": "Option B (8m) breaks 678m and Option C (7s) breaks 678s into 2-shanten, giving up a 3-Dora 14-ukeire push."
       }
     ],
     "hidden_hands": [
@@ -885,6 +873,7 @@
       ]
     },
     "legacy_id": "WWYD-760",
-    "legacy_file": "q760_pf_mid_11_15_mangan_push.json"
+    "legacy_file": "q760_pf_mid_11_15_mangan_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022071201gm-00a9-0000-3d8fb3b5&tw=2&ts=8"
   }
 }

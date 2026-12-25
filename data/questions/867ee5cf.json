@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "South 2 Chasing (0 Riichi): Ankan Hatsu for +32 Fu & Rinshan",
     "category": "KAN · 1-SHANTEN ANKAN",
-    "finding_ref": "0-Riichi 1-shanten Kan study (+827 vs +504 EV)",
+    "finding_ref": "standard-theories:ankAct10",
     "stat_family": "ck_ankan_1shanten_no_riichi",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 8,
     "event_index": 42,
-    "log_url": "https://tenhou.net/0/?log=2022010218gm-00a9-0000-6855291c"
+    "log_url": "https://tenhou.net/0/?log=2022010218gm-00a9-0000-6855291c&tw=2&ts=8"
   },
   "board": {
     "header": {
@@ -362,7 +362,7 @@
         "action": "Ankan",
         "tile": "F",
         "title": "Declare Ankan Hatsu (then cut 8s or 6s)",
-        "subtitle": "+32 fu + rinshan + kan/ura-dora at 0 Riichi (+239-323 EV)",
+        "subtitle": "+32 fu + rinshan + kan/ura-dora at 0 Riichi (+238-322 EV)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -379,8 +379,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Declare Ankan Hatsu (0 Riichi +32 Fu + Rinshan)",
-    "verdict_sub": "At 1-shanten with 0 opponent Riichi, intact Ankan gains +239 to +323 pts EV (0-Riichi 1-shanten Kan study) and +32 honor-kan fu turns Hatsu + aka 5s into 5,200-8,000.",
-    "trap_label": "Option B (Skip / Cut Hatsu): avoids flipping kan-dora as if facing Riichi, keeping 1-shanten (12 ukeire) while giving up +32 fu, rinshan, and extra dora when trailing 1st by 20,700.",
+    "verdict_sub": "At 1-shanten with 0 opponent Riichi, intact Ankan gains +238 to +322 pts EV (+827 vs. +504 = +322 EV in Houou) and +32 honor-kan fu turns Hatsu + aka 5s into 5,200-8,000.",
+    "trap_label": "Option B (Skip / Cut Hatsu): avoids flipping kan-dora as if facing Riichi, keeping 1-shanten (22 ukeire) while giving up +32 fu, rinshan, and extra dora when trailing 1st by 20,700.",
     "spotlights": [
       {
         "pin": 1,
@@ -417,7 +417,7 @@
     "hidden_hands": [],
     "outcome_text": "Player declared Ankan Hatsu cleanly, though Kamicha Dealer won a 3,900+3,000 Riichi off Player's 3s on Turn 12.",
     "stat_preview": {
-      "headline": "1-Shanten Ankan: +323 EV (0R) vs +3.3 pp Deal-In (vs 1R)",
+      "headline": "1-Shanten Ankan: +322 EV (0R) vs. +3.3 pp Deal-In (vs. 1R)",
       "sub": "0 opponent Riichi + chasing 43,300 = clear Ankan Hatsu"
     }
   },
@@ -443,7 +443,7 @@
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+821 vs +582 EV (0R)",
+        "headline": "+821 vs. +582 nf EV (0R)",
         "delta": "+3.35 pp deal vs Riichi",
         "delta_good": true,
         "sub": "0R (n = 338,237/375,846) vs 1R (n = 54,415/169,197; 16.00% vs 12.65%)"
@@ -473,7 +473,7 @@
       "groups": [
         {
           "title": "Tenhou / Houou (n = 72,189 / 81,398)",
-          "subtitle": "Win 25.19% vs 23.74% (+1.45 pp), +323 EV; vs 1 Riichi deal-in rises +3.29 pp",
+          "subtitle": "Win 25.19% vs. 23.74% (+1.45 pp), +322 EV; vs. 1 Riichi deal-in rises +3.29 pp",
           "rows": [
             {
               "label": "Ankan at 1-shanten (0 Riichi)",
@@ -482,7 +482,7 @@
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+323 EV",
+              "tag": "+322 EV",
               "tag_color": "#34D399"
             },
             {
@@ -517,22 +517,22 @@
         },
         {
           "title": "MahjongSoul / Jade",
-          "subtitle": "Ankan +821 vs +582 EV (+239 EV); vs 1 Riichi deal-in +3.35 pp",
+          "subtitle": "Ankan +821 vs. +582 nf EV (+238 nf EV); vs. 1 Riichi deal-in +3.35 pp",
           "rows": [
             {
               "label": "Ankan at 1-shanten (0 Riichi)",
               "value": 821,
-              "display": "+821 pts",
+              "display": "+821 nf EV",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+239 EV",
+              "tag": "+238 nf EV",
               "tag_color": "#34D399"
             },
             {
               "label": "Skip Ankan (0 Riichi)",
               "value": 582,
-              "display": "+582 pts",
+              "display": "+582 nf EV",
               "color": "#94A3B8"
             }
           ]
@@ -541,8 +541,8 @@
       "footnote": "Before any opponent declares Riichi, an intact 1-shanten Ankan helps reach tenpai via rinshan and lifts closed value; against Riichi, kan-dora and losing 4 safe tiles flip EV negative."
     },
     "controls": "Closed 1-shanten hands with an intact quad at 0 active Riichi vs 1 opponent Riichi.",
-    "table_rule": "Declare an intact 1-shanten Ankan when no opponent has declared Riichi (+239 to +323 pts EV), but hold 1-shanten Ankan against active Riichi (+3.2-3.4 pp deal-in).",
-    "caveat": "Hold even at 0 Riichi if you are 1st in late South protecting a big lead, or if the quad is your safest fold stock.",
+    "table_rule": "Declare an intact 1-shanten Ankan when no opponent has declared Riichi (+238 to +322 pts EV), but hold 1-shanten Ankan against active Riichi (+3.2-3.4 pp deal-in).",
+    "caveat": "Hold even at 0 Riichi if you are 1st in late South protecting a big lead, or if the quad is your safest fold stock. Jade EV is non-final round EV (nf EV).",
     "provenance": "Source: standard-theories.json (2022-25 1-shanten Ankan). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -607,6 +607,7 @@
       ]
     },
     "legacy_id": "WWYD-552",
-    "legacy_file": "q552_1shanten_0riichi_ankan_hatsu_for_32fu.json"
+    "legacy_file": "q552_1shanten_0riichi_ankan_hatsu_for_32fu.json",
+    "log_url": "https://tenhou.net/0/?log=2022010218gm-00a9-0000-6855291c&tw=2&ts=8"
   }
 }

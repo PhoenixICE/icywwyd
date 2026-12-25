@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Active Open Pass (4p) Beats Both Kabe and Stale Earlier Passes",
     "category": "DEFENSE · OPEN PASS VS KABE",
-    "finding_ref": "replay-census.json (Open Passes vs Kabe & Stale) · 2022–2026 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:openPassRon|openPassKabe",
     "stat_family": "def_open_pass_vs_kabe_and_stale",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,7 @@
     "date": "2022-01-03",
     "round_index": 7,
     "event_index": 84,
-    "log_url": "https://tenhou.net/0/?log=2022010318gm-00a9-0000-761faf19"
+    "log_url": "https://tenhou.net/0/?log=2022010318gm-00a9-0000-761faf19&tw=2&ts=7"
   },
   "board": {
     "header": {
@@ -553,8 +553,8 @@
   },
   "reveal": {
     "verdict_headline": "B: Discard 4p",
-    "verdict_sub": "Active post-tedashi pass 4p deals in only 0.03%–0.16%, beating both one-side kabe (1.06%–1.16% full kabe, higher on one-side) and stale earlier passes (0.83%).",
-    "trap_label": "A (6p): higher-risk choice compared with B (4p).",
+    "verdict_sub": "Active post-tedashi pass 4p (B, passed after Toimen last tedashi, 0.03%-0.16%) beats Option A (6p, one-side kabe only + stale pass before tedashi, 1.06%+) and Option C (3m, stale pass reset by Toimen later tedashi at 0.83%).",
+    "trap_label": "A (6p, stale pass + one-side kabe) & C (3m, stale pass at 0.83%): lose to active post-tedashi pass B (4p, 0.03%-0.16%)",
     "spotlights": [
       {
         "pin": 1,
@@ -588,8 +588,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 4p. The hand ended in an Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Houou Open Pass vs. Kabe: 0.03% vs. 1.16% (Stale = 0.83%)",
-      "sub": "n = 11,167 paired hands · Stale tedashi rises 27.6x"
+      "headline": "0.03% vs 1.16% (38× safer than Kabe)",
+      "sub": "n = 11,167 · Stale pass = 0.829%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -919,6 +920,7 @@
       ]
     },
     "legacy_id": "WWYD-352",
-    "legacy_file": "q352_open_pass_vs_kabe_and_stale.json"
+    "legacy_file": "q352_open_pass_vs_kabe_and_stale.json",
+    "log_url": "https://tenhou.net/0/?log=2022010318gm-00a9-0000-761faf19&tw=2&ts=7"
   }
 }

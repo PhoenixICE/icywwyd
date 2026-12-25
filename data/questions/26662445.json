@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "5s Tenpai Push (4p-3s, 4 Live Outs)",
     "category": "PUSH / FOLD · NO DEFENCE THEORY TENPAI",
-    "finding_ref": "2024 Replay Census · Zero Safe Tiles Tenpai",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "pf_no_defense_tenpai_preserve",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -18,7 +18,8 @@
     "date": "2022-07-13",
     "round_index": 6,
     "event_index": 38,
-    "log_url": "https://tenhou.net/0/?log=2022071313gm-00a9-0000-8fc54b7c"
+    "log_url": "https://tenhou.net/0/?log=2022071313gm-00a9-0000-8fc54b7c&tw=1&ts=6",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -359,7 +360,7 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (0 Dora, 4 live outs on 4p-3s) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (0 Dora, 4 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -384,7 +385,7 @@
         "action": "Dahai",
         "tile": "3s",
         "title": "Push 3s (4s)",
-        "subtitle": "early sotogawa · 3 live outs, 0 Dora",
+        "subtitle": "Riichi-tile nearby (4s[R] tedashi) · 3 live outs, 0 Dora",
         "is_recommended": false,
         "is_trap": false
       }
@@ -392,7 +393,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 5s (4p-3s)",
-    "verdict_sub": "Option A (5s) keeps 4p-3s (4 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (4p) drops tenpai to 1-shanten via musuji; Option C (3s) leaves 4s (3 live outs, 0 Dora).",
+    "verdict_sub": "Option A (5s) holds 4-live 4p-3s open tenpai over breaking onto Option B (4p) with zero safe tiles. Option C (3s, played in the replay and dealt 2,000) cuts Riichi-tile nearby to *4s[R] (3s-6s/2s-5s risk) with only 3 live outs.",
     "trap_label": "Option B (4p): musuji · gives up +EV tenpai",
     "spotlights": [
       {
@@ -598,7 +599,7 @@
     },
     "controls": "2024 Replay Census immediate deal-in rates across non-genbutsu discards against 1 active Riichi, split by ryanmen route blocks.",
     "table_rule": "When holding zero genbutsu, suji, kabe, or safe honors at tenpai, keep tenpai cleanly rather than breaking to 1-shanten on another raw musuji.",
-    "caveat": "Terminal hard blocks still carry ~1.6% tanki/shanpon/kokushi risk; check total visible copies and honors before cutting.",
+    "caveat": "Terminal hard blocks still carry ~1.6% tanki/shanpon/kokushi risk; check total visible copies and honors before cutting. Note: Single-discard Route Safety does not single out open 0-Dora tenpai EV vs East Dealer Riichi; with zero safe tiles, holding 4-out tenpai beats breaking onto raw musuji 4p.",
     "provenance": "Source: tools/BuildHtmlReport/replay-census.json (2024 Replay Census) · 2024 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -701,6 +702,7 @@
       ]
     },
     "legacy_id": "WWYD-748",
-    "legacy_file": "q748_pf_no_def_badwait_tenpai_push.json"
+    "legacy_file": "q748_pf_no_def_badwait_tenpai_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022071313gm-00a9-0000-8fc54b7c&tw=1&ts=6"
   }
 }

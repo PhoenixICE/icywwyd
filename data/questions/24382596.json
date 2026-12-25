@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Morohikkake vs. Earlier Suji",
     "category": "SUJI TRAP · RIICHI TILE",
-    "finding_ref": "Finding 5",
+    "finding_ref": "mahjong_theories:sec2",
     "stat_family": "declaration_suji_trap",
     "difficulty": "medium",
     "difficulty_score": 46,
@@ -18,7 +18,7 @@
     "date": "2024-01-01",
     "round_index": 1,
     "event_index": 56,
-    "log_url": "https://tenhou.net/0/?log=2024010118gm-00a9-0000-7d2c8124"
+    "log_url": "https://tenhou.net/0/?log=2024010118gm-00a9-0000-7d2c8124&tw=0&ts=1"
   },
   "board": {
     "header": {
@@ -399,7 +399,7 @@
       "target": "toimen",
       "tag": "COMPARE T3 5s VS T5 *5p"
     },
-    "guided_hint": "Both 8s and 8p are suji to a discarded 5: compare when 5s vs. *5p was cut. Which 3-tile shape discards 5 on Riichi declaration to set a kanchan trap?",
+    "guided_hint": "Both 2/8 candidates are suji to a discarded 5: compare when each 5 was discarded (earlier pond cut versus the Riichi declaration tile itself).",
     "options": [
       {
         "id": "A",
@@ -465,10 +465,11 @@
         "value_badge": "Riichi · 0p (340579p → cut *5p)"
       }
     ],
-    "outcome_text": "Player discarded 8s twice on turns 8–9 without touching 8p, avoiding South's exact 79p → 8p morohikkake kanchan and reaching Exhaustive Draw (−1,500 noten).",
+    "outcome_text": "In the actual replay, Player first cut tsumogiri 1s on Turn 7, then discarded 8s twice on Turns 8-9 without touching 8p, avoiding South 79p -> 8p morohikkake kanchan and reaching an exhaustive draw (-1,500 noten).",
     "stat_preview": {
-      "headline": "Houou Rank 2/8: 6.71% (Riichi Tile) vs. 2.90% (Earlier)",
-      "sub": "+3.81 pp · kanchan 5.26% vs. 0.92% (5.7×)"
+      "headline": "2.90% vs 6.71% (+3.81 pp on Riichi-Tile Suji)",
+      "sub": "n = 8,820 pairs · Kanchan: 5.26% vs 0.92%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -630,6 +631,16 @@
   },
   "author_notes": {
     "legacy_id": "WWYD-03",
-    "legacy_file": "q03_morohikkake_suji.json"
+    "legacy_file": "q03_morohikkake_suji.json",
+    "log_url": "https://tenhou.net/0/?log=2024010118gm-00a9-0000-7d2c8124&tw=0&ts=1",
+    "actual_replay": {
+      "player_actual_decision": {
+        "action": "Dahai",
+        "tile": "1s",
+        "tsumogiri": true
+      },
+      "round_outcome": "ExhaustiveDraw",
+      "winning_hands": []
+    }
   }
 }

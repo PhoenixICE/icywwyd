@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold Chun Over Pushing 1p",
     "category": "PUSH / FOLD · 2-SHANTEN FOLD",
-    "finding_ref": "PF_H2 · 2-Shanten vs Riichi Fold",
+    "finding_ref": "new_discovery:PF_H2",
     "stat_family": "pf_two_shanten_early_fold",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 50,
-    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-197aa4b7"
+    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-197aa4b7&tw=0&ts=0",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -439,7 +440,7 @@
     "outcome_text": "In the real game, Player discarded Chun. Toimen won by Ron off Player on 2s for 5,200 pts (Riichi, Tanyao, Aka dora).",
     "stat_preview": {
       "headline": "PF_H2 2+ Shanten (Turn 8): Deal-In Nearly Doubles (13.3% vs 7.2% Fold Houou)",
-      "sub": "Houou 5.6% vs 2.9% win (n=449,315 vs 710,121) | Throne 14.1% vs 7.9% DI | Jade 15.0% vs 8.7% DI"
+      "sub": "Houou 5.6% vs 2.9% win (n=449,315 vs 710,121) | Throne 14.1% vs 7.9% DI | Jade 15.0% vs 8.7% DI | Houou 4th: 25.08% Fold vs 30.69% Push"
     }
   },
   "chart": {
@@ -449,9 +450,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "7.2% vs 13.3% Deal-In",
-        "delta": "-191 pts EV (-1,375 vs -1,184)",
+        "delta": "-191 pts all-EV (-1,375 vs -1,184)",
         "delta_good": false,
-        "sub": "n=710,121 vs 449,315 | deal-in 7.2% vs 13.3%"
+        "sub": "n=710,121 vs 449,315 | deal-in 7.2% vs 13.3% | 4th rate: Fold 25.08% vs Push 30.69%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -577,7 +578,7 @@
     },
     "controls": "PF_H2 (2022-2026) 2+ shanten decisions against active Riichi at Turn 8 (with T05 and T11 turn shifts).",
     "table_rule": "Never push a 2-shanten hand against Riichi past Turn 5-6 (and below 5,200 open-shape ceiling): fold genbutsu immediately.",
-    "caveat": "At Turn 8, pushing 2-shanten wins just 5.6% while nearly doubling deal-ins (13.3% vs 7.2% Houou); by Turn 14, pushing is worse EV (-1,561 vs -1,497 fold).",
+    "caveat": "Descriptive PF_H2 Turn-8 2+ Shanten sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (25.08% vs 30.69%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -772,6 +773,7 @@
         "T(S2:P)"
       ]
     },
-    "replaced_id": "66661a71"
+    "replaced_id": "66661a71",
+    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-197aa4b7&tw=0&ts=0"
   }
 }

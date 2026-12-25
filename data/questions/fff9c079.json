@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "4p Tenpai Push (3m-6m, 7 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H5 · Honba & Kyotaku EV Shifts",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "pf_honba_kyotaku_ev_shift",
     "difficulty": "medium",
     "difficulty_score": 52,
@@ -18,7 +18,8 @@
     "date": "2022-07-09",
     "round_index": 3,
     "event_index": 48,
-    "log_url": "https://tenhou.net/0/?log=2022070909gm-00a9-0000-c01f8c82"
+    "log_url": "https://tenhou.net/0/?log=2022070909gm-00a9-0000-c01f8c82&tw=2&ts=3",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -372,14 +373,14 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (0 Dora, 7 live outs on 3m-6m) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (0 Dora, 7 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "4p",
-        "title": "Push 4p (3m-6m)",
-        "subtitle": "musuji · 7 live outs",
+        "title": "Cut 4p & Declare Chase Riichi (3m-6m)",
+        "subtitle": "Musuji · 7 live outs, 0 Dora + 2 Kyotaku + 1 Honba (matches actual replay)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -387,24 +388,33 @@
         "id": "B",
         "action": "Dahai",
         "tile": "5m",
-        "title": "Fold 5m (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · gives up +EV tenpai",
+        "title": "Fold genbutsu 5m (1-shanten)",
+        "subtitle": "Genbutsu vs Dealer Shimocha · gives up +872 EV 7-live ryanmen",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "4p",
+        "title": "Cut 4p & Stay Dama (1,300 Pinfu)",
+        "subtitle": "Misses Riichi + Tsumo + Ippatsu + Ura upside (Dama/Open Push averages -112 EV)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Push 4p (3m-6m)",
-    "verdict_sub": "Option A (4p) keeps 3m-6m (7 live outs, 0 Dora), matching the positive EV push profile in the empirical data. Option B (5m) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_headline": "A: Cut 4p & Declare Chase Riichi (3m-6m, 7 Live Outs)",
+    "verdict_sub": "Option A (Riichi on 4p, played by the real Houou player) locks in 7-live 3m-6m with 2 Kyotaku sticks + 1 Honba (+872 EV declaring Chase Riichi in PF_H5). Option B (5m) folds away large chase equity (-1,547 EV); Option C (cut 4p) stays Dama for only 1,300 Pinfu (+506 EV safe Dama vs +872 EV Chase Riichi).",
     "trap_label": "Option B (5m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 5,
-        "title": "East Dealer Shimocha Declared Riichi",
-        "body": "Shimocha (East Dealer) (Riichi T6, Ippatsu live) tests Player's 7-live 3m-6m tenpai."
+        "title": "East Dealer Shimocha Declared Turn-6 Ippatsu Riichi With 5p",
+        "body": "Shimocha discarded 5p to declare Riichi."
       },
       {
         "pin": 2,
@@ -417,8 +427,14 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "5m",
-        "title": "Why Option B (5m) Loses EV",
-        "body": "Option B (5m) drops tenpai to 1-shanten via genbutsu vs Riichi."
+        "title": "Why Option B (Fold 5m) and Option C (Dama cutting 4p) Lose EV",
+        "body": "Option B (5m) gives up a 7-live ryanmen with 2,300 in table bonuses, while Option C (Dama cutting 4p) forfeits Riichi/Ippatsu/Ura upside.",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "4p"
+          }
+        ]
       }
     ],
     "hidden_hands": [
@@ -565,11 +581,11 @@
           ]
         }
       ],
-      "footnote": "Kyotaku sticks boost only wins (+2,000+); Honba counters add +300 per honba to both wins and deal-ins, helping higher win-rate hands."
+      "footnote": "Kyotaku sticks boost only wins (+2,000+); Honba counters add +300 per honba to both wins and deal-ins, helping higher win rate hands."
     },
     "controls": "PF_H5 (2022-2026) East Dealer Riichi baseline combined with table-bonus EV shifts: Kyotaku (2+ sticks = +2,000+ win-only) vs Honba (4+ honba = +1,200+ on both win and deal-in).",
     "table_rule": "With 2+ Kyotaku sticks (+2,000+ win-only bonus without extra deal-in cost), good-wait tenpai gains ~+800+ extra EV on top of its +872 baseline.",
-    "caveat": "Honba adds symmetrically to deal-ins (unlike Kyotaku sticks): fast tenpai gains net EV under high honba, whereas slow 0-1 Dora 1-shanten gets hurt.",
+    "caveat": "Honba adds symmetrically to deal-ins (unlike Kyotaku sticks): fast tenpai gains net EV under high honba, whereas slow 0-1 Dora 1-shanten gets hurt. In PF_H5 Child vs Dealer Good-Wait (Houou 7d/8d), Chase Riichi earns +872 EV vs +506 EV Stay Dama (safe cut) and -1,547 EV Fold.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -777,6 +793,7 @@
       ]
     },
     "legacy_id": "WWYD-779",
-    "legacy_file": "q779_pf_kyotaku_2plus_ryanmen_push.json"
+    "legacy_file": "q779_pf_kyotaku_2plus_ryanmen_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022070909gm-00a9-0000-c01f8c82&tw=2&ts=3"
   }
 }

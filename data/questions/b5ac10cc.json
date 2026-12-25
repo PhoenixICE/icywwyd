@@ -5,11 +5,11 @@
     "section": "Riichi vs Dama",
     "title": "1,300 Kanchan: Why Dama Hurts Cheap Bad Waits",
     "category": "RIICHI VS DAMA · CHEAP BAD WAIT",
-    "finding_ref": "HE_2 (BadWait | Low | T5-8)",
+    "finding_ref": "new_discovery:HE_2|BadWait|Low|T5-8",
     "stat_family": "uncontested_cheap_badwait_riichi",
     "difficulty": "easy",
     "difficulty_score": 32,
-    "difficulty_reason": "Uncontested Turn 8 closed 1,300-pt Tanyao kanchan 7m (4 live outs): HE_2 shows Riichi wins +10.3 pp more often and beats Dama by +845 round EV even on a BadWait."
+    "difficulty_reason": "Uncontested Turn 8 closed 1,300-pt Tanyao kanchan 7m (4 live outs): HE_2 shows Riichi wins +8.9 pp more often (50.0% vs 41.1%) and beats Dama by +898 round EV even on a BadWait."
   },
   "source": {
     "platform": "Tenhou",
@@ -18,7 +18,8 @@
     "date": "2025-01-02",
     "round_index": 1,
     "event_index": 58,
-    "log_url": "https://tenhou.net/0/?log=2025010218gm-00a9-0000-a340da96"
+    "log_url": "https://tenhou.net/0/?log=2025010218gm-00a9-0000-a340da96&tw=2&ts=1",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -435,8 +436,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 3m & Declare Riichi",
-    "verdict_sub": "On BadWait | Low at Turns 5-8, Riichi wins +10.3 pp more often (50.0% vs 39.7%) and earns +845 higher round EV (+1,394 vs +549 in Houou) than Option B (Stay Dama).",
-    "trap_label": "B (Stay Dama): fears locking a kanchan 7m, yet actually wins 10.3 pp less often and earns +549 vs +1,394 EV",
+    "verdict_sub": "On BadWait | Low at Turns 5-8, Riichi wins 50.0% vs 41.1% and earns +898 higher round EV (+1,779 vs +881 in Houou 7d/8d) than Option B (Stay Dama).",
+    "trap_label": "B (Stay Dama): fears locking a kanchan 7m, yet actually wins less often (41.1% vs 50.0%) and earns +881 vs +1,779 EV",
     "spotlights": [
       {
         "pin": 1,
@@ -455,47 +456,46 @@
     "hidden_hands": [],
     "outcome_text": "7d Player declared Riichi cutting 3m on Turn 8. On Turn 11, Toimen (North) discarded 7m when pressed by the Riichi, paying a 2,600-pt Ron (Riichi, Tanyao; 2 han 40 fu, +3,600 total).",
     "stat_preview": {
-      "headline": "Houou BadWait | Low | T5-8: +1,394 EV / 50.0% win (Riichi) vs +549 / 39.7% (Dama)",
-      "sub": "+845 round EV & +10.3 pp win rate · replicated in Throne (+1,439 vs +618) & Jade"
+      "headline": "+1,779 vs +881 EV",
+      "note": "Houou 7d/8d BadWait | Low (T5-8): Riichi gains +898 EV over Dama (50.0% vs 41.1% win)."
     }
   },
   "chart": {
     "slide_title": "Uncontested Cheap Bad Wait (T5-8): Riichi Wins +10 to +11 pp More & Earns +845 EV",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "+1,394 vs +549 EV",
-        "delta": "+845 EV (50.0% vs 39.7% win)",
+        "headline": "+1,779 vs +881 EV",
+        "delta": "+898 EV (50.0% vs 41.1% win)",
         "delta_good": true,
-        "sub": "Riichi n=220,447 · Dama n=383,185 (BadWait | Mid: +2,214 vs +1,634)"
+        "sub": "Riichi n=489,426 · Dama n=340,049 (4th: 25.52% vs 17.90%)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+1,439 vs +618 EV",
-        "delta": "+821 EV (51.5% vs 40.6% win)",
+        "headline": "+1,850 vs +940 EV",
+        "delta": "+910 EV (51.6% vs 42.0% win)",
         "delta_good": true,
-        "sub": "Riichi n=204,944 · Dama n=401,195 (nf EV +1,504 vs +567)"
+        "sub": "Riichi n=450,089 · Dama n=363,830 (4th: 24.58% vs 19.21%)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+1,532 vs +603 nf EV",
-        "delta": "+929 nf EV (52.4% vs 41.2% win)",
+        "headline": "+1,951 vs +930 EV",
+        "delta": "+1,021 nf EV (52.4% vs 42.3% win)",
         "delta_good": true,
-        "sub": "Riichi n=861,739 · Dama n=1,818,503 (non-final rounds)"
+        "sub": "Riichi n=1,872,098 · Dama n=1,676,107 (non-final EV only)"
       }
     ],
     "svg": {
-      "title": "Uncontested BadWait | Low | Turns 5-8 Expected Value (pts): Riichi vs. Dama",
-      "x_max": 2050,
+      "title": "Uncontested BadWait | Low (T5-8) Round EV (pts): Riichi vs. Dama",
+      "x_max": 3000,
       "x_ticks": [
         0,
-        500,
         1000,
-        1500,
-        2000
+        2000,
+        3000
       ],
       "unit": " pts",
       "legend": [
@@ -510,82 +510,88 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (7d-8d · Riichi n=220,447 · Dama n=383,185)",
-          "subtitle": "Win rate 50.0% Riichi vs 39.7% Dama (All-round net EV)",
+          "title": "Tenhou / Houou (7d-8d) (Riichi n=489,426 · Dama n=340,049)",
+          "subtitle": "Win rate 50.0% Riichi vs 41.1% Dama · 4th 25.52% vs 17.90%",
           "rows": [
             {
-              "label": "Riichi (BadWait | Low)",
-              "value": 1394,
-              "display": "+1,394",
+              "label": "Riichi (BadWait | Low | T5-8)",
+              "value": 1779,
+              "display": "+1,779",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+845 EV (+10.3 pp win)",
+              "tag": "+898 EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dama (BadWait | Low)",
-              "value": 549,
-              "display": "+549",
-              "color": "#64748B"
+              "label": "Dama (BadWait | Low | T5-8)",
+              "value": 881,
+              "display": "+881",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Riichi n=204,944 · Dama n=401,195)",
-          "subtitle": "Win rate 51.5% Riichi vs 40.6% Dama (All-round net EV)",
+          "title": "MahjongSoul / Throne (Riichi n=450,089 · Dama n=363,830)",
+          "subtitle": "Win rate 51.6% Riichi vs 42.0% Dama · 4th 24.58% vs 19.21%",
           "rows": [
             {
-              "label": "Riichi (BadWait | Low)",
-              "value": 1439,
-              "display": "+1,439",
+              "label": "Riichi (BadWait | Low | T5-8)",
+              "value": 1850,
+              "display": "+1,850",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+821 EV (+10.9 pp win)",
+              "tag": "+910 EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dama (BadWait | Low)",
-              "value": 618,
-              "display": "+618",
-              "color": "#64748B"
+              "label": "Dama (BadWait | Low | T5-8)",
+              "value": 940,
+              "display": "+940",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Riichi n=861,739 · Dama n=1,818,503)",
-          "subtitle": "Win rate 52.4% Riichi vs 41.2% Dama (Non-final round EV)",
+          "title": "MahjongSoul / Jade (Riichi n=1,872,098 · Dama n=1,676,107)",
+          "subtitle": "Win rate 52.4% Riichi vs 42.3% Dama (non-final EV only)",
           "rows": [
             {
-              "label": "Riichi (BadWait | Low)",
-              "value": 1532,
-              "display": "+1,532",
+              "label": "Riichi (BadWait | Low | T5-8)",
+              "value": 1951,
+              "display": "+1,951",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+929 nf EV (+11.2 pp)",
+              "tag": "+1,021 nf EV",
               "tag_color": "#34D399"
             },
             {
-              "label": "Dama (BadWait | Low)",
-              "value": 603,
-              "display": "+603",
-              "color": "#64748B"
+              "label": "Dama (BadWait | Low | T5-8)",
+              "value": 930,
+              "display": "+930",
+              "color": "#64748B",
+              "bold": false,
+              "highlight": false
             }
           ]
         }
       ],
-      "footnote": "Even on BadWait | Mid (2,600-5,200 Dama), Riichi leads +2,214 vs +1,634 EV in Houou T5-8; BadWait | High also favors Riichi EV."
+      "footnote": "Houou 7d/8d BadWait | Low (T5-8): Riichi +1,779 EV (50.0% win, 25.52% 4th) vs Dama +881 EV (41.1% win, 17.90% 4th)."
     },
     "controls": "docs/new_discovery_2022_2026.json HE_2 (BadWait | Low | T5-8): uncontested closed 1-2 han kanchan/penchan/shanpon/tanki tenpai at Turns 5-8; Jade reports non-final EV.",
-    "table_rule": "With an uncontested 1-2 han bad wait (kanchan/penchan/shanpon) at Turns 5-10, declare Riichi: you win +10 pp more often and earn +845 more EV than staying Dama.",
+    "table_rule": "With an uncontested 1-2 han bad wait (kanchan/penchan/shanpon) at Turns 5-10, declare Riichi: you win +8.9 pp more often (50.0% vs 41.1%) and earn +898 more EV (+1,779 vs +881) than staying Dama.",
     "caveat": "Only 4+ han Mangan good waits (GoodWait | High) beat Riichi in Dama; on BadWait | Low, Dama is strictly dominated unless your wait is an active Riichi's genbutsu or you hold an immediate multi-tile ryanmen upgrade.",
     "provenance": "Source: docs/new_discovery_2022_2026.json (HE_2) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "Uncontested 1-2 han bad wait (T5-10): Riichi beats Dama (+10.3 pp win, +845 EV).",
-    "metric": "+1,394 vs +549 EV (Houou)"
+    "rule": "Uncontested 1-2 han bad wait (T5-10): Riichi beats Dama (50.0% vs 41.1% win, +1,779 vs +881 EV).",
+    "metric": "+1,779 vs +881 EV (T5-8)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -790,6 +796,7 @@
       ]
     },
     "legacy_id": "WWYD-100",
-    "legacy_file": "q100_uncontested_cheap_badwait_riichi.json"
+    "legacy_file": "q100_uncontested_cheap_badwait_riichi.json",
+    "log_url": "https://tenhou.net/0/?log=2025010218gm-00a9-0000-a340da96&tw=2&ts=1"
   }
 }

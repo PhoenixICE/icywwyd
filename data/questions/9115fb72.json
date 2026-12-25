@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Early Simples + Late Honor Tedashi Raise Haku Above Suji 1s",
     "category": "DEFENSE · CHIITOI HONOR TELL",
-    "finding_ref": "standard-theories.json (Chiitoi Honors & Suji 1/9) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:chiSignal|honorSignal|suji19",
     "stat_family": "def_chiitoi_honors_tell",
     "difficulty": "hard",
     "difficulty_score": 75,
@@ -18,7 +18,7 @@
     "date": "2022-01-24",
     "round_index": 0,
     "event_index": 88,
-    "log_url": "https://tenhou.net/0/?log=2022012419gm-00a9-0000-f7ce1814"
+    "log_url": "https://tenhou.net/0/?log=2022012419gm-00a9-0000-f7ce1814&tw=3&ts=0"
   },
   "board": {
     "header": {
@@ -553,7 +553,7 @@
         "action": "Dahai",
         "tile": "7s",
         "title": "Discard 7s",
-        "subtitle": "suji 7/9, kabe",
+        "subtitle": "suji 3/7, kabe",
         "is_recommended": false,
         "is_trap": false
       },
@@ -562,7 +562,7 @@
         "action": "Dahai",
         "tile": "8s",
         "title": "Discard 8s",
-        "subtitle": "suji 8/9, kabe",
+        "subtitle": "suji 2/8, kabe",
         "is_recommended": false,
         "is_trap": false
       }
@@ -570,22 +570,22 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 1s",
-    "verdict_sub": "After 3+ early simples and a late honor tedashi, shonpai honor Haku rises to 3.45%–3.65%, riskier than suji 1s (1.64%–2.40%).",
-    "trap_label": "B (Haku): higher-risk choice compared with A (1s).",
+    "verdict_sub": "After 3+ early simples and a late *Hatsu honor Riichi, Option A (1s, suji via 4s vs Kamicha + genbutsu vs Shimocha at 1.64%) beats Option B (Haku, shonpai honor at 3.45%-3.65%), Option C (East, 0-gire round wind pair breaking to 3-shanten), Option D (7s, suji 3/7 + kabe), and Option E (8s, suji 2/8 + kabe).",
+    "trap_label": "B (Haku, shonpai honor at 3.45%-3.65% vs Chiitoi alert) & C (East, 0-gire pair): lose to 1/9 suji A (1s, 1.64%)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 7,
-        "title": "Kamicha's Riichi Board & Pond Clues",
-        "body": "After 3+ early simples and a late honor tedashi, shonpai honor Haku rises to 3.45%–3.65%, riskier than suji 1s (1.64%–2.40%)."
+        "title": "Kamicha's *Hatsu Riichi: Haku vs. 1s Suji",
+        "body": "After 3+ early simples and a late *Hatsu honor Riichi, shonpai honor Haku rises to 3.45%-3.65%, riskier than suji 1s (1.64%-2.40%)."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "1s",
         "title": "A (1s) Is the Lowest-Risk Cut",
-        "body": "A (1s) is the recommended cut here (suji vs Kamicha and genbutsu vs Shimocha), beating Option B (Haku: shonpai honor), Option C (East: 0-gire round wind pair, breaks pair to 3-shanten), Option D (7s: suji 7/9, kabe), and Option E (8s: suji 8/9, kabe)."
+        "body": "A (1s) is the recommended cut here (suji vs Kamicha and genbutsu vs Shimocha), beating Option B (Haku: shonpai honor), Option C (East: 0-gire round wind pair, breaks pair to 3-shanten), Option D (7s: suji 3/7, kabe), and Option E (8s: suji 2/8, kabe)."
       },
       {
         "pin": 3,
@@ -605,8 +605,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 1s. The hand ended in an Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Houou Honor Risk After Chiitoi Tells: 3.45% vs. 1.01% Baseline",
-      "sub": "+2.44 pp (n = 5,365) · Chiitoi tenpai 12.52% (vs 3.57%) · Suji 1/9 = 1.64%"
+      "headline": "3.45% vs 1.01% (+2.44 pp Honor Risk)",
+      "sub": "n = 5,365 · Chiitoi 12.52% · Suji 1/9 1.64%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -753,7 +754,7 @@
     },
     "controls": "Tedashi Riichi T7–12, matched declaration/response turns, dealer, round wind, score gap, and honor count.",
     "table_rule": "When a Riichi cuts 3+ early simples and then a late honor tedashi, shonpai honors rise to 3.45%–3.65%: prefer suji 1/9 (1.64%–2.03%) or nakasuji (2.20%–2.40%).",
-    "caveat": "2-gire honors (1 in hand + 2 on table) remain safer (<0.5%) even against Chiitoi ponds.",
+    "caveat": "2-gire honors (1 in hand + 2 on table) remain safer (<0.5%) even against Chiitoi ponds. 2026 & CI caveat: a late honor cut alone includes zero in 2026 (+0.19 pp [-0.99, +1.37] Houou) and late honor Houou 22-25 hits near zero (+0.41 pp [-0.02, +0.84]).",
     "provenance": "Source: standard-theories.json (Chiitoi Honors & Suji 1/9) · 2022–2025 · Rooms reported strictly separately."
   },
   "cheatsheet": {
@@ -936,6 +937,7 @@
       ]
     },
     "legacy_id": "WWYD-350",
-    "legacy_file": "q350_chiitoi_honors_tell.json"
+    "legacy_file": "q350_chiitoi_honors_tell.json",
+    "log_url": "https://tenhou.net/0/?log=2022012419gm-00a9-0000-f7ce1814&tw=3&ts=0"
   }
 }

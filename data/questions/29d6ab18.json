@@ -4,7 +4,7 @@
   "meta": {
     "title": "South 3 Choice: 3-Live 8p vs 4-Live 6p",
     "category": "OFFENSE",
-    "finding_ref": "Discovery 2024-2026 [C2]",
+    "finding_ref": "discovery_full:C2",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_kanchan28_low_outs_inversion",
     "difficulty": "hard"
@@ -16,7 +16,7 @@
     "date": "2022-01-04",
     "round_index": 8,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2022010423gm-00a9-0000-17e5da23"
+    "log_url": "https://tenhou.net/0/?log=2022010423gm-00a9-0000-17e5da23&tw=0&ts=8"
   },
   "board": {
     "header": {
@@ -472,7 +472,7 @@
       "target": "player",
       "tag": "SOUTH 3 KANCHAN SELECTION"
     },
-    "guided_hint": "Check unseen counts in ponds and compare outer 2/8 vs central 4/6 kanchan win rates.",
+    "guided_hint": "Compare outer edge kanchan win speed against a central kanchan even when unseen outs are not equal.",
     "options": [
       {
         "id": "A",
@@ -497,7 +497,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut 5p & Riichi for 3-live Kanchan 8p",
-    "verdict_sub": "Option B takes 4-live 6p and cuts safe 9p, yet central 6p loses speed against mid-game shapes. Cutting 5p (Option A) plays for outer 8p: even with 3 live copies vs 4, Kanchan 2/8 leads 42.7% to 36.3% (+6.4 pp) at Turn 7-11 across 2.60M pooled games.",
+    "verdict_sub": "Option B takes 4-live 6p and cuts safe 9p, yet central 6p loses speed against mid-game shapes. Cutting 5p (Option A) plays for outer 8p: even with 3 live copies vs 4, Kanchan 2/8 leads at Turn 7-11 across all 3 rooms: 41.7% vs 36.5% Houou (+5.2 pp), 42.8% vs 37.2% Throne (+5.6 pp), and 44.1% vs 37.2% Jade (+6.9 pp).",
     "trap_label": "Option B keeps 4-live 6p over 3-live 8p",
     "spotlights": [
       {
@@ -518,8 +518,8 @@
     "hidden_hands": [],
     "outcome_text": "In the real game, Player declared Riichi discarding 5p. Toimen (East) won by Ron on 7m from Player (West) (4 han / 30 fu, 11,600 pts [Riichi, Pinfu, Tanyao, dora]).",
     "stat_preview": {
-      "headline": "42.7% vs 36.3% (+6.4 pp T7-11)",
-      "sub": "Pooled Houou+Jade+Throne 2024-2026 [C2]"
+      "headline": "T7-11: 3-live K2/8 vs 4-live K4/6 · 41.7% vs 36.5% Houou · 42.8% vs 37.2% Throne · 44.1% vs 37.2% Jade",
+      "sub": "T12+ 2-live K2/8 vs 4-live K4/6: 27.8% vs 25.3% Houou · 28.2% vs 24.8% Throne · 28.5% vs 25.8% Jade"
     },
     "speaker_notes": "Kanchan 2/8 win-rate edge over 4/6 and 5 holds even when down 1 live copy."
   },
@@ -527,32 +527,33 @@
     "slide_title": "Empirical Proof: Low-Out Kanchan 2/8 vs 4-Live Central Kanchan [C2]",
     "kpis": [
       {
-        "room": "T7–11 · 3-LIVE KANCHAN 2/8",
-        "color": "#34D399",
-        "headline": "42.7% (+1,550)",
-        "delta": "+6.4 pp vs 4-live K4/6",
-        "delta_good": true,
-        "sub": "Pooled [C2] 2.60M games · 4-live K4/6: 36.3% (+1,370)"
-      },
-      {
-        "room": "T7–11 · 2-LIVE KANCHAN 2/8",
+        "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "36.1% (+1,007)",
-        "delta": "+1.7 pp vs 4-live K5",
+        "headline": "41.7% vs 36.5%",
+        "delta": "+5.2 pp (+50 EV)",
         "delta_good": true,
-        "sub": "Even 2-live K2/8 beats 4-live K5: 34.4% (+1,124)"
+        "sub": "T7-11: 3-live K2/8 [41.2,42.2] (n=36,437, +1,550 EV) vs 4-live K4/6 [36.2,36.9] (n=59,418, +1,500 EV); K5: 35.3%"
       },
       {
-        "room": "T12+ · 2-LIVE KANCHAN 2/8",
+        "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "26.6% (+620)",
-        "delta": "+2.2 pp vs 4-live K4/6",
+        "headline": "42.8% vs 37.2%",
+        "delta": "+5.6 pp (+120 EV)",
         "delta_good": true,
-        "sub": "4-live K4/6: 24.4% (+615) · 4-live K5: 23.1% (+420)"
+        "sub": "T7-11: 3-live K2/8 [42.1,43.4] (n=23,049, +1,622 EV) vs 4-live K4/6 [36.7,37.7] (n=37,803, +1,502 EV); K5: 35.0%"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "44.1% vs 37.2%",
+        "delta": "+6.9 pp (+216 nf EV)",
+        "delta_good": true,
+        "sub": "T7-11: 3-live K2/8 [43.8,44.4] (n=130,559, nf +1,735 EV) vs 4-live K4/6 [37.0,37.4] (n=227,494, nf +1,519 EV); K5: 35.1%"
       }
     ],
     "svg": {
-      "title": "Riichi Win Rate: Low-Out Kanchan 2/8 vs 4-Live Central Kanchan (% Pooled [C2])",
+      "title": "Mid-Game (Turns 7-11) Riichi Win Rate: Low-Out Kanchan 2/8 vs 4-Live Central Kanchan (%)",
+      "subtitle": "Room-by-room 2024-2026 [C2] (2,749,490 games; Houou/Throne All-Round EV vs Jade nf EV)",
       "x_max": 50,
       "x_ticks": [
         0,
@@ -565,8 +566,16 @@
       "unit": "%",
       "legend": [
         {
-          "label": "Kanchan 2/8 (fewer outs)",
+          "label": "3-live Kanchan 2/8",
           "color": "#34D399"
+        },
+        {
+          "label": "2-live Kanchan 2/8",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "4-live Kanchan 4/6",
+          "color": "#F59E0B"
         },
         {
           "label": "4-live Kanchan 5",
@@ -575,77 +584,118 @@
       ],
       "groups": [
         {
-          "title": "Turns 7-11 (Pooled 2024-26 [C2])",
-          "subtitle": "n = 2,604,187 games (3-live & 2-live K2/8 vs 4-live K4/6 & K5)",
+          "title": "Tenhou Houou (Turns 7-11)",
+          "subtitle": "3-live K2/8 +1,550 EV vs 4-live K4/6 +1,500 EV",
           "rows": [
             {
               "label": "3-live K2/8",
-              "value": 42.7,
-              "display": "42.7%",
+              "value": 41.7,
+              "display": "41.7%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+6.4 pp",
+              "tag": "+5.2 pp vs K4/6",
               "tag_color": "#34D399"
             },
             {
               "label": "2-live K2/8",
-              "value": 36.1,
-              "display": "36.1%",
+              "value": 36,
+              "display": "36.0%",
               "color": "#38BDF8"
             },
             {
               "label": "4-live K4/6",
-              "value": 36.3,
-              "display": "36.3%",
+              "value": 36.5,
+              "display": "36.5%",
               "color": "#F59E0B"
             },
             {
               "label": "4-live K5",
-              "value": 34.4,
-              "display": "34.4%",
+              "value": 35.3,
+              "display": "35.3%",
               "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "Turns 12+ (Pooled 2024-26 [C2])",
-          "subtitle": "n = 2,604,187 games (2-live K2/8 vs 4-live K4/6 & K5)",
+          "title": "MahjongSoul Throne (Turns 7-11)",
+          "subtitle": "3-live K2/8 +1,622 EV vs 4-live K4/6 +1,502 EV",
           "rows": [
             {
-              "label": "2-live K2/8",
-              "value": 26.6,
-              "display": "26.6%",
+              "label": "3-live K2/8",
+              "value": 42.8,
+              "display": "42.8%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+3.5 pp",
+              "tag": "+5.6 pp vs K4/6",
               "tag_color": "#34D399"
             },
             {
+              "label": "2-live K2/8",
+              "value": 36.2,
+              "display": "36.2%",
+              "color": "#38BDF8"
+            },
+            {
               "label": "4-live K4/6",
-              "value": 24.4,
-              "display": "24.4%",
+              "value": 37.2,
+              "display": "37.2%",
               "color": "#F59E0B"
             },
             {
               "label": "4-live K5",
-              "value": 23.1,
-              "display": "23.1%",
+              "value": 35,
+              "display": "35.0%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (Turns 7-11 · nf EV)",
+          "subtitle": "3-live K2/8 nf +1,735 EV vs 4-live K4/6 nf +1,519 EV",
+          "rows": [
+            {
+              "label": "3-live K2/8",
+              "value": 44.1,
+              "display": "44.1%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+6.9 pp vs K4/6",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "2-live K2/8",
+              "value": 37.3,
+              "display": "37.3%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "4-live K4/6",
+              "value": 37.2,
+              "display": "37.2%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "4-live K5",
+              "value": 35.1,
+              "display": "35.1%",
               "color": "#F43F5E"
             }
           ]
         }
-      ]
+      ],
+      "footnote": "In Late Game (T12+), even 2-live K2/8 still beats 4-live K4/6: Houou 27.8% vs 25.3%; Throne 28.2% vs 24.8%; Jade 28.5% vs 25.8%."
     },
-    "controls": "2024-2026 Discovery [C2] pooled 2,604,187-game (20,266,822 Riichis) Kanchan turn and live-out comparison across Houou, Throne, and Jade.",
+    "controls": "2024-2026 Discovery [C2] pooled 2,749,490-game (20,801,377 Riichis) Kanchan turn and live-out comparison across Houou (484,613g), Jade (1,953,416g), and Throne (311,461g). Net EV is Houou+Throne all-round EV (Jade nf EV omitted).",
     "table_rule": "Prefer 3-live (or late 2-live) Kanchan 2/8 over 4-live central Kanchan 4/6 and 5 when yaku are equal.",
-    "caveat": "Only prefer 4-live Kanchan 4/6 if the 4/6 wait adds Tanyao, Dora, or aka 5.",
-    "provenance": "Discovery [C2] (2024-2026 pooled 2.60M games across Houou, Throne, and Jade)."
+    "caveat": "Only prefer 4-live Kanchan 4/6 if the 4/6 wait adds Tanyao, Dora, or aka 5. Note: Jade reports non-final nf EV (never pooled with Houou/Throne all-round EV); [C2] carries a minor Penchan edge-group note.",
+    "provenance": "2024-2026 Full Room-by-Room Discovery [C2]: Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
     "rule": "Take 3-live Kanchan 2/8 over 4-live Kanchan 4/6 or 5 in mid-game Riichi.",
-    "metric": "42.7% vs 36.3% T7-11 (pooled)"
+    "metric": "41.7% vs 36.5% Houou · 42.8% vs 37.2% Throne · 44.1% vs 37.2% Jade (T7-11)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -822,6 +872,7 @@
       ]
     },
     "legacy_id": "WWYD-412",
-    "legacy_file": "q412_kanchan28_pinzu_3live_vs_4live.json"
+    "legacy_file": "q412_kanchan28_pinzu_3live_vs_4live.json",
+    "log_url": "https://tenhou.net/0/?log=2022010423gm-00a9-0000-17e5da23&tw=0&ts=8"
   }
 }

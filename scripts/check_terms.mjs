@@ -35,7 +35,7 @@ const DEFAULT_DECK = path.join(ROOT, 'wwyd_questions', 'deck.json');
 const VOCAB_PATH = path.join(__dirname, 'terms_vocabulary.json');
 
 // Fields that never reach the slides as prose.
-const SKIP_PREFIXES = ['.source', '.author_notes', '.schema', '.id', '.questions', '.sections'];
+const SKIP_PREFIXES = ['.source', '.author_notes', '.schema', '.id', '.questions', '.sections', '.meta.finding_ref'];
 
 const WORD_RE = /[A-Za-z]+(?:['\-][A-Za-z]+)*/g;
 const TILE_TOKEN_RE = /^(?:[ESWN]{1,4}|(?:Wh|Gr|Rd){1,4})$/;

@@ -5,7 +5,7 @@
     "title": "The \"Fake-Wide\" 12-Ukeire 1-Shanten Trap",
     "category": "PUSH / FOLD · 1-SHANTEN",
     "section": "Push/Fold Judgement",
-    "finding_ref": "Catalog Offense #4 (waitQuality)",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "projected_wait_quality",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,8 @@
     "date": "2025-01-18",
     "round_index": 7,
     "event_index": 68,
-    "log_url": "https://tenhou.net/0/?log=2025011816gm-00a9-0000-866f6161"
+    "log_url": "https://tenhou.net/0/?log=2025011816gm-00a9-0000-866f6161&tw=3&ts=7",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -468,7 +469,7 @@
       "target": "player",
       "tag": "12 UKEIRE, BUT CHECK YOUR PROJECTED WAIT"
     },
-    "guided_hint": "Count how many copies of 7p, 8p, and 9p are already gone. On 11 of your 12 improving draws (1s/3s/4s/8s), how many live winning outs will your tenpai actually have?",
+    "guided_hint": "Count how many copies of the candidate waits and cuts are already gone. On 11 of your 12 improving draws (the tenpai wait), how many live winning outs will your tenpai actually have?",
     "options": [
       {
         "id": "A",
@@ -514,12 +515,21 @@
         "subtitle": "2 out (2 unseen), live musuji vs. Toimen Dealer (Pon 2m)",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "F",
+        "action": "Dahai",
+        "tile": "2m",
+        "title": "Fold 4-visible 2m (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks 234m sequence to 2-shanten)",
+        "is_recommended": false,
+        "is_trap": true
       }
     ]
   },
   "reveal": {
     "verdict_headline": "B: Fold Genbutsu 9p (Avg Projected Wait Is Only 1.50 Outs)",
-    "verdict_sub": "Matched at 8–15 ukeire, hands averaging <3 projected outs gain only +2.0–4.4 pp wins: B (9p) beats D (8p) & E (3m) against Toimen Dealer.",
+    "verdict_sub": "Matched at 8–15 ukeire, hands averaging <3 projected outs gain only +2.0–4.4 pp wins: B (9p) beats D (8p) & E (3m) against Toimen Dealer. Option F (2m) is 4-visible (0.00% safe) too, breaking 234m to 2-shanten whereas B (9p) is 4-visible genbutsu keeping 1-shanten.",
     "trap_label": "A/C (Push 6s or 3s): both deal into Kamicha's 3s–6s Ippatsu Riichi.",
     "spotlights": [
       {
@@ -896,6 +906,7 @@
       ]
     },
     "legacy_id": "WWYD-63",
-    "legacy_file": "q63_fake_wide_1shanten_fold.json"
+    "legacy_file": "q63_fake_wide_1shanten_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2025011816gm-00a9-0000-866f6161&tw=3&ts=7"
   }
 }

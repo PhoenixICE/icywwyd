@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 3s Over Pushing 3m",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H5 · Child vs Dealer Riichi",
+    "finding_ref": "new_discovery:PF_H5|DefChild_AtkDealer|0_GoodWait",
     "stat_family": "pf_child_vs_dealer_riichi_fold",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,8 @@
     "date": "2022-07-09",
     "round_index": 1,
     "event_index": 56,
-    "log_url": "https://tenhou.net/0/?log=2022070901gm-00a9-0000-aa26fcdf"
+    "log_url": "https://tenhou.net/0/?log=2022070901gm-00a9-0000-aa26fcdf&tw=0&ts=1",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -413,10 +414,10 @@
       },
       {
         "id": "B",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "3m",
-        "title": "Push 3m (tenpai 2s)",
-        "subtitle": "musuji · 4 live outs",
+        "title": "Chase Riichi cutting 3m (2s kanchan, 4 live)",
+        "subtitle": "Musuji vs Dealer Ippatsu (0 Ron yaku Dama) · 38.58% 4th rate",
         "is_recommended": false,
         "is_trap": true
       }
@@ -424,7 +425,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 3s (1-shanten)",
-    "verdict_sub": "Option A (3s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (3m) pushes musuji for tenpai (2s).",
+    "verdict_sub": "Option A (3s) is genbutsu vs East Dealer Shimocha. Option B (Riichi on 3m) deals in raw musuji into Dealer Ippatsu for a 4-live 2s kanchan (38.58% 4th rate vs 19.46% Fold in PF_H5; Dama cutting 3m has 0 Ron yaku). In the actual replay, Player cut another 1s (keeping 44-ukeire Pinfu+Aka 1-shanten) and later won 3,900.",
     "trap_label": "Option B (3m): musuji · 4 live outs",
     "spotlights": [
       {
@@ -460,7 +461,7 @@
     "outcome_text": "In the real game, Player discarded 1s. Player won by Ron off Shimocha on 2m for 3,900 pts (5,900 with table sticks) (3 han 30 fu (Riichi, Pinfu, Aka)).",
     "stat_preview": {
       "headline": "PF_H5 Child vs Dealer Riichi: Bad-Wait Push Drops to -736 EV (17.5% Deal-In Houou)",
-      "sub": "Houou Bad-Wait Push -736 EV (vs -164 vs Child) | Throne -783 EV | Jade -761 nf EV"
+      "sub": "Houou Bad-Wait Push -736 EV (vs -164 vs Child) | Throne -783 EV | Jade -761 nf EV | Houou 4th: 19.46% Fold vs 26.13% Push / 38.58% Chase% Push"
     }
   },
   "chart": {
@@ -470,9 +471,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "7.0% vs 17.5% Deal-In",
-        "delta": "-904 pts EV (-1,640 vs -736)",
+        "delta": "-904 pts all-EV (-1,640 vs -736)",
         "delta_good": false,
-        "sub": "n=35,234 vs 109,576 | deal-in 7.0% vs 17.5%"
+        "sub": "n=35,234 vs 109,576 | deal-in 7.0% vs 17.5% | 4th rate: Fold 19.46% vs Push 26.13% Push / 38.58% Chase%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -598,12 +599,12 @@
     },
     "controls": "PF_H5 (2022-2026) Child defender facing East Dealer Riichi (1.5x deal-in cost, ~7,200 avg Ron vs ~4,800 vs Child).",
     "table_rule": "Against an East Dealer Riichi, deal-in penalties are 1.5x costlier: fold low-value 1-shanten and cheap bad-wait tenpai when genbutsu exists.",
-    "caveat": "Against Dealer Riichi in Houou, Child good 1-shanten push loses -1,402 EV (vs -749 vs Child) and bad-wait push drops to -736 EV (vs -164 vs Child).",
+    "caveat": "Descriptive PF_H5 Child vs Dealer Bad-Wait sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (19.46% vs 26.13% Push / 38.58% Chase%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "Child vs Dealer Riichi (1.5x deal-in): fold 0-2 Dora 1-shanten and cheap bad-wait tenpai.",
-    "metric": "-1,402 vs -749 EV (Dealer vs Child)"
+    "metric": "-736 vs -1,640 EV (17.55% DI)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -814,6 +815,7 @@
       ]
     },
     "legacy_id": "WWYD-717",
-    "legacy_file": "q717_pf_child_badwait_vs_dealer_fold.json"
+    "legacy_file": "q717_pf_child_badwait_vs_dealer_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022070901gm-00a9-0000-aa26fcdf&tw=0&ts=1"
   }
 }

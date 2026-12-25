@@ -5,7 +5,7 @@
     "title": "First Tsumogiri Riichi: Attack, Don't Freeze",
     "category": "CHASE RIICHI · HAND VALUE",
     "section": "Push/Fold Judgement",
-    "finding_ref": "Catalog Offense #5 (Sec 3.5)",
+    "finding_ref": "new_discovery:PF_H3",
     "stat_family": "tsumogiri_chase_riichi",
     "difficulty": "medium",
     "difficulty_score": 54,
@@ -18,7 +18,8 @@
     "date": "2025-07-31",
     "round_index": 1,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2025073111gm-00a9-0000-ab4135de"
+    "log_url": "https://tenhou.net/0/?log=2025073111gm-00a9-0000-ab4135de&tw=2&ts=1",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -506,9 +507,19 @@
       {
         "pin": 2,
         "seat": "kamicha",
-        "pond_index": 3,
-        "title": "4 Straight Pre-Riichi Tsumogiri = Classic Kara-Dama Bad Wait",
-        "body": "Why did East Dealer Kamicha delay before declaring First tsumogiri Riichi? Waiting to improve a bad 0-yaku shape: here a single-tile 5s kanchan with 0 yaku."
+        "pond_index": 5,
+        "title": "Pre-Riichi Tsumogiri Streak Before 1p[R] = Kara-Dama Bad Wait",
+        "body": "Kamicha dropped tsumogiri often (9p, Haku, South) before declaring First tsumogiri Riichi on 1p[R], common of a 0-yaku bad wait (39.14% kara-dama).",
+        "extra_targets": [
+          {
+            "seat": "kamicha",
+            "pond_index": 3
+          },
+          {
+            "seat": "kamicha",
+            "pond_index": 4
+          }
+        ]
       },
       {
         "pin": 3,
@@ -860,6 +871,7 @@
       ]
     },
     "legacy_id": "WWYD-58",
-    "legacy_file": "q58_first_tsumogiri_riichi_push.json"
+    "legacy_file": "q58_first_tsumogiri_riichi_push.json",
+    "log_url": "https://tenhou.net/0/?log=2025073111gm-00a9-0000-ab4135de&tw=2&ts=1"
   }
 }

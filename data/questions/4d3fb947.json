@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Avoid Dora 8s Gravity on Matched Safety",
     "category": "DEFENSE · DORA GRAVITY",
-    "finding_ref": "standard-theories.json (Dora & Dora Adjacent) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:dora|doraSoba",
     "stat_family": "def_dora_risk_gravity",
     "difficulty": "easy",
     "difficulty_score": 24,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 10,
     "event_index": 110,
-    "log_url": "https://tenhou.net/0/?log=2022010212gm-00a9-0000-dd138f3d"
+    "log_url": "https://tenhou.net/0/?log=2022010212gm-00a9-0000-dd138f3d&tw=2&ts=10"
   },
   "board": {
     "header": {
@@ -622,7 +622,7 @@
         "action": "Dahai",
         "tile": "8s",
         "title": "Discard 8s",
-        "subtitle": "suji 8/9, one-chance, dora",
+        "subtitle": "suji 2/8, one-chance, dora",
         "is_recommended": false,
         "is_trap": true
       },
@@ -631,7 +631,7 @@
         "action": "Dahai",
         "tile": "8m",
         "title": "Discard 8m",
-        "subtitle": "suji 8/9, one-chance, 2 in hand",
+        "subtitle": "suji 2/8, one-chance, 2 in hand",
         "is_recommended": true,
         "is_trap": false
       }
@@ -640,7 +640,7 @@
   "reveal": {
     "verdict_headline": "B: Discard 8m",
     "verdict_sub": "Non-dora 8m avoids both the +2.0 to +2.5 pp dora ron rise (7.92% vs 10.29%) and the extra dora han on deal-in.",
-    "trap_label": "A (8s): higher-risk choice compared with B (8m).",
+    "trap_label": "A (8s, Dora 8s): +2.0 to +2.4 pp Dora danger on equal 2/8 suji + one-chance vs non-Dora B (8m)",
     "spotlights": [
       {
         "pin": 1,
@@ -654,14 +654,14 @@
         "seat": "player",
         "player_tile": "8m",
         "title": "B (8m) Is the Lowest-Risk Cut",
-        "body": "B (8m) is the recommended cut here, beating Option A (8s: suji 8/9, one-chance, dora)."
+        "body": "B (8m) is the recommended cut here, beating Option A (8s: suji 2/8, one-chance, dora)."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "8s",
         "title": "Why A (8s) Loses to B",
-        "body": "Cutting A (8s) carries higher risk (suji 8/9, one-chance, dora) compared with B (8m)."
+        "body": "Cutting A (8s) carries higher risk (suji 2/8, one-chance, dora) compared with B (8m)."
       }
     ],
     "hidden_hands": [
@@ -680,8 +680,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 8m. Toimen won by Tsumo (East / Dora / Aka dora, 6,000).",
     "stat_preview": {
-      "headline": "Houou Matched Risk: 10.29% (Dora) vs. 7.92% (Non-Dora)",
-      "sub": "+2.37 pp (n = 254,977) · Next to dora +1.02 pp (n = 254,503)"
+      "headline": "7.92% vs 10.29% (−2.37 pp (Non-Dora))",
+      "sub": "n = 254,977 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -948,6 +949,7 @@
       ]
     },
     "legacy_id": "WWYD-313",
-    "legacy_file": "q313_dora_risk_gravity.json"
+    "legacy_file": "q313_dora_risk_gravity.json",
+    "log_url": "https://tenhou.net/0/?log=2022010212gm-00a9-0000-dd138f3d&tw=2&ts=10"
   }
 }

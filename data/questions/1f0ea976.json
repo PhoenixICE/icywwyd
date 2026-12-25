@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 7p Over Pushing 1p",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H7 · Closed Low-Value Bad-Wait Fold",
+    "finding_ref": "new_discovery:PF_H7",
     "stat_family": "pf_closed_bad_wait_low_tenpai",
     "difficulty": "hard",
     "difficulty_score": 70,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 0,
     "event_index": 94,
-    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-aa63fff0"
+    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-aa63fff0&tw=3&ts=0",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -556,18 +557,27 @@
       },
       {
         "id": "B",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "1p",
-        "title": "Push 1p (tenpai 2p)",
-        "subtitle": "suji vs Riichi · safe vs shimocha · 3 live outs",
+        "title": "Chase Riichi cutting 1p (2p kanchan, 3 live)",
+        "subtitle": "Actual replay line · suji vs Riichi, safe vs Shimocha, 37.90% 4th rate (0 Ron yaku in Dama)",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "1p",
+        "title": "Cut 1p & Stay Dama (Tsumo-only, 0 Ron yaku)",
+        "subtitle": "0 Ron yaku on 2p kanchan · cannot win by Ron without Riichi",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 7p (1-shanten)",
-    "verdict_sub": "Option A (7p) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (1p) pushes suji vs Riichi for tenpai (2p).",
+    "verdict_sub": "Option A (7p) is genbutsu against Kamicha Riichi. Option B (Riichi on 1p, played by the real player who lost 5,200) pushes a 1-han 2p kanchan (3 live outs, 37.90% 4th rate vs 18.80% Fold in PF_H7); Option C (cut 1p) has 0 Ron yaku in Dama (Tsumo-only).",
     "trap_label": "Option B (1p): suji vs Riichi · safe vs shimocha · 3 live outs",
     "spotlights": [
       {
@@ -589,7 +599,13 @@
         "seat": "player",
         "player_tile": "1p",
         "title": "Why Option B (1p) Loses EV",
-        "body": "Option B (1p) pushes suji vs Riichi for tenpai (2p)."
+        "body": "Option B (Riichi on 1p) chases with a cheap 3-live kanchan (25.20% deal-in, 37.90% 4th rate in PF_H7), while Option C (cut 1p) has 0 Ron yaku in Dama.",
+        "extra_targets": [
+          {
+            "seat": "player",
+            "player_tile": "1p"
+          }
+        ]
       }
     ],
     "hidden_hands": [
@@ -608,41 +624,41 @@
     ],
     "outcome_text": "In the real game, Player declared Riichi cutting 1p. Kamicha won by Ron off Shimocha on 3p for 5,200 pts (7,200 with table sticks) (3 han 40 fu (Riichi, Dora, Ura-dora)).",
     "stat_preview": {
-      "headline": "Closed 1-2 Unseen Tenpai: 20.5% Win Rate vs 6.3% Fold (Houou)",
-      "sub": "Houou n=5,438/5,920 | Throne 21.2% (n=7,238) | Jade 20.0% (n=52,205) | PF_H7 Low bad-wait -603 to -682 EV"
+      "headline": "PF_H7 Low Bad-Wait (T9-12): Fold 4th 18.80% vs Chase 37.90% (Houou 7d/8d)",
+      "sub": "Houou DI 7.55% Fold vs 25.20% Chase | Throne 8.46% vs 24.96%"
     }
   },
   "chart": {
     "slide_title": "Closed Low-Out Bad-Wait Tenpai (1-2 Unseen, Low Value): Risk vs Gain",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "20.5% vs 6.3% Win",
-        "delta": "+14.2 pp win rate",
-        "delta_good": false,
-        "sub": "Matched n=5,438 vs 5,920"
+        "headline": "Fold 4th: 18.80% vs 37.90%",
+        "delta": "DI 7.55% vs 25.20% (all-EV -1450 vs -796)",
+        "delta_good": true,
+        "sub": "PF_H7 T9-12 Fold n=63,698 vs Chase n=11,368 | Dama 4th 23.08%"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "21.2% vs 6.2% Win",
-        "delta": "+15.0 pp win rate",
-        "delta_good": false,
-        "sub": "Matched n=7,238 vs 7,071"
+        "headline": "Fold 4th: 18.96% vs 35.88%",
+        "delta": "DI 8.46% vs 24.96% (all-EV -1487 vs -834)",
+        "delta_good": true,
+        "sub": "Fold n=60,597 vs Chase n=13,254"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "20.0% vs 6.0% Win",
-        "delta": "+14.0 pp win rate",
-        "delta_good": false,
-        "sub": "Matched n=52,205 vs 41,728"
+        "headline": "DI 9.01% vs 24.76%",
+        "delta": "Fold -1505 vs Chase -745 nf EV",
+        "delta_good": true,
+        "sub": "Jade non-final EV only: n=257,602 vs 62,763"
       }
     ],
     "svg": {
-      "title": "Closed Tenpai With 1-2 Unseen Winning Copies: Win Rate (%) Across 3 Rooms",
-      "x_max": 30,
+      "title": "PF_H7 Low-Value Bad-Wait (T9-12): 4th-Place Rate (%)",
+      "x_max": 42,
       "x_ticks": [
         0,
         5,
@@ -665,80 +681,40 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (2022-2025)",
-          "subtitle": "Matched n = 5,438 vs 5,920",
+          "title": "Tenhou / Houou (7d-8d)",
           "rows": [
             {
-              "label": "Push (1-2 Unseen)",
-              "value": 20.5,
-              "display": "20.5%",
-              "color": "#F87171",
-              "bold": true,
-              "highlight": false,
-              "tag": "matched n=5,438",
-              "tag_color": "#94A3B8"
+              "label": "Break Tenpai Fold",
+              "value": 18.8,
+              "display": "18.80% (7.55% DI)",
+              "highlight": true,
+              "color": "#14B8A6"
             },
             {
-              "label": "Fold Genbutsu",
-              "value": 6.3,
-              "display": "6.3%",
-              "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "matched n=5,920",
-              "tag_color": "#34D399"
+              "label": "Declare Chase Riichi",
+              "value": 37.9,
+              "display": "37.90% (25.20% DI)",
+              "highlight": false,
+              "color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (2022-2025)",
-          "subtitle": "Matched n = 7,238 vs 7,071",
+          "title": "MahjongSoul / Throne",
           "rows": [
             {
-              "label": "Push (1-2 Unseen)",
-              "value": 21.2,
-              "display": "21.2%",
-              "color": "#F87171",
-              "bold": true,
-              "highlight": false,
-              "tag": "matched n=7,238",
-              "tag_color": "#94A3B8"
+              "label": "Break Tenpai Fold",
+              "value": 18.96,
+              "display": "18.96% (8.46% DI)",
+              "highlight": true,
+              "color": "#818CF8"
             },
             {
-              "label": "Fold Genbutsu",
-              "value": 6.2,
-              "display": "6.2%",
-              "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "matched n=7,071",
-              "tag_color": "#34D399"
-            }
-          ]
-        },
-        {
-          "title": "MahjongSoul / Jade (2022-2025)",
-          "subtitle": "Matched n = 52,205 vs 41,728",
-          "rows": [
-            {
-              "label": "Push (1-2 Unseen)",
-              "value": 20,
-              "display": "20.0%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Declare Chase Riichi",
+              "value": 35.88,
+              "display": "35.88% (24.96% DI)",
               "highlight": false,
-              "tag": "matched n=52,205",
-              "tag_color": "#94A3B8"
-            },
-            {
-              "label": "Fold Genbutsu",
-              "value": 6,
-              "display": "6.0%",
-              "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "matched n=41,728",
-              "tag_color": "#34D399"
+              "color": "#F87171"
             }
           ]
         }
@@ -747,12 +723,12 @@
     },
     "controls": "standard-theories.json closed 1-2 out bad-wait study (2022-2025) matched on turn, wall, rank, dealer, dora, and discard danger; paired with PF_H7 Low bad-wait EV.",
     "table_rule": "A cheap 1-2 han closed bad wait with only 1-2 live outs (or raw central musuji risk) folds cleanly when genbutsu exists, especially against Dealer Riichi.",
-    "caveat": "In PF_H7 Houou, Low bad-wait Chase Riichi deals in 25.7% (-603 EV at T1-8) and Dama push averages -682 EV; 1-2 out waits drop to 20.5% win.",
-    "provenance": "Source: tools/BuildHtmlReport/standard-theories.json · 2022-2025 · Rooms strictly separate."
+    "caveat": "PF_H7 Low-value bad-wait T9-12 shows Chase Riichi cuts 4th-place finishes nearly twice as badly as folding (37.90% vs 18.80% in Houou 7d/8d, 25.20% DI vs 7.55% DI). Selection bias favors stronger pushers in raw EV.",
+    "provenance": "Source: docs/new_discovery_2022_2026.json (PF_H7) · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "Closed 1-2 han (1-2 out) bad-wait tenpai: fold genbutsu on dangerous musuji (-603 to -682 EV).",
-    "metric": "20.5% win · -682 EV (Houou)"
+    "rule": "Closed 1-2 han (1-3 out) bad-wait tenpai: fold genbutsu over Chase Riichi (18.80% vs 37.90% 4th, 7.55% vs 25.20% DI).",
+    "metric": "18.80% vs 37.90% 4th (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -974,6 +950,7 @@
       ]
     },
     "legacy_id": "WWYD-730",
-    "legacy_file": "q730_pf_closed_badwait_thin_central_fold.json"
+    "legacy_file": "q730_pf_closed_badwait_thin_central_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-aa63fff0&tw=3&ts=0"
   }
 }

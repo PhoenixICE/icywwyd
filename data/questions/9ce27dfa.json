@@ -5,11 +5,11 @@
     "section": "Wait Selection & Shape",
     "title": "Kanchan 2/8 Beats Kanchan 5 (6-Block Cut)",
     "category": "WAIT SELECTION · KANCHAN",
-    "finding_ref": "Catalog Offense #2 (C2)",
+    "finding_ref": "discovery_full:C2",
     "stat_family": "wait_rank_hierarchy",
     "difficulty": "easy",
     "difficulty_score": 26,
-    "difficulty_reason": "Single wait-selection principle: early 6-block cut favors 4-live outer Kanchan 2m over central Kanchan 5p (+13.3 pp)."
+    "difficulty_reason": "Single wait-selection principle: early 6-block cut favors 4-live outer Kanchan 2m over central Kanchan 5p (+11.1 to +13.9 pp)."
   },
   "source": {
     "platform": "Tenhou",
@@ -18,7 +18,7 @@
     "date": "2025-01-27",
     "round_index": 1,
     "event_index": 34,
-    "log_url": "https://tenhou.net/0/?log=2025012700gm-00a9-0000-5c23726d"
+    "log_url": "https://tenhou.net/0/?log=2025012700gm-00a9-0000-5c23726d&tw=1&ts=1"
   },
   "board": {
     "header": {
@@ -327,7 +327,7 @@
       "target": "player",
       "tag": "6-BLOCK 1-SHANTEN: KEEP KANCHAN 2m OR KANCHAN 5p?"
     },
-    "guided_hint": "Both 1m–3m and 4p–6p leave 12 ukeire and 4 live outs when your 3s–4s ryanmen fills first. Which kanchan wait wins more often once you reach Riichi?",
+    "guided_hint": "Compare wait rank, live outs, and opponent hand-locking risk when hand yaku and value stay equal.",
     "options": [
       {
         "id": "A",
@@ -360,7 +360,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 4p (Keep Kanchan 2m, Break Kanchan 5p)",
-    "verdict_sub": "Early-game 4-live Kanchan 2/8 wins 57.8% (+2,829 EV) vs. 44.5% (+2,181 EV) for Kanchan 5 (+13.3 pp).",
+    "verdict_sub": "Early-game 4-live Kanchan 2/8 dominates Kanchan 5 across all 3 rooms: 56.1% (+2,703 EV) vs 45.0% (+2,250 EV) in Houou (+11.1 pp), 57.6% vs 44.7% in Throne (+12.9 pp), and 58.7% (nf +2,909 EV) vs 44.8% (nf +2,219 EV) in Jade (+13.9 pp).",
     "trap_label": "B/C (Cut 1m or 3m to keep 4p–6p): both keep the lowest-ranked bad wait (Kanchan 5)",
     "spotlights": [
       {
@@ -382,7 +382,7 @@
         "seat": "player",
         "player_tile": "S",
         "title": "Already 4 Han (S ×3) → Speed & Win% Come First",
-        "body": "With Seat Wind + 3 Dora already locked (no Tanyao or aka 5 need), maximizing tenpai win% on the 2/3 of draws where 3s–4s completes first costs nothing."
+        "body": "With Seat Wind + 3 Dora already locked (no Tanyao or aka 5 need), maximizing tenpai win% on the 2/3 of draws where 3s–4s fills first costs nothing."
       }
     ],
     "hidden_hands": [
@@ -401,41 +401,42 @@
     ],
     "outcome_text": "8d Player immediately broke 4p–6p (cutting 4p, then 6p next turn) to keep Kanchan 2m, then drew 3s/2m and won a 16,000-pt Baiman by Tsumo (Riichi, Ippatsu, Tsumo, Sanankou, Seat Wind South, Dora 3).",
     "stat_preview": {
-      "headline": "T1–6 (4 Live): Kanchan 2/8 57.8% > Penchan 3/7 52.7% > Kanchan 5 44.5%",
-      "sub": "+13.3 pp win rate & +648 EV over Kanchan 5 (T7–11: 43.8% vs 34.4%)"
+      "headline": "T1-6 (4 Live): K2/8 vs K5 · 56.1% vs 45.0% Houou · 57.6% vs 44.7% Throne · 58.7% vs 44.8% Jade",
+      "sub": "+11.1 to +13.9 pp win edge & +453 EV Houou / +632 EV Throne / +690 nf EV Jade"
     }
   },
   "chart": {
     "slide_title": "Bad-Wait Hierarchy: Kanchan 2/8 & Penchan 3/7 Both Beat Central Kanchan 5",
     "kpis": [
       {
-        "room": "T1–6 · KANCHAN 2/8 (4 LIVE)",
-        "color": "#34D399",
-        "headline": "57.8% (+2,829)",
-        "delta": "+13.3 pp vs Kanchan 5",
-        "delta_good": true,
-        "sub": "T7–11: 43.8% (+1,668), even 2-live beats 4-live K5"
-      },
-      {
-        "room": "T1–6 · PENCHAN 3/7 (4 LIVE)",
+        "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "52.7% (+2,415)",
-        "delta": "+8.2 pp vs Kanchan 5",
+        "headline": "56.1% vs 45.0%",
+        "delta": "+11.1 pp (+453 EV)",
         "delta_good": true,
-        "sub": "T7–11: 40.9% (+1,444); \"Penchan is worst\" is false"
+        "sub": "T1-6 (4 live): K2/8 [55.6,56.6] (n=42,334, +2,703) vs K5 [44.1,45.9] (n=11,609, +2,250)"
       },
       {
-        "room": "T1–6 · KANCHAN 5 (4 LIVE)",
-        "color": "#F87171",
-        "headline": "44.5% (+2,181)",
-        "delta": "Worst bad-wait rank",
-        "delta_good": false,
-        "sub": "T7–11: 34.4% (+1,124) · opponents keep fives & aka 5s"
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "57.6% vs 44.7%",
+        "delta": "+12.9 pp (+632 EV)",
+        "delta_good": true,
+        "sub": "T1-6 (4 live): K2/8 [57.0,58.3] (n=22,966, +2,848) vs K5 [43.5,46.0] (n=6,065, +2,216)"
+      },
+      {
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "58.7% vs 44.8%",
+        "delta": "+13.9 pp (+690 nf EV)",
+        "delta_good": true,
+        "sub": "T1-6 (4 live): K2/8 [58.4,58.9] (n=118,449, nf +2,909) vs K5 [44.3,45.4] (n=32,179, nf +2,219)"
       }
     ],
     "svg": {
-      "title": "Kanchan & Penchan Riichi Win Rate (%) at 4 Live Outs (2024–2026 · 20.27M Riichis)",
-      "x_max": 64,
+      "title": "Early-Game (Turns 1-6) Kanchan & Penchan Win Rate at 4 Live Outs (%)",
+      "subtitle": "Room-by-room 2024-2026 [C2] (2,749,490 games; Houou/Throne All-Round EV vs Jade nf EV)",
+      "x_max": 66,
       "x_ticks": [
         0,
         15,
@@ -446,108 +447,154 @@
       "unit": "%",
       "legend": [
         {
-          "label": "Early Game (Turns 1–6 · 4 Live)",
+          "label": "Kanchan 2/8 (1m-3m)",
           "color": "#34D399"
         },
         {
-          "label": "Mid Game (Turns 7–11 · 4 Live)",
+          "label": "Penchan 3/7 & Kanchan 3/7",
           "color": "#38BDF8"
+        },
+        {
+          "label": "Kanchan 4/6",
+          "color": "#F59E0B"
+        },
+        {
+          "label": "Kanchan 5 (4p-6p)",
+          "color": "#F43F5E"
         }
       ],
       "groups": [
         {
-          "title": "Early Game (Turns 1–6 · 4 Live Outs: Player's Exact Turn 5 Spot)",
-          "subtitle": "Combined across Houou (339k), Throne (311k) & Jade (1.95M)",
+          "title": "Tenhou Houou (Turns 1-6 · 4 Live)",
+          "subtitle": "K2/8 +2,703 EV vs K5 +2,250 EV",
           "rows": [
             {
-              "label": "Kanchan 2/8 (1m–3m here)",
-              "value": 57.8,
-              "display": "57.8%",
+              "label": "Kanchan 2/8 (1m-3m)",
+              "value": 56.1,
+              "display": "56.1%",
               "color": "#34D399",
-              "bold": true,
               "highlight": true,
-              "tag": "+2,829 EV (+13.3 pp)",
+              "bold": true,
+              "tag": "+11.1 pp vs K5",
               "tag_color": "#34D399"
             },
             {
-              "label": "Penchan 3/7 (12→3 / 89→7)",
-              "value": 52.7,
-              "display": "52.7%",
-              "color": "#14B8A6",
+              "label": "Penchan 3/7",
+              "value": 51.5,
+              "display": "51.5%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "Kanchan 3/7",
+              "value": 50.3,
+              "display": "50.3%",
+              "color": "#14B8A6"
+            },
+            {
+              "label": "Kanchan 4/6",
+              "value": 46.7,
+              "display": "46.7%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "Kanchan 5 (4p-6p)",
+              "value": 45,
+              "display": "45.0%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (Turns 1-6 · 4 Live)",
+          "subtitle": "K2/8 +2,848 EV vs K5 +2,216 EV",
+          "rows": [
+            {
+              "label": "Kanchan 2/8 (1m-3m)",
+              "value": 57.6,
+              "display": "57.6%",
+              "color": "#34D399",
+              "highlight": true,
               "bold": true,
-              "tag": "+2,415 EV",
-              "tag_color": "#14B8A6"
+              "tag": "+12.9 pp vs K5",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Penchan 3/7",
+              "value": 52.5,
+              "display": "52.5%",
+              "color": "#38BDF8"
             },
             {
               "label": "Kanchan 3/7",
               "value": 52.1,
               "display": "52.1%",
-              "color": "#38BDF8",
-              "tag": "+2,507 EV",
-              "tag_color": "#94A3B8"
+              "color": "#14B8A6"
             },
             {
               "label": "Kanchan 4/6",
-              "value": 47.2,
-              "display": "47.2%",
-              "color": "#F59E0B",
-              "tag": "+2,442 EV",
-              "tag_color": "#94A3B8"
+              "value": 47.5,
+              "display": "47.5%",
+              "color": "#F59E0B"
             },
             {
-              "label": "Kanchan 5 (4p–6p here)",
-              "value": 44.5,
-              "display": "44.5%",
-              "color": "#F87171",
-              "bold": true,
-              "tag": "+2,181 EV (WORST)",
-              "tag_color": "#F87171"
+              "label": "Kanchan 5 (4p-6p)",
+              "value": 44.7,
+              "display": "44.7%",
+              "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "Mid Game (Turns 7–11 · 4 Live Outs)",
-          "subtitle": "Even 2-live Kanchan 2/8 (36.1%) beats 4-live Kanchan 5 (34.4%)",
+          "title": "MahjongSoul Jade (Turns 1-6 · 4 Live)",
+          "subtitle": "K2/8 nf +2,909 EV vs K5 nf +2,219 EV",
           "rows": [
             {
-              "label": "Kanchan 2/8 (4 live)",
-              "value": 43.8,
-              "display": "43.8%",
+              "label": "Kanchan 2/8 (1m-3m)",
+              "value": 58.7,
+              "display": "58.7%",
               "color": "#34D399",
+              "highlight": true,
               "bold": true,
-              "tag": "+1,668 EV",
+              "tag": "+13.9 pp vs K5",
               "tag_color": "#34D399"
             },
             {
-              "label": "Penchan 3/7 (4 live)",
-              "value": 40.9,
-              "display": "40.9%",
-              "color": "#14B8A6",
-              "tag": "+1,444 EV",
-              "tag_color": "#14B8A6"
+              "label": "Penchan 3/7",
+              "value": 52.8,
+              "display": "52.8%",
+              "color": "#38BDF8"
             },
             {
-              "label": "Kanchan 5 (4 live)",
-              "value": 34.4,
-              "display": "34.4%",
-              "color": "#F87171",
-              "bold": true,
-              "tag": "+1,124 EV",
-              "tag_color": "#F87171"
+              "label": "Kanchan 3/7",
+              "value": 53.1,
+              "display": "53.1%",
+              "color": "#14B8A6"
+            },
+            {
+              "label": "Kanchan 4/6",
+              "value": 47.6,
+              "display": "47.6%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "Kanchan 5 (4p-6p)",
+              "value": 44.8,
+              "display": "44.8%",
+              "color": "#F43F5E"
             }
           ]
         }
       ],
-      "footnote": "Every bad wait follows the outer-edge order: Kanchan 2/8 > Penchan 3/7 ≥ Kanchan 3/7 > Kanchan 4/6 > Kanchan 5."
+      "footnote": "Mid Game (T7-11, 4 live) keeps the same order: Houou K2/8 42.9% vs K5 35.3%; Throne 43.6% vs 35.0%; Jade 45.3% vs 35.1%."
     },
-    "controls": "2024–2026 combined Riichi bad-wait study (2,604,187 games / 20,266,822 Riichis across Houou, Throne & Jade), matched at 4 live outs. Board has zero Tanyao/Pinfu/Dora difference.",
+    "controls": "2024-2026 combined Riichi bad-wait study (2,749,490 games / 20,801,377 Riichis across Houou 485k, Jade 1.95M, Throne 311k; Net EV = H+T all-round EV excluding Jade nf EV), matched at 4 live outs. Board has zero Tanyao/Pinfu/Dora difference.",
     "table_rule": "When breaking 6 blocks or picking a bad wait with equal yaku, always keep outer Kanchan 2/8 or Penchan 3/7 over central Kanchan 5.",
-    "caveat": "Only keep 4–6 (Kanchan 5) over 1–3 or 1–2 if 4–6 preserves Tanyao, draws an aka 5 for a critical han jump, or your hand is still 2+ shanten needing ryanmen upgrades.",
-    "provenance": "Source: docs/discovery_full_2024_2026.txt (Part C [C2]) · 2024–2026 (2.60M games)."
+    "caveat": "Only keep 4-6 (Kanchan 5) over 1-3 or 1-2 if 4-6 preserves Tanyao, draws an aka 5 for a critical han jump, or your hand is still 2+ shanten needing ryanmen upgrades. Note: Jade reports non-final nf EV (never pooled with Houou/Throne all-round EV); [C2] carries a minor Penchan edge-group note.",
+    "provenance": "2024-2026 Full Room-by-Room Discovery [C2]: Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
     "rule": "Bad-wait order (equal yaku): Kanchan 2/8 > Penchan 3/7 > Kanchan 5.",
-    "metric": "57.8% vs 44.5% (+13.3 pp)"
+    "metric": "56.1% vs 45.0% Houou (+11.1 pp) · 58.7% vs 44.8% Jade (T1-6)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -734,6 +781,7 @@
       ]
     },
     "legacy_id": "WWYD-61",
-    "legacy_file": "q61_kanchan28_beats_kanchan5.json"
+    "legacy_file": "q61_kanchan28_beats_kanchan5.json",
+    "log_url": "https://tenhou.net/0/?log=2025012700gm-00a9-0000-5c23726d&tw=1&ts=1"
   }
 }

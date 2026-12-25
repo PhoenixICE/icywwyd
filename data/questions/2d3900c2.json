@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 0s Over Pushing 2m",
     "category": "PUSH / FOLD · 2-SHANTEN FOLD",
-    "finding_ref": "PF_H2 · 2-Shanten vs Riichi Fold",
+    "finding_ref": "new_discovery:PF_H2",
     "stat_family": "pf_two_shanten_early_fold",
     "difficulty": "easy",
     "difficulty_score": 22,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 80,
-    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-3929654d"
+    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-3929654d&tw=3&ts=0",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -511,12 +512,21 @@
         "subtitle": "musuji · risks deal-in from 2-shanten",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "7m",
+        "title": "Push one-chance 7m (54 ukeire, 2-shanten)",
+        "subtitle": "One-chance (three 6m visible) · actual replay cut that dealt 3,900 into 7p",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 0s (3-shanten)",
-    "verdict_sub": "Option A (0s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji from 2-shanten (49 live ukeire to 1-shanten).",
+    "verdict_sub": "Option A (0s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (2m) pushes musuji from 2-shanten (49 live ukeire to 1-shanten). C (7m) has one-chance on 6m and keeps 54 ukeire (the actual Houou replay cut that still dealt 3,900 on 7p), whereas A (genbutsu 0s) avoids Dealer Ippatsu.",
     "trap_label": "Option B (2m): musuji · risks deal-in from 2-shanten",
     "spotlights": [
       {
@@ -552,7 +562,7 @@
     "outcome_text": "In the real game, Player discarded 7m tsumogiri. Shimocha won by Ron off Player on 7p for 3,900 pts (4,900 with table sticks) (2 han 40 fu (Riichi, Aka)).",
     "stat_preview": {
       "headline": "PF_H2 2+ Shanten (Turn 8): Deal-In Nearly Doubles (13.3% vs 7.2% Fold Houou)",
-      "sub": "Houou 5.6% vs 2.9% win (n=449,315 vs 710,121) | Throne 14.1% vs 7.9% DI | Jade 15.0% vs 8.7% DI"
+      "sub": "Houou 5.6% vs 2.9% win (n=449,315 vs 710,121) | Throne 14.1% vs 7.9% DI | Jade 15.0% vs 8.7% DI | Houou 4th: 25.08% Fold vs 30.69% Push"
     }
   },
   "chart": {
@@ -562,9 +572,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "7.2% vs 13.3% Deal-In",
-        "delta": "-191 pts EV (-1,375 vs -1,184)",
+        "delta": "-191 pts all-EV (-1,375 vs -1,184)",
         "delta_good": false,
-        "sub": "n=710,121 vs 449,315 | deal-in 7.2% vs 13.3%"
+        "sub": "n=710,121 vs 449,315 | deal-in 7.2% vs 13.3% | 4th rate: Fold 25.08% vs Push 30.69%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -690,7 +700,7 @@
     },
     "controls": "PF_H2 (2022-2026) 2+ shanten decisions against active Riichi at Turn 8 (with T05 and T11 turn shifts).",
     "table_rule": "Never push a 2-shanten hand against Riichi past Turn 5-6 (and below 5,200 open-shape ceiling): fold genbutsu immediately.",
-    "caveat": "At Turn 8, pushing 2-shanten wins just 5.6% while nearly doubling deal-ins (13.3% vs 7.2% Houou); by Turn 14, pushing is worse EV (-1,561 vs -1,497 fold).",
+    "caveat": "Descriptive PF_H2 Turn-8 2+ Shanten sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (25.08% vs 30.69%) and more than halves deal-ins. Player holds 4 Dora at Turn 10 (above the generic <5,200 rule), yet 2-shanten at Turn 10 still loses two draws to reach tenpai against Dealer Ippatsu.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -878,6 +888,7 @@
       ]
     },
     "legacy_id": "WWYD-770",
-    "legacy_file": "q770_pf_2sh_row2_1dora_fold.json"
+    "legacy_file": "q770_pf_2sh_row2_1dora_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-3929654d&tw=3&ts=0"
   }
 }

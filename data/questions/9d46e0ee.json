@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Turn 10 vs Two 2-Meld Threats: Lock 8-Out 4p-7p Tenpai",
     "category": "CALLING · ZERO UPGRADE",
-    "finding_ref": "zero-upgrade study (-3.5 to -4.2 pp deal)",
+    "finding_ref": "standard-theories:chiitenZero",
     "stat_family": "ck_chiiten_zero_upgrade_call",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -18,7 +18,7 @@
     "date": "2022-01-01",
     "round_index": 1,
     "event_index": 85,
-    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-d6a41643"
+    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-d6a41643&tw=3&ts=1"
   },
   "board": {
     "header": {
@@ -544,7 +544,7 @@
       "target": "toimen",
       "tag": "TWO 2-MELD THREATS · 4p-7p (8 OUTS)"
     },
-    "guided_hint": "Check your dora count, how many opponents already have 2 melds, and whether calling Chi 3s lets you cut a genbutsu tile into an 8-out tenpai.",
+    "guided_hint": "Check your dora count, how many opponents already have 2 melds, and whether calling Chi locks full-yaku 8-out tenpai safely.",
     "options": [
       {
         "id": "A",
@@ -633,7 +633,7 @@
         "headline": "56.64% vs 33.63%",
         "delta": "+23.02 pp win",
         "delta_good": true,
-        "sub": "Zero (n = 30,407/38,213, -3.46 pp deal); High (n = 51,740/24,817, +2,893 EV)"
+        "sub": "Zero (n=30,407/38,213, -3.46 pp DI; pooled EV +333 vs +431 Pass); High (+2,893 vs +2,962 EV)"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -649,7 +649,7 @@
         "headline": "56.53% vs 32.08%",
         "delta": "-4.17 pp deal",
         "delta_good": true,
-        "sub": "Zero (+24.45 pp win, n = 113,505/209,695); High open (n = 245,465/148,661, +3,168 EV)"
+        "sub": "Zero (+24.45 pp win, +71 nf EV, n=113,505/209,695); High (+3,168 nf EV)"
       }
     ],
     "svg": {
@@ -745,7 +745,7 @@
     },
     "controls": "Matched within room and year on turns 1-6, 7-12, 13+, East or South, and dealer status.",
     "table_rule": "Always call Chi into tenpai when the open hand is already >=3,900 pts or when staying closed offers no real value or shape upgrade.",
-    "caveat": "Only pass 1,000-pt open calls if staying closed keeps real Riichi Pinfu Tanyao aka 5 (5,200+) wide upgrade draws.",
+    "caveat": "Pooled Houou zero-upgrade EV is +333 vs. +431 Pass (-98.2 EV) on uncontested closed tables, so only pass early 1,000-pt open calls if opponents are slow and passing keeps Riichi Pinfu Tanyao aka 5; against TWO 2-meld threats at Turn 10, immediate 8-out tenpai + genbutsu 5s urgency flips to Call.",
     "provenance": "Source: standard-theories.json (2022-25 zero-upgrade & high-open). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -811,6 +811,7 @@
       ]
     },
     "legacy_id": "WWYD-518",
-    "legacy_file": "q518_turn10_chi_3s_vs_two_2meld_opponents.json"
+    "legacy_file": "q518_turn10_chi_3s_vs_two_2meld_opponents.json",
+    "log_url": "https://tenhou.net/0/?log=2022010121gm-00a9-0000-d6a41643&tw=3&ts=1"
   }
 }

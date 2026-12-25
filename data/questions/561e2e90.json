@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 7m Over Pushing 1m",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H7 · Closed Low-Value Bad-Wait Fold",
+    "finding_ref": "standard-theories:closedThin",
     "stat_family": "pf_closed_bad_wait_low_tenpai",
     "difficulty": "easy",
     "difficulty_score": 25,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 2,
     "event_index": 104,
-    "log_url": "https://tenhou.net/0/?log=2022010102gm-00a9-0000-e3abd6f7"
+    "log_url": "https://tenhou.net/0/?log=2022010102gm-00a9-0000-e3abd6f7&tw=1&ts=2",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -600,7 +601,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 7m (1-shanten)",
-    "verdict_sub": "Option A (7m) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (1m) pushes one-chance for tenpai (1s).",
+    "verdict_sub": "Option A (7m) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (1m) pushes one-chance for tenpai (1s). In the replay, Player pushed one-chance 1m to an Exhaustive Draw, yet folding genbutsu A (7m) avoids dealing in on 1m into Ippatsu for a 2-live tanki.",
     "trap_label": "Option B (1m): one-chance · 2 live outs",
     "spotlights": [
       {
@@ -648,7 +649,7 @@
         "headline": "20.5% vs 6.3% Win",
         "delta": "+14.2 pp win rate",
         "delta_good": false,
-        "sub": "Matched n=5,438 vs 5,920"
+        "sub": "Matched n=5,438 vs 5,920 | PF_H7 Low bad-wait -603 to -682 EV (Houou)"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -693,7 +694,7 @@
       "groups": [
         {
           "title": "Tenhou / Houou (2022-2025)",
-          "subtitle": "Matched n = 5,438 vs 5,920",
+          "subtitle": "Matched n = 5,438 vs 5,920 | Chase DI ~25.7%, -603 EV",
           "rows": [
             {
               "label": "Push (1-2 Unseen)",
@@ -922,6 +923,7 @@
       ]
     },
     "legacy_id": "WWYD-728",
-    "legacy_file": "q728_pf_closed_badwait_thin_1han_fold.json"
+    "legacy_file": "q728_pf_closed_badwait_thin_1han_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010102gm-00a9-0000-e3abd6f7&tw=1&ts=2"
   }
 }

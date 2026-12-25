@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Double One-Chance (9s) Beats Single One-Chance",
     "category": "DEFENSE · DOUBLE ONE-CHANCE",
-    "finding_ref": "standard-theories.json (Double One-Chance) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:doubleOne",
     "stat_family": "def_double_one_chance",
     "difficulty": "medium",
     "difficulty_score": 53,
@@ -18,7 +18,7 @@
     "date": "2022-01-04",
     "round_index": 1,
     "event_index": 68,
-    "log_url": "https://tenhou.net/0/?log=2022010420gm-00a9-0000-9fe76026"
+    "log_url": "https://tenhou.net/0/?log=2022010420gm-00a9-0000-9fe76026&tw=2&ts=1"
   },
   "board": {
     "header": {
@@ -487,8 +487,8 @@
   },
   "reveal": {
     "verdict_headline": "D: Discard 9s",
-    "verdict_sub": "Double one-chance 9s (3 visible of both connectors) drops ron risk to 7.22%–8.24% vs 8.85%–9.26% for single one-chance.",
-    "trap_label": "A (7m): higher-risk choice compared with D (9s).",
+    "verdict_sub": "Double one-chance 9s (D, 3 visible of both 7s and 8s connectors) lowers deal-in risk to 7.22%-8.24%, beating single one-chance Option C (1s), central half-suji Option B (5m), and 3-live musuji Option A (7m).",
+    "trap_label": "C (1s, single 1C), B (5m, central half-suji), & A (7m, 3-live musuji): lose to double one-chance D (9s, 7.22%-8.24%)",
     "spotlights": [
       {
         "pin": 1,
@@ -522,8 +522,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 9s. Cutting 5m deals into the active wait. Shimocha won by Tsumo (Riichi / Tsumo / Pinfu, 2,700).",
     "stat_preview": {
-      "headline": "Houou Double One-Chance: 7.70% vs. 9.26% (Single One-Chance)",
-      "sub": "−1.55 pp (n = 7,205 pairs) · 3-copy connectors lower ryanmen odds"
+      "headline": "7.70% vs 9.26% (−1.55 pp)",
+      "sub": "n = 7,205 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -830,6 +831,7 @@
       ]
     },
     "legacy_id": "WWYD-327",
-    "legacy_file": "q327_double_one_chance.json"
+    "legacy_file": "q327_double_one_chance.json",
+    "log_url": "https://tenhou.net/0/?log=2022010420gm-00a9-0000-9fe76026&tw=2&ts=1"
   }
 }

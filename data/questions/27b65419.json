@@ -6,7 +6,7 @@
     "title": "All-Last 3rd (+900 Lead) vs. 4th Riichi: Chase With Riichi 1m",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Standard Theories (in South 4 3rd chase)",
+    "finding_ref": "standard-theories:afterGenThird",
     "stat_family": "eg_south4_stick_3rd_drops_4th",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -19,7 +19,7 @@
     "date": "2022-01-10",
     "round_index": 9,
     "event_index": 52,
-    "log_url": "https://tenhou.net/0/?log=2022011000gm-00a9-0000-f9851a51"
+    "log_url": "https://tenhou.net/0/?log=2022011000gm-00a9-0000-f9851a51&tw=0&ts=9"
   },
   "board": {
     "header": {
@@ -437,7 +437,7 @@
         "seat": "toimen",
         "pond_index": 3,
         "title": "4TH ALREADY IN RIICHI",
-        "body": "Table cue at toimen Riichi (#4) (14,900 pts vs. your 15,800 pts)."
+        "body": "Toimen sits Riichi (4th, 14,900 pts) against Player's 15,800 pts (3rd place) in South 4."
       },
       {
         "pin": 2,
@@ -457,132 +457,116 @@
     ],
     "outcome_text": "In the real game, Player declared Riichi discarding 1m. Player (South) won by Ron on 9s from Toimen (North) (3 han / 30 fu, 3,900 pts [Riichi, Pinfu, Dora]).",
     "stat_preview": {
-      "headline": "-11.53 pp (Tenhou Houou)",
-      "sub": "n = 1,261 vs. 1,271 | Throne -10.54 pp | Jade -6.85 pp"
+      "headline": "33.61% vs. 4.46% (+29.15 pp)",
+      "sub": "Houou 3rd Chase Riichi vs. genbutsu fold against 4th Riichi (+821 EV)"
     },
     "speaker_notes": "Option A (Riichi 1m) wins back the 1,000 stick on 6s/8s/9s and blocks 4th Riichi. Option B (Dama) cannot win; Option C (8s) keeps fewer outs; Option D (7m) gives up the round."
   },
   "chart": {
-    "slide_title": "Empirical Proof: 3rd Leading 4th by 600–900 Avoids 1,000-Pt Riichi Stick",
+    "slide_title": "Empirical Proof: Chasing vs. Folding From 3rd After Genbutsu",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou / Houou",
+        "delta": "+29.15 pp win rate · +821 EV",
+        "sub": "n = 4,995 Chase vs. 2,653 Fold",
+        "headline": "33.61% vs. 4.46% win",
         "color": "#38BDF8",
-        "headline": "-11.53 pp",
-        "delta": "No-yaku Riichi drop at 600–900 lead",
-        "delta_good": true,
-        "sub": "n = 1,261 vs. 1,271"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Throne",
+        "room": "MahjongSoul / Throne",
+        "delta": "+25.57 pp win rate · +623 EV",
+        "sub": "n = 5,964 Chase vs. 2,126 Fold",
+        "headline": "31.33% vs. 5.76% win",
         "color": "#A78BFA",
-        "headline": "-10.54 pp",
-        "delta": "No-yaku Riichi drop at 600–900 lead",
-        "delta_good": true,
-        "sub": "n = 1,216 vs. 1,308"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Jade",
+        "room": "MahjongSoul / Jade",
+        "delta": "+25.89 pp win rate · +636 nf EV",
+        "sub": "n = 24,416 Chase vs. 10,574 Fold",
+        "headline": "30.63% vs. 4.74% win",
         "color": "#34D399",
-        "headline": "-6.85 pp",
-        "delta": "No-yaku Riichi drop at 600–900 lead",
-        "delta_good": true,
-        "sub": "n = 5,474 vs. 5,501"
+        "delta_good": true
       }
     ],
     "svg": {
-      "title": "South 4 3rd-place Riichi rate (no-yaku): 600–900 Ahead vs. 1,100–1,400 Ahead (%)",
-      "x_max": 80,
-      "x_ticks": [
-        0,
-        20,
-        40,
-        60,
-        80
-      ],
-      "unit": "% Riichi rate",
-      "legend": [
-        {
-          "label": "600–900 ahead (stick drops to 4th)",
-          "color": "#F59E0B"
-        },
-        {
-          "label": "1,100–1,400 ahead (stick stays 3rd)",
-          "color": "#38BDF8"
-        }
-      ],
+      "title": "South 3rd Win Rate (%): Chase Riichi vs. Genbutsu Fold (2022–25)",
+      "unit": "% Win rate",
+      "x_min": 0,
+      "x_max": 42,
       "groups": [
         {
-          "title": "Tenhou Houou",
-          "subtitle": "n = 1,261 vs. 1,271",
+          "title": "Tenhou / Houou (n = 4,995 vs. 2,653)",
+          "subtitle": "+29.15 pp win rate, +821 pts EV",
           "rows": [
             {
-              "label": "600–900 ahead (no-yaku)",
-              "value": 52.44,
-              "display": "52.44%",
-              "color": "#F59E0B",
-              "bold": true,
-              "highlight": true
+              "label": "Chase Riichi (3rd)",
+              "value": 33.61,
+              "display": "33.61% (+821 EV)",
+              "highlight": true,
+              "color": "#38BDF8"
             },
             {
-              "label": "1,100–1,400 ahead (no-yaku)",
-              "value": 63.97,
-              "display": "63.97%",
-              "color": "#38BDF8"
+              "label": "Genbutsu Fold (3rd)",
+              "value": 4.46,
+              "display": "4.46%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Throne",
-          "subtitle": "n = 1,216 vs. 1,308",
+          "title": "MahjongSoul / Throne (n = 5,964 vs. 2,126)",
+          "subtitle": "+25.57 pp win rate, +623 pts EV",
           "rows": [
             {
-              "label": "600–900 ahead (no-yaku)",
-              "value": 56.55,
-              "display": "56.55%",
-              "color": "#F59E0B",
-              "bold": true,
-              "highlight": true
+              "label": "Chase Riichi (3rd)",
+              "value": 31.33,
+              "display": "31.33% (+623 EV)",
+              "highlight": true,
+              "color": "#A78BFA"
             },
             {
-              "label": "1,100–1,400 ahead (no-yaku)",
-              "value": 67.09,
-              "display": "67.09%",
-              "color": "#38BDF8"
+              "label": "Genbutsu Fold (3rd)",
+              "value": 5.76,
+              "display": "5.76%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Jade",
-          "subtitle": "n = 5,474 vs. 5,501",
+          "title": "MahjongSoul / Jade (n = 24,416 vs. 10,574)",
+          "subtitle": "+25.89 pp win rate, +636 nf EV (non-final)",
           "rows": [
             {
-              "label": "600–900 ahead (no-yaku)",
-              "value": 56.64,
-              "display": "56.64%",
-              "color": "#F59E0B",
-              "bold": true,
-              "highlight": true
+              "label": "Chase Riichi (3rd)",
+              "value": 30.63,
+              "display": "30.63% (+636 nf EV)",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "1,100–1,400 ahead (no-yaku)",
-              "value": 63.49,
-              "display": "63.49%",
-              "color": "#38BDF8"
+              "label": "Genbutsu Fold (3rd)",
+              "value": 4.74,
+              "display": "4.74%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 4 3rd-place 600–900 vs. 1,100–1,400 stick study, 2022–2025)."
+      "footnote": "Source: Standard Theories (2022–2025 South 3rd chase study); Jade EV reports non-final rounds only (nf EV)."
     },
     "controls": "South 4 3rd leading 4th by 600–900 vs. 1,100–1,400 matched by turn, dealer, wait, and dora.",
-    "table_rule": "When leading 4th by 600–900 in South 4, avoid paying a 1,000-pt Riichi stick unless 4th already declared or speed requires it.",
-    "caveat": "With an active yaku (pinfu or tanyao), Dama keeps 3rd on both draw and fast ron.",
-    "provenance": "tools/BuildHtmlReport/standard-theories.json"
+    "table_rule": "When 4th already declared Riichi and you hold a no-yaku 3-sided wait with a +900 cushion, Chase Riichi to protect 3rd (+29.15 pp win rate, +821 EV in Houou).",
+    "caveat": "Pass up paying a 1,000-pt stick at 600–900 ahead ONLY when 4th has not declared Riichi and you already have a full Dama yaku or safe fold cushion.",
+    "provenance": "Source: Standard Theories (2022–2025 South 3rd chase vs. fold after genbutsu)."
   },
   "cheatsheet": {
     "rule": "Avoid dropping below 4th via a 1,000-pt stick in South 4.",
-    "metric": "52.44% vs. 63.97% (Houou)"
+    "metric": "33.61% vs. 4.46% (+821 EV)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -790,6 +774,7 @@
       ]
     },
     "legacy_id": "WWYD-643",
-    "legacy_file": "q643_south4_3rd_900_lead_after_4th_riichi_reach_1m.json"
+    "legacy_file": "q643_south4_3rd_900_lead_after_4th_riichi_reach_1m.json",
+    "log_url": "https://tenhou.net/0/?log=2022011000gm-00a9-0000-f9851a51&tw=0&ts=9"
   }
 }

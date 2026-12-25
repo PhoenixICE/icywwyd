@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "8,000 Chiitoi on Live Hatsu (T4): Dama Catches Hatsu Without Warning Table",
     "category": "RIICHI VS DAMA · CHIITOI VALUE vs TILE",
-    "finding_ref": "Standard Theories (Honor Chiitoi: 53.2% Win Rate; 6,400+ Stays Dama)",
+    "finding_ref": "standard-theories:firstSevenDealer",
     "stat_family": "rd_chiitoi_value_vs_tile_dama",
     "difficulty": "easy",
     "difficulty_score": 30,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 34,
-    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-eadf2aea"
+    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-eadf2aea&tw=2&ts=0",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -414,24 +415,21 @@
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "54.2% vs 43.9%",
-        "delta": "+10.3 pp win rate on honor tanki",
+        "headline": "55.3% vs 44.8%",
+        "delta": "+10.5 pp win rate on honor tanki",
         "delta_good": true,
-        "sub": "n=310,476 vs 484,170 (matched 297,301 vs 470,620)"
+        "sub": "n=305,021 vs 472,898 (matched 291,873 vs 459,508)"
       }
     ],
     "svg": {
-      "title": "Chiitoi Hand Win Rate (%): Honor Tanki vs Suited Tanki (3 Rooms)",
+      "title": "Chiitoi Win Rate by Tanki Tile (%): Honor vs. Suited Tile",
       "x_max": 70,
       "x_ticks": [
         0,
-        10,
-        20,
+        15,
         30,
-        40,
-        50,
-        60,
-        70
+        45,
+        60
       ],
       "unit": "%",
       "legend": [
@@ -450,7 +448,7 @@
           "subtitle": "Matched 63,835 vs 97,513 hands",
           "rows": [
             {
-              "label": "Honor Tanki",
+              "label": "Honor Tanki (Chiitoi)",
               "value": 53.25,
               "display": "53.2%",
               "color": "#14B8A6",
@@ -460,12 +458,10 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "Suited Tanki",
+              "label": "Suited Tanki (Chiitoi)",
               "value": 44.21,
               "display": "44.2%",
-              "color": "#64748B",
-              "bold": false,
-              "highlight": false
+              "color": "#64748B"
             }
           ]
         },
@@ -474,7 +470,7 @@
           "subtitle": "Matched 69,617 vs 104,165 hands",
           "rows": [
             {
-              "label": "Honor Tanki",
+              "label": "Honor Tanki (Chiitoi)",
               "value": 53.82,
               "display": "53.8%",
               "color": "#818CF8",
@@ -484,41 +480,37 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "Suited Tanki",
+              "label": "Suited Tanki (Chiitoi)",
               "value": 44.99,
               "display": "45.0%",
-              "color": "#64748B",
-              "bold": false,
-              "highlight": false
+              "color": "#64748B"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=310,476 vs 484,170)",
-          "subtitle": "Matched 297,301 vs 470,620 hands",
+          "title": "MahjongSoul / Jade (n=305,021 vs 472,898)",
+          "subtitle": "Matched 291,873 vs 459,508 hands",
           "rows": [
             {
-              "label": "Honor Tanki",
-              "value": 54.17,
-              "display": "54.2%",
+              "label": "Honor Tanki (Chiitoi)",
+              "value": 55.29,
+              "display": "55.3%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+10.3 pp",
+              "tag": "+10.5 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Suited Tanki",
-              "value": 43.86,
-              "display": "43.9%",
-              "color": "#64748B",
-              "bold": false,
-              "highlight": false
+              "label": "Suited Tanki (Chiitoi)",
+              "value": 44.79,
+              "display": "44.8%",
+              "color": "#64748B"
             }
           ]
         }
       ],
-      "footnote": "Honor Chiitoi waits win 53.2% vs 44.2% for suited tiles (+9.0 pp in Houou); high-value 6,400-8,000+ Chiitoi on live honors is strong in Dama."
+      "footnote": "Standard Theories (Honor Chiitoi 2022-25): honor Chiitoi tanki beats suited tanki by +9.0 pp in Houou (+8.8 pp Throne, +10.5 pp Jade)."
     },
     "controls": "standard-theories.json (2022-2025): closed Chiitoi tanki (honor vs suited).",
     "table_rule": "With 6,400-8,000+ Chiitoi (Dora 2+) or a dangerous middle 4/5/6 wait, stay Dama to upgrade to a live honor/terminal; Riichi mostly on 1,600 0-dora Chiitoi on a clean live tile.",
@@ -560,6 +552,7 @@
       ]
     },
     "legacy_id": "WWYD-870",
-    "legacy_file": "q870_rd_chiitoi_value_vs_tile_dama_8000.json"
+    "legacy_file": "q870_rd_chiitoi_value_vs_tile_dama_8000.json",
+    "log_url": "https://tenhou.net/0/?log=2022010100gm-00a9-0000-eadf2aea&tw=2&ts=0"
   }
 }

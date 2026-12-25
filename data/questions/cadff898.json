@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Push 7p (16 Ukeire, 2 Dora 1-Shanten)",
     "category": "PUSH / FOLD · 1-SHANTEN PUSH",
-    "finding_ref": "PF_H5 · Dealer Renchan Push Edge",
+    "finding_ref": "new_discovery:PF_H5|DefDealer_AtkChild|1_Good1Shanten",
     "stat_family": "pf_dealer_vs_child_renchan_push",
     "difficulty": "hard",
     "difficulty_score": 76,
@@ -18,7 +18,8 @@
     "date": "2022-01-17",
     "round_index": 8,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2022011703gm-00a9-0000-5e75ce38"
+    "log_url": "https://tenhou.net/0/?log=2022011703gm-00a9-0000-5e75ce38&tw=1&ts=8",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -449,35 +450,26 @@
         "id": "A",
         "action": "Dahai",
         "tile": "7p",
-        "title": "Push 7p (16 ukeire)",
-        "subtitle": "one-chance · keeps 2-Dora 1-shanten",
+        "title": "Push 7p (16 ukeire, 2-Dora Dealer 1-shanten)",
+        "subtitle": "One-chance · keeps 16-ukeire 2-Dora 1-shanten",
         "is_recommended": true,
         "is_trap": false
       },
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "0p",
-        "title": "Fold 0p (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · safe vs toimen · gives up strong 1-shanten",
+        "tile": "4s",
+        "title": "Fold genbutsu 4s (2-shanten)",
+        "subtitle": "Genbutsu vs Riichi & Toimen · breaks 456s down to 2-shanten",
         "is_recommended": false,
         "is_trap": true
       },
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "4s",
-        "title": "Fold 4s (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · safe vs toimen · weaker alternative",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
         "tile": "E",
-        "title": "Fold East (2-shanten)",
-        "subtitle": "genbutsu vs Riichi · safe vs toimen · weaker alternative",
+        "title": "Fold genbutsu East (2-shanten)",
+        "subtitle": "Genbutsu vs Riichi & Toimen · breaks East pair and drops to 2-shanten",
         "is_recommended": false,
         "is_trap": false
       }
@@ -485,7 +477,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 7p (16 ukeire)",
-    "verdict_sub": "Option A (7p) keeps 16 ukeire (one-chance) and preserves maximum winning speed for the 2-Dora hand. Option B (0p) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (4s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option D (East) drops 1-shanten to 2-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (7p) is one-chance and keeps a 16-ukeire 2-Dora Dealer 1-shanten (+1,044 EV edge in PF_H5 Safe-Cut Tenpai: -665 vs -1,710 Fold). Option B (4s) breaks 456s and Option C (East) breaks the East pair to 2-shanten (keeping folds and avoiding cutting aka 0p Dora).",
     "trap_label": "Option B (0p): genbutsu vs Riichi · safe vs toimen · gives up strong 1-shanten",
     "spotlights": [
       {
@@ -505,19 +497,15 @@
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "0p",
+        "player_tile": "4s",
         "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "4s"
-          },
           {
             "seat": "player",
             "player_tile": "E"
           }
         ],
-        "title": "Why Option B (0p), Option C (4s), Option D (East) Lose EV",
-        "body": "Option B (0p) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option C (4s) drops 1-shanten to 2-shanten via genbutsu vs Riichi; Option D (East) drops 1-shanten to 2-shanten via genbutsu vs Riichi."
+        "title": "Why Option B (4s) and Option C (East) Lose EV",
+        "body": "Option B (4s) breaks completed sequence 456s and Option C (East) drops the East pair to 2-shanten, giving up +1,044 EV in Dealer Safe-Cut Tenpai vs Fold."
       }
     ],
     "hidden_hands": [
@@ -530,8 +518,8 @@
     ],
     "outcome_text": "In the real game, Player discarded 7p. Shimocha won by Tsumo on 1p for 6,000 pts (3 han 30 fu (Riichi, Tsumo, Ura-dora)).",
     "stat_preview": {
-      "headline": "PF_H5 Dealer Good 1-Shanten (Safe Cut): +134 EV vs -1,449 Fold (Houou)",
-      "sub": "Houou +134 vs -1,449 EV (n=37,935 vs 28,284) | Throne +114 vs -1,474 | Jade +103 vs -1,507 nf EV"
+      "headline": "PF_H5 Dealer Good 1-Shanten (Safe Cut): -665 vs -1710 EV (+1,044 Edge, Houou 7d/8d)",
+      "sub": "Houou -665 vs -1710 (n=81,578 vs 23,806) | Throne -680 vs -1702 | Jade -739 vs -1771 nf EV"
     }
   },
   "chart": {
@@ -668,13 +656,13 @@
       "footnote": "Dealer scores 1.5x on every win plus ~600-700 EV for retaining East, while Dealer betaori already averages -1,468 EV."
     },
     "controls": "PF_H5 (2022-2026) East Dealer defender facing non-dealer Riichi (1.5x win score + ~600-700 pt renchan equity).",
-    "table_rule": "East Dealer pushes ~2 tiers more often than Child in Row 1-2: chase good-wait tenpai (+896 EV) and push strong 2+ Dora 1-shanten on safe cuts (+134 EV).",
-    "caveat": "Dealer renchan edge drops in Row 3 (Turn 12+) and reverses when holding a large South 3/4 lead.",
+    "table_rule": "As East Dealer with 16-ukeire good 1-shanten and a safe/one-chance cut, pushing beats folding (-665 vs -1,710 EV in Houou 7d/8d PF_H5, +1,044 EV swing).",
+    "caveat": "Houou 7d/8d PF_H5 Dealer Good 1-Shanten Safe-Cut Tenpai averages -665 EV (15.1% win, 14.8% DI) vs -1,710 Fold Betaori (3.1% win, 7.7% DI).",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "East Dealer vs Child Riichi: 1.5x value + renchan pushes good-wait tenpai (+896 EV) and 2+ Dora 1-shanten.",
-    "metric": "+134 vs -1,449 EV (Houou)"
+    "metric": "-665 vs -1,710 EV (+1,044, Houou)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -889,6 +877,7 @@
       ]
     },
     "legacy_id": "WWYD-721",
-    "legacy_file": "q721_pf_dealer_1sh_safekeep_push.json"
+    "legacy_file": "q721_pf_dealer_1sh_safekeep_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022011703gm-00a9-0000-5e75ce38&tw=1&ts=8"
   }
 }

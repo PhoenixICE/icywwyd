@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Avoid Dora 7s Gravity on Matched Safety",
     "category": "DEFENSE · DORA GRAVITY",
-    "finding_ref": "standard-theories.json (Dora & Dora Adjacent) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:dora|doraSoba",
     "stat_family": "def_dora_risk_gravity",
     "difficulty": "easy",
     "difficulty_score": 32,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 5,
     "event_index": 56,
-    "log_url": "https://tenhou.net/0/?log=2022010217gm-00a9-0000-3991aa3a"
+    "log_url": "https://tenhou.net/0/?log=2022010217gm-00a9-0000-3991aa3a&tw=3&ts=5"
   },
   "board": {
     "header": {
@@ -440,7 +440,7 @@
   "reveal": {
     "verdict_headline": "B: Discard 7m",
     "verdict_sub": "Non-dora 7m avoids both the +2.0 to +2.5 pp dora ron rise (7.92% vs 10.29%) and the extra dora han on deal-in.",
-    "trap_label": "A (7s): higher-risk choice compared with B (7m).",
+    "trap_label": "A (7s, Dora 7s): +2.0 to +2.4 pp Dora penalty vs non-Dora B (7m)",
     "spotlights": [
       {
         "pin": 1,
@@ -474,8 +474,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 7m. The hand ended in an Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Houou Matched Risk: 10.29% (Dora) vs. 7.92% (Non-Dora)",
-      "sub": "+2.37 pp (n = 254,977) · Next to dora +1.02 pp (n = 254,503)"
+      "headline": "7.92% vs 10.29% (−2.37 pp (Non-Dora))",
+      "sub": "n = 254,977 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -725,6 +726,7 @@
       ]
     },
     "legacy_id": "WWYD-315",
-    "legacy_file": "q315_dora_risk_gravity.json"
+    "legacy_file": "q315_dora_risk_gravity.json",
+    "log_url": "https://tenhou.net/0/?log=2022010217gm-00a9-0000-3991aa3a&tw=3&ts=5"
   }
 }

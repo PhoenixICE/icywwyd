@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold Haku Over Pushing West",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "Sacrifice · 11-15 Ukeire Dora Split",
+    "finding_ref": "new_discovery:PF_H1",
     "stat_family": "pf_1shanten_mid_ukeire_dora_threshold",
     "difficulty": "medium",
     "difficulty_score": 46,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 2,
     "event_index": 96,
-    "log_url": "https://tenhou.net/0/?log=2022010123gm-00a9-0000-414d43b7"
+    "log_url": "https://tenhou.net/0/?log=2022010123gm-00a9-0000-414d43b7&tw=0&ts=2",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -563,7 +564,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold Haku (2-shanten)",
-    "verdict_sub": "Option A (Haku) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (West) pushes 3 out (1 live) for 1-shanten.",
+    "verdict_sub": "Option A (Haku) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (West) pushes 3 out (1 live) for 1-shanten. In the actual replay, Player pushed B (West, 1 live copy) rather than folding genbutsu Haku; folding A (Haku) avoids pushing 0-Dora 1-shanten into Turn-12 Ippatsu.",
     "trap_label": "Option B (West): 3 out (1 live) · risks deal-in for weak return",
     "spotlights": [
       {
@@ -599,7 +600,7 @@
     "outcome_text": "In the real game, Player discarded West. Kamicha won by Ron off Toimen on East for 5,200 pts (8,200 with table sticks) (3 han 40 fu (Riichi, Dora)).",
     "stat_preview": {
       "headline": "PF_H1 Low-Value 1-Shanten (T9-12): 16.9% Deal-In vs 6.1% Fold (Houou)",
-      "sub": "Sacrifice 11-15 band adds +7.29 pp wins for +11.08 pp deal-ins in Houou; 0-1 Dora folds cleanly"
+      "sub": "Sacrifice 11-15 band adds +7.29 pp wins for +11.08 pp deal-ins in Houou; 0-1 Dora folds cleanly | Houou 4th: 20.38% Fold vs 29.21% Push"
     }
   },
   "chart": {
@@ -609,9 +610,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "6.1% vs 16.9% Deal-In",
-        "delta": "-569 pts EV (-1,551 vs -982)",
+        "delta": "-569 pts all-EV (-1,551 vs -982)",
         "delta_good": false,
-        "sub": "n=33,724 vs 134,343 | deal-in 6.1% vs 16.9%"
+        "sub": "n=33,724 vs 134,343 | deal-in 6.1% vs 16.9% | 4th rate: Fold 20.38% vs Push 29.21%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -737,7 +738,7 @@
     },
     "controls": "PF_H1 (2022-2026) 1-shanten split by value (High 3+ han vs Low) alongside 2024 Sacrifice mid band (11-15 ukeire: +7.29 pp wins vs +11.08 pp deal-in).",
     "table_rule": "In the 11-15 ukeire mid band, 0-1 Dora hands win only +7.29 pp extra for +11.08 pp deal-in (Houou Sacrifice): fold genbutsu.",
-    "caveat": "11-15 ukeire is a Dora threshold band: 0-1 Dora folds cleanly, whereas 3+ Dora in early turns pushes.",
+    "caveat": "Descriptive PF_H1 Low 1-Shanten T9-12 sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (20.38% vs 29.21%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -932,6 +933,7 @@
       ]
     },
     "legacy_id": "WWYD-758",
-    "legacy_file": "q758_pf_mid_11_15_0dora_fold.json"
+    "legacy_file": "q758_pf_mid_11_15_0dora_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010123gm-00a9-0000-414d43b7&tw=0&ts=2"
   }
 }

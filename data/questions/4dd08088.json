@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "2+ Visible Honor Riichi Still Favors Outside 3s (2s Over 2m)",
     "category": "2+ VISIBLE HONOR RIICHI TELL",
-    "finding_ref": "standard-theories.json · 2+ visible honor Riichi",
+    "finding_ref": "standard-theories:same_h2",
     "stat_family": "dr_honor_riichi_tell",
     "difficulty": "hard",
     "difficulty_score": 75,
@@ -18,7 +18,7 @@
     "date": "2022-04-16",
     "round_index": 7,
     "event_index": 38,
-    "log_url": "https://tenhou.net/0/?log=2022041602gm-00a9-0000-78b7d77a"
+    "log_url": "https://tenhou.net/0/?log=2022041602gm-00a9-0000-78b7d77a&tw=2&ts=7"
   },
   "board": {
     "header": {
@@ -395,10 +395,11 @@
         "value_badge": "Riichi + Tsumo + Pinfu · 3 han 20 fu (3,900 pts)"
       }
     ],
-    "outcome_text": "In the real game, Player discarded West and passed cleanly. Toimen won by Tsumo on 4m for 3,900 pts (Riichi, Tsumo, Pinfu).",
+    "outcome_text": "In the actual replay, Player discarded West instead of 2s and passed cleanly. Toimen won by Tsumo on 4m for 3,900 pts (Riichi, Tsumo, Pinfu).",
     "stat_preview": {
-      "headline": "2+ Visible Honor Riichi: Outside 6.04% vs 3rd Suit 8.29% (Houou)",
-      "sub": "Edge shrinks from -3.51 pp (1 vis) to -2.25 pp Houou (-4.13 pp Jade)"
+      "headline": "6.04% vs 8.29% (-2.25 pp safer)",
+      "sub": "n = 844 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -529,7 +530,7 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "When an honor Riichi has 2+ earlier copies visible, outside-tedashi risk rises to 5.6%-6.6%, yet still beats raw 3rd-suit tiles (7.7%-9.7%).",
-    "caveat": "Ryanmen share reaches 73.32% vs 61.23%, so suji/kabe beats 6.0% outside-tedashi when open.",
+    "caveat": "Ryanmen share reaches 73.32% vs 61.23%, so suji/kabe beats 6.0% outside-tedashi when open. 2026 & CI caveat: same_h2 (2+ visible honor Riichi) includes zero in Houou 22-25 (6.04% vs 8.29%, -2.25 pp [-4.78, +0.28], n = 844) and flips +1.75 pp in Houou 2026 (n = 228).",
     "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
   },
   "cheatsheet": {
@@ -757,6 +758,7 @@
       ]
     },
     "legacy_id": "WWYD-261",
-    "legacy_file": "q261_honor_riichi_2vis_2s_vs_2m.json"
+    "legacy_file": "q261_honor_riichi_2vis_2s_vs_2m.json",
+    "log_url": "https://tenhou.net/0/?log=2022041602gm-00a9-0000-78b7d77a&tw=2&ts=7"
   }
 }

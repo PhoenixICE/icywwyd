@@ -6,7 +6,7 @@
     "title": "All-Last 3rd (+900 Lead): Stay Dama (Cut 3s) (Stick Drops to 4th)",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Standard Theories (in South 4 600–900 stick)",
+    "finding_ref": "standard-theories:stickallYaku",
     "stat_family": "eg_south4_stick_3rd_drops_4th",
     "difficulty": "easy",
     "difficulty_score": 22,
@@ -19,7 +19,7 @@
     "date": "2022-01-03",
     "round_index": 12,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-a22a2350"
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-a22a2350&tw=0&ts=12"
   },
   "board": {
     "header": {
@@ -473,153 +473,137 @@
   },
   "reveal": {
     "verdict_headline": "A: Dama (Discard 3s)",
-    "verdict_sub": "Houou South 4 3rd-place Riichi drops at 600–900 vs. 1,100–1,400 lead (-11.53 pp no-yaku; 18.99% yaku rate).",
-    "trap_label": "Option B (Riichi 3s): drops your score to 14,200 below Kamicha 4th (14,300); C (4s) drops Pinfu and has no ron yaku.",
+    "verdict_sub": "Houou South 4 3rd-place all-yaku Riichi stays low at 18.99% vs. 21.01% (-2.02 pp; n = 1,590 / 1,608) when a stick risks dropping below 4th (contrast: no-yaku drops -11.53 pp).",
+    "trap_label": "Option B (Riichi 3s): drops Player's score to 14,200 below Kamicha 4th (14,300); C (4s) drops Pinfu and has no ron yaku.",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 7,
         "title": "+900 LEAD · 1,000 STICK FLIPS",
-        "body": "Table cue at toimen (#1) (42,300 pts vs. your 15,200 pts)."
+        "body": "Toimen sits 1st at 42,300 pts against Player's 15,200 pts (3rd place) in South 4."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "3s",
         "title": "Recommended A: Dama (Discard 3s)",
-        "body": "Option A (Dama, cut 3s) holds Pinfu on 4m/7m (1,000 pts Dama) while genbutsu to Toimen and keeping your +900 lead over Kamicha. Option B (Riichi) drops you to 4th; Option C (4s) drops Pinfu and has no ron yaku."
+        "body": "Option A (Dama, cut 3s) holds Pinfu on 4m/7m (1,000 pts Dama) while genbutsu to Toimen and keeping Player's +900 lead over Kamicha. Option B (Riichi) drops Player to 4th; Option C (4s) drops Pinfu and has no ron yaku."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 3s. Player (South) won by Ron on 7m from Toimen (North) (1 han / 30 fu, 1,000 pts [Pinfu]).",
     "stat_preview": {
-      "headline": "-11.53 pp (Tenhou Houou)",
-      "sub": "n = 1,261 vs. 1,271 | Throne -10.54 pp | Jade -6.85 pp"
+      "headline": "18.99% vs. 21.01% (-2.02 pp)",
+      "sub": "Houou South 4 all-yaku 600-900 vs. 1,100-1,400 lead · No-yaku drops -11.53 pp"
     },
     "speaker_notes": "Option A (Dama, cut 3s) holds Pinfu on 4m/7m (1,000 pts Dama) while genbutsu to Toimen and keeping your +900 lead over Kamicha. Option B (Riichi) drops you to 4th; Option C (4s) drops Pinfu and has no ron yaku."
   },
   "chart": {
-    "slide_title": "Empirical Proof: 3rd Leading 4th by 600–900 Avoids 1,000-Pt Riichi Stick",
+    "slide_title": "Empirical Proof: All-Yaku Riichi Rate at 600–900 vs. 1,100–1,400 Lead",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou / Houou",
+        "delta": "-2.02 pp all-yaku Riichi rate",
+        "sub": "n = 1,590 vs. 1,608 (no-yaku: -11.53 pp)",
+        "headline": "18.99% vs. 21.01%",
         "color": "#38BDF8",
-        "headline": "-11.53 pp",
-        "delta": "No-yaku Riichi drop at 600–900 lead",
-        "delta_good": true,
-        "sub": "n = 1,261 vs. 1,271"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Throne",
+        "room": "MahjongSoul / Throne",
+        "delta": "-2.96 pp all-yaku Riichi rate",
+        "sub": "n = 1,665 vs. 1,687 (no-yaku: -10.54 pp)",
+        "headline": "31.20% vs. 34.16%",
         "color": "#A78BFA",
-        "headline": "-10.54 pp",
-        "delta": "No-yaku Riichi drop at 600–900 lead",
-        "delta_good": true,
-        "sub": "n = 1,216 vs. 1,308"
+        "delta_good": true
       },
       {
-        "room": "MahjongSoul Jade",
+        "room": "MahjongSoul / Jade",
+        "delta": "-5.44 pp all-yaku Riichi rate",
+        "sub": "n = 7,383 vs. 7,210 (no-yaku: -6.85 pp)",
+        "headline": "29.15% vs. 34.59%",
         "color": "#34D399",
-        "headline": "-6.85 pp",
-        "delta": "No-yaku Riichi drop at 600–900 lead",
-        "delta_good": true,
-        "sub": "n = 5,474 vs. 5,501"
+        "delta_good": true
       }
     ],
     "svg": {
-      "title": "South 4 3rd-place Riichi rate (no-yaku): 600–900 Ahead vs. 1,100–1,400 Ahead (%)",
-      "x_max": 80,
-      "x_ticks": [
-        0,
-        20,
-        40,
-        60,
-        80
-      ],
+      "title": "South 4 3rd-place Riichi rate (all-yaku): 600–900 Ahead vs. 1,100–1,400 Ahead (%)",
       "unit": "% Riichi rate",
-      "legend": [
-        {
-          "label": "600–900 ahead (stick drops to 4th)",
-          "color": "#F59E0B"
-        },
-        {
-          "label": "1,100–1,400 ahead (stick stays 3rd)",
-          "color": "#38BDF8"
-        }
-      ],
+      "x_min": 0,
+      "x_max": 45,
       "groups": [
         {
-          "title": "Tenhou Houou",
-          "subtitle": "n = 1,261 vs. 1,271",
+          "title": "Tenhou / Houou (n = 1,590 vs. 1,608)",
+          "subtitle": "All-yaku: -2.02 pp CI [-5.13, +1.10] | No-yaku contrast: -11.53 pp",
           "rows": [
             {
-              "label": "600–900 ahead (no-yaku)",
-              "value": 52.44,
-              "display": "52.44%",
-              "color": "#F59E0B",
-              "bold": true,
-              "highlight": true
+              "label": "600–900 ahead (all-yaku)",
+              "value": 18.99,
+              "display": "18.99%",
+              "highlight": true,
+              "color": "#38BDF8"
             },
             {
-              "label": "1,100–1,400 ahead (no-yaku)",
-              "value": 63.97,
-              "display": "63.97%",
-              "color": "#38BDF8"
+              "label": "1,100–1,400 ahead (all-yaku)",
+              "value": 21.01,
+              "display": "21.01%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Throne",
-          "subtitle": "n = 1,216 vs. 1,308",
+          "title": "MahjongSoul / Throne (n = 1,665 vs. 1,687)",
+          "subtitle": "All-yaku: -2.96 pp | No-yaku contrast: -10.54 pp",
           "rows": [
             {
-              "label": "600–900 ahead (no-yaku)",
-              "value": 56.55,
-              "display": "56.55%",
-              "color": "#F59E0B",
-              "bold": true,
-              "highlight": true
+              "label": "600–900 ahead (all-yaku)",
+              "value": 31.2,
+              "display": "31.20%",
+              "highlight": true,
+              "color": "#A78BFA"
             },
             {
-              "label": "1,100–1,400 ahead (no-yaku)",
-              "value": 67.09,
-              "display": "67.09%",
-              "color": "#38BDF8"
+              "label": "1,100–1,400 ahead (all-yaku)",
+              "value": 34.16,
+              "display": "34.16%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul Jade",
-          "subtitle": "n = 5,474 vs. 5,501",
+          "title": "MahjongSoul / Jade (n = 7,383 vs. 7,210)",
+          "subtitle": "All-yaku: -5.44 pp | No-yaku contrast: -6.85 pp",
           "rows": [
             {
-              "label": "600–900 ahead (no-yaku)",
-              "value": 56.64,
-              "display": "56.64%",
-              "color": "#F59E0B",
-              "bold": true,
-              "highlight": true
+              "label": "600–900 ahead (all-yaku)",
+              "value": 29.15,
+              "display": "29.15%",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "1,100–1,400 ahead (no-yaku)",
-              "value": 63.49,
-              "display": "63.49%",
-              "color": "#38BDF8"
+              "label": "1,100–1,400 ahead (all-yaku)",
+              "value": 34.59,
+              "display": "34.59%",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         }
       ],
-      "footnote": "Source: Standard Theories (in South 4 3rd-place 600–900 vs. 1,100–1,400 stick study, 2022–2025)."
+      "footnote": "Source: Standard Theories (2022–2025 South 4 3rd-place all-yaku Riichi stick rule)."
     },
     "controls": "South 4 3rd leading 4th by 600–900 vs. 1,100–1,400 matched by turn, dealer, wait, and dora.",
     "table_rule": "When leading 4th by 600–900 in South 4, avoid paying a 1,000-pt Riichi stick unless 4th already declared or speed requires it.",
-    "caveat": "With an active yaku (pinfu or tanyao), Dama keeps 3rd on both draw and fast ron.",
+    "caveat": "Because all-yaku hands already have Pinfu/Tanyao (~79–81% stay Dama in Houou), the all-yaku drop (-2.02 pp) is smaller than for no-yaku hands (52.44% vs. 63.97%, -11.53 pp, n = 1,261 / 1,271). Here Option A keeps Pinfu Dama and preserves +900 over 4th.",
     "provenance": "tools/BuildHtmlReport/standard-theories.json"
   },
   "cheatsheet": {
     "rule": "Avoid dropping below 4th via a 1,000-pt stick in South 4.",
-    "metric": "52.44% vs. 63.97% (Houou)"
+    "metric": "18.99% vs. 21.01% (-2.02 pp)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -799,6 +783,7 @@
       ]
     },
     "legacy_id": "WWYD-641",
-    "legacy_file": "q641_south4_3rd_900_lead_dama_3s.json"
+    "legacy_file": "q641_south4_3rd_900_lead_dama_3s.json",
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-a22a2350&tw=0&ts=12"
   }
 }

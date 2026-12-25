@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "One-Chance Source: Who Cut the 7s vs. 7p?",
     "category": "DEFENSE · ONE-CHANCE",
-    "finding_ref": "Defense Catalog #12 (One-Chance Source Study)",
+    "finding_ref": "replay-census:oneSource",
     "stat_family": "one_chance_source_who_cut",
     "difficulty": "easy",
     "difficulty_score": 16,
@@ -18,7 +18,7 @@
     "date": "2024-07-15",
     "round_index": 0,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2024071509gm-00a9-0000-1915035d"
+    "log_url": "https://tenhou.net/0/?log=2024071509gm-00a9-0000-1915035d&tw=1&ts=0"
   },
   "board": {
     "header": {
@@ -470,7 +470,7 @@
       "target": "toimen",
       "tag": "CHECK WHO CUT 7s VS 7p"
     },
-    "guided_hint": "Count the three 7p and three 7s on the table, then check Toimen's own pond: one of those 7s was Toimen's early tedashi, while Toimen never touched the other.",
+    "guided_hint": "Count the three visible copies of each adjacent 7 on the table, then check Toimen own pond to see which one Toimen cut early.",
     "options": [
       {
         "id": "A",
@@ -503,7 +503,7 @@
   },
   "reveal": {
     "verdict_headline": "B: Discard 8s",
-    "verdict_sub": "One-chance cut early by Riichi B (8s, 2.74%) is nearly 3× safer than others-cut A (8p, 7.64%) and central push C (6p)",
+    "verdict_sub": "One-chance cut early by Riichi B (8s, 2.74%) is nearly 3x safer than others-cut A (8p, 7.64%) and avoids pushing central C (6p) for a 3-live 5s Chiitoi wait.",
     "trap_label": "A (8p): all three 7p came from other seats, so Toimen holds the 4th 7p",
     "spotlights": [
       {
@@ -545,7 +545,7 @@
         "seat": "player",
         "player_tile": "8s",
         "title": "Break 8s Pair for 2 Safe Folding Turns",
-        "body": "B (8s) gives two consecutive ~2.7% folding turns while avoiding Toimen's exact 67p → 5p/8p ryanmen wait. By contrast, pushing C (6p) for a 1-live 5s Chiitoi wait exposes a central 6p whose 7p one-chance came only from other seats (~7.6%-7.9% risk with 78p still live)."
+        "body": "B (8s) gives two consecutive ~2.7% folding turns while avoiding Toimen's exact 67p → 5p/8p ryanmen wait. By contrast, pushing C (6p) for a 3-live 5s Chiitoi wait exposes a central 6p whose 7p one-chance came only from other seats (~7.6%-7.9% risk with 78p still live)."
       }
     ],
     "hidden_hands": [
@@ -558,8 +558,9 @@
     ],
     "outcome_text": "In the real game, Player pushed 6p to chase Riichi and later dealt 0p into Toimen's exact 67p → 5p/8p ryanmen (5,200 pts). Folding 8s avoids the wait while 8p deals in.",
     "stat_preview": {
-      "headline": "Houou One-Chance Risk: 2.74% (Riichi Early) vs. 7.64% (Others Only)",
-      "sub": "2.79× risk gap across Houou, Throne & Jade (2024 matched)"
+      "headline": "2.74% vs 7.64% (−4.90 pp (2.79× safer))",
+      "sub": "n = 10,707 / 11,562 (2024 matched)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -714,7 +715,7 @@
     },
     "controls": "Matched comparison on musuji outer 1–3/7–9 with 3 on-table copies of the adjacent 2/3/7/8 tile (<=2 copies of the next tile over), non-dora, non-genbutsu, across Houou, Throne, and Jade.",
     "table_rule": "Never trust \"3 out = safe one-chance\" blindly: check whether Riichi cut one of them early (2.7%–3.0%) or other seats discarded all three (7.6%–7.8%, almost raw musuji).",
-    "caveat": "Even if Riichi cut the 3rd copy late (5.2%–5.6%), it is nearly double the danger of an early tedashi cut.",
+    "caveat": "Even if Riichi cut the 3rd copy late (5.2%–5.6%), it is nearly double the danger of an early tedashi cut. Note: the table-only one-chance baseline has an asymmetry in a never-cut check (2.74% vs 7.64%); a symmetric held-vs-table check shows a smaller -0.7 to -0.8 pp edge.",
     "provenance": "Source: replay-census.json (2024 One-Chance Source Study) · 2024 standard 4-player games · Rooms reported strictly separately."
   },
   "cheatsheet": {
@@ -877,6 +878,7 @@
       ]
     },
     "legacy_id": "WWYD-32",
-    "legacy_file": "q32_one_chance_who_cut.json"
+    "legacy_file": "q32_one_chance_who_cut.json",
+    "log_url": "https://tenhou.net/0/?log=2024071509gm-00a9-0000-1915035d&tw=1&ts=0"
   }
 }

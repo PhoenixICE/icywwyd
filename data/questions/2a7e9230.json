@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Half-Suji + Kabe (4m) Over Plain Half-Suji",
     "category": "DEFENSE · COMBINED HALF-SUJI",
-    "finding_ref": "standard-theories.json (Half-Suji + Kabe & One-Chance) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:halfKabe|halfOne",
     "stat_family": "def_half_suji_combo_defense",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 4,
     "event_index": 94,
-    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-c2669b86"
+    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-c2669b86&tw=2&ts=4"
   },
   "board": {
     "header": {
@@ -533,9 +533,9 @@
   },
   "question": {
     "brief": [
-      "East 4, 0 Honba (Turn 12, 24 left). Player (North, rank 1, 48,400) is 1-shanten with dora 6p.",
-      "Toimen (South) declared Riichi (*6m), while Kamicha has 1 open meld.",
-      "Comparing 3p, 4p, 4m, East, which discard gives the lowest deal-in risk here?"
+      "East 4, 0 Honba (Turn 12, 24 left). Player (North, runaway 1st at 48,400, +23,100 over 2nd) is closed 1-shanten with Dora 6p.",
+      "Toimen (South, 16,000) declared Riichi (*6m) and cut 1m post-Riichi, while Kamicha (West, 25,300) has Pon 2m; four 6m copies are visible (Toimen, Kamicha twice, Shimocha).",
+      "Comparing 3p, 4p, 4m, and East, which discard best protects the +23,100 lead?"
     ],
     "guided_focus": {
       "target": "toimen",
@@ -548,7 +548,7 @@
         "action": "Dahai",
         "tile": "3p",
         "title": "Discard 3p",
-        "subtitle": "musuji (2 live)",
+        "subtitle": "musuji vs Toimen (1 out, 2 live)",
         "is_recommended": false,
         "is_trap": true
       },
@@ -557,7 +557,7 @@
         "action": "Dahai",
         "tile": "4p",
         "title": "Discard 4p",
-        "subtitle": "half-suji (1 genbutsu)",
+        "subtitle": "raw musuji vs Toimen (0 pinzu in Riichi pond)",
         "is_recommended": false,
         "is_trap": false
       },
@@ -566,7 +566,7 @@
         "action": "Dahai",
         "tile": "4m",
         "title": "Discard 4m",
-        "subtitle": "half-suji (1 genbutsu), one-side kabe, 2 in hand",
+        "subtitle": "half-suji (1m genbutsu) + 4-out 6m kabe (2 in hand)",
         "is_recommended": true,
         "is_trap": false
       },
@@ -583,29 +583,39 @@
   },
   "reveal": {
     "verdict_headline": "C: Discard 4m",
-    "verdict_sub": "Half-suji 4m adds one-side kabe on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji), beating musuji 3p, plain half-suji 4p, and breaking the 0-gire East safety pair.",
-    "trap_label": "A (3p): higher-risk choice compared with C (4m).",
+    "verdict_sub": "C (4m) pairs 1m genbutsu (blocking 23m) with 4-out 6m kabe across ponds (Toimen, Kamicha twice, Shimocha, blocking 56m) to reduce risk to 2.18% Houou and protect the +23,100 1st-place lead. Option A (3p) and Option B (4p) are raw musuji against Toimen (0 pinzu in Toimen pond; 1p was cut before Riichi by other seats), and Option D (East) breaks a 0-gire round wind safety pair.",
+    "trap_label": "A (3p) & B (4p, raw pinzu musuji) & D (East, 0-gire pair): lose to half-suji + 4-out 6m kabe C (4m, 2.18% Houou)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 6,
-        "title": "Toimen's Riichi Board & Pond Clues",
-        "body": "Half-suji 4m adds one-side kabe on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji)."
+        "title": "Four 6m + 1m Genbutsu Lock 4m Ryanmen",
+        "body": "All four 6m sit in ponds (Toimen, Kamicha twice, Shimocha) alongside Toimen Turn-11 1m, blocking both 23m and 56m on C (4m, 2.18% Houou).",
+        "extra_targets": [
+          {
+            "seat": "toimen",
+            "pond_index": 10
+          },
+          {
+            "seat": "kamicha",
+            "pond_index": 9
+          }
+        ]
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "4m",
-        "title": "C (4m) Is the Lowest-Risk Cut",
-        "body": "C (4m) is the recommended cut here (double-protected half-suji + one-side kabe at 2.18%, 2 in hand), beating Option A (3p: musuji, 2 live), Option B (4p: half-suji, 1 genbutsu), and Option D (East: 0-gire round wind pair, not genbutsu and breaks a 2-turn safety pair)."
+        "title": "C (4m) Protects +23,100 Lead",
+        "body": "Cutting C (4m) avoids raw pinzu musuji and keeps 0-gire East intact."
       },
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "3p",
-        "title": "Why A (3p) Loses to C",
-        "body": "Cutting A (3p) carries higher risk (musuji, 2 live) compared with C (4m)."
+        "player_tile": "4p",
+        "title": "Why A (3p), B (4p), and D (East) Lose to C",
+        "body": "Both A (3p) and B (4p) are raw musuji against Toimen zero-pinzu pond, and D (East) risks a 0-gire double-yakuhai tanki/shanpon."
       }
     ],
     "hidden_hands": [
@@ -616,10 +626,11 @@
         "value_badge": "4s-7s wait"
       }
     ],
-    "outcome_text": "In the actual replay, Player cut 4m. The hand ended in an Exhaustive Draw.",
+    "outcome_text": "In the actual replay, Player protected the +23,100 lead by cutting 4m cleanly, and the hand ended in an exhaustive draw.",
     "stat_preview": {
-      "headline": "Houou Combined Half-Suji: 2.18% (+Kabe) / 4.91% (+1C) vs. 8.89%",
-      "sub": "−6.71 pp (half + kabe, n = 6,390) · −3.54 pp (half + one-chance, n = 43,449)"
+      "headline": "2.18% vs 8.89% (−6.71 pp (+Kabe))",
+      "sub": "n = 6,390 (+kabe) · +one-chance: 4.91% vs 8.46%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -938,6 +949,7 @@
       ]
     },
     "legacy_id": "WWYD-323",
-    "legacy_file": "q323_half_suji_combo_defense.json"
+    "legacy_file": "q323_half_suji_combo_defense.json",
+    "log_url": "https://tenhou.net/0/?log=2022010220gm-00a9-0000-c2669b86&tw=2&ts=4"
   }
 }

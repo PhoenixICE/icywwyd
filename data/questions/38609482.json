@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "3p Tenpai Push (3s-4s, 4 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H1 · Closed 3+ Han Bad-Wait Tenpai",
+    "finding_ref": "new_discovery:PF_H1",
     "stat_family": "pf_closed_bad_wait_high_tenpai",
     "difficulty": "easy",
     "difficulty_score": 30,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 90,
-    "log_url": "https://tenhou.net/0/?log=2022010101gm-00a9-0000-0e63e171"
+    "log_url": "https://tenhou.net/0/?log=2022010101gm-00a9-0000-0e63e171&tw=0&ts=0",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -518,14 +519,14 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (2 Dora, 4 live outs on 3s-4s) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (2 Dora, 4 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "3p",
-        "title": "Push 3p (3s-4s)",
-        "subtitle": "one-chance · 4 live outs, 2 Dora",
+        "title": "Push 3p & Stay Dama (cutting 3s-4s shanpon)",
+        "subtitle": "Tanyao + Aka 2,600 (4 live outs) · avoids cutting 6p next to Shimocha 7p[R]",
         "is_recommended": true,
         "is_trap": false
       },
@@ -533,17 +534,17 @@
         "id": "B",
         "action": "Dahai",
         "tile": "5p",
-        "title": "Fold 5p (1-shanten)",
-        "subtitle": "genbutsu vs Riichi · gives up +EV tenpai",
+        "title": "Fold genbutsu 5p (1-shanten)",
+        "subtitle": "Genbutsu vs Shimocha · gives up +1,550 EV 2-Dora tenpai",
         "is_recommended": false,
         "is_trap": true
       },
       {
         "id": "C",
-        "action": "Dahai",
+        "action": "Reach",
         "tile": "6p",
-        "title": "Push 6p (3s-4s)",
-        "subtitle": "one-chance · 4 live outs, 2 Dora",
+        "title": "Push 6p & Chase Riichi (3s-4s shanpon)",
+        "subtitle": "4 live outs, 2 Dora · actual replay play (locks hand & hits 7p[R] nearby)",
         "is_recommended": false,
         "is_trap": false
       }
@@ -551,15 +552,15 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 3p (3s-4s)",
-    "verdict_sub": "Option A (3p) keeps 3s-4s (4 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (5p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6p) leaves 3s-4s (one-chance).",
+    "verdict_sub": "Option A (cut 3p) keeps 4-live 3s-4s (2,600 Tanyao+Aka Dama) with fold freedom while avoiding cutting 6p directly next to Shimocha Riichi tile 7p. Option B (5p) folds a +1,550 EV Dealer tenpai; Option C (Riichi on 6p, the real player choice reaching Exhaustive Draw) swaps fold freedom and cuts 7p-nearby for Riichi upside.",
     "trap_label": "Option B (5p): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 10,
-        "title": "Shimocha Declared Riichi on Turn 11",
-        "body": "Shimocha (Riichi T11, Ippatsu live) tests Player's 4-live 3s-4s tenpai."
+        "title": "Shimocha Declared Turn-11 Ippatsu Riichi With 7p",
+        "body": "Shimocha discarded 7p to declare Riichi."
       },
       {
         "pin": 2,
@@ -578,8 +579,8 @@
             "player_tile": "6p"
           }
         ],
-        "title": "Why Option B (5p), Option C (6p) Lose EV",
-        "body": "Option B (5p) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6p) leaves 3s-4s (one-chance)."
+        "title": "Why Option B (5p) and Option C (Riichi on 6p) Lose Edge",
+        "body": "Option B (5p) folds a high-value Dealer tenpai. Option C (Riichi on 6p, took in replay) locks into a 4-out shanpon and deals in next to Shimocha 7p Riichi tile."
       }
     ],
     "hidden_hands": [
@@ -897,6 +898,7 @@
       ]
     },
     "legacy_id": "WWYD-725",
-    "legacy_file": "q725_pf_closed_badwait_3han_push.json"
+    "legacy_file": "q725_pf_closed_badwait_3han_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022010101gm-00a9-0000-0e63e171&tw=0&ts=0"
   }
 }

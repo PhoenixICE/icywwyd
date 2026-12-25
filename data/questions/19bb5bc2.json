@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "8-Live 3p/6p vs. Dealer Riichi: Chase Riichi With Safe 1p Entry",
     "category": "RIICHI VS DAMA · CHASE VS DEALER RIICHI",
-    "finding_ref": "PF_H5 (Child vs Dealer | GoodWait: +872 vs +506 EV)",
+    "finding_ref": "new_discovery:PF_H5|DefChild_AtkDealer|0_GoodWait",
     "stat_family": "rd_chase_vs_dealer_ryanmen",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 2,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2022010222gm-00a9-0000-e8123275"
+    "log_url": "https://tenhou.net/0/?log=2022010222gm-00a9-0000-e8123275&tw=0&ts=2",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -450,7 +451,7 @@
       "target": "player",
       "tag": "CHILD vs DEALER RIICHI · 8-LIVE 3p/6p · 0 RON YAKU"
     },
-    "guided_hint": "Compare 0-Ron-yaku Dama, Chase Riichi EV (unlocking 5,200+ Ron on 3p/6p), and folding genbutsu 7p against Dealer Riichi.",
+    "guided_hint": "Compare 0-Ron-yaku Dama, Chase Riichi EV (unlocking 5,200+ Ron on the tenpai wait), and folding a genbutsu tile against Dealer Riichi.",
     "options": [
       {
         "id": "A",
@@ -496,7 +497,7 @@
       {
         "pin": 2,
         "seat": "toimen",
-        "pond_index": 5,
+        "pond_index": 7,
         "title": "PF_H5 Child vs Dealer GoodWait Favors Chase (+872 EV)",
         "body": "From 21,700 in 4th against Dealer Toimen Riichi, Chase Riichi earns +872 EV (43.3% win rate) in Houou vs -1,547 for Option C (folding genbutsu 7p)."
       }
@@ -504,15 +505,15 @@
     "hidden_hands": [],
     "outcome_text": "Player declared Chase Riichi cutting 1p on Turn 8 and immediately hit an Ippatsu Tsumo on 6p (Riichi, Ippatsu, Tsumo, Dora, Aka 5; 5 han 30 fu, 2,000/4,000 + 2,000 sticks = 10,000 total).",
     "stat_preview": {
-      "headline": "Houou Child Good Wait vs Dealer Riichi: +872 EV Chase vs +506 Dama vs -1,547 Fold",
-      "sub": "Chase wins 43.3% (replicated in Throne +837 EV and Jade +988 non-final EV)"
+      "headline": "+872 vs -1,547 EV",
+      "note": "Houou 7d/8d PF_H5 Child vs Dealer Good-Wait: Chase Riichi gains +872 EV (43.3% win) vs +506 Dama and -1,547 Fold."
     }
   },
   "chart": {
     "slide_title": "Child Good Wait (3,900+) vs Dealer Riichi: Chase Riichi Beats Dama and Fold",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "Riichi +872 vs Dama +506",
         "delta": "Fold -1,547 EV (4th: Riichi 29.5% vs Dama 19.2% vs Fold 16.6%)",
@@ -537,7 +538,7 @@
       }
     ],
     "svg": {
-      "title": "PF_H5 Child vs Dealer Riichi (Good Wait): Win Rate (%) & Round EV",
+      "title": "PF_H5 Child vs Dealer Riichi (Good-Wait): Win Rate (%) & Round EV",
       "x_max": 50,
       "x_ticks": [
         0,
@@ -560,7 +561,7 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Child vs Dealer · Good-Wait Tenpai)",
+          "title": "Tenhou / Houou (7d-8d) (Child vs Dealer · Good-Wait Tenpai)",
           "subtitle": "Win rate vs round EV · 4th-place rate: Riichi 29.5% vs Dama 19.2% vs Fold 16.6%",
           "rows": [
             {
@@ -625,7 +626,7 @@
         },
         {
           "title": "MahjongSoul / Jade (Child vs Dealer · Good-Wait Tenpai)",
-          "subtitle": "Win rate vs round EV (non-final EV)",
+          "subtitle": "Win rate vs non-final EV (Jade reports non-final EV only)",
           "rows": [
             {
               "label": "Chase Riichi",
@@ -634,7 +635,7 @@
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+988 EV",
+              "tag": "+988 nf EV",
               "tag_color": "#34D399"
             },
             {
@@ -656,7 +657,7 @@
           ]
         }
       ],
-      "footnote": "In PF_H5 Child vs Dealer Good Wait, Chase Riichi earns +872 EV (43.3% win) vs +506 Dama (safe cut) and -1,547 Fold across all 3 rooms."
+      "footnote": "In PF_H5 Child vs Dealer Good-Wait (Houou 7d/8d), Chase Riichi earns +872 EV (43.3% win) vs +506 Dama (safe cut) and -1,547 Fold."
     },
     "controls": "docs/new_discovery_2022_2026.json PF_H5 (Child vs Dealer Good Wait, 2022-2026): child holding good-wait tenpai vs active Dealer Riichi.",
     "table_rule": "When holding a 3,900+ good wait as non-dealer against Dealer Riichi, declare Chase Riichi: 43.3% win rate and +872 EV outperform both safe Dama (+506) and folding (-1,547).",
@@ -725,6 +726,7 @@
       ]
     },
     "legacy_id": "WWYD-842",
-    "legacy_file": "q842_rd_chase_vs_dealer_t8_3p6p.json"
+    "legacy_file": "q842_rd_chase_vs_dealer_t8_3p6p.json",
+    "log_url": "https://tenhou.net/0/?log=2022010222gm-00a9-0000-e8123275&tw=0&ts=2"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "1/9-Genbutsu Half-Suji Equals 3/7-Genbutsu",
     "category": "DEFENSE · HALF-SUJI ENDS",
-    "finding_ref": "standard-theories.json (Half-Suji Ends & 4 After 1) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:halfEnds|half4from1",
     "stat_family": "def_half_suji_terminal_myth",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 2,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2022010219gm-00a9-0000-797d1327"
+    "log_url": "https://tenhou.net/0/?log=2022010219gm-00a9-0000-797d1327&tw=1&ts=2"
   },
   "board": {
     "header": {
@@ -476,9 +476,9 @@
   },
   "question": {
     "brief": [
-      "East 3, 0 Honba (Turn 10, 34 left). Player (North, rank 3, 21,700) is 1-shanten with dora 1p.",
-      "Toimen (South) declared Riichi (Turn 8, *3m), and Player holds no genbutsu.",
-      "Comparing 4m, 6p, which discard gives the lowest deal-in risk here?"
+      "East 3, 0 Honba (Turn 10, 34 left). Player (North, rank 3, 21,700) is open 1-shanten (Pon Chun + Pon Haku) with Dora 1p.",
+      "Toimen (South) declared Riichi (Turn 8, *3m), and Player holds zero genbutsu.",
+      "Comparing 4m (drops to 2-shanten), 6p (breaks 66p pair to 2-shanten), and 6m (keeps 1-shanten, suji 3m + 7m one-chance), which cut keeps the best trade-off of safety and tenpai speed?"
     ],
     "guided_focus": {
       "target": "toimen",
@@ -491,8 +491,8 @@
         "action": "Dahai",
         "tile": "4m",
         "title": "Discard 4m",
-        "subtitle": "half-suji (7 genbutsu), one-chance",
-        "is_recommended": true,
+        "subtitle": "half-suji (7m genbutsu), one-chance, drops to 2-shanten",
+        "is_recommended": false,
         "is_trap": false
       },
       {
@@ -500,37 +500,52 @@
         "action": "Dahai",
         "tile": "6p",
         "title": "Discard 6p",
-        "subtitle": "half-suji (9 genbutsu), 2 in hand",
+        "subtitle": "half-suji (9p genbutsu), breaks 66p pair to 2-shanten",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "6m",
+        "title": "Discard 6m",
+        "subtitle": "half-suji (3m Riichi tile) + 7m one-chance, keeps 1-shanten",
+        "is_recommended": true,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
-    "verdict_headline": "A: Discard 4m",
-    "verdict_sub": "Both half-suji ends tie at 6.77% vs 6.77% overall; 4m wins the tiebreaker via one-chance on its open side.",
-    "trap_label": "B (6p): higher-risk choice compared with A (4m).",
+    "verdict_headline": "C: Discard 6m | Keeps 1-Shanten With Half-Suji 3m + 7m One-Chance",
+    "verdict_sub": "C (6m) keeps Player 1-shanten (24m + 66p + 78s) while combining Toimen *3m half-suji on 45m with 3-out 7m one-chance on 78m (4.91% Houou). Option A (4m) breaks 24m and drops to 2-shanten (2m + 6m floating), and Option B (6p) breaks the 66p pair into 2-shanten while leaving 78p open.",
+    "trap_label": "B (6p, breaks 66p pair into 2-shanten with 78p open) & A (4m, drops to 2-shanten): lose to 1-shanten C (6m, 4.91%)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "toimen",
         "pond_index": 7,
-        "title": "Toimen's Riichi Board & Pond Clues",
-        "body": "Both half-suji ends tie at 6.77% vs 6.77% overall; 4m wins the tiebreaker via one-chance on its open side."
+        "title": "Toimen *3m + Three 7m Protect 6m",
+        "body": "Toimen *3m blocks 45m and three 7m copies give one-chance on 78m (4.91% half-suji + one-chance), letting Player stay 1-shanten cleanly.",
+        "extra_targets": [
+          {
+            "seat": "toimen",
+            "pond_index": 4
+          }
+        ]
       },
       {
         "pin": 2,
         "seat": "player",
-        "player_tile": "4m",
-        "title": "A (4m) Is the Lowest-Risk Cut",
-        "body": "A (4m) is the recommended cut here, beating Option B (6p: half-suji, 9 genbutsu, 2 in hand)."
+        "player_tile": "6m",
+        "title": "C (6m) Preserves 1-Shanten Shape",
+        "body": "Cutting 6m keeps 24m + 66p + 78s (2 han from Pon Chun + Haku), matching the real Houou play."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "6p",
-        "title": "Why B (6p) Loses to A",
-        "body": "Cutting B (6p) carries higher risk (half-suji, 9 genbutsu, 2 in hand) compared with A (4m)."
+        "title": "Why A (4m) and B (6p) Fall Behind C",
+        "body": "Option A (4m) drops to 2-shanten for the same half-suji + one-chance odds, while Option B (6p) breaks the 66p pair into 2-shanten."
       }
     ],
     "hidden_hands": [
@@ -541,10 +556,11 @@
         "value_badge": "Riichi / Ura-dora = 2,600"
       }
     ],
-    "outcome_text": "In the actual replay, Player cut 6m. Toimen won by Ron off Shimocha (Riichi / Ura-dora, 2,600).",
+    "outcome_text": "In the actual replay, Player matched C by cutting 6m to keep 1-shanten safely. Toimen later won by Ron on 8s off Shimocha for 2,600 pts (Riichi, Ura 5s).",
     "stat_preview": {
-      "headline": "Houou Half-Suji 1/9 vs. 3/7: 6.77% vs. 6.77% (0.00 pp)",
-      "sub": "n = 1,448 pairs · Half-suji 4 after 1 = 5.33% vs 11.28% musuji"
+      "headline": "6.77% vs 6.77% (0.00 pp (Equal))",
+      "sub": "n = 1,448 pairs · 4 after 1 = 5.33%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -829,6 +845,7 @@
       ]
     },
     "legacy_id": "WWYD-320",
-    "legacy_file": "q320_half_suji_terminal_myth.json"
+    "legacy_file": "q320_half_suji_terminal_myth.json",
+    "log_url": "https://tenhou.net/0/?log=2022010219gm-00a9-0000-797d1327&tw=1&ts=2"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Dealer Genbutsu Cut Into 2p-3p Shanpon vs Riichi",
     "category": "CALLING · GENBUTSU TENPAI",
-    "finding_ref": "CallPrice 12 / Danger",
+    "finding_ref": "replay-census:callPrice",
     "stat_family": "ck_call_genbutsu_tenpai",
     "difficulty": "easy",
     "difficulty_score": 25,
@@ -18,7 +18,7 @@
     "date": "2022-08-21",
     "round_index": 2,
     "event_index": 97,
-    "log_url": "https://tenhou.net/0/?log=2022082108gm-00a9-0000-2ee0e838"
+    "log_url": "https://tenhou.net/0/?log=2022082108gm-00a9-0000-2ee0e838&tw=1&ts=2"
   },
   "board": {
     "header": {
@@ -551,13 +551,13 @@
     "brief": [
       "East 2, Turn 13 (23 live tiles left, 1 honba, 1 Riichi stick). Player (East Dealer, 1st, 36,000) is open with Pon 2m facing Toimen (West, 3rd, 25,000) Riichi with active Ippatsu.",
       "Kamicha discarded 3s. Calling Chi 3s (with 4s + 0s) and cutting East enters 2,900-pt open Tanyao + aka 5s tenpai on 2p/3p shanpon (4 live outs).",
-      "East was discarded early by Toimen (and just discarded by Shimocha), making East 100% genbutsu against Toimen Riichi. Call Chi 3s or Pass?"
+      "East was already cut by Shimocha on Turn 2 and Toimen before Riichi, making East 100% genbutsu against Toimen Riichi. Call Chi 3s or Pass?"
     ],
     "guided_focus": {
       "target": "toimen",
       "tag": "EAST IS GENBUTSU · 4 LIVE OUTS"
     },
-    "guided_hint": "Compare your hand value and post-call safety against Toimen's Riichi pond if you Chi 3s vs passing at Turn 13.",
+    "guided_hint": "Compare your hand value and post-call pond safety against Toimen Riichi if you call Chi vs. passing.",
     "options": [
       {
         "id": "A",
@@ -582,7 +582,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Chi 3s, Discard East (Genbutsu)",
-    "verdict_sub": "Calling into tenpai with a 100% genbutsu discard gains +164 to +656 pts EV with 0.00% immediate ron risk.",
+    "verdict_sub": "Calling into tenpai with a 100% genbutsu discard gains +611 to +1,106 pts EV (2,001-3,900 pts, 3-4 outs) with 0.00% immediate ron risk.",
     "trap_label": "Option B (Pass): gives up immediate 2,900-pt Dealer tenpai (+300 honba + 1,000 stick) despite East being 100% safe.",
     "spotlights": [
       {
@@ -617,68 +617,67 @@
     ],
     "outcome_text": "Player called Chi 3s, cut genbutsu East, and won by Ron on 3p off Toimen Riichi on Turn 14 (+2,900 + 300 honba + 1,000 Riichi stick = +4,200).",
     "stat_preview": {
-      "headline": "Genbutsu-Cut Tenpai EV: +632 / +605 / +656 pts",
-      "sub": "Same live outs: 0.00% immediate ron vs 8.97-9.77% non-genbutsu"
+      "headline": "Genbutsu Call EV (2-3.9k, 3-4 Outs): +1,106 / +611 / +721 nf EV",
+      "sub": "0.00% immediate ron vs. 8.97-9.77% on non-genbutsu cuts (separate table)"
     }
   },
   "chart": {
-    "slide_title": "Genbutsu-Cut Calls Into Tenpai Gain +164 to +656 pts EV With 0.00% Immediate Ron Risk",
+    "slide_title": "Genbutsu-Cut Calls Into Tenpai Gain +402 to +1,408 pts EV With 0.00% Immediate Ron",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "+632 pts EV",
-        "delta": "0.00% vs 9.77% ron",
+        "headline": "+1,106 EV",
+        "delta": "0.00% immediate ron",
         "delta_good": true,
-        "sub": "2024 1-2 outs, genbutsu <=2,000 [CI +324, +940]; n = 2,261"
+        "sub": "Genbutsu 2,001-3,900, 3-4 outs (n = 2,653); 1-2 outs: +842 (n = 792)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "+605 pts EV",
-        "delta": "0.00% vs 9.54% ron",
+        "headline": "+611 EV",
+        "delta": "0.00% immediate ron",
         "delta_good": true,
-        "sub": "2024 1-2 outs 2,001-3,900 [+245, +966]; <=2,000: +164; n = 3,710"
+        "sub": "Genbutsu 2,001-3,900, 3-4 outs (n = 4,461); 1-2 outs: +1,408 (n = 1,400)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "+656 pts EV",
-        "delta": "0.00% vs 8.97% ron",
+        "headline": "+721 nf EV",
+        "delta": "0.00% immediate ron",
         "delta_good": true,
-        "sub": "2024 1-2 outs 2,001-3,900 [+458, +855]; <=2,000: +350; n = 11,933"
+        "sub": "Genbutsu 2,001-3,900, 3-4 outs (n = 14,338); 1-2 outs: +402 nf EV (n = 4,472)"
       }
     ],
     "svg": {
-      "title": "Matched Net EV Gain (pts) for 1-2 Out Genbutsu Calls vs Immediate Deal-In Rate (2024)",
-      "x_max": 800,
+      "title": "Matched Net EV Gain (pts): 2,001-3,900 Genbutsu Calls by Live Outs (2024)",
+      "x_max": 1500,
       "x_ticks": [
         0,
-        200,
-        400,
-        600,
-        800
+        500,
+        1000,
+        1500
       ],
-      "unit": " pts",
+      "unit": " pts EV",
       "legend": [
         {
-          "label": "<=2,000 pts (1-2 outs, genbutsu)",
+          "label": "2,001-3,900, 3-4 Outs (Genbutsu)",
           "color": "#14B8A6"
         },
         {
-          "label": "2,001-3,900 pts (1-2 outs, genbutsu)",
+          "label": "2,001-3,900, 1-2 Outs (Genbutsu)",
           "color": "#38BDF8"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n = 2,261)",
-          "subtitle": "Immediate legal ron on same live outs: 0.00% genbutsu vs 9.77% non-genbutsu",
+          "title": "Tenhou / Houou (n = 2,653 / 792)",
+          "subtitle": "0.00% immediate ron (0 ron) on genbutsu cut vs. 9.77% on non-genbutsu",
           "rows": [
             {
-              "label": "<=2,000 pts (1-2 outs)",
-              "value": 632,
-              "display": "+632 pts",
+              "label": "3-4 outs (2,000-3,900 genbutsu)",
+              "value": 1106,
+              "display": "+1,106 EV",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
@@ -686,70 +685,68 @@
               "tag_color": "#34D399"
             },
             {
-              "label": "2,001-3,900 pts (1-2 outs)",
-              "value": 603,
-              "display": "+603 pts",
-              "color": "#38BDF8",
-              "tag": "CLEAR CALL",
-              "tag_color": "#34D399"
+              "label": "1-2 outs (2,000-3,900 genbutsu)",
+              "value": 842,
+              "display": "+842 EV",
+              "color": "#38BDF8"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n = 3,710)",
-          "subtitle": "Immediate legal ron on same live outs: 0.00% genbutsu vs 9.54% non-genbutsu",
+          "title": "MahjongSoul / Throne (n = 4,461 / 1,400)",
+          "subtitle": "0.00% immediate ron (0 ron) on genbutsu cut vs. 9.54% on non-genbutsu",
           "rows": [
             {
-              "label": "<=2,000 pts (1-2 outs)",
-              "value": 164,
-              "display": "+164 pts",
-              "color": "#818CF8"
-            },
-            {
-              "label": "2,001-3,900 pts (1-2 outs)",
-              "value": 605,
-              "display": "+605 pts",
-              "color": "#38BDF8",
+              "label": "3-4 outs (2,000-3,900 genbutsu)",
+              "value": 611,
+              "display": "+611 EV",
+              "color": "#818CF8",
               "bold": true,
               "highlight": true,
               "tag": "0.00% RON",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "1-2 outs (2,000-3,900 genbutsu)",
+              "value": 1408,
+              "display": "+1,408 EV",
+              "color": "#38BDF8"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n = 11,933)",
-          "subtitle": "Immediate legal ron on same live outs: 0.00% genbutsu vs 8.97% non-genbutsu",
+          "title": "MahjongSoul / Jade (n = 14,338 / 4,472)",
+          "subtitle": "0.00% immediate ron (0 ron) on genbutsu cut vs. 8.97% on non-genbutsu (nf EV)",
           "rows": [
             {
-              "label": "<=2,000 pts (1-2 outs)",
-              "value": 350,
-              "display": "+350 pts",
-              "color": "#F59E0B"
-            },
-            {
-              "label": "2,001-3,900 pts (1-2 outs)",
-              "value": 656,
-              "display": "+656 pts",
-              "color": "#38BDF8",
+              "label": "3-4 outs (2,000-3,900 genbutsu)",
+              "value": 721,
+              "display": "+721 nf EV",
+              "color": "#F59E0B",
               "bold": true,
               "highlight": true,
               "tag": "0.00% RON",
               "tag_color": "#34D399"
+            },
+            {
+              "label": "1-2 outs (2,000-3,900 genbutsu)",
+              "value": 402,
+              "display": "+402 nf EV",
+              "color": "#38BDF8"
             }
           ]
         }
       ],
-      "footnote": "Even with only 1-2 live outs, a genbutsu cut enters tenpai with 0.00% immediate deal-in risk and keeps the option to fold later."
+      "footnote": "Source: Replay Census (2024 Genbutsu callPrice net EV). Immediate non-genbutsu ron baseline from danger study."
     },
     "controls": "Already-open 1-shanten facing 1 paid Riichi, matched within room and year on round, placement, melds, turn, dora, value, and wait.",
-    "table_rule": "Call into non-furiten tenpai against Riichi whenever your post-call discard is 100% genbutsu, even for 1-2 live outs (+164 to +656 pts EV).",
+    "table_rule": "Call into non-furiten tenpai against Riichi whenever your post-call discard is 100% genbutsu, even for 1-2 live outs (+402 to +1,408 pts EV).",
     "caveat": "Check if another open pusher has strong honitsu or high-value tells against your genbutsu tile, or if passing keeps a large closed upgrade.",
     "provenance": "Source: replay-census.json (2024 call value & deal-in study). Rooms strictly separate."
   },
   "cheatsheet": {
     "rule": "Open 1-shanten vs Riichi: take non-furiten tenpai whenever the cut is 100% genbutsu (+164 to +656 EV).",
-    "metric": "+632 / +605 / +656 pts"
+    "metric": "+1,106 / +611 / +721 nf EV"
   },
   "author_notes": {
     "actual_replay": {
@@ -806,6 +803,7 @@
       ]
     },
     "legacy_id": "WWYD-501",
-    "legacy_file": "q501_dealer_genbutsu_east_chiiten.json"
+    "legacy_file": "q501_dealer_genbutsu_east_chiiten.json",
+    "log_url": "https://tenhou.net/0/?log=2022082108gm-00a9-0000-2ee0e838&tw=1&ts=2"
   }
 }

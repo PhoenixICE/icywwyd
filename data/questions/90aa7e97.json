@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 3s Over Pushing 4p",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H6 · Open Pon Dora 3+ Threat",
+    "finding_ref": "new_discovery:PF_H6|2PlusDora|0_GoodWait",
     "stat_family": "pf_open_pon_dora3_defense",
     "difficulty": "hard",
     "difficulty_score": 74,
@@ -18,7 +18,8 @@
     "date": "2022-01-16",
     "round_index": 3,
     "event_index": 50,
-    "log_url": "https://tenhou.net/0/?log=2022011616gm-00a9-0000-1d9bc3be"
+    "log_url": "https://tenhou.net/0/?log=2022011616gm-00a9-0000-1d9bc3be&tw=1&ts=3",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -398,7 +399,7 @@
   },
   "question": {
     "brief": [
-      "East 3, 2 Honba, Turn 6 (47 live tiles left). Facing Shimocha (2 open melds) and Toimen (1 open meld).",
+      "East 3, 2 Honba, Turn 6 (47 live left). Shimocha holds Pon West (Dora West = 3 visible Dora) + 789m Chi (2 open melds), and Toimen holds Pon Hatsu.",
       "You sit 3rd at 23,500 at tenpai (0 Dora).",
       "Choose between A: Fold 3s, B: Push 4p, C: Push 2p."
     ],
@@ -422,7 +423,7 @@
         "action": "Dahai",
         "tile": "4p",
         "title": "Push 4p (tenpai 3p)",
-        "subtitle": "musuji · 4 live outs",
+        "subtitle": "Musuji (0 Ron yaku in Dama, Tsumo-only) · 4 live outs on 3p",
         "is_recommended": false,
         "is_trap": true
       },
@@ -431,7 +432,7 @@
         "action": "Dahai",
         "tile": "2p",
         "title": "Push 2p (tenpai)",
-        "subtitle": "musuji · also risks live musuji",
+        "subtitle": "Musuji (0 Ron yaku in Dama, Tsumo-only) · also risks live musuji into Pon West (3 Dora)",
         "is_recommended": false,
         "is_trap": true
       }
@@ -439,15 +440,15 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 3s (1-shanten)",
-    "verdict_sub": "Option A (3s) is genbutsu vs Shimocha & Toimen, protecting score EV instead of paying deal-in risk. Option B (4p) pushes musuji for tenpai (3p); Option C (2p) pushes musuji for tenpai (3m-4p).",
+    "verdict_sub": "Option A (3s) is genbutsu against both 3-Dora Shimocha (Pon West) and open Toimen. Both Option B (4p) and Option C (2p, played in the replay to Exhaustive Draw) have 0 Ron yaku in Dama and deal in raw musuji into Shimocha 3-Dora open hand.",
     "trap_label": "Option B (4p): musuji · 4 live outs",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "meld_index": 0,
-        "title": "Shimocha (2 Open Melds) & Toimen (1 Open Meld)",
-        "body": "Shimocha (2 open melds) and Toimen (1 open meld) create high deal-in risk against pushing."
+        "title": "Shimocha (Pon West = 3 Visible Dora, 2 Melds) & Toimen (Pon Hatsu)",
+        "body": "Shimocha shows Pon West (Dora West = 3 visible Dora) plus 789m Chi, while Toimen has Pon Hatsu."
       },
       {
         "pin": 2,
@@ -828,6 +829,7 @@
       ]
     },
     "legacy_id": "WWYD-703",
-    "legacy_file": "q703_pf_pon_dora3_badwait_fold.json"
+    "legacy_file": "q703_pf_pon_dora3_badwait_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022011616gm-00a9-0000-1d9bc3be&tw=1&ts=3"
   }
 }

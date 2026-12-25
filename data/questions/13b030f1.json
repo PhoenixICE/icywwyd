@@ -6,7 +6,7 @@
     "title": "South 3 (+2,000) vs. 1st Dealer Riichi: Push 3s",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Endgame Census (last-wall 3rd <3,000 lead)",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "eg_haitei_other_riichi_3rd_vs_4th",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -19,7 +19,7 @@
     "date": "2022-07-16",
     "round_index": 8,
     "event_index": 140,
-    "log_url": "https://tenhou.net/0/?log=2022071608gm-00a9-0000-f5fc9861"
+    "log_url": "https://tenhou.net/0/?log=2022071608gm-00a9-0000-f5fc9861&tw=3&ts=8"
   },
   "board": {
     "header": {
@@ -731,14 +731,14 @@
         "seat": "kamicha",
         "pond_index": 8,
         "title": "+2,000 OVER 4TH VS. 1ST RIICHI",
-        "body": "Table cue at kamicha Riichi (#1) (49,000 pts vs. your 13,200 pts)."
+        "body": "Kamicha sits Riichi (1st, 49,000 pts) against Player's 13,200 pts (3rd place) in South 3."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "3s",
         "title": "Recommended B: Discard 3s (Push Tenpai)",
-        "body": "Option B (3s) holds 4p/6s tenpai and protects your +2,000 lead over 4th into South 4. Option A (0m) yields bappu."
+        "body": "Option B (3s) holds 4p/6s tenpai and protects Player's +2,000 lead over 4th into South 4. Option A (0m) yields bappu."
       }
     ],
     "hidden_hands": [
@@ -792,7 +792,7 @@
     ],
     "svg": {
       "title": "4th-place rate saved when 3rd (<3,000 lead) pushes Haitei vs. other Riichi (pp)",
-      "x_max": 30,
+      "x_max": 28,
       "x_ticks": [
         0,
         10,
@@ -817,7 +817,7 @@
           "rows": [
             {
               "label": "4th-place saved",
-              "value": 19.1,
+              "value": -19.1,
               "display": "-19.10 pp",
               "color": "#34D399",
               "bold": true,
@@ -837,7 +837,7 @@
           "rows": [
             {
               "label": "4th-place saved",
-              "value": 24.47,
+              "value": -24.47,
               "display": "-24.47 pp",
               "color": "#34D399",
               "bold": true,
@@ -857,7 +857,7 @@
           "rows": [
             {
               "label": "4th-place saved",
-              "value": 18.47,
+              "value": -18.47,
               "display": "-18.47 pp",
               "color": "#34D399",
               "bold": true,
@@ -872,7 +872,8 @@
           ]
         }
       ],
-      "footnote": "Source: Endgame Census (last-wall 3rd <3,000 lead vs. upper-seat Riichi, 2022–2026)."
+      "footnote": "Source: Endgame Census (last-wall 3rd <3,000 lead vs. upper-seat Riichi, 2022–2026).",
+      "x_min": -28
     },
     "controls": "South 3/4 Haitei where 3rd leads 4th by under 3,000 and 1st or 2nd is in Riichi.",
     "table_rule": "Under a 3,000 lead over 4th, even a 2-tenpai 1,500 bappu flips 3rd and 4th: fight for tenpai.",
@@ -1021,6 +1022,7 @@
       ]
     },
     "legacy_id": "WWYD-611",
-    "legacy_file": "q611_south3_haitei_3rd_2000_lead_vs_1st_dealer.json"
+    "legacy_file": "q611_south3_haitei_3rd_2000_lead_vs_1st_dealer.json",
+    "log_url": "https://tenhou.net/0/?log=2022071608gm-00a9-0000-f5fc9861&tw=3&ts=8"
   }
 }

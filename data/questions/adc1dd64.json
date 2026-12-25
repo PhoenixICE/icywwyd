@@ -4,7 +4,7 @@
   "meta": {
     "title": "Never Lock 0-Live: Cut Dead East for 3-Live 6s",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories & Live Wall Rule",
+    "finding_ref": "standard-theories:ryanTanki",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_karaten_0live",
     "difficulty": "easy"
@@ -16,7 +16,7 @@
     "date": "2026-11-27",
     "round_index": 3,
     "event_index": 80,
-    "log_url": "https://tenhou.net/0/?log=2026112717gm-00a9-0000-73eb5620"
+    "log_url": "https://tenhou.net/0/?log=2026112717gm-00a9-0000-73eb5620&tw=0&ts=3"
   },
   "board": {
     "header": {
@@ -494,7 +494,7 @@
       "target": "player",
       "tag": "TENPAI TANKI & POND COUNT"
     },
-    "guided_hint": "Check all opponent ponds to count remaining copies of East and 6s.",
+    "guided_hint": "Count all visible copies of every candidate wait across all four ponds before locking your final tenpai.",
     "options": [
       {
         "id": "A",
@@ -567,10 +567,10 @@
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "37.25% vs 0.00%",
-        "delta": "+37.25 pp",
+        "headline": "38.84% vs 0.00%",
+        "delta": "+38.84 pp",
         "delta_good": true,
-        "sub": "2022-25 Tanki (1-3 live): n = 284,724"
+        "sub": "2022-25 Tanki (1-3 live): n = 278,076"
       }
     ],
     "svg": {
@@ -596,7 +596,7 @@
       "groups": [
         {
           "title": "Tenhou Houou (2022-25)",
-          "subtitle": "n = 60,507 live tanki vs 0 live",
+          "subtitle": "n = 60,507",
           "rows": [
             {
               "label": "Live wait",
@@ -618,7 +618,7 @@
         },
         {
           "title": "MahjongSoul Throne (2022-25)",
-          "subtitle": "n = 64,178 live tanki vs 0 live",
+          "subtitle": "n = 64,178",
           "rows": [
             {
               "label": "Live wait",
@@ -640,16 +640,16 @@
         },
         {
           "title": "MahjongSoul Jade (2022-25)",
-          "subtitle": "n = 284,724 live tanki vs 0 live",
+          "subtitle": "n = 278,076",
           "rows": [
             {
               "label": "Live wait",
-              "value": 37.25,
-              "display": "37.25%",
+              "value": 38.84,
+              "display": "38.84%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+37.25 pp",
+              "tag": "+38.84 pp",
               "tag_color": "#34D399"
             },
             {
@@ -664,7 +664,7 @@
     },
     "controls": "Comparison of 1-3 unseen Tanki win rates across 2022-2025 against 0-live dead waits with live tiles remaining in the wall.",
     "table_rule": "Never lock into a 0-live dead wait when live tiles remain in the wall and a live tenpai option exists.",
-    "caveat": "Only hold a dead wait by choice at the final draw for Keiten when no live wait exists.",
+    "caveat": "Only hold a dead wait by choice at the final draw for Keiten when no live wait exists. Note: 1-3 unseen Tanki baseline stays 36.50%-38.13% across 2026 room holdouts.",
     "provenance": "Standard Theories (2022-2025) & Live Wall Rule."
   },
   "cheatsheet": {
@@ -873,6 +873,7 @@
       ]
     },
     "legacy_id": "WWYD-419",
-    "legacy_file": "q419_karaten_0live_east_vs_tanki.json"
+    "legacy_file": "q419_karaten_0live_east_vs_tanki.json",
+    "log_url": "https://tenhou.net/0/?log=2026112717gm-00a9-0000-73eb5620&tw=0&ts=3"
   }
 }

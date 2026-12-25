@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "4p Tenpai Push (3p-6p, 5 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H3 · First Tsumogiri vs Tedashi Riichi",
+    "finding_ref": "new_discovery:PF_H3",
     "stat_family": "pf_riichi_tsumogiri_vs_tedashi_push",
     "difficulty": "medium",
     "difficulty_score": 62,
@@ -18,7 +18,8 @@
     "date": "2022-01-16",
     "round_index": 5,
     "event_index": 74,
-    "log_url": "https://tenhou.net/0/?log=2022011623gm-00a9-0000-de62a97a"
+    "log_url": "https://tenhou.net/0/?log=2022011623gm-00a9-0000-de62a97a&tw=1&ts=5",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -489,14 +490,14 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (1 Dora, 5 live outs on 3p-6p) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (1 Dora, 4 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
         "action": "Dahai",
         "tile": "4p",
         "title": "Push 4p (3p-6p)",
-        "subtitle": "musuji · 5 live outs, 1 Dora",
+        "subtitle": "Musuji · 4 live outs (1x 3p, 3x 6p), 1 Dora",
         "is_recommended": true,
         "is_trap": false
       },
@@ -531,22 +532,22 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 4p (3p-6p)",
-    "verdict_sub": "Option A (4p) keeps 3p-6p (5 live outs, 1 Dora), matching the positive EV push profile in the empirical data. Option B (0s) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (5p) leaves 6m-4p (one-chance); Option D (6s) drops tenpai to 1-shanten via suji vs Riichi.",
+    "verdict_sub": "Option A (4p) keeps 4 live outs on 3p-6p (one 3p + three 6p after Toimen open 234p Chi), beating Option C (5p, 3 live outs on 6m-4p) and folding Option B (0s) / Option D (6s), even though 4p happened to deal 4,200 Ippatsu Ron in the replay.",
     "trap_label": "Option B (0s): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 7,
-        "title": "Kamicha Declared Riichi on Turn 8 Alongside Toimen (1 open meld)",
-        "body": "Kamicha (Riichi T8, Ippatsu live) tests Player's 5-live 3p-6p tenpai. Toimen also holds 1 open meld."
+        "title": "Kamicha Declared Turn-8 Riichi With 2m Alongside Open Toimen (234p Chi)",
+        "body": "Kamicha discarded 2m to declare Riichi."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "4p",
         "title": "Option A (4p) Is the Recommended Line",
-        "body": "Option A (4p) keeps 3p-6p (5 live outs, 1 Dora), matching the positive EV push profile in the empirical data."
+        "body": "Option A (4p) keeps 3p-6p (1 live 3p because Toimen 234p Chi + Kamicha/Shimocha ponds show three 3p, plus 3 live 6p = 4 live outs total, 1 Dora), beating Option C (5p, 3 live outs on 6m-4p keeping Dora 0s) and folds B (0s)/D (6s). Note that 4p dealt 4,200 Ippatsu Ron in this specific replay."
       },
       {
         "pin": 3,
@@ -563,7 +564,7 @@
           }
         ],
         "title": "Why Option B (0s), Option C (5p), Option D (6s) Lose EV",
-        "body": "Option B (0s) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (5p) leaves 6m-4p (one-chance); Option D (6s) drops tenpai to 1-shanten via suji vs Riichi."
+        "body": "Option B (0s) and Option D (6s) fold +EV tenpai against a first tsumogiri Riichi; Option C (5p) keeps Dora 0s but drops to 3 live outs on 6m-4p vs 4 live outs on A (4p)."
       }
     ],
     "hidden_hands": [
@@ -856,6 +857,7 @@
       ]
     },
     "legacy_id": "WWYD-777",
-    "legacy_file": "q777_pf_first_tsumogiri_ryanmen_chase.json"
+    "legacy_file": "q777_pf_first_tsumogiri_ryanmen_chase.json",
+    "log_url": "https://tenhou.net/0/?log=2022011623gm-00a9-0000-de62a97a&tw=1&ts=5"
   }
 }

@@ -4,7 +4,7 @@
   "meta": {
     "title": "Wait Quality: 11 Ukeire Beats 12 Ukeire",
     "category": "OFFENSE",
-    "finding_ref": "Replay Census (2024)",
+    "finding_ref": "replay-census:waitQuality",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_projected_1shanten_wait_quality",
     "difficulty": "hard"
@@ -16,7 +16,7 @@
     "date": "2022-01-03",
     "round_index": 8,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2022010315gm-00a9-0000-4177efe1"
+    "log_url": "https://tenhou.net/0/?log=2022010315gm-00a9-0000-4177efe1&tw=2&ts=8"
   },
   "board": {
     "header": {
@@ -459,7 +459,7 @@
       "target": "player",
       "tag": "1-SHANTEN: UKEIRE VS WAIT QUALITY"
     },
-    "guided_hint": "Compare raw ukeire against the quality of the final tenpai waits each cut leaves.",
+    "guided_hint": "Compare raw 1-shanten ukeire against the average live outs and furiten safety of the final waits.",
     "options": [
       {
         "id": "A",
@@ -630,7 +630,7 @@
     },
     "controls": "2024 Replay Census 1-shanten hands matched at 8-15 ukeire comparing 5+ final wait outs against <3 outs.",
     "table_rule": "At equal or near-equal 1-shanten ukeire, take the cut giving 5+ average final wait outs.",
-    "caveat": "Only prefer the narrower shape when it adds a large ukeire lead or keeps critical dora.",
+    "caveat": "Only prefer the narrower shape when it adds a large ukeire lead or keeps critical dora. Note: Replay Census waitQuality measures closed 1-shanten push hands vs 1 paid Riichi when genbutsu breaks shanten (under 2026 shape-controlled control, raw win difference shrinks to +0.05 pp); on this 0-Riichi 1-open board, uncontested [C1]/[C2] shapes also back 4s-7s ryanmen beating kanchan/shanpon waits.",
     "provenance": "Replay Census (2024): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
@@ -800,6 +800,7 @@
       ]
     },
     "legacy_id": "WWYD-428",
-    "legacy_file": "q428_projected_wait_quality_11uk_58vs31.json"
+    "legacy_file": "q428_projected_wait_quality_11uk_58vs31.json",
+    "log_url": "https://tenhou.net/0/?log=2022010315gm-00a9-0000-4177efe1&tw=2&ts=8"
   }
 }

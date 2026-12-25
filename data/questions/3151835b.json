@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Cross-Suit Tedashi Still Breaks Old Passes",
     "category": "DEFENSE · DAMA & TIMING",
-    "finding_ref": "Defense Catalog #16 (afterTedashi.away)",
+    "finding_ref": "replay-census:afterTedashi",
     "stat_family": "passed_genbutsu_after_tedashi",
     "difficulty": "hard",
     "difficulty_score": 80,
@@ -18,7 +18,7 @@
     "date": "2024-08-06",
     "round_index": 2,
     "event_index": 122,
-    "log_url": "https://tenhou.net/0/?log=2024080607gm-00a9-0000-3f7fbd8d"
+    "log_url": "https://tenhou.net/0/?log=2024080607gm-00a9-0000-3f7fbd8d&tw=2&ts=2"
   },
   "board": {
     "header": {
@@ -641,7 +641,7 @@
       "target": "kamicha",
       "tag": "T14 4s TEDASHI (CROSS-SUIT) → 6p"
     },
-    "guided_hint": "Compare when 8p, 7m, and 2m passed relative to Kamicha's Turn-14 4s tedashi, and ask whether a tedashi in one suit can still change waits in another suit.",
+    "guided_hint": "Compare when each option passed in order relative to Kamicha late tedashi, and check whether a cross-suit tedashi resets earlier passes.",
     "options": [
       {
         "id": "A",
@@ -721,8 +721,9 @@
     ],
     "outcome_text": "Player respected Kamicha's cross-suit 4s tedashi and cut fresh post-tedashi genbutsu 8p, avoiding Kamicha's 8,000 Mangan Dama and reaching Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Houou Cross-Suit Tedashi: 0.004% (After) vs. 0.667% (Before)",
-      "sub": "176× riskier even when tedashi is in a different suit (n = 26,385 pairs)"
+      "headline": "0.004% vs 0.667% (176× safer (After Tedashi))",
+      "sub": "n = 26,385 pairs (different-suit tedashi)",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -1016,6 +1017,7 @@
       ]
     },
     "legacy_id": "WWYD-40",
-    "legacy_file": "q40_cross_suit_tedashi_stale_pass.json"
+    "legacy_file": "q40_cross_suit_tedashi_stale_pass.json",
+    "log_url": "https://tenhou.net/0/?log=2024080607gm-00a9-0000-3f7fbd8d&tw=2&ts=2"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Holding 0s Gives a Sotogawa Discount",
     "category": "DEFENSE · AKA DORA",
-    "finding_ref": "Defense Catalog #21 (Aka 5 Sotogawa)",
+    "finding_ref": "discovery_full:1",
     "stat_family": "dora_suji_gravity",
     "difficulty": "easy",
     "difficulty_score": 24,
@@ -18,7 +18,7 @@
     "date": "2024-11-13",
     "round_index": 9,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2024111320gm-00a9-0000-24552006"
+    "log_url": "https://tenhou.net/0/?log=2024111320gm-00a9-0000-24552006&tw=2&ts=9"
   },
   "board": {
     "header": {
@@ -457,14 +457,14 @@
   "question": {
     "brief": [
       "South 2 (Turn 9, 41 left). Player (South, 2nd, 28,800) has 2 open Pons (Gr, 4m), zero genbutsu, zero suji, and zero honors vs. Toimen's Turn-7 Riichi (*8m).",
-      "Toimen cut early 6s tedashi (Turn 3) and early 6p tedashi (Turn 5), giving you two identical sotogawa 7s vs. 7p options.",
+      "Shimocha (1st, 36,200) also has two open pons (Chun and 5m). Toimen cut early 6s (Turn 3) and 6p (Turn 5), leaving two sotogawa exits: 7s (3 out: 2 in hand + 1 in Shimocha pond) vs 7p (1 out).",
       "You just drew 0s (aka 5s) in your own hand while 0p (and Dora 5p) are still live. Which sotogawa 7 do you cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "YOU HOLD 0s · 0p IS LIVE"
     },
-    "guided_hint": "Compare 7s (after T3 6s) and 7p (after T5 6p), both early sotogawa: how does holding aka 0s in your own hand while 0p (and Dora 5p) stay live affect deal-in risk and expected point loss?",
+    "guided_hint": "Compare two identical-rank outer sotogawa tiles after early Turn-3 and Turn-5 hand cuts: check which aka 5 sits in your own hand versus live on the table.",
     "options": [
       {
         "id": "A",
@@ -523,8 +523,9 @@
     ],
     "outcome_text": "Player cut the 7s pair twice (safe) right after drawing 0s, protecting the 28,800 2nd-place stack from a Pinzu deal-in before Toimen later won by Tsumo on 2m.",
     "stat_preview": {
-      "headline": "Houou Holding Aka 5 Sotogawa: 218 vs. 287 pts/tile (−69 pts/tile)",
-      "sub": "Ron rate 3.14% vs. 3.78% · −59 pts Throne · −50 pts Jade"
+      "headline": "218 vs 287 pts (−69 pts/tile (3.14% vs 3.78%))",
+      "sub": "n = 27,322 / 11,506 · 95% CI [−99, −40]",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -804,6 +805,7 @@
       ]
     },
     "legacy_id": "WWYD-49",
-    "legacy_file": "q49_holding_aka5_sotogawa_discount.json"
+    "legacy_file": "q49_holding_aka5_sotogawa_discount.json",
+    "log_url": "https://tenhou.net/0/?log=2024111320gm-00a9-0000-24552006&tw=2&ts=9"
   }
 }

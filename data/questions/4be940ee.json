@@ -5,7 +5,7 @@
     "section": "Wait Selection & Shape",
     "title": "One Out Beats Three: Late Honor Tanki",
     "category": "WAIT SELECTION · TANKI",
-    "finding_ref": "Catalog Offense #1 (C3)",
+    "finding_ref": "discovery_full:C3",
     "stat_family": "late_honor_tanki",
     "difficulty": "medium",
     "difficulty_score": 60,
@@ -18,7 +18,7 @@
     "date": "2025-02-12",
     "round_index": 2,
     "event_index": 108,
-    "log_url": "https://tenhou.net/0/?log=2025021219gm-00a9-0000-66dfee2a"
+    "log_url": "https://tenhou.net/0/?log=2025021219gm-00a9-0000-66dfee2a&tw=3&ts=2"
   },
   "board": {
     "header": {
@@ -605,7 +605,7 @@
       "target": "shimocha",
       "tag": "TURN 14: 2-GIRE NORTH (1 LIVE) VS SHONPAI WEST (3 LIVE)"
     },
-    "guided_hint": "It is Turn 14: 2 copies of North are already out (2-gire = 1 live), while West is still shonpai (3 live). Where are shonpai honors hiding by Turn 14?",
+    "guided_hint": "Count pond visibility on the honor waits and weigh where shonpai honors sit late in the round.",
     "options": [
       {
         "id": "A",
@@ -647,7 +647,7 @@
   },
   "reveal": {
     "verdict_headline": "C: Cut West & Riichi on 1-Live North",
-    "verdict_sub": "Turn 12+ 1-live (2-gire) honor beats 3-live (shonpai) Yakuhai by +15.1 pp & 3.6× avg EV.",
+    "verdict_sub": "Turn 12+ 1-live (2-gire) Guest Wind beats 3-live (shonpai) Yakuhai across every room: 36.6% (+2,699 EV) vs 22.3% (+1,099 EV) Houou (+14.3 pp, 2.46x EV), 34.1% vs 22.7% Throne (+11.4 pp), and 38.7% (nf +2,728 EV) vs 22.6% (nf +981 EV) Jade (+16.1 pp).",
     "trap_label": "A/B (Wait on shonpai 3-live West): all three remaining West are locked in Dealer's triplet.",
     "spotlights": [
       {
@@ -688,138 +688,183 @@
     ],
     "outcome_text": "Player cut shonpai West and declared Riichi on the single live North. Shimocha drew the last North, trusted the 2-gire honor against Riichi, and discarded it into Player's 3,200-pt Ron (Riichi, Chiitoi).",
     "stat_preview": {
-      "headline": "T12+ Tanki: 1-Live Wind 36.4% (+2,357) vs. 3-Live Yakuhai 21.3% (+648)",
-      "sub": "3.64× higher Net EV with 1 live out than 3 live outs · 2.60M games"
+      "headline": "T12+: 1-Live Wind vs 3-Live Yakuhai · 36.6% vs 22.3% Houou · 34.1% vs 22.7% Throne · 38.7% vs 22.6% Jade",
+      "sub": "+1,600 EV Houou (+2,699 vs +1,099), +924 EV Throne, +1,747 nf EV Jade (2024-2026 [C3])"
     }
   },
   "chart": {
     "slide_title": "Turn 12+ Tanki Inversion: Even 1-Live (2-Gire) Honors Beat 3-Live (Shonpai) Honors",
     "kpis": [
       {
-        "room": "T12+ · 1-LIVE GUEST WIND",
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "36.6% vs 22.3%",
+        "delta": "+14.3 pp (+1,600 EV)",
+        "delta_good": true,
+        "sub": "T12+: 1-live Wind [33.5,39.8] (n=900, +2,699 EV) vs 3-live Yakuhai [21.2,23.5] (n=4,718, +1,099 EV)"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "34.1% vs 22.7%",
+        "delta": "+11.4 pp (+924 EV)",
+        "delta_good": true,
+        "sub": "T12+: 1-live Wind [30.6,37.8] (n=665, +2,017 EV) vs 3-live Yakuhai [21.3,24.1] (n=3,451, +1,093 EV)"
+      },
+      {
+        "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "36.4% (+2,357)",
-        "delta": "+15.1 pp vs 3-Live Yaku",
+        "headline": "38.7% vs 22.6%",
+        "delta": "+16.1 pp (+1,747 nf EV)",
         "delta_good": true,
-        "sub": "2-gire honor beats shonpai by 3.64× EV"
-      },
-      {
-        "room": "T12+ · 3-LIVE YAKUHAI",
-        "color": "#F87171",
-        "headline": "21.3% (+648)",
-        "delta": "Lowest EV honor wait",
-        "delta_good": false,
-        "sub": "Late shonpai honors sit in opponent pairs/triplets"
-      },
-      {
-        "room": "HONOR DEAL-IN FEAR",
-        "color": "#F59E0B",
-        "headline": "0.16% vs 3.22%",
-        "delta": "20× safer perception",
-        "delta_good": true,
-        "sub": "2-gire (n=289k) vs shonpai (n=294k) · 99k-game sample"
+        "sub": "T12+: 1-live Wind [36.9,40.5] (n=2,802, nf +2,728 EV) vs 3-live Yakuhai [22.1,23.2] (n=21,610, nf +981 EV)"
       }
     ],
     "svg": {
-      "title": "Late-Game (Turns 12+) Riichi Honor Tanki Win Rate (%) & Net EV (2024–2026 · 20.27M Riichis)",
-      "x_max": 48,
+      "title": "Late-Game (Turns 12+) Honor Tanki Win Rate: 1-Live Wind vs 3-Live Yakuhai (%)",
+      "subtitle": "Room-by-room 2024-2026 [C3] (2,749,490 games; Houou/Throne All-Round EV vs Jade nf EV)",
+      "x_max": 50,
       "x_ticks": [
         0,
         10,
         20,
         30,
-        40
+        40,
+        50
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "2-Live (1 Visible)",
+          "label": "2-Live Guest Wind (1-Gire)",
           "color": "#14B8A6"
         },
         {
-          "label": "1-Live (2 Visible: This Hand)",
+          "label": "1-Live Guest Wind (2-Gire: N here)",
           "color": "#34D399"
         },
         {
-          "label": "3-Live (0 Visible / Shonpai)",
-          "color": "#F87171"
+          "label": "3-Live Guest Wind (Shonpai)",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "3-Live Yakuhai (Shonpai: W here)",
+          "color": "#F43F5E"
         }
       ],
       "groups": [
         {
-          "title": "Guest Wind Tanki (Turns 12+ · Combined Houou, Throne & Jade)",
-          "subtitle": "2,604,187 games · 20,266,822 Riichis",
+          "title": "Tenhou Houou (Turns 12+)",
+          "subtitle": "+2,699 EV (1-live N) vs +1,099 EV (3-live W)",
           "rows": [
             {
-              "label": "2-Live (1-gire)",
-              "value": 41.4,
-              "display": "41.4%",
-              "color": "#14B8A6",
-              "tag": "+2,630 EV",
-              "tag_color": "#14B8A6"
+              "label": "Guest Wind · 1-Gire (2 live)",
+              "value": 42,
+              "display": "42.0%",
+              "color": "#14B8A6"
             },
             {
-              "label": "1-Live (2-gire: North here)",
-              "value": 36.4,
-              "display": "36.4%",
+              "label": "Guest Wind · 2-Gire (1 live N)",
+              "value": 36.6,
+              "display": "36.6%",
               "color": "#34D399",
-              "bold": true,
               "highlight": true,
-              "tag": "+2,357 EV (3.6×)",
+              "bold": true,
+              "tag": "+14.3 pp vs Yakuhai",
               "tag_color": "#34D399"
             },
             {
-              "label": "3-Live (shonpai)",
-              "value": 25.6,
-              "display": "25.6%",
-              "color": "#F87171",
-              "tag": "+1,115 EV",
-              "tag_color": "#F87171"
+              "label": "Guest Wind · Shonpai (3 live)",
+              "value": 28.1,
+              "display": "28.1%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "Yakuhai · Shonpai (3 live W)",
+              "value": 22.3,
+              "display": "22.3%",
+              "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "Yakuhai / Seat-Wind Tanki (Turns 12+)",
-          "subtitle": "Defenders keep shonpai dragons & seat winds",
+          "title": "MahjongSoul Throne (Turns 12+)",
+          "subtitle": "+2,017 EV (1-live N) vs +1,093 EV (3-live W)",
           "rows": [
             {
-              "label": "2-Live (1-gire)",
-              "value": 40.9,
-              "display": "40.9%",
-              "color": "#14B8A6",
-              "tag": "+2,579 EV",
-              "tag_color": "#14B8A6"
+              "label": "Guest Wind · 1-Gire (2 live)",
+              "value": 40.8,
+              "display": "40.8%",
+              "color": "#14B8A6"
             },
             {
-              "label": "1-Live (2-gire)",
-              "value": 35.8,
-              "display": "35.8%",
-              "color": "#38BDF8",
-              "tag": "+2,227 EV",
-              "tag_color": "#38BDF8"
-            },
-            {
-              "label": "3-Live (shonpai: West here)",
-              "value": 21.3,
-              "display": "21.3%",
-              "color": "#DC2626",
+              "label": "Guest Wind · 2-Gire (1 live N)",
+              "value": 34.1,
+              "display": "34.1%",
+              "color": "#34D399",
+              "highlight": true,
               "bold": true,
-              "tag": "+648 EV",
-              "tag_color": "#F87171"
+              "tag": "+11.4 pp vs Yakuhai",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Guest Wind · Shonpai (3 live)",
+              "value": 26.3,
+              "display": "26.3%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "Yakuhai · Shonpai (3 live W)",
+              "value": 22.7,
+              "display": "22.7%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (Turns 12+ · nf EV)",
+          "subtitle": "nf +2,728 EV (1-live N) vs nf +981 EV (3-live W)",
+          "rows": [
+            {
+              "label": "Guest Wind · 1-Gire (2 live)",
+              "value": 44.4,
+              "display": "44.4%",
+              "color": "#14B8A6"
+            },
+            {
+              "label": "Guest Wind · 2-Gire (1 live N)",
+              "value": 38.7,
+              "display": "38.7%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+16.1 pp vs Yakuhai",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Guest Wind · Shonpai (3 live)",
+              "value": 27.2,
+              "display": "27.2%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "Yakuhai · Shonpai (3 live W)",
+              "value": 22.6,
+              "display": "22.6%",
+              "color": "#F43F5E"
             }
           ]
         }
       ],
-      "footnote": "2-gire honors feel virtually genbutsu (0.16% baseline deal-in) so opponents discard the final copy into Riichi; shonpai honors stay locked in hands."
+      "footnote": "2-gire honors feel near-genbutsu (0.16% deal-in vs 3.22% shonpai in 99k balanced sample), so opponents cut the final copy."
     },
-    "controls": "2024–2026 Riichi tanki study (2,604,187 games across Houou 339k, Throne 311k, Jade 1.95M), Turns 12+ split by honor class and live outs; honor visibility deal-in from 99,000-game balanced sample.",
+    "controls": "2024-2026 Riichi tanki study (2,749,490 games across Houou 485k, Jade 1.95M, Throne 311k; Net EV = H+T all-round EV excluding Jade nf EV), Turns 12+ split by honor class and live outs; honor visibility deal-in from 99,000-game balanced sample (EV note).",
     "table_rule": "From Turn 12 onward, always choose a 2-gire (1-live) honor tanki over a shonpai (3-live) honor: 1 live tile that opponents freely discard beats 3 tiles locked in their hands.",
-    "caveat": "Only in early game (Turns 1–6) does 3-live Guest Wind still edge 2-live (70.8% vs 69.5%) and clearly beat 1-live (52.0%); never take 1-live on Turn 4.",
-    "provenance": "Source: docs/discovery_full_2024_2026.txt ([C3]) & docs/mahjong_theories_report.md (Sec 2c #8)."
+    "caveat": "Only in Turns 1-6 does 3-live Guest Wind edge 2-live (Houou 69.9% vs 67.7%) and clearly beat 1-live (47.5%); never take 1-live on Turn 4. Note: Jade reports non-final nf EV (never pooled with Houou/Throne all-round EV); 99,000-game deal-in fear on honors carries an EV zero-gap pooled note.",
+    "provenance": "2024-2026 Full Room-by-Room Discovery [C3]: Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
     "rule": "Turn 12+ honor tanki: even 1-live (2-gire) beats 3-live (shonpai).",
-    "metric": "36.4% (+2,357) vs 21.3% (+648)"
+    "metric": "36.6% (+2,699) vs 22.3% (+1,099) Houou · 38.7% vs 22.6% Jade T12+"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -992,6 +1037,7 @@
       ]
     },
     "legacy_id": "WWYD-54",
-    "legacy_file": "q54_late_honor_1live_vs_3live.json"
+    "legacy_file": "q54_late_honor_1live_vs_3live.json",
+    "log_url": "https://tenhou.net/0/?log=2025021219gm-00a9-0000-66dfee2a&tw=3&ts=2"
   }
 }

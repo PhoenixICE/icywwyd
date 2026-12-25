@@ -8,12 +8,12 @@
     "date": "2026-11-03",
     "round_index": 8,
     "event_index": 62,
-    "log_url": "https://tenhou.net/0/?log=2026110312gm-00a9-0000-de14c29d"
+    "log_url": "https://tenhou.net/0/?log=2026110312gm-00a9-0000-de14c29d&tw=1&ts=8"
   },
   "meta": {
     "title": "South 3/4 Target: Cut 1m Over 8s for Open Tanyao",
     "category": "UKEIRE SACRIFICE · SOUTH 3/4 TARGET",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (South 3/4 Score Target)",
+    "finding_ref": "sideways_ukeire:by_group/score_condition",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_s3_kuitan_mangan_break",
     "difficulty": "hard",
@@ -436,14 +436,14 @@
   "question": {
     "brief": [
       "South 3, Turn 8 (40 live left). Holding 12678m, 40668p, 6788s (drawn 8p; Dora 4p).",
-      "At 1-shanten with 0 opponent Riichis, you are #4 (6,300 pts). Kamicha holds 1 open meld; Shimocha holds 1 open meld.",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #4 (6,300 pts). Kamicha holds 1 open meld; Shimocha holds 1 open meld.",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Check the South 3 score gaps from #4 (6,300 pts) before chasing raw ukeire.",
+    "guided_hint": "Check round, rank, and point gaps to see whether Mangan value or placement matters more than raw speed.",
     "options": [
       {
         "id": "A",
@@ -477,7 +477,7 @@
   "reveal": {
     "recommended_option": "C",
     "verdict_headline": "C: Cut 1m (13 live ukeire) for South 3/4 score target",
-    "verdict_sub": "Trailing in South 3 at 6,300 pts (#4), Option A (cut 8s) holds 19 live ukeire but keeps a terminal that blocks open Tanyao (7 Tanyao draws). Option C (cut 1m) stays 1-shanten with 13 live ukeire (13 Tanyao draws) and opens Pon and Chi speed with 2 Dora. Option B (cut 2m, 12 live ukeire) also stays 1-shanten but does not match Option C's value and wait-quality edge.",
+    "verdict_sub": "Trailing in South 3 at 6,300 pts (#4), Option A (cut 8s) holds 19 live ukeire but keeps a terminal that blocks open Tanyao (7 Tanyao draws). Option C (cut 1m) stays 1-shanten with 13 live ukeire (13 Tanyao draws) and opens Pon and Chi speed with 2 Dora. Option B (cut 2m, 12 live ukeire) drops ukeire (12 vs 13), with fewer Sanshoku draws (8 vs 9) and Tanyao draws (10 vs 13).",
     "trap_label": "Option A chases 19 raw ukeire instead of opening Tanyao speed with 2 Dora",
     "spotlights": [
       {
@@ -498,117 +498,123 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "2m",
-        "title": "Option B: alternative cut (12 live ukeire)",
-        "body": "Cutting 2m stays 1-shanten without matching Option C's primary upgrade."
+        "title": "Option B: cut 2m (12 ukeire)",
+        "body": "Cutting 2m drops ukeire (12 vs 13), with fewer Sanshoku draws (8 vs 9) and Tanyao draws (10 vs 13)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 1m. Kamicha (West) won by Ron on 1p from Shimocha (East) (7 han / 30 fu, 12,000 pts [Ittsu, Chinitsu, Dora]).",
     "speaker_notes": "Trailing in South 3 at 6,300 pts (#4), Option A (cut 8s) holds 19 live ukeire but keeps a terminal that blocks open Tanyao (7 Tanyao draws). Option C (cut 1m) stays 1-shanten with 13 live ukeire (13 Tanyao draws) and opens Pon and Chi speed with 2 Dora. Option B (cut 2m, 12 live ukeire) also stays 1-shanten but does not match Option C's value and wait-quality edge.",
     "stat_preview": {
-      "headline": "+916 vs +801 pts Houou",
-      "sub": "South 3/4 Score Target avg round net EV (avg win 6,102 pts)"
+      "headline": "Houou 23.51% vs 24.45% (4th 18.73% vs 24.18%)",
+      "sub": "Houou 4th-place 18.73% vs 24.18% (-5.45 pp) on conditional score-chase turns"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: South 3/4 Score Target Net Round Value (Houou & Throne)",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "+916 vs +801 pts",
-        "delta": "+115 pts",
-        "delta_good": true,
-        "sub": "8d-10d: n = 210 | avg win 6,102 vs 6,194 pts"
+        "headline": "23.51% vs 24.45%",
+        "delta": "-0.94 pp",
+        "delta_good": false,
+        "sub": "n=251 | EV +36 vs +348 | 4th 18.73%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "+579 vs +718 pts",
-        "delta": "-139 pts",
+        "headline": "19.34% vs 24.58%",
+        "delta": "-5.24 pp",
         "delta_good": false,
-        "sub": "Throne: n = 178 | win rate 19.66% vs 26.80%"
+        "sub": "n=212 | EV -363 vs +368"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "23.04% win (14.78% DI)",
-        "delta": "-4.32 pp",
+        "headline": "23.74% vs 24.55%",
+        "delta": "-0.81 pp",
         "delta_good": false,
-        "sub": "Jade: n = 230 (vs 27.36% win / 13.97% DI)"
+        "sub": "n=219 | +201 vs +320 non-final EV"
       }
     ],
     "svg": {
-      "title": "Average Round Net EV: South 3/4 Score Target vs Max-Ukeire Baseline (pts)",
-      "x_max": 1400,
-      "x_ticks": [
-        0,
-        467,
-        933,
-        1400
-      ],
-      "unit": "pts",
-      "legend": [
-        {
-          "label": "South 3/4 Score Target",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "title": "South 3/4 Score Target: Win Rate & 4th-Place Rate vs Matched Control (%)",
+      "unit": "%",
+      "x_max": 40,
       "groups": [
         {
           "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 210 vs 50,639 | avg win 6,102 pts",
+          "subtitle": "n = 251 vs 138,869 | CI [18.68, 29.13]",
           "rows": [
             {
               "label": "South 3/4 Score Target",
-              "value": 916,
-              "display": "+916 pts",
-              "color": "#34D399",
+              "value": 23.51,
+              "display": "23.51%",
+              "color": "#38BDF8",
               "highlight": true,
               "bold": true,
-              "tag": "+115 pts",
-              "tag_color": "#34D399"
+              "tag": "-0.94 pp",
+              "tag_color": "#38BDF8"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 801,
-              "display": "+801 pts",
+              "label": "Max-ukeire matched",
+              "value": 24.45,
+              "display": "24.45%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 178 vs 35,224 | win rate 19.66%",
+          "subtitle": "n = 212 vs 118,798 | CI [14.59, 25.18]",
           "rows": [
             {
               "label": "South 3/4 Score Target",
-              "value": 579,
-              "display": "+579 pts",
+              "value": 19.34,
+              "display": "19.34%",
               "color": "#F59E0B",
               "highlight": true,
               "bold": true,
-              "tag": "-139 pts",
+              "tag": "-5.24 pp",
               "tag_color": "#F59E0B"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 718,
-              "display": "+718 pts",
+              "label": "Max-ukeire matched",
+              "value": 24.58,
+              "display": "24.58%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade",
+          "subtitle": "n = 219 vs 115,063 | CI [18.59, 29.8]",
+          "rows": [
+            {
+              "label": "South 3/4 Score Target",
+              "value": 23.74,
+              "display": "23.74%",
+              "color": "#38BDF8",
+              "highlight": true,
+              "bold": true,
+              "tag": "-0.81 pp",
+              "tag_color": "#38BDF8"
+            },
+            {
+              "label": "Max-ukeire matched",
+              "value": 24.55,
+              "display": "24.55%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; sideways 1-shanten cuts losing >= 4 live outs vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "In South 3 or South 4 when trailing, give up raw ukeire at 1-shanten to hit the han or open speed needed to move up in rank.",
-    "caveat": "Houou 8d-10d South 3/4 score-target hands won at 26.67% with 6,102 avg win pts (13.81% deal-in); avoid the sacrifice when fewer than 8 live outs remain.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Conditional score-chase cuts lower Houou 4th rate (18.73% [14.38, 24.01] vs 24.18%), while net EV CI cross zero (Houou +36 [-441, 513], Throne -363 [-961, 235], Jade +201 [-460, 863] non-final EV) because trailing hands sacrifice ukeire under late pressure. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "When trailing in South 3/4 with Dora 2+, break a terminal sequence at 1-shanten to open Tanyao Mangan.",
@@ -823,6 +829,7 @@
         "D(S2:3m_)",
         "T(S3:9m)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026110312gm-00a9-0000-de14c29d&tw=1&ts=8"
   }
 }

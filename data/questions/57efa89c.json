@@ -6,7 +6,7 @@
     "title": "South 3 Dealer (+13,100 Lead): Cut Genbutsu 5p vs. 2nd Riichi",
     "category": "ENDGAME · PLACEMENT",
     "placement_context": true,
-    "finding_ref": "Endgame Census (last-wall 1st +4,100)",
+    "finding_ref": "new_discovery:PF_H5",
     "stat_family": "eg_south3_mangan_cushion",
     "difficulty": "easy",
     "difficulty_score": 24,
@@ -19,7 +19,7 @@
     "date": "2022-01-01",
     "round_index": 10,
     "event_index": 38,
-    "log_url": "https://tenhou.net/0/?log=2022010106gm-00a9-0000-b30e2110"
+    "log_url": "https://tenhou.net/0/?log=2022010106gm-00a9-0000-b30e2110&tw=2&ts=10"
   },
   "board": {
     "header": {
@@ -283,8 +283,8 @@
         "riichi": {
           "declared": true,
           "order": 1,
-          "turn": 4,
-          "declaration_tile": "5p",
+          "turn": 3,
+          "declaration_tile": "3s",
           "declaration_tsumogiri": false,
           "ippatsu_live": false
         },
@@ -331,7 +331,7 @@
             "turn": 4,
             "tile": "5p",
             "tsumogiri": true,
-            "is_riichi_tile": true,
+            "is_riichi_tile": false,
             "called_by": null
           }
         ],
@@ -377,7 +377,7 @@
   },
   "reveal": {
     "verdict_headline": "B: Discard 5p (Safe Genbutsu)",
-    "verdict_sub": "Houou 1st loses -13.27 pp 1st rate on pushes into 2nd with a 4,100+ cushion (n = 844).",
+    "verdict_sub": "Betaori Fold at 1-shanten vs. Child Riichi holds 4th-place rate at 17.41% vs. 28.33% on Aggressive Push (+10.92 pp 4th rise in Houou 7d/8d, +9.83 pp deal-in).",
     "trap_label": "Option A (1m): cutting dora musuji into 2nd Riichi flips 1st on a Mangan+ ron.",
     "spotlights": [
       {
@@ -385,14 +385,14 @@
         "seat": "shimocha",
         "pond_index": 2,
         "title": "+13,100 VS. 2ND RIICHI + 2 MELDS",
-        "body": "Table cue at shimocha Riichi (#2) (22,600 pts vs. your 35,700 pts)."
+        "body": "Shimocha sits Riichi (2nd, 22,600 pts) against Player's 35,700 pts (1st place) in South 3."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "5p",
         "title": "Recommended B: Discard 5p (Safe Genbutsu)",
-        "body": "Option B (5p) is genbutsu to Shimocha 2nd Riichi and protects your +13,100 lead. Option A (1m) risks dora direct-hit."
+        "body": "Option B (5p) is genbutsu to Shimocha 2nd Riichi and protects Player's +13,100 lead. Option A (1m) risks dora direct-hit."
       }
     ],
     "hidden_hands": [
@@ -405,132 +405,116 @@
     ],
     "outcome_text": "In the real game, Player discarded 5p. Shimocha (South) won by Tsumo on 9p (2 han / 40 fu, 2,700 pts [Riichi, Tsumo]).",
     "stat_preview": {
-      "headline": "-13.27 pp (Tenhou Houou)",
-      "sub": "n = 844 (2022–2026) | Throne -12.88 pp | Jade -13.98 pp"
+      "headline": "17.41% vs. 28.33% 4th (+10.92 pp)",
+      "sub": "Houou 7d/8d Dealer 1-Shanten vs. Child Riichi (7.53% vs. 17.36% deal-in)"
     },
     "speaker_notes": "Option B (5p) is genbutsu to Shimocha 2nd Riichi and protects your +13,100 lead. Option A (1m) risks dora direct-hit."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Protecting 1st-Place Mangan Cushion in South 3 Mangan Cushion",
+    "slide_title": "Empirical Proof: Protecting a 1st-Place Mangan Cushion in South 3",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou / Houou (7d/8d)",
+        "delta": "+10.92 pp 4th-place rise",
+        "sub": "Fold n=163,724 (-1,751 EV) vs. Push n=250,446 (-1,233 EV)",
+        "headline": "17.41% vs. 28.33% 4th",
         "color": "#38BDF8",
-        "headline": "-13.27 pp",
-        "delta": "1st loss on push (+4,100 vs. 2nd)",
-        "delta_good": false,
-        "sub": "n = 844 (2022–2026)"
+        "delta_good": false
       },
       {
-        "room": "MahjongSoul Throne",
+        "room": "MahjongSoul / Throne",
+        "delta": "+11.05 pp 4th-place rise",
+        "sub": "Fold n=151,452 (-1,767 EV) vs. Push n=261,829 (-1,293 EV)",
+        "headline": "17.22% vs. 28.27% 4th",
         "color": "#A78BFA",
-        "headline": "-12.88 pp",
-        "delta": "1st loss on push (+4,100 vs. 2nd)",
-        "delta_good": false,
-        "sub": "n = 683 (2022–2026)"
+        "delta_good": false
       },
       {
-        "room": "MahjongSoul Jade",
+        "room": "MahjongSoul / Jade",
+        "delta": "+9.48 pp deal-in rise",
+        "sub": "Fold n=688,766 (-1,780 nf EV) vs. Push n=1,145,227 (-1,343 nf EV)",
+        "headline": "8.83% vs. 18.31% DI",
         "color": "#34D399",
-        "headline": "-13.98 pp",
-        "delta": "1st loss on push (+4,100 vs. 2nd)",
-        "delta_good": false,
-        "sub": "n = 3,204 (2022–2026)"
+        "delta_good": false
       }
     ],
     "svg": {
-      "title": "1st-place rate drop from pushing vs. genbutsu fold with 4,100+ cushion (pp)",
-      "x_max": 20,
-      "x_ticks": [
-        0,
-        5,
-        10,
-        15,
-        20
-      ],
-      "unit": " pp loss",
-      "legend": [
-        {
-          "label": "1st-place rate lost from non-genbutsu push",
-          "color": "#F43F5E"
-        },
-        {
-          "label": "Deal-in rate on push",
-          "color": "#F59E0B"
-        }
-      ],
+      "title": "Dealer 1-Shanten vs. Child Riichi: 4th-Place & Deal-In Rate (%)",
+      "unit": "% Rate",
+      "x_min": 0,
+      "x_max": 35,
       "groups": [
         {
-          "title": "Tenhou Houou",
-          "subtitle": "n = 844",
+          "title": "Tenhou / Houou (7d/8d) (n = 163,724 Fold / 250,446 Push)",
+          "subtitle": "Betaori Fold 7.53% DI (-1,751 EV) vs. Aggressive Push 17.36% DI (-1,233 EV)",
           "rows": [
             {
-              "label": "1st-place loss",
-              "value": 13.27,
-              "display": "-13.27 pp",
-              "color": "#F43F5E",
-              "bold": true,
-              "highlight": true
+              "label": "Betaori Fold (4th %)",
+              "value": 17.41,
+              "display": "17.41% (7.53% DI)",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "Deal-in rate",
-              "value": 13.86,
-              "display": "13.86%",
-              "color": "#F59E0B"
+              "label": "Aggressive Push (4th %)",
+              "value": 28.33,
+              "display": "28.33% (17.36% DI)",
+              "highlight": false,
+              "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "MahjongSoul Throne",
-          "subtitle": "n = 683",
+          "title": "MahjongSoul / Throne (n = 151,452 Fold / 261,829 Push)",
+          "subtitle": "Betaori Fold 8.26% DI (-1,767 EV) vs. Aggressive Push 18.18% DI (-1,293 EV)",
           "rows": [
             {
-              "label": "1st-place loss",
-              "value": 12.88,
-              "display": "-12.88 pp",
-              "color": "#F43F5E",
-              "bold": true,
-              "highlight": true
+              "label": "Betaori Fold (4th %)",
+              "value": 17.22,
+              "display": "17.22% (8.26% DI)",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "Deal-in rate",
-              "value": 13.62,
-              "display": "13.62%",
-              "color": "#F59E0B"
+              "label": "Aggressive Push (4th %)",
+              "value": 28.27,
+              "display": "28.27% (18.18% DI)",
+              "highlight": false,
+              "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "MahjongSoul Jade",
-          "subtitle": "n = 3,204",
+          "title": "MahjongSoul / Jade (n = 688,766 Fold / 1,145,227 Push)",
+          "subtitle": "Jade reports nf EV (-1,780 Fold vs. -1,343 Push nf EV)",
           "rows": [
             {
-              "label": "1st-place loss",
-              "value": 13.98,
-              "display": "-13.98 pp",
-              "color": "#F43F5E",
-              "bold": true,
-              "highlight": true
+              "label": "Betaori Fold (Deal-In %)",
+              "value": 8.83,
+              "display": "8.83% (-1,780 nf EV)",
+              "highlight": true,
+              "color": "#34D399"
             },
             {
-              "label": "Deal-in rate",
-              "value": 14.95,
-              "display": "14.95%",
-              "color": "#F59E0B"
+              "label": "Aggressive Push (Deal-In %)",
+              "value": 18.31,
+              "display": "18.31% (-1,343 nf EV)",
+              "highlight": false,
+              "color": "#F43F5E"
             }
           ]
         }
       ],
-      "footnote": "Source: Endgame Census (last-wall 1st +4,100 lead vs. 2nd, 2022–2026)."
+      "footnote": "Source: New Discovery 2022–2026 (Dealer 1-Shanten vs. Child Riichi; Jade reports non-final EV only)."
     },
     "controls": "South 3 1st holding an 8,000+ Mangan cushion against a chasing Riichi.",
     "table_rule": "From 1-shanten in South 3 with a Mangan cushion, fold genbutsu: dealing into Mangan loses your All-Last lock.",
-    "caveat": "Push only if 2nd makes a tight chase into South 4.",
-    "provenance": "tools/BuildHtmlReport/replay-census.json"
+    "caveat": "Selected stronger hands push (raising Aggressive Push raw EV to -1,233 vs. -1,751 EV), yet pushing raises deal-ins by +9.83 pp and 4th-place finishes by +10.92 pp; from a +13,100 South 3 lead at Turn 5, folding genbutsu 5p protects the All-Last lock.",
+    "provenance": "Source: New Discovery 2022–2026 (1-Shanten Dealer vs. Child Riichi push/fold; Houou 7d/8d, Throne, Jade)."
   },
   "cheatsheet": {
     "rule": "South 3 1st with a Mangan lead folds 1-shanten against Riichi.",
-    "metric": "-13.27 pp 1st (Houou)"
+    "metric": "+10.92 pp 4th (Houou)"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -716,6 +700,7 @@
       ]
     },
     "legacy_id": "WWYD-627",
-    "legacy_file": "q627_south3_1st_dealer_13100_cushion_fold.json"
+    "legacy_file": "q627_south3_1st_dealer_13100_cushion_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010106gm-00a9-0000-b30e2110&tw=2&ts=10"
   }
 }

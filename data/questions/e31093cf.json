@@ -8,12 +8,12 @@
     "date": "2026-10-31",
     "round_index": 0,
     "event_index": 52,
-    "log_url": "https://tenhou.net/0/?log=2026103118gm-00a9-0000-8fcd2a13"
+    "log_url": "https://tenhou.net/0/?log=2026103118gm-00a9-0000-8fcd2a13&tw=2&ts=0"
   },
   "meta": {
     "title": "Cut 4s Over 3m to Keep 1-9 Ittsu Alive",
     "category": "UKEIRE SACRIFICE · ITTSU",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (Ittsu)",
+    "finding_ref": "sideways_ukeire:by_group/ittsuu",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_ittsuu_pinfu_combo",
     "difficulty": "medium",
@@ -382,14 +382,14 @@
   "question": {
     "brief": [
       "East 1, Turn 7 (43 live left). Holding 2223056789m, 123p, 4s (drawn 3m; Dora 8p).",
-      "At 1-shanten with 0 opponent Riichis, you are #3 (25,000 pts).",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #3 (25,000 pts).",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Look for a 1-9 pure straight (+2 han) route across one suit at 1-shanten.",
+    "guided_hint": "Count how many draws preserve the 1-9 straight versus cutting the straight early.",
     "options": [
       {
         "id": "A",
@@ -405,7 +405,7 @@
         "action": "Dahai",
         "tile": "3m",
         "title": "Cut 3m",
-        "subtitle": "1-shanten (34 live ukeire); max acceptance, 0 Ittsu draws",
+        "subtitle": "1-shanten (34 live ukeire); max acceptance, no Ittsu draws",
         "is_recommended": false,
         "is_trap": true
       },
@@ -423,7 +423,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut 4s (23 live ukeire) for 1-9 Ittsu upside",
-    "verdict_sub": "Option B (cut 3m) holds 34 live ukeire (+11 outs) but leaves only 0 Ittsu draws and fewer good waits (13 vs 15). Option A (cut 4s) keeps 1-shanten (23 live ukeire) so 7 live draws keep 1-9 Ittsu (+2 han) alive. Option C (cut 9m, 32 live ukeire) also stays 1-shanten but does not match Option A's value and wait-quality edge.",
+    "verdict_sub": "Option B (cut 3m) holds 34 live ukeire (+11 outs) but leaves no Ittsu draws and has fewer good waits (13 vs 15). Option A (cut 4s) keeps 1-shanten (23 live ukeire) so 7 live draws keep 1-9 Ittsu (+2 han) alive. Option C (cut 9m, 32 live ukeire) creates 4 furiten tenpai draws (vs 0), has no Ittsu draws (vs 7), and has fewer good waits (14 vs 15).",
     "trap_label": "Option B chases 34 raw ukeire instead of keeping Ittsu alive (7 draws)",
     "spotlights": [
       {
@@ -444,140 +444,123 @@
         "pin": 3,
         "seat": "player",
         "player_tile": "9m",
-        "title": "Option C: alternative cut (32 live ukeire)",
-        "body": "Cutting 9m stays 1-shanten without matching Option A's primary upgrade."
+        "title": "Option C: cut 9m (32 ukeire)",
+        "body": "Cutting 9m creates 4 furiten tenpai draws (vs 0), has no Ittsu draws (vs 7), and has fewer good waits (14 vs 15)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 4s. Round ended in exhaustive draw (S0:-1500, S1:+1500, S2:-1500, S3:+1500).",
-    "speaker_notes": "Option B (cut 3m) holds 34 live ukeire (+11 outs) but leaves only 0 Ittsu draws and fewer good waits (13 vs 15). Option A (cut 4s) keeps 1-shanten (23 live ukeire) so 7 live draws keep 1-9 Ittsu (+2 han) alive. Option C (cut 9m, 32 live ukeire) also stays 1-shanten but does not match Option A's value and wait-quality edge.",
+    "speaker_notes": "Option B (cut 3m) holds 34 live ukeire (+11 outs) but leaves no Ittsu draws and fewer good waits (13 vs 15). Option A (cut 4s) keeps 1-shanten (23 live ukeire) so 7 live draws keep 1-9 Ittsu (+2 han) alive. Option C (cut 9m, 32 live ukeire) also stays 1-shanten but does not match Option A's value and wait-quality edge.",
     "stat_preview": {
-      "headline": "27.78% vs 27.08% Houou",
-      "sub": "Ittsu line win rate (Jade 29.84% vs 27.36%)"
+      "headline": "Houou 23.31% vs 24.45%",
+      "sub": "Ittsu Line win rate & EV (Throne +476 vs +368; Jade +384 non-final EV; Houou 4th 20.53%)"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: Ittsu (Pure Straight) Win Rate",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "27.78% vs 27.08%",
-        "delta": "+0.70 pp",
-        "delta_good": true,
-        "sub": "8d-10d: n = 90 | deal-in 13.33% vs 13.60%"
+        "headline": "23.31% vs 24.45%",
+        "delta": "-1.14 pp",
+        "delta_good": false,
+        "sub": "n=682 | EV +172 vs +348 | 4th 20.53%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "21.79% vs 26.80%",
-        "delta": "-5.01 pp",
+        "headline": "24.19% vs 24.58%",
+        "delta": "-0.39 pp",
         "delta_good": false,
-        "sub": "Throne: n = 78 (small sample) | avg +296 pts"
+        "sub": "n=649 | EV +476 vs +368"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "29.84% vs 27.36%",
-        "delta": "+2.48 pp",
+        "headline": "25.62% vs 24.55%",
+        "delta": "+1.07 pp",
         "delta_good": true,
-        "sub": "Jade: n = 124 vs 48,580"
+        "sub": "n=726 | +384 vs +320 non-final EV"
       }
     ],
     "svg": {
-      "title": "1-Shanten Win Rate: Ittsu Line vs Max-Ukeire Baseline (%)",
-      "x_max": 40,
-      "x_ticks": [
-        0,
-        10,
-        20,
-        30,
-        40
-      ],
+      "title": "1-Shanten Win Rate: Ittsu Line vs Max-Ukeire Matched Control (%)",
       "unit": "%",
-      "legend": [
-        {
-          "label": "Ittsu line",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "x_max": 40,
       "groups": [
         {
           "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 90 vs 50,639 | avg +676 pts",
+          "subtitle": "n = 682 vs 138,869 | CI [20.3, 26.63]",
           "rows": [
             {
-              "label": "Ittsu line",
-              "value": 27.78,
-              "display": "27.78%",
-              "color": "#34D399",
+              "label": "Ittsu Line",
+              "value": 23.31,
+              "display": "23.31%",
+              "color": "#38BDF8",
               "highlight": true,
               "bold": true,
-              "tag": "+0.70 pp",
-              "tag_color": "#34D399"
+              "tag": "-1.14 pp",
+              "tag_color": "#38BDF8"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.08,
-              "display": "27.08%",
+              "label": "Max-ukeire matched",
+              "value": 24.45,
+              "display": "24.45%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 78 vs 35,224",
+          "subtitle": "n = 649 vs 118,798 | CI [21.05, 27.63]",
           "rows": [
             {
-              "label": "Ittsu line",
-              "value": 21.79,
-              "display": "21.79%",
+              "label": "Ittsu Line",
+              "value": 24.19,
+              "display": "24.19%",
               "color": "#F59E0B",
               "highlight": true,
               "bold": true,
-              "tag": "-5.01 pp",
+              "tag": "-0.39 pp",
               "tag_color": "#F59E0B"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 26.8,
-              "display": "26.80%",
+              "label": "Max-ukeire matched",
+              "value": 24.58,
+              "display": "24.58%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Jade",
-          "subtitle": "n = 124 vs 48,580",
+          "subtitle": "n = 726 vs 115,063 | CI [22.58, 28.92]",
           "rows": [
             {
-              "label": "Ittsu line",
-              "value": 29.84,
-              "display": "29.84%",
+              "label": "Ittsu Line",
+              "value": 25.62,
+              "display": "25.62%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+2.48 pp",
+              "tag": "+1.07 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 27.36,
-              "display": "27.36%",
+              "label": "Max-ukeire matched",
+              "value": 24.55,
+              "display": "24.55%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; losing >= 4 live outs at 1-shanten to keep 1-9 Ittsu alive vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "Chase 1-9 Ittsu at 1-shanten when cutting a weak side block keeps >= 10 live outs and adds +2 han.",
-    "caveat": "Ittsu sample counts are modest (n = 90 Houou, 78 Throne, 124 Jade); avoid chasing Ittsu late in the round if the key straight draw has <= 1 live copy.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Houou Ittsu cuts lower 4th rate (20.53% vs 24.18%), though Houou win rate (23.31% vs 24.45%) and EV CI [-176, 520] cross zero (Throne +476 EV, Jade +384 [45, 722] non-final EV); avoid chasing Ittsu if key Ittsu tiles have <= 1 live copy. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "Give up raw ukeire at 1-shanten when keeping 1-9 Ittsu adds +2 han without breaking good waits.",
@@ -757,6 +740,7 @@
         "D(S3:1m)",
         "T(S0:4m)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026103118gm-00a9-0000-8fcd2a13&tw=2&ts=0"
   }
 }

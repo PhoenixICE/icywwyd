@@ -6,7 +6,7 @@
     "title": "Haitei One-Chance 2m Push (+351 pts EV) vs. 8p Fold",
     "category": "ENDGAME · LAST WALL",
     "placement_context": true,
-    "finding_ref": "Endgame Census (last-wall one-chance vs. intact)",
+    "finding_ref": "replay-census:lastWallShow",
     "stat_family": "eg_haitei_one_chance_push",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -19,7 +19,7 @@
     "date": "2022-12-14",
     "round_index": 1,
     "event_index": 146,
-    "log_url": "https://tenhou.net/0/?log=2022121421gm-00a9-0000-980e1056"
+    "log_url": "https://tenhou.net/0/?log=2022121421gm-00a9-0000-980e1056&tw=3&ts=1"
   },
   "board": {
     "header": {
@@ -738,7 +738,7 @@
       "target": "kamicha",
       "tag": "THREE 4M VISIBLE (ONE-CHANCE)"
     },
-    "guided_hint": "Notice three copies of 4m are already visible on the final discard; weigh folding into noten against pushing a pure one-chance tile to hold tenpai.",
+    "guided_hint": "Notice three copies of one connector are already visible on the final discard; weigh folding into noten against pushing a one-chance cut.",
     "options": [
       {
         "id": "A",
@@ -766,27 +766,45 @@
         "subtitle": "3m wait (3 unseen), non-genbutsu vs. Toimen and Kamicha",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "action": "Dahai",
+        "tile": "7p",
+        "title": "Discard 7p (0-Unseen Safe Fold)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks 5m tenpai like B",
+        "is_recommended": false,
+        "is_trap": false,
+        "id": "D"
+      },
+      {
+        "action": "Dahai",
+        "tile": "7s",
+        "title": "Discard 7s (0-Unseen Safe Fold)",
+        "subtitle": "4 visible / 0 unseen = 0% risk · breaks 5m tenpai like B",
+        "is_recommended": false,
+        "is_trap": false,
+        "id": "E"
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Discard 2m (One-Chance Tenpai)",
     "verdict_sub": "Houou Haitei one-chance push averages +351 pts (+156 Throne, +174 Jade; n = 10,989 vs. 16,759 intact).",
-    "trap_label": "Option B (8p): folding too fast against a one-chance ryanmen drops +351 pts EV; C (6m) is non-genbutsu vs. Toimen and Kamicha.",
+    "trap_label": "Option B (8p): folding too fast against a one-chance ryanmen drops +351 pts EV; C (6m) is non-genbutsu vs. Toimen and Kamicha. Options D (7p) and E (7s) are also 0-unseen safe folds that drop +351 pts EV.",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 14,
         "title": "THREE 4M VISIBLE (ONE-CHANCE)",
-        "body": "Table cue at kamicha Riichi (#3) (20,000 pts vs. your 22,000 pts)."
+        "body": "Kamicha sits Riichi (3rd, 20,000 pts) against Player's 22,000 pts (2nd place) in East 2."
       },
       {
         "pin": 2,
         "seat": "player",
         "player_tile": "2m",
         "title": "Recommended A: Discard 2m (One-Chance Tenpai)",
-        "body": "Option A (2m) keeps 3-unseen 5m tenpai, is genbutsu to Toimen, and only faces one remaining 4m for Kamicha 3m-4m. Option B (8p) folds away +351 pts EV; Option C (6m) is non-genbutsu to Toimen and Kamicha."
+        "body": "Option A (2m) keeps 3-unseen 5m tenpai, is genbutsu to Toimen, and only faces one remaining 4m for Kamicha 3m-4m. Option B (8p) folds away +351 pts EV; Option C (6m) is non-genbutsu to Toimen and Kamicha. Options D (7p) and E (7s) are 0-unseen folds just like B (8p)."
       }
     ],
     "hidden_hands": [
@@ -1112,6 +1130,7 @@
       ]
     },
     "legacy_id": "WWYD-613",
-    "legacy_file": "q613_haitei_one_chance_2m_push.json"
+    "legacy_file": "q613_haitei_one_chance_2m_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022121421gm-00a9-0000-980e1056&tw=3&ts=1"
   }
 }

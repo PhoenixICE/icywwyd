@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "5s Tenpai Push (3p-8p, 4 Live Outs)",
     "category": "PUSH / FOLD · NO DEFENCE THEORY TENPAI",
-    "finding_ref": "2024 Replay Census · Zero Safe Tiles Tenpai",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "pf_no_defense_tenpai_preserve",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,8 @@
     "date": "2022-07-12",
     "round_index": 4,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022071205gm-00a9-0000-4966d625"
+    "log_url": "https://tenhou.net/0/?log=2022071205gm-00a9-0000-4966d625&tw=3&ts=4",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -473,7 +474,7 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (0 Dora, 4 live outs on 3p-8p) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (0 Dora, 4 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -504,8 +505,8 @@
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 9,
-        "title": "East Dealer Shimocha Declared Riichi",
-        "body": "Shimocha (East Dealer) (Riichi T10, Ippatsu live) tests Player's 4-live 3p-8p tenpai."
+        "title": "East Dealer Shimocha Declared Turn-10 Ippatsu Riichi With 4s",
+        "body": "Shimocha discarded 4s to declare Riichi."
       },
       {
         "pin": 2,
@@ -697,7 +698,7 @@
     },
     "controls": "2024 Replay Census immediate deal-in rates across non-genbutsu discards against 1 active Riichi, split by ryanmen route blocks.",
     "table_rule": "When holding zero genbutsu, suji, kabe, or safe honors at tenpai, keep tenpai cleanly rather than breaking to 1-shanten on another raw musuji.",
-    "caveat": "Terminal hard blocks still carry ~1.6% tanki/shanpon/kokushi risk; check total visible copies and honors before cutting.",
+    "caveat": "Terminal hard blocks still carry ~1.6% tanki/shanpon/kokushi risk; check total visible copies and honors before cutting. Note: Single-discard Route Safety does not single out 0-Dora 4-out open shanpon EV vs East Dealer Ippatsu; with zero genbutsu/suji/kabe, breaking tenpai onto raw musuji 8p gives up draw equity without adding guaranteed safety.",
     "provenance": "Source: tools/BuildHtmlReport/replay-census.json (2024 Replay Census) · 2024 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -836,6 +837,7 @@
       ]
     },
     "legacy_id": "WWYD-747",
-    "legacy_file": "q747_pf_no_def_open_tenpai_push.json"
+    "legacy_file": "q747_pf_no_def_open_tenpai_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022071205gm-00a9-0000-4966d625&tw=3&ts=4"
   }
 }

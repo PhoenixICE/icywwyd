@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 9m Over Pushing 3p",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "PF_H2 · Turn 11+ 1-Shanten Cutoff",
+    "finding_ref": "new_discovery:PF_H2",
     "stat_family": "pf_late_turn_1shanten_cutoff",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 96,
-    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-a09616ce"
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-a09616ce&tw=3&ts=0",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -581,7 +582,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 9m (2-shanten)",
-    "verdict_sub": "Option A (9m) is genbutsu vs Riichi · safe vs toimen, protecting score EV instead of paying deal-in risk. Option B (3p) pushes musuji for 1-shanten; Option C (1s) pushes musuji for 1-shanten.",
+    "verdict_sub": "Option A (9m) is genbutsu against Kamicha and Toimen. Option B (3p) discards Dora 3p while pushing musuji; Option C (1s) pushes musuji at Turn 12. In the replay, Player cut omitted South and lost to Toimen Tsumo.",
     "trap_label": "Option B (3p): musuji · risks deal-in for weak return",
     "spotlights": [
       {
@@ -623,7 +624,7 @@
     "outcome_text": "In the real game, Player discarded South. Toimen won by Tsumo on 4s for 3,000 pts (2 han 30 fu (Tanyao, Dora)).",
     "stat_preview": {
       "headline": "PF_H2 Turn-11 1-Shanten: Deal-In 16.4% vs 6.6% Fold (-787 EV Houou)",
-      "sub": "Houou win rate falls 27.7% (T5) -> 13.5% (T11) -> 8.0% (T14) | Throne 17.0% vs 7.1% DI | Jade 17.5% vs 7.8% DI"
+      "sub": "Houou win rate falls 27.7% (T5) -> 13.5% (T11) -> 8.0% (T14) | Throne 17.0% vs 7.1% DI | Jade 17.5% vs 7.8% DI | Houou 4th: 20.00% Fold vs 27.85% Push"
     }
   },
   "chart": {
@@ -633,9 +634,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "6.6% vs 16.4% Deal-In",
-        "delta": "-747 pts EV (-1,534 vs -787)",
+        "delta": "-747 pts all-EV (-1,534 vs -787)",
         "delta_good": false,
-        "sub": "n=21,884 vs 165,658 | deal-in 6.6% vs 16.4%"
+        "sub": "n=21,884 vs 165,658 | deal-in 6.6% vs 16.4% | 4th rate: Fold 20.00% vs Push 27.85%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -761,7 +762,7 @@
     },
     "controls": "PF_H2 (2022-2026) 1-shanten push vs fold across exact turn bands T05, T08, T11, T14.",
     "table_rule": "Good 1-shanten is +170 EV at Turn 5 (27.7% win), drops to -405 EV at Turn 8, and -787 EV by Turn 11 (13.5% win, 16.4% deal-in): fold late 0-2 Dora 1-shanten.",
-    "caveat": "Even open 1-shanten hits its push cutoff around Turn 9-10; only 3+ Dora Mangan or last-chance South 4 pushes past Turn 11.",
+    "caveat": "Descriptive PF_H2 Turn-11 1-Shanten sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (20.00% vs 27.85%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -952,6 +953,7 @@
       ]
     },
     "legacy_id": "WWYD-768",
-    "legacy_file": "q768_pf_late_turn11_2dora_1sh_fold.json"
+    "legacy_file": "q768_pf_late_turn11_2dora_1sh_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-a09616ce&tw=3&ts=0"
   }
 }

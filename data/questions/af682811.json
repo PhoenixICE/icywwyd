@@ -4,7 +4,7 @@
   "meta": {
     "title": "Equal 16 Ukeire: Keep Guest Wind West Pair Over 88p",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories (Honor Shanpon)",
+    "finding_ref": "standard-theories:honorShanpon",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_honor_shanpon_over_suited",
     "difficulty": "medium"
@@ -16,7 +16,7 @@
     "date": "2022-01-02",
     "round_index": 3,
     "event_index": 26,
-    "log_url": "https://tenhou.net/0/?log=2022010223gm-00a9-0000-99373b5e"
+    "log_url": "https://tenhou.net/0/?log=2022010223gm-00a9-0000-99373b5e&tw=3&ts=3"
   },
   "board": {
     "header": {
@@ -297,7 +297,7 @@
       "target": "player",
       "tag": "2-PAIR SHAPE: HONOR VS SUITED"
     },
-    "guided_hint": "When Pinfu is already blocked, compare shanpon win rates of a live honor pair vs a suited pair.",
+    "guided_hint": "When Pinfu is already blocked, compare shanpon win rates of a live honor pair versus two suited pairs.",
     "options": [
       {
         "id": "A",
@@ -322,7 +322,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut 8p to keep live West pair",
-    "verdict_sub": "Chun triplet already gives 1 han and blocks Pinfu/Tanyao, so both cuts share equal 16 ukeire and identical yaku. Cutting 8p (Option A) keeps the live guest wind West pair: when tenpai hits shanpon, a live honor + suited shanpon wins 57.74% vs 49.30% for two suited pairs (+8.43 pp Houou).",
+    "verdict_sub": "Chun triplet already gives 1 han and blocks Pinfu/Tanyao, so both cuts share equal 16 ukeire and identical yaku. Cutting 8p (Option A) keeps the live guest wind West pair: when tenpai hits shanpon, a live honor + suited shanpon wins 57.74% vs 49.30% for two suited pairs (+8.43 pp Houou). In the real game, the player cut guest wind West (Option B, keeping Tanyao/Chun speed or safety) and won 2,600 pts.",
     "trap_label": "Option B keeps 88p instead of live guest wind WW at equal 16 ukeire",
     "spotlights": [
       {
@@ -341,7 +341,7 @@
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player discarded W. Player (South) won by Ron on 3s from Kamicha (East) (2 han / 40 fu, 2,600 pts [Riichi, Chun]).",
+    "outcome_text": "In the real game, Player discarded guest wind West (Option B, breaking the West pair rather than 88p) and later won by Ron on 3s from Kamicha (East) (2 han / 40 fu, 2,600 pts [Riichi, Chun]).",
     "stat_preview": {
       "headline": "57.74% vs 49.30% (+8.43 pp Houou)",
       "sub": "Standard Theories across 3 rooms"
@@ -370,10 +370,10 @@
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "57.43% vs 48.84%",
-        "delta": "+8.59 pp",
+        "headline": "58.50% vs 49.79%",
+        "delta": "+8.72 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 898,753 vs 1,067,068"
+        "sub": "2022-25: n = 884,046 vs 1,043,948"
       }
     ],
     "svg": {
@@ -444,22 +444,22 @@
         },
         {
           "title": "MahjongSoul Jade (2022-25)",
-          "subtitle": "n = 898,753 vs 1,067,068",
+          "subtitle": "n = 884,046 vs 1,043,948",
           "rows": [
             {
               "label": "Live honor pair",
-              "value": 57.43,
-              "display": "57.43%",
+              "value": 58.5,
+              "display": "58.50%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+8.59 pp",
+              "tag": "+8.72 pp",
               "tag_color": "#34D399"
             },
             {
               "label": "Two suited pairs",
-              "value": 48.84,
-              "display": "48.84%",
+              "value": 49.79,
+              "display": "49.79%",
               "color": "#F43F5E"
             }
           ]
@@ -646,6 +646,7 @@
       ]
     },
     "legacy_id": "WWYD-443",
-    "legacy_file": "q443_keep_guest_west_pair_over_8p_16uk.json"
+    "legacy_file": "q443_keep_guest_west_pair_over_8p_16uk.json",
+    "log_url": "https://tenhou.net/0/?log=2022010223gm-00a9-0000-99373b5e&tw=3&ts=3"
   }
 }

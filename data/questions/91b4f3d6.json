@@ -6,7 +6,7 @@
     "placement_context": true,
     "title": "Fold 3m Over Pushing 2p",
     "category": "PUSH / FOLD · TENPAI FOLD",
-    "finding_ref": "PF_H4 · South 3/4 Placement Cushion",
+    "finding_ref": "standard-theories:fromThirdallYaku8000plus",
     "stat_family": "pf_south34_placement_cushion_fold",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -19,7 +19,8 @@
     "date": "2022-01-16",
     "round_index": 10,
     "event_index": 120,
-    "log_url": "https://tenhou.net/0/?log=2022011623gm-00a9-0000-073985c1"
+    "log_url": "https://tenhou.net/0/?log=2022011623gm-00a9-0000-073985c1&tw=1&ts=10",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -665,7 +666,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 3m (1-shanten)",
-    "verdict_sub": "Option A (3m) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (2p) pushes musuji for tenpai (5s-8s); Option C (7s) pushes musuji for tenpai (6s).",
+    "verdict_sub": "Option A (3m) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (2p) pushes musuji for tenpai (5s-8s); Option C (7s) pushes musuji for tenpai (6s). In the real game, Player pushed 2p at Turn 15 and won 5,000 Tsumo, yet folding genbutsu 3m avoids giving Kamicha a large deal-in swing from 43,400 1st.",
     "trap_label": "Option B (2p): musuji · 7 live outs",
     "spotlights": [
       {
@@ -706,8 +707,8 @@
     ],
     "outcome_text": "In the real game, Player discarded 2p. Player won by Tsumo on 8s for 5,000 pts (3 han 30 fu (Tanyao, Dora, Aka)).",
     "stat_preview": {
-      "headline": "PF_H4 1st-Place Safe Lead (Good-Wait): Fold 5.6% Deal-In vs 15.8% Chase (nf EV -2,371 Houou)",
-      "sub": "Houou n=2,400 vs 912 | Throne 5.9% vs 15.5% (nf EV -2,529) | Jade 6.2% vs 16.2% (nf EV -3,593)"
+      "headline": "PF_H4 1st-Place Safe Lead: Fold 5.58% vs Push 12.39% Deal-In (-1,706 vs -1,830 nf EV Houou 7d/8d)",
+      "sub": "Houou n=2,400 vs 19,936 | 4th 0.21% vs 0.42%"
     }
   },
   "chart": {
@@ -716,30 +717,30 @@
       {
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "5.6% vs 15.8% Deal-In",
-        "delta": "-3,197 pts EV (-1,234 vs +1,963)",
-        "delta_good": false,
-        "sub": "n=2,400 vs 912 | deal-in 5.6% vs 15.8%"
+        "headline": "5.6% vs 12.4% Deal-In",
+        "delta": "4th rate: 0.21% Fold vs 0.42% Push (nf -1706 vs -1830)",
+        "delta_good": true,
+        "sub": "Open/Dama Push n=19,936 vs Fold n=2,400"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "5.9% vs 15.5% Deal-In",
-        "delta": "-3,106 pts EV (-1,331 vs +1,775)",
-        "delta_good": false,
-        "sub": "n=2,712 vs 1,061 | deal-in 5.9% vs 15.5%"
+        "headline": "5.9% vs 12.5% Deal-In",
+        "delta": "4th rate: 0.41% vs 0.33% (nf -1630 vs -1882)",
+        "delta_good": true,
+        "sub": "n=2,712 vs 20,566"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "6.2% vs 16.2% Deal-In",
-        "delta": "+1,889 pts nf EV (-1,703 vs -3,593)",
+        "headline": "6.2% vs 13.4% Deal-In",
+        "delta": "nf EV -1703 Fold vs -1968 Push",
         "delta_good": true,
-        "sub": "n=10,430 vs 5,949 | deal-in 6.2% vs 16.2%"
+        "sub": "Jade non-final EV only: n=10,430 vs 83,550"
       }
     ],
     "svg": {
-      "title": "PF_H4 1st Place Safe Lead (Good-Wait Tenpai): Deal-In Risk (%) & Round EV",
+      "title": "PF_H4 1st-Place Safe Lead (Open/Push Good-Wait): Deal-In Rate (%)",
       "x_max": 30,
       "x_ticks": [
         0,
@@ -764,79 +765,61 @@
       "groups": [
         {
           "title": "Tenhou / Houou (7d-8d · 2022-2026)",
-          "subtitle": "n = 2,400 vs 912 | deal-in 5.6% vs 15.8%",
+          "subtitle": "Fold n=2,400 vs Push n=19,936",
           "rows": [
             {
               "label": "Fold Betaori",
               "value": 5.6,
-              "display": "5.6%",
-              "color": "#14B8A6",
-              "bold": true,
+              "display": "5.6% (0.21% 4th, -1,706 nf EV)",
               "highlight": true,
-              "tag": "all EV -1,234",
-              "tag_color": "#34D399"
+              "color": "#14B8A6"
             },
             {
-              "label": "Chase Riichi",
-              "value": 15.8,
-              "display": "15.8%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Open/Dama Push",
+              "value": 12.4,
+              "display": "12.4% (0.42% 4th, -1,830 nf EV)",
               "highlight": false,
-              "tag": "all EV +1,963",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Throne (2022-2026)",
-          "subtitle": "n = 2,712 vs 1,061 | deal-in 5.9% vs 15.5%",
+          "subtitle": "n=2,712 vs 20,566",
           "rows": [
             {
               "label": "Fold Betaori",
               "value": 5.9,
-              "display": "5.9%",
-              "color": "#14B8A6",
-              "bold": true,
+              "display": "5.9% (-1,630 nf EV)",
               "highlight": true,
-              "tag": "all EV -1,331",
-              "tag_color": "#34D399"
+              "color": "#818CF8"
             },
             {
-              "label": "Chase Riichi",
-              "value": 15.5,
-              "display": "15.5%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Open/Dama Push",
+              "value": 12.5,
+              "display": "12.5% (-1,882 nf EV)",
               "highlight": false,
-              "tag": "all EV +1,775",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         },
         {
           "title": "MahjongSoul / Jade (2022-2026)",
-          "subtitle": "n = 10,430 vs 5,949 | deal-in 6.2% vs 16.2%",
+          "subtitle": "n=10,430 vs 83,550",
           "rows": [
             {
               "label": "Fold Betaori",
               "value": 6.2,
-              "display": "6.2%",
-              "color": "#14B8A6",
-              "bold": true,
+              "display": "6.2% (-1,703 nf EV)",
               "highlight": true,
-              "tag": "nf EV -1,703",
-              "tag_color": "#34D399"
+              "color": "#F59E0B"
             },
             {
-              "label": "Chase Riichi",
-              "value": 16.2,
-              "display": "16.2%",
-              "color": "#F87171",
-              "bold": true,
+              "label": "Open/Dama Push",
+              "value": 13.4,
+              "display": "13.4% (-1,968 nf EV)",
               "highlight": false,
-              "tag": "nf EV -3,593",
-              "tag_color": "#F87171"
+              "color": "#F87171"
             }
           ]
         }
@@ -845,7 +828,7 @@
     },
     "controls": "PF_H4 (2022-2026) South 4+ All-Last decisions for 1st place holding a safe lead.",
     "table_rule": "In South 3/4, a safe 1st-place cushion (or 2nd/3rd with +12k+ over 4th and no 1st-place catch range) folds even good-wait tenpai when genbutsu exists, avoiding deal-in.",
-    "caveat": "In PF_H4 1st safe-lead spots, Chase Riichi drops nf EV to -2,371 in Houou (-2,529 Throne, -3,593 Jade) when the round does not end immediately.",
+    "caveat": "Using South 3/4 non-final Open/Dama Push stats matching Player open Chi hand: folding halves deal-in (5.58% vs 12.39% in Houou 7d/8d, nf EV -1,706 vs -1,830). In the replay, Player pushed B (2p) at Turn 15 and won a 5,000 Tsumo to end South 3 cleanly.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -1021,6 +1004,7 @@
       ]
     },
     "legacy_id": "WWYD-782",
-    "legacy_file": "q782_pf_south34_1st_cushion_fold.json"
+    "legacy_file": "q782_pf_south34_1st_cushion_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022011623gm-00a9-0000-073985c1&tw=1&ts=10"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "Furiten 7p Kanchan (0 Dora): Never Declare Riichi on a 3-Live Furiten Bad Wait",
     "category": "RIICHI VS DAMA · FURITEN 3-SIDED vs BAD WAIT",
-    "finding_ref": "Furiten Study (2022-2026): BadWait (1) Furiten Dama 25.38% (+699 EV) vs Riichi 0.00% (-425 EV)",
+    "finding_ref": "furiten_riichi_dama:Furiten/WaitQuality/BadWait",
     "stat_family": "rd_furiten_3menchan_vs_badwait",
     "difficulty": "hard",
     "difficulty_score": 72,
@@ -18,7 +18,8 @@
     "date": "2022-01-04",
     "round_index": 0,
     "event_index": 58,
-    "log_url": "https://tenhou.net/0/?log=2022010411gm-00a9-0000-fb9a713e"
+    "log_url": "https://tenhou.net/0/?log=2022010411gm-00a9-0000-fb9a713e&tw=2&ts=0",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -419,7 +420,7 @@
       "target": "player",
       "tag": "FURITEN 7p KANCHAN · 0 DORA · NEVER LOCK BAD FURITEN"
     },
-    "guided_hint": "Compare declaring Furiten Riichi on a 0-dora 7p kanchan, staying Dama to shift, or breaking tenpai toward souzu upgrades.",
+    "guided_hint": "Compare declaring Furiten Riichi on a 0-dora kanchan, staying Dama to shift, or breaking tenpai toward souzu upgrades.",
     "options": [
       {
         "id": "A",
@@ -467,46 +468,46 @@
         "seat": "player",
         "player_tile": "6p",
         "title": "6p Break (or Option B Dama) Keeps Souzu + Safety",
-        "body": "Cutting 6p (already in your pond) moves toward 5s/6s/8s/9s wide souzu upgrades and Ittsu without locking a furiten bad wait (Option B Dama also shifts on 5p/6p/7p/8p draws)."
+        "body": "Cutting 6p (already in the pond) moves toward 5s/6s/8s/9s wide souzu upgrades and Ittsu without locking a furiten bad wait (Option B Dama also shifts on 5p/6p/7p/8p draws)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "Player avoided Option C and cut 6p on Turn 8 to leave the furiten kanchan (later dealing 4p for 3,900 into Kamicha East Aka 5).",
     "stat_preview": {
-      "headline": "Furiten BadWait (1): Dama Wins 25.38% (+699 nf EV) vs Riichi 0.00% (-425)",
-      "sub": "Unlike Non-Furiten BadWait (1) Riichi (43.39% win), Furiten BadWait (1) Riichi locks out Dama wait shifts (12.88% Ron)"
+      "headline": "23.88% vs 48.66% 4th",
+      "note": "Houou Furiten BadWait: Dama 12.71% win (23.88% 4th) vs Riichi 48.66% 4th."
     }
   },
   "chart": {
-    "slide_title": "Furiten BadWait (1) vs 3-Sided (3+): Never Lock a Furiten Kanchan Into Riichi (-425 vs +699 EV)",
+    "slide_title": "Furiten BadWait vs 3-Sided: Never Lock a Furiten Kanchan Into Riichi (48.66% 4th Rate)",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "25.38% Dama vs 0.00% Riichi",
-        "delta": "+699 vs -425 nf EV (12.88% Dama Ron) · 4th 23.86% vs 29.41%",
+        "headline": "12.71% Dama vs 5% Kanchan",
+        "delta": "BadWait: +285 Dama (23.88% 4th) vs 48.66% Riichi 4th",
         "delta_good": true,
-        "sub": "Furiten BadWait (1) Dama n=264 vs Riichi n=17 · Non-Furiten Control Riichi 43.39% (+2,176)"
+        "sub": "Furiten BadWait Dama n=1164 vs Riichi n=187 · Non-Furiten BadWait Control Riichi 43.99%"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "25.27% Dama vs 16.67% Riichi",
-        "delta": "+1,129 vs -33 nf EV (12.45% Dama Ron)",
+        "headline": "12.87% Dama vs 8.4% Kanchan",
+        "delta": "BadWait Dama 5.37% Ron (-204 nf EV) vs 8.4% Kanchan",
         "delta_good": true,
-        "sub": "Furiten BadWait (1) Dama n=273 vs Riichi n=24 · Non-Furiten Control Riichi 44.32% (+2,291)"
+        "sub": "Furiten BadWait Dama n=1080 vs Riichi n=270 · Non-Furiten BadWait Control Riichi 44.74%"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "20.90% Dama vs 16.67% Riichi",
-        "delta": "11.07% Dama Ron vs 0.00% Riichi Ron (Dama n=244, Riichi n=18)",
+        "headline": "13.52% Dama vs 12.67% Kanchan",
+        "delta": "BadWait Dama 4.36% Ron (+95 nf EV) · non-final EV only",
         "delta_good": true,
-        "sub": "Furiten BadWait (1) nf EV: +402 Dama vs +2,680 Riichi (small n=18) · reports non-final EV only"
+        "sub": "Furiten BadWait Dama n=1169 vs Riichi n=255 · Non-Furiten Control Riichi 45.5%"
       }
     ],
     "svg": {
-      "title": "Furiten BadWait (1) Win Rate (%) vs. Non-Furiten Control Across 3 Rooms",
+      "title": "Furiten BadWait Win Rate (%) vs. Non-Furiten Control Across 3 Rooms",
       "x_max": 52,
       "x_ticks": [
         0,
@@ -519,126 +520,126 @@
       "unit": "%",
       "legend": [
         {
-          "label": "Furiten BadWait (1) · Dama (Allows Shift & Fold)",
+          "label": "Furiten BadWait · Dama (Allows Shift)",
           "color": "#14B8A6"
         },
         {
-          "label": "Furiten BadWait (1) · Riichi (Locked Tsumo-Only)",
+          "label": "Furiten Kanchan · Dama (Low Win %)",
           "color": "#F87171"
         },
         {
-          "label": "Non-Furiten Control · Riichi (BadWait (1))",
+          "label": "Non-Furiten Control · Riichi (BadWait)",
           "color": "#818CF8"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Furiten Dama n=264 · Riichi n=17 · Non-Furiten n=40,192)",
-          "subtitle": "Furiten BadWait (1) nf EV: +699 Dama vs -425 Riichi · Deal-in 13.26% vs 17.65%",
+          "title": "Tenhou / Houou (Furiten BadWait Dama n=1164 · Kanchan n=120 · Control n=77,304)",
+          "subtitle": "Furiten BadWait Dama 23.88% 4th vs Riichi 48.66% 4th · Kanchan Dama -513 nf EV",
           "rows": [
             {
-              "label": "Furiten BadWait (1) · Dama",
-              "value": 25.38,
-              "display": "25.38%",
+              "label": "Furiten BadWait · Dama",
+              "value": 12.71,
+              "display": "12.71%",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
-              "tag": "+699 nf EV (12.88% Ron)",
+              "tag": "23.88% 4th vs 48.66% Riichi",
               "tag_color": "#34D399"
             },
             {
-              "label": "Furiten BadWait (1) · Riichi",
-              "value": 0,
-              "display": "0.00%",
+              "label": "Furiten Kanchan · Dama",
+              "value": 5,
+              "display": "5%",
               "color": "#F87171",
-              "tag": "-425 nf EV (29.41% 4th)",
+              "tag": "-513 nf EV",
               "tag_color": "#F87171"
             },
             {
               "label": "Non-Furiten Control · Riichi",
-              "value": 43.39,
-              "display": "43.39%",
+              "value": 43.99,
+              "display": "43.99%",
               "color": "#818CF8",
-              "tag": "+2,176 nf EV",
+              "tag": "+2,209 nf EV",
               "tag_color": "#818CF8"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (Furiten Dama n=273 · Riichi n=24 · Non-Furiten n=36,075)",
-          "subtitle": "Furiten BadWait (1) nf EV: +1,129 Dama vs -33 Riichi · Deal-in 10.62% vs 25.00%",
+          "title": "MahjongSoul / Throne (Furiten BadWait Dama n=1080 · Kanchan n=119 · Control n=77,096)",
+          "subtitle": "Furiten BadWait Dama -204 nf EV · Kanchan Dama -158 nf EV",
           "rows": [
             {
-              "label": "Furiten BadWait (1) · Dama",
-              "value": 25.27,
-              "display": "25.27%",
+              "label": "Furiten BadWait · Dama",
+              "value": 12.87,
+              "display": "12.87%",
               "color": "#818CF8",
               "bold": true,
               "highlight": true,
-              "tag": "+1,129 nf EV (12.45% Ron)",
+              "tag": "5.37% Ron shift",
               "tag_color": "#34D399"
             },
             {
-              "label": "Furiten BadWait (1) · Riichi",
-              "value": 16.67,
-              "display": "16.67%",
+              "label": "Furiten Kanchan · Dama",
+              "value": 8.4,
+              "display": "8.4%",
               "color": "#F87171",
-              "tag": "-33 nf EV (25.00% deal-in)",
+              "tag": "-158 nf EV",
               "tag_color": "#F87171"
             },
             {
               "label": "Non-Furiten Control · Riichi",
-              "value": 44.32,
-              "display": "44.32%",
+              "value": 44.74,
+              "display": "44.74%",
               "color": "#64748B",
-              "tag": "+2,291 nf EV",
+              "tag": "+2,240 nf EV",
               "tag_color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (Furiten Dama n=244 · Riichi n=18 · Non-Furiten n=32,870)",
-          "subtitle": "Jade reports non-final EV rather than 4th rate · Furiten Dama +402 vs Riichi +2,680 (small n=18)",
+          "title": "MahjongSoul / Jade (Furiten BadWait Dama n=1169 · Kanchan n=150 · Control n=76,064)",
+          "subtitle": "Jade reports non-final EV only · Furiten Kanchan Dama +15 nf EV vs Control +2,347",
           "rows": [
             {
-              "label": "Furiten BadWait (1) · Dama",
-              "value": 20.9,
-              "display": "20.90%",
+              "label": "Furiten BadWait · Dama",
+              "value": 13.52,
+              "display": "13.52%",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true,
-              "tag": "+402 nf EV (11.07% Ron)",
+              "tag": "4.36% Ron shift",
               "tag_color": "#34D399"
             },
             {
-              "label": "Furiten BadWait (1) · Riichi",
-              "value": 16.67,
-              "display": "16.67%",
+              "label": "Furiten Kanchan · Dama",
+              "value": 12.67,
+              "display": "12.67%",
               "color": "#F87171",
-              "tag": "16.67% Tsumo (n=18)",
+              "tag": "+15 nf EV",
               "tag_color": "#F87171"
             },
             {
               "label": "Non-Furiten Control · Riichi",
-              "value": 44.53,
-              "display": "44.53%",
+              "value": 45.5,
+              "display": "45.5%",
               "color": "#64748B",
-              "tag": "+2,299 nf EV",
+              "tag": "+2,347 nf EV",
               "tag_color": "#94A3B8"
             }
           ]
         }
       ],
-      "footnote": "While Non-Furiten BadWait (1) Riichi wins 43.39% in Houou, Furiten BadWait (1) Riichi drops to 0.00% (-425 nf EV, 17 rare cases) vs Dama 25.38% (12.88% Ron via shift, +699 nf EV)."
+      "footnote": "While Non-Furiten BadWait Riichi wins 43.99% in Houou, Furiten Kanchan Dama wins only 5% (-513 nf EV) and Furiten BadWait Riichi raises 4th rate to 48.66% (vs 23.88% Dama; Riichi n=187)."
     },
     "controls": "Furiten Riichi vs Dama Study (docs, 2022-2026): uncontested closed discard-furiten BadWait (1) vs Non-Furiten Control (score>=1,000, live_wall>=4); Jade reports non-final EV only.",
-    "table_rule": "Never declare Riichi on a 0-dora furiten kanchan/penchan when draws remain: break tenpai or stay Dama to shift out of furiten rather than locking Tsumo-only.",
-    "caveat": "Even in Throne (+1,129 Dama vs -33 Riichi) and Houou (+699 vs -425), Furiten BadWait (1) strongly favors Dama or folding; only Furiten 3-Sided (3+) flips to Riichi (45.74% win).",
+    "table_rule": "Never lock a cheap furiten bad wait into Riichi (Houou Furiten BadWait Riichi raises 4th rate to 48.66% vs 23.88% Dama; Furiten Kanchan Dama wins only 5%): break furiten or fold.",
+    "caveat": "Even in Throne (-204 Dama vs +127 Riichi) and Houou (23.88% vs 48.66% 4th), Furiten BadWait favors shifting out of furiten or folding; only Furiten 3-Sided clearly favors Riichi (38.8% win).",
     "provenance": "Source: Furiten Riichi vs Dama Study (docs, 2022-2026) · Rooms strictly separate."
   },
   "cheatsheet": {
-    "rule": "Furiten BadWait (1): never declare Riichi (0.00% win, -425 nf EV Houou); stay non-furiten, shift in Dama (25.38%), or fold.",
-    "metric": "25.38% Dama vs 0.00% Riichi"
+    "rule": "Furiten BadWait: never declare Riichi (48.66% 4th Houou, Kanchan 5% Dama win); stay non-furiten, shift, or fold.",
+    "metric": "23.88% vs 48.66% 4th (Houou)"
   },
   "author_notes": {
     "actual_replay": {
@@ -695,6 +696,7 @@
       ]
     },
     "legacy_id": "WWYD-863",
-    "legacy_file": "q863_rd_furiten_badwait_7p_trap.json"
+    "legacy_file": "q863_rd_furiten_badwait_7p_trap.json",
+    "log_url": "https://tenhou.net/0/?log=2022010411gm-00a9-0000-fb9a713e&tw=2&ts=0"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "Cheap Tenpai vs 3-Meld Pon Dora 3 Open Threat",
     "category": "RIICHI VS DAMA · OPEN DORA THREAT",
-    "finding_ref": "PF_H6 & Multi-Threat Lock-In Discipline",
+    "finding_ref": "new_discovery:PF_H6|2PlusDora|0_GoodWait",
     "stat_family": "rd_multi_tenpai_freeze",
     "placement_context": true,
     "difficulty": "hard",
@@ -19,7 +19,8 @@
     "date": "2025-01-01",
     "round_index": 8,
     "event_index": 66,
-    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-25062f71"
+    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-25062f71&tw=3&ts=8",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -472,7 +473,7 @@
       "target": "kamicha",
       "tag": "3 MELDS · PON E (DORA 3) · PINZU HONITSU"
     },
-    "guided_hint": "Kamicha has 3 melds with Dora 3 and Shimocha is open too, while you sit +700 above 4th. Weigh Dama on 7p vs declaring Riichi vs folding genbutsu 6m.",
+    "guided_hint": "Kamicha has 3 melds with Dora 3 and Shimocha is open too, while you sit +700 above 4th. Weigh Dama on the wait vs declaring Riichi vs folding a genbutsu tile.",
     "options": [
       {
         "id": "A",
@@ -506,7 +507,7 @@
   "reveal": {
     "verdict_headline": "A: Stay Dama on 7p (Never Lock Into 3-Meld Dora 3)",
     "verdict_sub": "Option A keeps 2p-5p Pinfu tenpai (4,500 on 2p Sanshoku, 1,600 on 5p) while leaving Player free to fold Pinzu; Option B locks into an 8,000+ threat (15.8% deal-in, 27.4% 4th rate) and drops to 4th, while Option C folds immediately.",
-    "trap_label": "Option B (Riichi) pays 1,000 pts (dropping to 4th) and forces you to push every drawn Pinzu into Kamicha's 3-meld Pon Dora 3 Mangan.",
+    "trap_label": "Option B (Riichi) pays 1,000 pts (dropping to 4th) and forces Player to push every drawn Pinzu into Kamicha's 3-meld Pon Dora 3 Mangan.",
     "spotlights": [
       {
         "pin": 1,
@@ -550,10 +551,10 @@
       {
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
-        "headline": "19.8% Fold · 20.0% Dama vs 27.4% Riichi",
+        "headline": "19.7% Fold · 20.0% Dama vs 27.4% Riichi",
         "delta": "Deal-in: 8.9% Fold · 8.1% Safe Dama · 12.8% Push vs 15.8% Riichi",
         "delta_good": true,
-        "sub": "Fold n=876 (nf -1,139) · Safe Dama n=9,888 (+846) · Push n=18,398 · Riichi n=5,819"
+        "sub": "Fold n=876 (-1,139 nf EV) · Safe Dama n=9,888 (+846) · Push n=18,398 · Riichi n=5,819"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -561,7 +562,7 @@
         "headline": "18.1% Fold · 20.3% Dama vs 25.9% Riichi",
         "delta": "Deal-in: 9.6% Fold · 8.6% Safe Dama · 12.7% Push vs 15.4% Riichi",
         "delta_good": true,
-        "sub": "Fold n=759 (nf -1,229) · Safe Dama n=9,421 (+836) · Push n=17,942 · Riichi n=6,096"
+        "sub": "Fold n=759 (-1,229 nf EV) · Safe Dama n=9,421 (+836) · Push n=17,942 · Riichi n=6,096"
       },
       {
         "room": "MahjongSoul / Jade",
@@ -574,7 +575,7 @@
     ],
     "svg": {
       "title": "Good-Wait Tenpai vs 2+ Meld Open Threat (2+ Dora): Deal-In (%)",
-      "x_max": 20,
+      "x_max": 24,
       "x_ticks": [
         0,
         5,
@@ -603,8 +604,8 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (7d-8d · PF_H6 · 2+ Dora · Good-Wait · 2022–2026)",
-          "subtitle": "4th rate: 19.75% Fold (-1,139 EV) · 20.04% Safe Dama (+846) · 20.98% Dama Push (+450) · 27.44% Riichi (+2,063)",
+          "title": "Tenhou / Houou (7d-8d) (PF_H6 · 2+ Dora · Good-Wait Tenpai)",
+          "subtitle": "4th rate: 19.75% Fold (-1,139 nf EV) · 20.04% Safe Dama (+846) · 20.98% Dama Push (+450) · 27.44% Riichi (+2,063)",
           "rows": [
             {
               "label": "Betaori Fold",
@@ -643,8 +644,8 @@
           ]
         },
         {
-          "title": "MahjongSoul / Throne (PF_H6 · 2+ Dora · Good-Wait · 2022–2026)",
-          "subtitle": "4th rate: 18.05% Fold (-1,229 EV) · 20.27% Safe Dama (+836) · 21.26% Dama Push (+441) · 25.92% Riichi (+1,961)",
+          "title": "MahjongSoul / Throne (PF_H6 · 2+ Dora · Good-Wait Tenpai)",
+          "subtitle": "4th rate: 18.05% Fold (-1,229 nf EV) · 20.27% Safe Dama (+836) · 21.26% Dama Push (+441) · 25.92% Riichi (+1,961)",
           "rows": [
             {
               "label": "Betaori Fold",
@@ -658,7 +659,7 @@
               "label": "Dama (Safe-Cut)",
               "value": 8.6,
               "display": "8.6%",
-              "color": "#14B8A6",
+              "color": "#818CF8",
               "bold": true,
               "highlight": true,
               "tag": "20.27% 4th (n=9,421)",
@@ -683,7 +684,7 @@
           ]
         },
         {
-          "title": "MahjongSoul / Jade (PF_H6 · 2+ Dora · Good-Wait · 2022–2026)",
+          "title": "MahjongSoul / Jade (PF_H6 · 2+ Dora · Good-Wait Tenpai)",
           "subtitle": "Jade reports non-final EV rather than 4th rate: -1,028 Fold · +914 Safe Dama · +481 Dama Push · +2,089 Riichi",
           "rows": [
             {
@@ -698,7 +699,7 @@
               "label": "Dama (Safe-Cut)",
               "value": 8.58,
               "display": "8.6%",
-              "color": "#14B8A6",
+              "color": "#F59E0B",
               "bold": true,
               "highlight": true,
               "tag": "nf EV +914 (n=36,245)",
@@ -723,7 +724,7 @@
           ]
         }
       ],
-      "footnote": "Houou good-wait vs 2+ Dora threat: Safe Dama holds 20.04% 4th (+846 EV) vs Riichi 27.44% (15.81% deal-in); here 7p pushes live and the stick drops Player to 4th."
+      "footnote": "Houou 7d/8d good-wait vs 2+ meld 2+ Dora threat: Betaori fold holds 19.75% 4th (8.90% deal-in) and Safe Dama 20.04% (8.13%, +846 nf EV) vs Riichi 27.44% (15.81%)."
     },
     "controls": "PF_H6 (2022–2026) first-response decisions at good-wait tenpai vs 1+ open opponent with 2+ melds (2+ visible Dora) and 0 active Riichis (conditional on holding a safe tile).",
     "table_rule": "Against a 3-meld open hand showing 2+ visible Dora when +700 over 4th, stay Dama (or fold genbutsu 6m if drawing danger) rather than locking into Riichi and paying into 4th.",
@@ -938,6 +939,7 @@
       ]
     },
     "legacy_id": "WWYD-113",
-    "legacy_file": "q113_rd_multi_tenpai_freeze.json"
+    "legacy_file": "q113_rd_multi_tenpai_freeze.json",
+    "log_url": "https://tenhou.net/0/?log=2025010100gm-00a9-0000-25062f71&tw=3&ts=8"
   }
 }

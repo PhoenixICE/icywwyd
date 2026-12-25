@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "First Simple Beats Last Simple for Sotogawa (9s Over 9m)",
     "category": "SOTOGAWA CUT ORDER",
-    "finding_ref": "standard-theories.json · 1st vs last simple",
+    "finding_ref": "standard-theories:sotoPositions|sotoFirstVsLast",
     "stat_family": "dr_sotogawa_ordinal_position",
     "difficulty": "medium",
     "difficulty_score": 58,
@@ -18,7 +18,7 @@
     "date": "2025-07-30",
     "round_index": 3,
     "event_index": 58,
-    "log_url": "https://tenhou.net/0/?log=2025073000gm-00a9-0000-ced43721"
+    "log_url": "https://tenhou.net/0/?log=2025073000gm-00a9-0000-ced43721&tw=1&ts=3"
   },
   "board": {
     "header": {
@@ -431,7 +431,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 9s",
-    "verdict_sub": "Outside the 1st simple (8s), risk stays at 4.42% Houou, whereas outside the last simple (B: 9m) it reaches 9.63% (+4.78 pp).",
+    "verdict_sub": "Outside the 1st simple (8s), risk stays at 4.42% Houou, whereas outside the last simple (B: 9m) it reaches 9.63% (-5.21 pp overall; matched 1st-simple vs last-simple difference is 4.85% vs 9.63% = -4.78 pp).",
     "trap_label": "B (9m, outside last simple 7m): 9.63% Houou vs 4.42%",
     "spotlights": [
       {
@@ -464,10 +464,11 @@
         "value_badge": "Riichi + Tsumo + Pinfu + Tanyao + Aka dora + Ura-dora · 6 han 20 fu (12,000 pts)"
       }
     ],
-    "outcome_text": "In the real game, Player discarded 2m tsumogiri and passed cleanly. Kamicha won by Tsumo on 4s for 12,000 pts (Riichi, Tsumo, Pinfu, Tanyao, Aka dora, Ura-dora).",
+    "outcome_text": "In the actual replay, Player discarded 2m (tsumogiri) instead of 9s and passed cleanly. Kamicha won by Tsumo on 4s for 12,000 pts (Riichi, Tsumo, Pinfu, Tanyao, Aka dora, Ura-dora).",
     "stat_preview": {
-      "headline": "Sotogawa Order: 1st Simple 4.42% vs Last Simple 9.63% (Houou)",
-      "sub": "+4.78 pp Houou (+4.40 pp Throne, +4.94 pp Jade) on last simple"
+      "headline": "4.42% vs 9.63% (-5.21 pp safer)",
+      "sub": "n = 15,165 / 27,495 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -598,7 +599,7 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "Always check cut order: cut outside the 1st simple tedashi (4.3%-4.5%), not the last simple before Riichi (9.4%-9.8%).",
-    "caveat": "Even with 4 simples before Riichi, a 1st simple tedashi is 3.02% vs 6.63% on the last simple.",
+    "caveat": "Even with 4 simples before Riichi, a 1st simple tedashi is 3.02% vs 6.63% on the last simple. Caveat: the 4+ earlier simples count includes double-draw noise, so trust matched ordinal pairs (1st vs last simple).",
     "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
   },
   "cheatsheet": {
@@ -787,6 +788,7 @@
       ]
     },
     "legacy_id": "WWYD-229",
-    "legacy_file": "q229_sotogawa_first_vs_last_simple_9s_vs_9m.json"
+    "legacy_file": "q229_sotogawa_first_vs_last_simple_9s_vs_9m.json",
+    "log_url": "https://tenhou.net/0/?log=2025073000gm-00a9-0000-ced43721&tw=1&ts=3"
   }
 }

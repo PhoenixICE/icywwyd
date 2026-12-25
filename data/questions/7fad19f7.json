@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "7p Tenpai Push (2m-5m, 4 Live Outs)",
     "category": "PUSH / FOLD · 2-RIICHI GOOD-WAIT TENPAI",
-    "finding_ref": "PF_H8 · Two Riichis Good-Wait Push",
+    "finding_ref": "replay-census:twoRiichi",
     "stat_family": "pf_two_riichi_good_wait_push",
     "difficulty": "hard",
     "difficulty_score": 80,
@@ -18,7 +18,8 @@
     "date": "2022-01-04",
     "round_index": 1,
     "event_index": 94,
-    "log_url": "https://tenhou.net/0/?log=2022010421gm-00a9-0000-662b8e5d"
+    "log_url": "https://tenhou.net/0/?log=2022010421gm-00a9-0000-662b8e5d&tw=1&ts=1",
+    "player_seat": 1
   },
   "board": {
     "header": {
@@ -547,7 +548,7 @@
       "target": "kamicha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (2 Dora, 4 live outs on 2m-5m) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (2 Dora, 4 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -584,20 +585,29 @@
         "subtitle": "3-out honor vs both Riichis · not safe vs open Toimen",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "E",
+        "action": "Dahai",
+        "tile": "8m",
+        "title": "Fold 4-visible 8m (safe exit)",
+        "subtitle": "4-visible 0.00% safe (breaks 678m down to 1-shanten)",
+        "is_recommended": false,
+        "is_trap": true
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 7p (2m-5m)",
-    "verdict_sub": "Option A (7p) keeps 2m-5m (4 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) drops tenpai to 1-shanten via kabe block; Option D (North) cuts a 3-out honor vs both Riichis that breaks the triplet and is not safe vs open Toimen.",
+    "verdict_sub": "Option A (7p) keeps 2m-5m (4 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (3m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6m) drops tenpai to 1-shanten via kabe block; Option D (North) cuts a 3-out honor vs both Riichis that breaks the triplet and is not safe vs open Toimen. Option E (8m) is 4-visible (0.00% safe), breaking 678m to 1-shanten.",
     "trap_label": "Option B (3m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 11,
-        "title": "Two Active Riichis Create Major Threat Pressure Alongside Toimen (2 open melds)",
-        "body": "Kamicha (East Dealer) (Riichi T12) and Shimocha (Riichi T9) test Player's 4-live 2m-5m tenpai. Toimen also holds 2 open melds."
+        "title": "Two Active Riichis Create Major Threat Pressure Alongside Open Toimen (2 Melds)",
+        "body": "Kamicha discarded 7s to declare Riichi."
       },
       {
         "pin": 2,
@@ -1003,6 +1013,7 @@
       ]
     },
     "legacy_id": "WWYD-714",
-    "legacy_file": "q714_pf_two_riichi_good_wait_chase.json"
+    "legacy_file": "q714_pf_two_riichi_good_wait_chase.json",
+    "log_url": "https://tenhou.net/0/?log=2022010421gm-00a9-0000-662b8e5d&tw=1&ts=1"
   }
 }

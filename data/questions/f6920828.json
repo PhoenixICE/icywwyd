@@ -4,7 +4,7 @@
   "meta": {
     "title": "Low-Out Tanki: 8m Tanki + iipeikou vs Dead-1s 1s-4s",
     "category": "OFFENSE",
-    "finding_ref": "Standard Theories (Low-Out Ryanmen vs Tanki)",
+    "finding_ref": "standard-theories:ryanTanki",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_tanki_vs_ryanmen_low_outs",
     "difficulty": "hard"
@@ -16,7 +16,7 @@
     "date": "2022-01-01",
     "round_index": 6,
     "event_index": 100,
-    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-b6b33bdf"
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-b6b33bdf&tw=3&ts=6"
   },
   "board": {
     "header": {
@@ -564,7 +564,7 @@
       "target": "player",
       "tag": "TENPAI: TANKI VS RYANMEN"
     },
-    "guided_hint": "Count remaining copies of 1s and 4s in ponds and compare tanki + iipeikou vs low-out ryanmen.",
+    "guided_hint": "Check pond visibility on both ends of the ryanmen before assuming it beats an outer tanki.",
     "options": [
       {
         "id": "A",
@@ -589,7 +589,7 @@
   "reveal": {
     "recommended_option": "B",
     "verdict_headline": "B: Cut 4s for 8m tanki + iipeikou",
-    "verdict_sub": "Option A sees three 4s live and keeps 1s-4s, yet 1s is completely dead (0 live), turning a two-sided wait into a 3-live central 4s wait that defenders hold onto. Cutting 4s (Option B) locks closed iipeikou on 112233s with a 2-live outer 8m tanki, where 1-3 unseen Tanki beats 1-3 unseen Ryanmen by +5.40 pp in Houou.",
+    "verdict_sub": "Option A sees three 4s live and keeps 1s-4s, yet 1s is completely dead (0 live), turning a two-sided wait into a 3-live central 4s wait that defenders hold onto. Cutting 4s (Option B) locks closed iipeikou on 112233s with a 2-live outer 8m tanki, where 1-3 unseen Tanki beats 1-3 unseen Ryanmen by +5.40 pp in Houou (in the real game, the 1st-place player cut 8m to preserve 3 live 4s outs over 2 live 8m and reached Exhaustive Draw).",
     "trap_label": "Option A holds a dead-end wait on 1s-4s instead of closed iipeikou wait on 8m tanki",
     "spotlights": [
       {
@@ -608,7 +608,7 @@
       }
     ],
     "hidden_hands": [],
-    "outcome_text": "In the real game, Player discarded 8m. Round ended in exhaustive draw (S0:-1500, S1:+1500, S2:-1500, S3:+1500).",
+    "outcome_text": "In the real game, Player discarded 8m in 1st place (keeping 3 live 4s outs over 2 live 8m). Round ended in Exhaustive Draw (S0:-1,500, S1:+1,500, S2:-1,500, S3:+1,500).",
     "stat_preview": {
       "headline": "37.64% vs 32.25% (+5.40 pp Houou)",
       "sub": "Standard Theories (1-3 unseen)"
@@ -637,10 +637,10 @@
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "37.25% vs 33.71%",
-        "delta": "+3.54 pp",
+        "headline": "38.84% vs 35.35%",
+        "delta": "+3.49 pp",
         "delta_good": true,
-        "sub": "2022-25: n = 284,724 vs 118,861"
+        "sub": "2022-25: n = 278,076 vs 112,408"
       }
     ],
     "svg": {
@@ -710,22 +710,22 @@
         },
         {
           "title": "MahjongSoul Jade (2022-25)",
-          "subtitle": "n = 284,724 vs 118,861",
+          "subtitle": "n = 278,076 vs 112,408",
           "rows": [
             {
               "label": "Tanki",
-              "value": 37.25,
-              "display": "37.25%",
+              "value": 38.84,
+              "display": "38.84%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+3.54 pp",
+              "tag": "+3.49 pp",
               "tag_color": "#34D399"
             },
             {
               "label": "Ryanmen (1-3)",
-              "value": 33.71,
-              "display": "33.71%",
+              "value": 35.35,
+              "display": "35.35%",
               "color": "#F43F5E"
             }
           ]
@@ -734,7 +734,7 @@
     },
     "controls": "Matched exact 1-3 unseen winning copies, turn, wall remaining, seat, rank, dora, and open opponents across 2022-2025.",
     "table_rule": "Prefer a live tanki (especially with iipeikou or suji safety) over a 1-3 out dead-end ryanmen.",
-    "caveat": "Only keep the depleted ryanmen when it keeps Pinfu (+1 han) with both ends live.",
+    "caveat": "Only keep the depleted ryanmen when it keeps Pinfu (+1 han) with both ends live. Note: In 2026 holdouts, Throne 1-3 unseen ryanmen vs tanki 95% CI spans zero (-1.07 pp [-3.94, +1.80], n=3,097 vs 7,769).",
     "provenance": "Standard Theories (2022-2025): Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
@@ -922,6 +922,7 @@
       ]
     },
     "legacy_id": "WWYD-445",
-    "legacy_file": "q445_tanki_2live_8m_vs_depleted_14s.json"
+    "legacy_file": "q445_tanki_2live_8m_vs_depleted_14s.json",
+    "log_url": "https://tenhou.net/0/?log=2022010116gm-00a9-0000-b6b33bdf&tw=3&ts=6"
   }
 }

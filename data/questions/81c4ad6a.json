@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold Haku Over Pushing 6m",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "Sacrifice · Narrow 1-Shanten Fold",
+    "finding_ref": "standard-theories:oneNarrow",
     "stat_family": "pf_1shanten_narrow_low_fold",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 76,
-    "log_url": "https://tenhou.net/0/?log=2022010117gm-00a9-0000-b1e14bd1"
+    "log_url": "https://tenhou.net/0/?log=2022010117gm-00a9-0000-b1e14bd1&tw=2&ts=0",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -572,7 +573,7 @@
         "headline": "5.5% vs 1.9% Win",
         "delta": "+3.7 pp win rate",
         "delta_good": false,
-        "sub": "Matched n=28,915 vs 36,773 | deal-in +5.5 pp"
+        "sub": "Matched n=28,915 vs 36,773 | deal-in +5.5 pp | +3.90 pp win vs +7.77 pp DI"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -580,7 +581,7 @@
         "headline": "5.6% vs 1.9% Win",
         "delta": "+3.8 pp win rate",
         "delta_good": false,
-        "sub": "Matched n=37,267 vs 45,236 | deal-in +6.2 pp"
+        "sub": "Matched n=37,267 vs 45,236 | deal-in +6.2 pp | +4.27 pp win vs +8.33 pp DI"
       },
       {
         "room": "MahjongSoul / Jade",
@@ -588,7 +589,7 @@
         "headline": "5.3% vs 1.9% Win",
         "delta": "+3.5 pp win rate",
         "delta_good": false,
-        "sub": "Matched n=218,653 vs 277,237 | deal-in +6.7 pp"
+        "sub": "Matched n=218,653 vs 277,237 | deal-in +6.7 pp | +3.87 pp win vs +8.88 pp DI"
       }
     ],
     "svg": {
@@ -615,12 +616,12 @@
       "groups": [
         {
           "title": "Tenhou / Houou (2022-2025)",
-          "subtitle": "Matched n = 28,915 vs 36,773 | deal-in diff +5.5 pp",
+          "subtitle": "Matched n = 28,915 vs 36,773 | deal-in diff +5.5 pp (board holds 8 ukeire = 1-10 band)",
           "rows": [
             {
               "label": "Push Narrow (1-7 Ukeire)",
               "value": 5.5,
-              "display": "5.5%",
+              "display": "5.5% (+7.77 pp DI)",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
@@ -646,7 +647,7 @@
             {
               "label": "Push Narrow (1-7 Ukeire)",
               "value": 5.6,
-              "display": "5.6%",
+              "display": "5.6% (+8.33 pp DI)",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
@@ -672,7 +673,7 @@
             {
               "label": "Push Narrow (1-7 Ukeire)",
               "value": 5.3,
-              "display": "5.3%",
+              "display": "5.3% (+8.88 pp DI)",
               "color": "#F87171",
               "bold": true,
               "highlight": false,
@@ -696,7 +697,7 @@
     },
     "controls": "standard-theories.json narrow 1-7 ukeire study (2022-2025) matched on turn, wall, rank, dealer, dora, genbutsu count, and discard danger.",
     "table_rule": "A narrow 1-10 ukeire 1-shanten (kanchan/penchan blocks) gains only 3.5-3.8 pp extra wins against +5.5 pp deal-ins: fold genbutsu cleanly.",
-    "caveat": "In Sacrifice 2024 (1-10 ukeire), pushing adds +3.90 pp wins vs +7.77 pp deal-ins in Houou; only desperation in South 4 pushes narrow 0-2 Dora 1-shanten.",
+    "caveat": "In Sacrifice 2024 (1-10 ukeire), pushing adds +3.90 pp wins vs +7.77 pp deal-ins in Houou; only desperation in South 4 pushes narrow 0-2 Dora 1-shanten. Note: 2024 Sacrifice reports conditional benchmarks where genbutsu held (+3.90 pp wins vs +7.77 pp deal-ins in Houou); in 2026 holdout data, the 16+ ukeire extra win edge dropped to +0.95 pp [-1.66, +3.56].",
     "provenance": "Source: tools/BuildHtmlReport/standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -856,6 +857,7 @@
       ]
     },
     "legacy_id": "WWYD-757",
-    "legacy_file": "q757_pf_narrow_1sh_2dora_fold.json"
+    "legacy_file": "q757_pf_narrow_1sh_2dora_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010117gm-00a9-0000-b1e14bd1&tw=2&ts=0"
   }
 }

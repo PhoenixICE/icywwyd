@@ -2,9 +2,9 @@
   "schema": "wwyd-question-v2",
   "id": "4335931d",
   "meta": {
-    "title": "Furiten Three-Way Wait on 258m Beats Non-Furiten East Tanki",
+    "title": "Furiten three-way wait on 258m Beats Non-Furiten East Tanki",
     "category": "OFFENSE",
-    "finding_ref": "Textbook Data (Furiten Three-Way)",
+    "finding_ref": "furiten_riichi_dama:Furiten/WaitShapeClass/MultiWait",
     "section": "Wait Selection & Shape",
     "stat_family": "ws_furiten_3menchan",
     "difficulty": "hard"
@@ -16,7 +16,7 @@
     "date": "2022-01-07",
     "round_index": 7,
     "event_index": 88,
-    "log_url": "https://tenhou.net/0/?log=2022010720gm-00a9-0000-f770787b"
+    "log_url": "https://tenhou.net/0/?log=2022010720gm-00a9-0000-f770787b&tw=1&ts=7"
   },
   "board": {
     "header": {
@@ -522,7 +522,7 @@
       "target": "player",
       "tag": "FURITEN THREE-WAY VS HONOR TANKI"
     },
-    "guided_hint": "Count unseen outs on 2m-5m-8m (including dora 2m) vs East, and compare Pinfu + Tsumo value.",
+    "guided_hint": "Compare total tsumo outs plus Pinfu and shape value on a furiten three-way wait versus a narrow non-furiten wait.",
     "options": [
       {
         "id": "A",
@@ -547,7 +547,7 @@
   "reveal": {
     "recommended_option": "A",
     "verdict_headline": "A: Cut East & Riichi for furiten three-way wait on 2m-5m-8m",
-    "verdict_sub": "Option B avoids furiten by taking a 2-out guest-wind East tanki without Pinfu. Cutting East (Option A) leaves a 7-live furiten three-way wait (2m x 4, 5m x 1, 8m x 2) with closed Tsumo + Pinfu + dora 2m value, beating a 2-out non-furiten bad wait.",
+    "verdict_sub": "Option B avoids furiten by taking a 2-out guest-wind East tanki without Pinfu. Cutting East (Option A) leaves a 7-live furiten three-way wait (2m x 4, 5m x 1, 8m x 2) with closed Tsumo + Pinfu (plus Dora 2m on the 4 live 2m outs), beating a 2-out non-furiten bad wait.",
     "trap_label": "Option B gives up 5 live outs and Pinfu for a 2-out non-furiten tanki",
     "spotlights": [
       {
@@ -555,7 +555,7 @@
         "seat": "player",
         "player_tile": "E",
         "title": "Cut East for furiten 2m-5m-8m",
-        "body": "Keeps 7 live outs (on 2m x 4, 5m x 1, 8m x 2) with Tsumo + Pinfu and dora 2m value."
+        "body": "Keeps 7 live outs on 2m (4), 5m (1), 8m (2) with Tsumo + Pinfu and Dora 2m bonus when hitting 2m."
       },
       {
         "pin": 2,
@@ -568,115 +568,137 @@
     "hidden_hands": [],
     "outcome_text": "In the real game, Player declared Riichi discarding E. Kamicha (North) won by Ron on 6s from Player (East) (2 han / 30 fu, 2,000 pts [Tanyao, aka]).",
     "stat_preview": {
-      "headline": "46% vs 43% T8 (57% T5)",
-      "sub": "Textbook Data (Furiten Three-Way)"
+      "headline": "38.80% vs 31.42% Houou (+2,278 vs +1,623 EV)",
+      "sub": "Furiten three-way wait vs Furiten Ryanmen (BadWait: 20.32%, Non-Furiten BadWait: +2,209 EV)"
     },
     "speaker_notes": "Furiten three-way wait with 7 live tsumo outs and Pinfu beats a 2-live non-furiten tanki."
   },
   "chart": {
-    "slide_title": "Empirical Proof: Closed Furiten Three-Way Wait vs Bad Wait",
+    "slide_title": "Empirical Proof: Closed Furiten three-way wait vs Bad Wait",
     "kpis": [
       {
         "room": "Tenhou Houou",
         "color": "#38BDF8",
-        "headline": "45.74% vs 28.42%",
-        "delta": "+17.32 pp vs 2-way",
+        "headline": "38.80% vs 31.42%",
+        "delta": "+7.38 pp (+655 EV)",
         "delta_good": true,
-        "sub": "2022-26 Furiten 3-Way (n=564, +3,305 EV) vs Non-Furiten Bad Wait (+2,176)"
+        "sub": "Furiten 3-Way (n=768, +2,278 EV) vs Furiten Ryanmen (n=732, +1,623 EV); BadWait: 20.32% (+911 EV)"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "39.11% vs 28.60%",
-        "delta": "+10.51 pp vs 2-way",
+        "headline": "38.91% vs 27.14%",
+        "delta": "+11.77 pp (+1,289 EV)",
         "delta_good": true,
-        "sub": "2022-26 Furiten 3-Way (n=606, +2,503 EV) vs Non-Furiten Bad Wait (+2,291)"
+        "sub": "Furiten 3-Way (n=861, +2,197 EV) vs Furiten Ryanmen (n=818, +908 EV); BadWait: 19.63% (+317 EV)"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "41.95% vs 29.43%",
-        "delta": "+12.52 pp vs 2-way",
+        "headline": "42.15% vs 30.84%",
+        "delta": "+11.31 pp (+1,174 nf EV)",
         "delta_good": true,
-        "sub": "2022-26 Furiten 3-Way (n=646, +2,774 EV) vs Non-Furiten Bad Wait (+2,299)"
+        "sub": "Furiten 3-Way (n=873, +2,856 nf EV) vs Furiten Ryanmen (n=801, +1,682 nf EV); BadWait: 18.82% (+703 nf EV)"
       }
     ],
     "svg": {
-      "title": "Riichi Win Rate: Closed Furiten Three-Way Wait vs Bad Waits (Textbook %)",
-      "x_max": 65,
-      "x_ticks": [
-        0,
-        15,
-        30,
-        45,
-        60
-      ],
+      "title": "Furiten Riichi Win Rate: three-way wait vs Ryanmen vs Bad Wait (%)",
+      "subtitle": "Closed 2022-2026 Discard-Furiten Riichi (2022-2026 Discard-Furiten Riichi Study; n=768-873 3-Way)",
       "unit": "%",
+      "x_max": 50,
+      "groups": [
+        {
+          "title": "Tenhou Houou (2022-26)",
+          "rows": [
+            {
+              "label": "Furiten three-way wait",
+              "value": 38.8,
+              "highlight": true,
+              "color": "#34D399",
+              "display": "38.80%"
+            },
+            {
+              "label": "Furiten Ryanmen",
+              "value": 31.42,
+              "color": "#F59E0B",
+              "display": "31.42%"
+            },
+            {
+              "label": "Furiten Bad Wait",
+              "value": 20.32,
+              "color": "#F43F5E",
+              "display": "20.32%"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (2022-26)",
+          "rows": [
+            {
+              "label": "Furiten three-way wait",
+              "value": 38.91,
+              "highlight": true,
+              "color": "#34D399",
+              "display": "38.91%"
+            },
+            {
+              "label": "Furiten Ryanmen",
+              "value": 27.14,
+              "color": "#F59E0B",
+              "display": "27.14%"
+            },
+            {
+              "label": "Furiten Bad Wait",
+              "value": 19.63,
+              "color": "#F43F5E",
+              "display": "19.63%"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (2022-26)",
+          "rows": [
+            {
+              "label": "Furiten three-way wait",
+              "value": 42.15,
+              "highlight": true,
+              "color": "#34D399",
+              "display": "42.15%"
+            },
+            {
+              "label": "Furiten Ryanmen",
+              "value": 30.84,
+              "color": "#F59E0B",
+              "display": "30.84%"
+            },
+            {
+              "label": "Furiten Bad Wait",
+              "value": 18.82,
+              "color": "#F43F5E",
+              "display": "18.82%"
+            }
+          ]
+        }
+      ],
       "legend": [
         {
-          "label": "Closed furiten three-way wait",
+          "label": "Furiten three-way wait",
           "color": "#34D399"
         },
         {
-          "label": "Normal bad wait / furiten ryanmen",
-          "color": "#F43F5E"
-        }
-      ],
-      "groups": [
-        {
-          "title": "Turn 8 Riichi (Textbook Data)",
-          "subtitle": "Closed Tsumo + Pinfu value",
-          "rows": [
-            {
-              "label": "Furiten 3-way",
-              "value": 46,
-              "display": "46%",
-              "color": "#34D399",
-              "highlight": true,
-              "bold": true,
-              "tag": "+3 pp",
-              "tag_color": "#34D399"
-            },
-            {
-              "label": "Normal bad wait",
-              "value": 43,
-              "display": "43%",
-              "color": "#F59E0B"
-            },
-            {
-              "label": "Furiten ryanmen",
-              "value": 34,
-              "display": "34%",
-              "color": "#F43F5E"
-            }
-          ]
+          "label": "Furiten Ryanmen",
+          "color": "#F59E0B"
         },
         {
-          "title": "Turn 5 vs Turn 11 (Textbook Data)",
-          "subtitle": "Early three-way vs late furiten ryanmen",
-          "rows": [
-            {
-              "label": "T5 furiten 3-way",
-              "value": 57,
-              "display": "57%",
-              "color": "#34D399",
-              "highlight": true,
-              "bold": true
-            },
-            {
-              "label": "T11 furiten ryanmen",
-              "value": 25,
-              "display": "25%",
-              "color": "#F43F5E"
-            }
-          ]
+          "label": "Furiten Bad Wait",
+          "color": "#F43F5E"
         }
       ]
     },
-    "controls": "Textbook turn-band win rates (T5/T8/T11) plus 2022-2026 uncontested closed discard-furiten Riichi win rates and EV across Houou, Throne, and Jade.",
+    "controls": "2022-2026 closed discard-furiten Riichi hands across Houou, Throne, and Jade (30,000 games/room; Jade reports non-final nf EV only; Throne 4th-place data omitted).",
     "table_rule": "Declare Riichi on a closed furiten three-way wait rather than dropping into a non-furiten kanchan or tanki.",
-    "caveat": "Only choose the non-furiten wait when you need a fast ron or fold in late South 4.",
-    "provenance": "Textbook Data (T5/T8/T11) & 2022-2026 Discard-Furiten Study (Houou, Throne, Jade)."
+    "caveat": "Non-furiten BadWait averages 43.99% win (+2,209 all-round EV Houou) vs Furiten 3-Way 38.80% (+2,278 all-round EV Houou; +2,856 nf EV Jade). Only prefer a non-furiten wait when a fast ron or late South 4 placement need outweighs tsumo value.",
+    "provenance": "2022-2026 Discard-Furiten Study (2022-2026 Discard-Furiten Riichi Study: Houou, Throne, Jade; 30,000 games per room)."
   },
   "cheatsheet": {
     "rule": "Do not drop a 7-live furiten three-way wait into a 2-out non-furiten bad wait.",
@@ -912,6 +934,7 @@
       ]
     },
     "legacy_id": "WWYD-417",
-    "legacy_file": "q417_furiten_3menchan_manzu_vs_tanki.json"
+    "legacy_file": "q417_furiten_3menchan_manzu_vs_tanki.json",
+    "log_url": "https://tenhou.net/0/?log=2022010720gm-00a9-0000-f770787b&tw=1&ts=7"
   }
 }

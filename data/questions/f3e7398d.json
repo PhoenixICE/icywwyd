@@ -5,7 +5,7 @@
     "section": "Wait Selection & Shape",
     "title": "4-Out Terminal/Honor Shanpon Beats 6-Out 3–6 Ryanmen",
     "category": "WAIT SELECTION · SHANPON",
-    "finding_ref": "Catalog Offense #2 (C4)",
+    "finding_ref": "discovery_full:C1|C4",
     "stat_family": "wait_rank_hierarchy",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,7 @@
     "date": "2025-06-22",
     "round_index": 0,
     "event_index": 56,
-    "log_url": "https://tenhou.net/0/?log=2025062209gm-00a9-0000-0122bf73"
+    "log_url": "https://tenhou.net/0/?log=2025062209gm-00a9-0000-0122bf73&tw=2&ts=0"
   },
   "board": {
     "header": {
@@ -412,7 +412,7 @@
       "target": "player",
       "tag": "4-LIVE 1m/N SHANPON VS 6-LIVE 3m–6m RYANMEN"
     },
-    "guided_hint": "Compare a 6-live central 3m–6m ryanmen against a 4-live 1m/North shanpon in Mid-Game (T7–11), including potential Sanankou upside.",
+    "guided_hint": "Compare wait rank, live outs, and opponent hand-locking risk when hand yaku and value stay equal.",
     "options": [
       {
         "id": "A",
@@ -454,8 +454,8 @@
   },
   "reveal": {
     "verdict_headline": "C: Cut 2m & Riichi on 1m / N Shanpon",
-    "verdict_sub": "T7–11 4-live Term/Honor shanpon wins 53.6% (+2,888 EV), beating 6-live 3–6/4–7 ryanmen (48.9% / +2,716).",
-    "trap_label": "A/B (Take 6-live 3m–6m): lower win rate (48.9% vs 53.6%), lower EV, and gives up Sanankou on Tsumo",
+    "verdict_sub": "T7-11 4-live Term/Honor shanpon beats 6-live 3-6/4-7 ryanmen across all 3 rooms: 53.2% (+3,016 EV) vs 48.5% (+2,827 EV) Houou (+4.7 pp), 54.5% vs 49.8% Throne (+4.7 pp), and 55.2% (nf +3,077 EV) vs 50.8% (nf +2,956 EV) Jade (+4.4 pp).",
+    "trap_label": "A/B (Take 6-live 3m-6m): lower win rate (48.5%-50.8% vs 53.2%-55.2%), lower EV, and gives up Sanankou on Tsumo",
     "spotlights": [
       {
         "pin": 1,
@@ -501,40 +501,41 @@
     ],
     "outcome_text": "8d Player cut 2m and declared Riichi on the 4-out 1m/N shanpon (avoiding Kamicha's locked 3m pair). Player soon won by Tsumo on Guest Wind North for a 12,000-pt Haneman (Riichi, Tsumo, Sanankou, Honitsu).",
     "stat_preview": {
-      "headline": "T7–11: 4-Live Term/Hon Shanpon 53.6% (+2,888) > 6-Live 3–6/4–7 Ryanmen 48.9%",
-      "sub": "Both-Honor Shanpon rises to 58.5% (+4,172) vs Both 3–7 Shanpon 42.3% (+1,974)"
+      "headline": "T7-11: 4-Live Term/Hon Shanpon beats 6-Live 3-6/4-7 (53.2% vs 48.5% Houou · 54.5% vs 49.8% Throne · 55.2% vs 50.8% Jade)",
+      "sub": "+189 EV Houou (+3,016 vs +2,827), +201 EV Throne, +121 nf EV Jade (2024-2026 [C1]/[C4])"
     }
   },
   "chart": {
     "slide_title": "Shanpon Hierarchy: 4-Live Honor & Term/Honor Shanpons Outperform 6-Live Central Ryanmen",
     "kpis": [
       {
-        "room": "T7–11 · BOTH HONOR (4 LIVE)",
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "53.2% vs 48.5%",
+        "delta": "+4.7 pp (+189 EV)",
+        "delta_good": true,
+        "sub": "T7-11: 4-live 1+ Term/Hon [52.8,53.6] (n=61,241, +3,016 EV) vs 6-live 3-6/4-7 [48.1,48.8] (n=98,266, +2,827 EV)"
+      },
+      {
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "54.5% vs 49.8%",
+        "delta": "+4.7 pp (+201 EV)",
+        "delta_good": true,
+        "sub": "T7-11: 4-live 1+ Term/Hon [54.0,55.0] (n=41,339, +3,144 EV) vs 6-live 3-6/4-7 [49.4,50.1] (n=64,254, +2,943 EV)"
+      },
+      {
+        "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "58.5% (+4,172)",
-        "delta": "+16.2 pp vs Both 3–7",
+        "headline": "55.2% vs 50.8%",
+        "delta": "+4.4 pp (+121 nf EV)",
         "delta_good": true,
-        "sub": "Even 3-live Both Honor (56.9%) beats 6-live 3–6/4–7"
-      },
-      {
-        "room": "T7–11 · 1+ TERM/HON (4 LIVE)",
-        "color": "#14B8A6",
-        "headline": "53.6% (+2,888)",
-        "delta": "+4.7 pp vs 6-Live 3–6/4–7",
-        "delta_good": true,
-        "sub": "Player's exact 1m/N shanpon wait"
-      },
-      {
-        "room": "T7–11 · BOTH 3–7 (4 LIVE)",
-        "color": "#F87171",
-        "headline": "42.3% (+1,974)",
-        "delta": "T12+ falls to 23.9%",
-        "delta_good": false,
-        "sub": "Middle shanpons get completely locked in hands"
+        "sub": "T7-11: 4-live 1+ Term/Hon [55.0,55.4] (n=260,119, nf +3,077 EV) vs 6-live 3-6/4-7 [50.6,51.0] (n=403,255, nf +2,956 EV)"
       }
     ],
     "svg": {
-      "title": "Mid-Game (Turns 7–11) Riichi Win Rate (%): 4-Live Shanpon Tiers vs. 6-Live Central Ryanmen",
+      "title": "Mid-Game (Turns 7-11) Win Rate: 4-Live Shanpon vs 6-Live Central Ryanmen (%)",
+      "subtitle": "Room-by-room 2024-2026 [C1]/[C4] (2,749,490 games; Houou/Throne All-Round EV vs Jade nf EV)",
       "x_max": 66,
       "x_ticks": [
         0,
@@ -546,80 +547,154 @@
       "unit": "%",
       "legend": [
         {
-          "label": "Honor / Term+Honor Shanpon (4 Live)",
+          "label": "1+ Term/Honor Shanpon (4 live · 1m/N here)",
           "color": "#34D399"
         },
         {
-          "label": "Central 3–6/4–7 Ryanmen (6 Live Benchmark)",
+          "label": "Both Honor / Both 2/8 Shanpon (4 live)",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "3-6/4-7 Ryanmen (6 live · 3m-6m here)",
           "color": "#F59E0B"
         },
         {
-          "label": "Middle 3–7 Shanpon (4 Live)",
-          "color": "#F87171"
+          "label": "Both 3-7 Shanpon (4 live)",
+          "color": "#F43F5E"
         }
       ],
       "groups": [
         {
-          "title": "Mid Game (Turns 7–11): 4-Live Shanpon vs. 6-Live 3–6/4–7 Ryanmen",
-          "subtitle": "Combined across Houou (339k), Throne (311k) & Jade (1.95M) · 20.27M Riichis",
+          "title": "Tenhou Houou (Turns 7-11)",
+          "subtitle": "4-live 1+ Term/Hon +3,016 EV vs 6-live 3-6/4-7 +2,827 EV",
           "rows": [
             {
               "label": "Both-Honor Shanpon (4 live)",
-              "value": 58.5,
-              "display": "58.5%",
+              "value": 58.7,
+              "display": "58.7%",
+              "color": "#14B8A6"
+            },
+            {
+              "label": "1+ Term/Hon Shanpon (4 live · 1m/N)",
+              "value": 53.2,
+              "display": "53.2%",
               "color": "#34D399",
+              "highlight": true,
               "bold": true,
-              "tag": "+4,172 EV",
+              "tag": "+4.7 pp vs 3-6/4-7",
               "tag_color": "#34D399"
             },
             {
-              "label": "1+ Term/Honor Shanpon (1m/N · 4 live)",
-              "value": 53.6,
-              "display": "53.6%",
-              "color": "#14B8A6",
-              "bold": true,
+              "label": "Both 2/8 Shanpon (4 live)",
+              "value": 50.1,
+              "display": "50.1%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "3-6/4-7 Ryanmen (3m-6m, 6 live)",
+              "value": 48.5,
+              "display": "48.5%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "Both 3-7 Shanpon (4 live)",
+              "value": 42.9,
+              "display": "42.9%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Throne (Turns 7-11)",
+          "subtitle": "4-live 1+ Term/Hon +3,144 EV vs 6-live 3-6/4-7 +2,943 EV",
+          "rows": [
+            {
+              "label": "Both-Honor Shanpon (4 live)",
+              "value": 59.4,
+              "display": "59.4%",
+              "color": "#14B8A6"
+            },
+            {
+              "label": "1+ Term/Hon Shanpon (4 live · 1m/N)",
+              "value": 54.5,
+              "display": "54.5%",
+              "color": "#34D399",
               "highlight": true,
-              "tag": "+2,888 EV (+4.7 pp)",
+              "bold": true,
+              "tag": "+4.7 pp vs 3-6/4-7",
               "tag_color": "#34D399"
             },
             {
               "label": "Both 2/8 Shanpon (4 live)",
               "value": 50.4,
               "display": "50.4%",
-              "color": "#38BDF8",
-              "tag": "+2,536 EV",
-              "tag_color": "#94A3B8"
+              "color": "#38BDF8"
             },
             {
-              "label": "3–6/4–7 Ryanmen (3m–6m · 6 live)",
-              "value": 48.9,
-              "display": "48.9%",
-              "color": "#F59E0B",
+              "label": "3-6/4-7 Ryanmen (3m-6m, 6 live)",
+              "value": 49.8,
+              "display": "49.8%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "Both 3-7 Shanpon (4 live)",
+              "value": 43.5,
+              "display": "43.5%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (Turns 7-11 · nf EV)",
+          "subtitle": "4-live 1+ Term/Hon nf +3,077 EV vs 6-live 3-6/4-7 nf +2,956 EV",
+          "rows": [
+            {
+              "label": "Both-Honor Shanpon (4 live)",
+              "value": 60.2,
+              "display": "60.2%",
+              "color": "#14B8A6"
+            },
+            {
+              "label": "1+ Term/Hon Shanpon (4 live · 1m/N)",
+              "value": 55.2,
+              "display": "55.2%",
+              "color": "#34D399",
+              "highlight": true,
               "bold": true,
-              "tag": "+2,716 EV",
-              "tag_color": "#F59E0B"
+              "tag": "+4.4 pp vs 3-6/4-7",
+              "tag_color": "#34D399"
             },
             {
-              "label": "Both 3–7 Shanpon (4 live)",
-              "value": 42.3,
-              "display": "42.3%",
-              "color": "#F87171",
-              "tag": "+1,974 EV",
-              "tag_color": "#F87171"
+              "label": "Both 2/8 Shanpon (4 live)",
+              "value": 52.1,
+              "display": "52.1%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "3-6/4-7 Ryanmen (3m-6m, 6 live)",
+              "value": 50.8,
+              "display": "50.8%",
+              "color": "#F59E0B"
+            },
+            {
+              "label": "Both 3-7 Shanpon (4 live)",
+              "value": 43.4,
+              "display": "43.4%",
+              "color": "#F43F5E"
             }
           ]
         }
       ],
-      "footnote": "At 4 live outs, Term/Honor and Both-Honor shanpons get discarded far more freely than central 3–6/4–7 ryanmen (and also avoid Pinfu/Tanyao locks)."
+      "footnote": "At 4 live outs, Term/Honor and Both-Honor shanpons get discarded far more freely than central 3-6/4-7 ryanmen."
     },
-    "controls": "2024–2026 combined Riichi shanpon & ryanmen study (2,604,187 games / 20,266,822 Riichis). Board has zero Pinfu, Yakuhai, or Tanyao difference between the two waits.",
+    "controls": "2024-2026 combined Riichi shanpon & ryanmen study (2,749,490 games / 20,801,377 Riichis across Houou 485k, Jade 1.95M, Throne 311k; Net EV = H+T all-round EV excluding Jade nf EV). Board has zero Pinfu, Yakuhai, or Tanyao difference between the two waits.",
     "table_rule": "Do not blindly prefer a 6-out central 3–6/4–7 ryanmen over a 4-out Honor or Terminal/Honor shanpon: check tile quality (and Sanankou/Yakuhai upside) first.",
-    "caveat": "Against a 7–8 live outer 1–4/6–9 ryanmen (or when ryanmen adds Pinfu + Tanyao = +2 han), the wide ryanmen still wins.",
-    "provenance": "Source: docs/discovery_full_2024_2026.txt (Part C [C1, C4]) · 2024–2026 (2.60M games)."
+    "caveat": "Against a 7-8 live outer 1-4/6-9 ryanmen (or when ryanmen adds Pinfu + Tanyao = +2 han), the wide ryanmen still wins. Note: Jade reports non-final nf EV (never pooled with Houou/Throne all-round EV).",
+    "provenance": "2024-2026 Full Room-by-Room Discovery [C1] & [C4]: Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
     "rule": "4-live Honor/Terminal shanpon beats 6-live central 3–6/4–7 ryanmen (53.6–58.5% vs 48.9%).",
-    "metric": "53.6% (+2,888) vs 48.9% (+2,716)"
+    "metric": "53.2% vs 48.5% Houou · 54.5% vs 49.8% Throne · 55.2% vs 50.8% Jade"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -790,6 +865,7 @@
       ]
     },
     "legacy_id": "WWYD-62",
-    "legacy_file": "q62_term_honor_shanpon_beats_ryanmen.json"
+    "legacy_file": "q62_term_honor_shanpon_beats_ryanmen.json",
+    "log_url": "https://tenhou.net/0/?log=2025062209gm-00a9-0000-0122bf73&tw=2&ts=0"
   }
 }

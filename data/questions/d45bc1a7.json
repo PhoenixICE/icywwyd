@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "3s Tenpai Push (5s-8s, 5 Live Outs)",
     "category": "PUSH / FOLD · PON DORA 3 TENPAI",
-    "finding_ref": "PF_H6 · Open Pon Dora 3+ Threat",
+    "finding_ref": "new_discovery:PF_H6|2PlusDora|0_GoodWait",
     "stat_family": "pf_open_pon_dora3_defense",
     "difficulty": "medium",
     "difficulty_score": 54,
@@ -18,7 +18,8 @@
     "date": "2022-07-17",
     "round_index": 2,
     "event_index": 59,
-    "log_url": "https://tenhou.net/0/?log=2022071722gm-00a9-0000-259b08e0"
+    "log_url": "https://tenhou.net/0/?log=2022071722gm-00a9-0000-259b08e0&tw=3&ts=2",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -422,7 +423,7 @@
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (2 Dora, 5 live outs on 5s-8s) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (2 Dora, 5 live outs on the tenpai wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -441,12 +442,21 @@
         "subtitle": "one-chance · safe vs toimen · gives up +EV tenpai",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Reach",
+        "tile": "3s",
+        "title": "Cut 3s & Declare First Riichi (5s-8s)",
+        "subtitle": "Actual replay line · turns 3,900 into 7,700-13,000+ (+2,063 nf EV in PF_H6)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Push 3s (5s-8s)",
-    "verdict_sub": "Option A (3s) keeps 5s-8s (5 live outs, 2 Dora), matching the positive EV push profile in the empirical data. Option B (6s) drops tenpai to 1-shanten via one-chance · safe vs toimen.",
+    "verdict_sub": "Option A (cut 3s) keeps 5-live 5s-8s (3,900 Chun+Aka) with fold flexibility vs Toimen 2-meld 3-Dora Pon East, while Option C (Riichi on 3s, played in the replay for a 13,000 Tsumo) yields +2,063 nf EV in PF_H6 by locking in Riichi/Tsumo/Ura upside. Option B (6s) breaks a 5-live good wait.",
     "trap_label": "Option B (6s): one-chance · safe vs toimen · gives up +EV tenpai",
     "spotlights": [
       {
@@ -636,7 +646,7 @@
       "footnote": "Good-wait tenpai gains +1,589 nf EV over folding while keeping 4th rate flat (20.04%-20.98% vs 19.75%); Riichi increases 4th rate to 27.44%."
     },
     "controls": "PF_H6 (2022-2026) good-wait tenpai vs 2+ meld open threat holding 2+ visible Dora (0 active Riichis).",
-    "table_rule": "Against a 2+ meld Pon Dora 3+ threat, a clean good-wait tenpai still pushes strongly (+420 vs -1,231 EV Houou), while 1-shanten folds.",
+    "table_rule": "Against a 2+ meld Pon Dora 3+ threat, good-wait tenpai pushes strongly (+450 Push / +2,063 Riichi nf EV vs -1,139 Fold nf EV in Houou 7d/8d; +467 / -1,206 all-round Houou_All), while 1-shanten folds.",
     "caveat": "Houou Fold Betaori 4th-place rate is 19.75% (8.90% DI, -1,139 nf EV) vs Safe 20.04% / Push 20.98% / Riichi 27.44%; Throne Fold 4th is 18.05%. Jade reports non-final round EV (-1,028 Fold) rather than 4th-place rate.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
@@ -837,6 +847,7 @@
       ]
     },
     "legacy_id": "WWYD-702",
-    "legacy_file": "q702_pf_pon_dora3_1meld_tenpai_push.json"
+    "legacy_file": "q702_pf_pon_dora3_1meld_tenpai_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022071722gm-00a9-0000-259b08e0&tw=3&ts=2"
   }
 }

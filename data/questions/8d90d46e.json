@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 7s Over Pushing 1m",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "Sacrifice · Narrow 1-Shanten Fold",
+    "finding_ref": "standard-theories:oneNarrow",
     "stat_family": "pf_1shanten_narrow_low_fold",
     "difficulty": "easy",
     "difficulty_score": 24,
@@ -18,7 +18,8 @@
     "date": "2022-01-01",
     "round_index": 0,
     "event_index": 46,
-    "log_url": "https://tenhou.net/0/?log=2022010101gm-00a9-0000-789998fc"
+    "log_url": "https://tenhou.net/0/?log=2022010101gm-00a9-0000-789998fc&tw=2&ts=0",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -392,12 +393,21 @@
         "subtitle": "musuji · safe vs kamicha · risks deal-in for weak return",
         "is_recommended": false,
         "is_trap": true
+      },
+      {
+        "id": "C",
+        "action": "Dahai",
+        "tile": "9s",
+        "title": "Push 9s (9 ukeire, suji)",
+        "subtitle": "9 ukeire (furiten on 9s in pond) · also pushes non-genbutsu vs Toimen",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Fold 7s (2-shanten)",
-    "verdict_sub": "Option A (7s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (1m) pushes musuji for 1-shanten.",
+    "verdict_sub": "Option A (7s) is genbutsu vs Riichi, protecting score EV instead of paying deal-in risk. Option B (1m) pushes musuji for 1-shanten. C (9s) retains the same 9 ukeire as B (1m) and matches the real player cut (9s tsumogiri), yet folding genbutsu A (7s) cleanly protects against East Dealer Toimen.",
     "trap_label": "Option B (1m): musuji · safe vs kamicha · risks deal-in for weak return",
     "spotlights": [
       {
@@ -488,7 +498,7 @@
       "groups": [
         {
           "title": "Tenhou / Houou (2022-2025)",
-          "subtitle": "Matched n = 28,915 vs 36,773 | deal-in diff +5.5 pp",
+          "subtitle": "Matched n = 28,915 vs 36,773 | deal-in diff +5.5 pp (board holds 9 ukeire vs 1-7 band)",
           "rows": [
             {
               "label": "Push Narrow (1-7 Ukeire)",
@@ -767,6 +777,7 @@
       ]
     },
     "legacy_id": "WWYD-755",
-    "legacy_file": "q755_pf_narrow_1sh_0dora_fold.json"
+    "legacy_file": "q755_pf_narrow_1sh_0dora_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022010101gm-00a9-0000-789998fc&tw=2&ts=0"
   }
 }

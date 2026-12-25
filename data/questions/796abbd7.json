@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "3-Out Honor (South) Beats 1-Known Suji 1/9 (1p)",
     "category": "DEFENSE · 3-OUT HONOR VS DOUBLE-KABE & SUJI",
-    "finding_ref": "replay-census.json (Defense Show Pairs) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "replay-census:defenseShow",
     "stat_family": "def_3out_honor_vs_suji_and_doublekabe",
     "difficulty": "hard",
     "difficulty_score": 77,
@@ -18,7 +18,7 @@
     "date": "2022-01-02",
     "round_index": 1,
     "event_index": 60,
-    "log_url": "https://tenhou.net/0/?log=2022010207gm-00a9-0000-c067b1ef"
+    "log_url": "https://tenhou.net/0/?log=2022010207gm-00a9-0000-c067b1ef&tw=3&ts=1"
   },
   "board": {
     "header": {
@@ -449,7 +449,7 @@
         "action": "Dahai",
         "tile": "2p",
         "title": "Discard 2p",
-        "subtitle": "suji 2/9, one-chance",
+        "subtitle": "suji 2/8, one-chance",
         "is_recommended": false,
         "is_trap": false
       },
@@ -466,8 +466,8 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard South",
-    "verdict_sub": "3-out honor South (0.38%–0.48%) beats 1-known suji 1/9 (1p, 1.73%–3.43%) by 4x–8x.",
-    "trap_label": "B (1p): higher-risk choice compared with A (South).",
+    "verdict_sub": "3-out honor South (A, 0.38%-0.48%) beats Option B (1p, 1-known suji 1/9 + one-chance at 1.73%-3.43%), Option C (2p, suji 2/8 + one-chance), and Option D (6s, central nakasuji).",
+    "trap_label": "B (1p, 1.73%-3.43%), C (2p, 2/8 suji), & D (6s, nakasuji): 4x-8x riskier than 3-out honor A (South, 0.38%-0.48%)",
     "spotlights": [
       {
         "pin": 1,
@@ -481,7 +481,7 @@
         "seat": "player",
         "player_tile": "S",
         "title": "A (South) Is the Lowest-Risk Cut",
-        "body": "A (South) is the recommended cut here, beating Option B (1p: suji 1/9, one-chance), Option C (2p: suji 2/9, one-chance), Option D (6s: nakasuji)."
+        "body": "A (South) is the recommended cut here, beating Option B (1p: suji 1/9, one-chance), Option C (2p: suji 2/8, one-chance), Option D (6s: nakasuji)."
       },
       {
         "pin": 3,
@@ -501,8 +501,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut South. Toimen won by Ron off Shimocha (Riichi / Ura-dora, 3,900).",
     "stat_preview": {
-      "headline": "Houou 3-Out Honor: 0.46% vs 3.16% (1k Suji) · 0.90% vs 0.21% (Double-Kabe)",
-      "sub": "n = 48,072 (1k suji 1/9) · n = 72,251 (2k suji 1/9) · n = 15,331 (double-kabe)"
+      "headline": "0.46% vs 3.16% (6.9× safer vs 1k Suji)",
+      "sub": "n = 48,072 · Double-Kabe simple: 0.21% vs 0.90%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -853,6 +854,7 @@
       ]
     },
     "legacy_id": "WWYD-356",
-    "legacy_file": "q356_3out_honor_vs_suji_and_doublekabe.json"
+    "legacy_file": "q356_3out_honor_vs_suji_and_doublekabe.json",
+    "log_url": "https://tenhou.net/0/?log=2022010207gm-00a9-0000-c067b1ef&tw=3&ts=1"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Wait Selection & Shape",
     "title": "Late Terminal vs. Middle Tanki Inversion",
     "category": "WAIT SELECTION · TANKI",
-    "finding_ref": "Catalog Offense #1 (C3)",
+    "finding_ref": "discovery_full:C3",
     "stat_family": "late_honor_tanki",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,7 @@
     "date": "2025-01-02",
     "round_index": 1,
     "event_index": 92,
-    "log_url": "https://tenhou.net/0/?log=2025010217gm-00a9-0000-fedabe16"
+    "log_url": "https://tenhou.net/0/?log=2025010217gm-00a9-0000-fedabe16&tw=0&ts=1"
   },
   "board": {
     "header": {
@@ -549,7 +549,7 @@
       "target": "shimocha",
       "tag": "T12 TANKI: 1-GIRE 9s (2 LIVE) VS SHONPAI 5s (3 LIVE)"
     },
-    "guided_hint": "Shimocha discarded 9s on Turn 4 (1-gire = 2 live), while 5s is still shonpai (3 live) on Turn 12. Which tile gets held inside opponent sequences vs. discarded against Riichi?",
+    "guided_hint": "Count pond visibility on the honor waits and weigh where shonpai honors sit late in the round.",
     "options": [
       {
         "id": "A",
@@ -573,8 +573,8 @@
   },
   "reveal": {
     "verdict_headline": "B: Cut 5s & Riichi on 2-Live Terminal 9s",
-    "verdict_sub": "Turn 12+ 2-live terminal 1/9 wins 32.8% (+1,744 EV) vs. 18.4% (+398 EV) for 3-live middle 5.",
-    "trap_label": "A (Wait on shonpai 3-live 5s): 4.4× worse avg EV, and Dealer holds 0s + 5s.",
+    "verdict_sub": "Turn 12+ 2-live terminal 1/9 beats 3-live middle 5 across all 3 rooms: 33.1% (+1,869 EV) vs 19.1% (+787 EV) in Houou (+14.0 pp), 35.8% (+2,318 EV) vs 18.6% (+655 EV) in Throne (+17.2 pp), and 34.5% (nf +2,073 EV) vs 19.8% (nf +816 EV) in Jade (+14.7 pp).",
+    "trap_label": "A (Wait on shonpai 3-live 5s): 2.37x-3.54x lower EV across rooms, and Dealer holds 0s + 5s",
     "spotlights": [
       {
         "pin": 1,
@@ -614,41 +614,42 @@
     ],
     "outcome_text": "Player cut shonpai 5s and declared Riichi on 1-gire terminal 9s. Shimocha (holding two 5s) opened up to push and discarded 9s into Player's 6,400-pt Ron (Riichi, Chiitoi, aka 0m).",
     "stat_preview": {
-      "headline": "T12+ Tanki: 2-Live Terminal 32.8% (+1,744) vs. 3-Live Middle 5 18.4% (+398)",
-      "sub": "+14.4 pp win rate & 4.38× Net EV · 2.60M games"
+      "headline": "T12+: 2-Live 1/9 vs 3-Live 5 · 33.1% vs 19.1% Houou · 35.8% vs 18.6% Throne · 34.5% vs 19.8% Jade",
+      "sub": "+1,082 EV Houou (+1,869 vs +787), +1,663 EV Throne, +1,257 nf EV Jade (2024-2026 [C3])"
     }
   },
   "chart": {
-    "slide_title": "Turn 12+ Suited Tanki: 2-Live Terminal 1/9 Delivers 4.4× the Net EV of 3-Live Middle 5",
+    "slide_title": "Turn 12+ Suited Tanki: 2-Live Terminal 1/9 Nearly Doubles Net EV vs 3-Live Middle 5",
     "kpis": [
       {
-        "room": "T12+ · 2-LIVE TERMINAL 1/9",
-        "color": "#34D399",
-        "headline": "32.8% (+1,744)",
-        "delta": "+14.4 pp vs 3-Live 5",
+        "room": "Tenhou Houou",
+        "color": "#38BDF8",
+        "headline": "33.1% vs 19.1%",
+        "delta": "+14.0 pp (+1,082 EV)",
         "delta_good": true,
-        "sub": "1-gire terminal beats shonpai terminal & middle 5"
+        "sub": "T12+: 2-live Term 1/9 [31.5,34.8] (n=3,166, +1,869 EV) vs 3-live Tile 5 [17.9,20.3] (n=4,408, +787 EV); 3-live 1/9: 27.7%"
       },
       {
-        "room": "T12+ · 3-LIVE TERMINAL 1/9",
-        "color": "#F59E0B",
-        "headline": "26.3% (+1,049)",
-        "delta": "Still −6.5 pp behind 2-live",
-        "delta_good": false,
-        "sub": "Visibility inversion applies to terminals too"
+        "room": "MahjongSoul Throne",
+        "color": "#A78BFA",
+        "headline": "35.8% vs 18.6%",
+        "delta": "+17.2 pp (+1,663 EV)",
+        "delta_good": true,
+        "sub": "T12+: 2-live Term 1/9 [33.9,37.8] (n=2,337, +2,318 EV) vs 3-live Tile 5 [17.4,19.9] (n=3,597, +655 EV); 3-live 1/9: 29.0%"
       },
       {
-        "room": "T12+ · 3-LIVE MIDDLE 5",
-        "color": "#F87171",
-        "headline": "18.4% (+398)",
-        "delta": "4.38× lower Net EV",
-        "delta_good": false,
-        "sub": "Locked in opponent melds & feared vs Riichi"
+        "room": "MahjongSoul Jade",
+        "color": "#34D399",
+        "headline": "34.5% vs 19.8%",
+        "delta": "+14.7 pp (+1,257 nf EV)",
+        "delta_good": true,
+        "sub": "T12+: 2-live Term 1/9 [33.7,35.2] (n=14,443, nf +2,073 EV) vs 3-live Tile 5 [19.3,20.4] (n=22,822, nf +816 EV); 3-live 1/9: 28.0%"
       }
     ],
     "svg": {
-      "title": "Late-Game (Turns 12+) Suited Tanki Win Rate (%) & Full Rank Ladder (2024–2026 · 20.27M Riichis)",
-      "x_max": 40,
+      "title": "Late-Game (Turns 12+) Suited Tanki Win Rate: 2-Live 1/9 vs 3-Live 5 (%)",
+      "subtitle": "Room-by-room 2024-2026 [C3] (2,749,490 games; Houou/Throne All-Round EV vs Jade nf EV)",
+      "x_max": 42,
       "x_ticks": [
         0,
         10,
@@ -659,102 +660,114 @@
       "unit": "%",
       "legend": [
         {
-          "label": "2-Live Terminal 1/9 (Best · 9s Here)",
+          "label": "Terminal 1/9 · 2 Live (9s here)",
           "color": "#34D399"
         },
         {
-          "label": "Turn 12+ Rank Ladder (2/8 → 3/7 → 4/6)",
-          "color": "#14B8A6"
+          "label": "Terminal 1/9 · 3 Live",
+          "color": "#38BDF8"
         },
         {
-          "label": "Middle 5 Tanki (Trap · 5s Here)",
-          "color": "#F87171"
+          "label": "Middle 5 · 3 Live (5s here)",
+          "color": "#F43F5E"
         }
       ],
       "groups": [
         {
-          "title": "Direct Turn 12+ Matchup: 1-Gire 9s (2 Live) vs. Shonpai 5s (3 Live)",
-          "subtitle": "Combined across Houou (339k), Throne (311k) & Jade (1.95M games)",
+          "title": "Tenhou Houou (Turns 12+)",
+          "subtitle": "+1,869 EV vs +787 EV (2.37x EV)",
           "rows": [
             {
-              "label": "Terminal 1/9 · 2 Live (1-gire 9s)",
-              "value": 32.8,
-              "display": "32.8%",
+              "label": "Terminal 1/9 · 2 Live (9s)",
+              "value": 33.1,
+              "display": "33.1%",
               "color": "#34D399",
-              "bold": true,
               "highlight": true,
-              "tag": "+1,744 EV (4.4×)",
+              "bold": true,
+              "tag": "+14.0 pp vs 5",
               "tag_color": "#34D399"
             },
             {
-              "label": "Middle 5 · 3 Live (shonpai 5s)",
-              "value": 18.4,
-              "display": "18.4%",
-              "color": "#F87171",
-              "bold": true,
-              "tag": "+398 EV",
-              "tag_color": "#F87171"
+              "label": "Terminal 1/9 · 3 Live",
+              "value": 27.7,
+              "display": "27.7%",
+              "color": "#38BDF8"
+            },
+            {
+              "label": "Middle 5 · 3 Live (5s)",
+              "value": 19.1,
+              "display": "19.1%",
+              "color": "#F43F5E"
             }
           ]
         },
         {
-          "title": "Full Turn 12+ Suited Tanki Rank Ladder (1/9 → 5 · 2 Live / 1-Gire)",
-          "subtitle": "Win rate & EV fall smoothly at every step toward 5 (shonpai 3-live: 26.3% → 23.9% → 22.1% → 18.8% → 18.4%)",
+          "title": "MahjongSoul Throne (Turns 12+)",
+          "subtitle": "+2,318 EV vs +655 EV (3.54x EV)",
           "rows": [
             {
-              "label": "Terminal 1/9 (2 live)",
-              "value": 32.8,
-              "display": "32.8%",
+              "label": "Terminal 1/9 · 2 Live (9s)",
+              "value": 35.8,
+              "display": "35.8%",
               "color": "#34D399",
+              "highlight": true,
               "bold": true,
-              "tag": "+1,744 EV",
+              "tag": "+17.2 pp vs 5",
               "tag_color": "#34D399"
             },
             {
-              "label": "Tile 2/8 (2 live)",
-              "value": 26,
-              "display": "26.0%",
-              "color": "#14B8A6",
-              "tag": "+1,032 EV",
-              "tag_color": "#14B8A6"
+              "label": "Terminal 1/9 · 3 Live",
+              "value": 29,
+              "display": "29.0%",
+              "color": "#38BDF8"
             },
             {
-              "label": "Tile 3/7 (2 live)",
-              "value": 21.3,
-              "display": "21.3%",
-              "color": "#38BDF8",
-              "tag": "+459 EV",
-              "tag_color": "#38BDF8"
+              "label": "Middle 5 · 3 Live (5s)",
+              "value": 18.6,
+              "display": "18.6%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (Turns 12+ · nf EV)",
+          "subtitle": "nf +2,073 EV vs nf +816 EV (2.54x nf EV)",
+          "rows": [
+            {
+              "label": "Terminal 1/9 · 2 Live (9s)",
+              "value": 34.5,
+              "display": "34.5%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+14.7 pp vs 5",
+              "tag_color": "#34D399"
             },
             {
-              "label": "Tile 4/6 (2 live)",
-              "value": 17.2,
-              "display": "17.2%",
-              "color": "#F59E0B",
-              "tag": "+215 EV",
-              "tag_color": "#F59E0B"
+              "label": "Terminal 1/9 · 3 Live",
+              "value": 28,
+              "display": "28.0%",
+              "color": "#38BDF8"
             },
             {
-              "label": "Middle 5 (2 live)",
-              "value": 16.2,
-              "display": "16.2%",
-              "color": "#F87171",
-              "tag": "+155 EV",
-              "tag_color": "#F87171"
+              "label": "Middle 5 · 3 Live (5s)",
+              "value": 19.8,
+              "display": "19.8%",
+              "color": "#F43F5E"
             }
           ]
         }
       ],
-      "footnote": "Turn 12+ rank ladder holds at every live count: even shonpai 3-live drops 1/9 (26.3%, +1,049) → 2/8 (23.9%, +830) → 3/7 (22.1%, +575) → 4/6 (18.8%, +393) → 5 (18.4%, +398)."
+      "footnote": "T12+ 2-live rank ladder holds in Houou: 1/9 33.1% > 2/8 27.0% > 3/7 23.1% > 4/6 18.4% > 5 16.7%."
     },
-    "controls": "2024–2026 Riichi tanki study (2,604,187 games / 20,266,822 Riichis across Houou, Throne & Jade), split by turn range, tile rank, and live outs. Equal hand yaku (non-Tanyao Chiitoi).",
+    "controls": "2024-2026 Riichi tanki study (2,749,490 games / 20,801,377 Riichis across Houou 485k, Jade 1.95M, Throne 311k; Net EV = H+T all-round EV excluding Jade nf EV), split by turn range, tile rank, and live outs. Equal hand yaku (non-Tanyao Chiitoi).",
     "table_rule": "On suited tanki waits from Turn 7+, always take an outer 1-gire terminal (1/9) over a shonpai middle 4/5/6, even with 1 fewer live out.",
-    "caveat": "Only pick a 4/5/6 tanki over a 1/9 terminal if it unlocks a decisive extra yaku (e.g., Tanyao) or it is a dora/aka 5 jump that shifts placement.",
-    "provenance": "Source: docs/discovery_full_2024_2026.txt (Part C [C3]) · 2024–2026 (2.60M games)."
+    "caveat": "Only pick a 4/5/6 tanki over a 1/9 terminal if it unlocks a decisive extra yaku (e.g. Tanyao) or it is a dora/aka 5 jump that shifts placement. Note: Jade reports non-final nf EV (never pooled with Houou/Throne all-round EV).",
+    "provenance": "2024-2026 Full Room-by-Room Discovery [C3]: Tenhou Houou, MahjongSoul Throne, and MahjongSoul Jade."
   },
   "cheatsheet": {
     "rule": "Turn 12+ suited tanki: 2-live terminal 1/9 beats 3-live middle 5 (4.4× EV).",
-    "metric": "32.8% (+1,744) vs 18.4% (+398)"
+    "metric": "33.1% (+1,869) vs 19.1% (+787) Houou · 35.8% vs 18.6% Throne T12+"
   },
   "author_notes": {
     "candidate_tiles": [
@@ -935,6 +948,7 @@
       ]
     },
     "legacy_id": "WWYD-55",
-    "legacy_file": "q55_late_terminal_vs_middle_tanki.json"
+    "legacy_file": "q55_late_terminal_vs_middle_tanki.json",
+    "log_url": "https://tenhou.net/0/?log=2025010217gm-00a9-0000-fedabe16&tw=0&ts=1"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Push 8m (22 Ukeire, 3 Dora 1-Shanten)",
     "category": "PUSH / FOLD · NO DEFENCE THEORY 1-SHANTEN",
-    "finding_ref": "Sacrifice · Zero Safe Tiles 1-Shanten",
+    "finding_ref": "replay-census:waitStudy",
     "stat_family": "pf_no_defense_1shanten_max_ukeire",
     "difficulty": "hard",
     "difficulty_score": 80,
@@ -18,7 +18,8 @@
     "date": "2022-08-09",
     "round_index": 0,
     "event_index": 72,
-    "log_url": "https://tenhou.net/0/?log=2022080911gm-00a9-0000-5e296701"
+    "log_url": "https://tenhou.net/0/?log=2022080911gm-00a9-0000-5e296701&tw=3&ts=0",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -462,35 +463,26 @@
         "id": "A",
         "action": "Dahai",
         "tile": "8m",
-        "title": "Push 8m (22 ukeire)",
-        "subtitle": "musuji · keeps 3-Dora 1-shanten",
+        "title": "Push outer 8m (22 ukeire, 3-Dora 1-shanten)",
+        "subtitle": "Outer 2/8 musuji · keeps full 22 ukeire (16+ band) & 3 Dora",
         "is_recommended": true,
         "is_trap": false
       },
       {
         "id": "B",
         "action": "Dahai",
-        "tile": "7m",
-        "title": "Push 7m (8 ukeire)",
-        "subtitle": "musuji · loses ukeire",
+        "tile": "6p",
+        "title": "Cut half-suji 6p (10 ukeire)",
+        "subtitle": "Half-suji via 9p · actual replay line (loses 12 ukeire down to 1-10 band)",
         "is_recommended": false,
         "is_trap": true
       },
       {
         "id": "C",
         "action": "Dahai",
-        "tile": "6p",
-        "title": "Push 6p (10 ukeire)",
-        "subtitle": "half-suji · weaker alternative",
-        "is_recommended": false,
-        "is_trap": false
-      },
-      {
-        "id": "D",
-        "action": "Dahai",
         "tile": "5m",
-        "title": "Push 5m (13 ukeire)",
-        "subtitle": "half-suji · weaker alternative",
+        "title": "Cut half-suji 5m (13 ukeire)",
+        "subtitle": "Half-suji via 2m · drops 9 ukeire down to 11-15 band",
         "is_recommended": false,
         "is_trap": false
       }
@@ -498,7 +490,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Push 8m (22 ukeire)",
-    "verdict_sub": "Option A (8m) keeps 22 ukeire (musuji) and protects winning speed for the 3-Dora hand. Option B (7m, musuji) changes ukeire to 8 (3 Dora); Option C (6p, half-suji) changes ukeire to 10 (3 Dora); Option D (5m, half-suji) changes ukeire to 13 (3 Dora).",
+    "verdict_sub": "Option A (8m) keeps 22 ukeire (16+ band, +10.42 pp win gain vs +3.90 pp for 1-10 band) with 3 Dora and outer 2/8 safety. Option B (6p, took in the replay) cuts 12 ukeire to 10 (half-suji via 9p); Option C (5m, half-suji via 2m) cuts 9 ukeire to 13.",
     "trap_label": "Option B (7m): musuji · loses ukeire",
     "spotlights": [
       {
@@ -518,19 +510,15 @@
       {
         "pin": 3,
         "seat": "player",
-        "player_tile": "7m",
+        "player_tile": "6p",
         "extra_targets": [
-          {
-            "seat": "player",
-            "player_tile": "6p"
-          },
           {
             "seat": "player",
             "player_tile": "5m"
           }
         ],
-        "title": "Why Option B (7m), Option C (6p), Option D (5m) Lose EV",
-        "body": "Option B (7m, musuji) changes ukeire to 8 (3 Dora); Option C (6p, half-suji) changes ukeire to 10 (3 Dora); Option D (5m, half-suji) changes ukeire to 13 (3 Dora)."
+        "title": "Why Option B (6p) and Option C (5m) Lose EV",
+        "body": "Option B (6p, 10 ukeire) and Option C (5m, 13 ukeire) sacrifice 9-12 winning draws for half-suji rather than staying in the 16+ ukeire 3-Dora push tier."
       }
     ],
     "hidden_hands": [
@@ -556,7 +544,7 @@
         "headline": "+10.42 pp vs +3.90 pp Wins",
         "delta": "16+ wins 13.34% (mid +7.29 pp)",
         "delta_good": true,
-        "sub": "2024 n=342,164 (high n=65,377)"
+        "sub": "2024 n=342,164 (high n=65,377) | +10.42 pp win vs +14.51 pp DI"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -564,7 +552,7 @@
         "headline": "+10.68 pp vs +4.27 pp Wins",
         "delta": "16+ wins 13.39% (mid +7.09 pp)",
         "delta_good": true,
-        "sub": "2024 n=530,639 (high n=100,534)"
+        "sub": "2024 n=530,639 (high n=100,534) | +10.68 pp win vs +13.58 pp DI"
       },
       {
         "room": "MahjongSoul / Jade",
@@ -572,7 +560,7 @@
         "headline": "+10.56 pp vs +3.87 pp Wins",
         "delta": "16+ wins 13.25% (mid +7.33 pp)",
         "delta_good": true,
-        "sub": "2024 n=1,722,370 (high n=320,272)"
+        "sub": "2024 n=1,722,370 (high n=320,272) | +10.56 pp win vs +14.27 pp DI"
       }
     ],
     "svg": {
@@ -608,7 +596,7 @@
             {
               "label": "16+ Ukeire (High)",
               "value": 10.42,
-              "display": "+10.42 pp",
+              "display": "+10.42 pp (+14.51 pp DI)",
               "color": "#14B8A6",
               "bold": true,
               "highlight": true,
@@ -618,7 +606,7 @@
             {
               "label": "11-15 Ukeire (Mid)",
               "value": 7.29,
-              "display": "+7.29 pp",
+              "display": "+7.29 pp (+11.08 pp DI)",
               "color": "#38BDF8",
               "tag": "Borderline (needs Dora)",
               "tag_color": "#38BDF8"
@@ -626,7 +614,7 @@
             {
               "label": "1-10 Ukeire (Low)",
               "value": 3.9,
-              "display": "+3.90 pp",
+              "display": "+3.90 pp (+7.77 pp DI)",
               "color": "#94A3B8",
               "tag": "Weak return",
               "tag_color": "#F87171"
@@ -640,7 +628,7 @@
             {
               "label": "16+ Ukeire (High)",
               "value": 10.68,
-              "display": "+10.68 pp",
+              "display": "+10.68 pp (+13.58 pp DI)",
               "color": "#818CF8",
               "bold": true,
               "highlight": true
@@ -648,7 +636,7 @@
             {
               "label": "1-10 Ukeire (Low)",
               "value": 4.27,
-              "display": "+4.27 pp",
+              "display": "+4.27 pp (+8.33 pp DI)",
               "color": "#94A3B8"
             }
           ]
@@ -660,7 +648,7 @@
             {
               "label": "16+ Ukeire (High)",
               "value": 10.56,
-              "display": "+10.56 pp",
+              "display": "+10.56 pp (+14.27 pp DI)",
               "color": "#F59E0B",
               "bold": true,
               "highlight": true
@@ -668,7 +656,7 @@
             {
               "label": "1-10 Ukeire (Low)",
               "value": 3.87,
-              "display": "+3.87 pp",
+              "display": "+3.87 pp (+8.88 pp DI)",
               "color": "#94A3B8"
             }
           ]
@@ -678,7 +666,7 @@
     },
     "controls": "sacrifice (2024) matches ukeire, draw, turn, Riichi turn, calls, dora, wait, tile risk, round, rank & score gaps on closed 1-shanten vs 1 paid Riichi.",
     "table_rule": "With zero safe tiles (0 genbutsu, 0 suji, 0 kabe/one-chance, 0 safe honors) at 1-shanten, cut the isolated tile keeping 16+ ukeire rather than breaking shape on raw musuji.",
-    "caveat": "16+ ukeire push EV turns negative in Row 3 (Turn 11+) or against Dealer Riichi with 0-1 Dora; always check turn and opponent seat.",
+    "caveat": "16+ ukeire push EV turns negative in Row 3 (Turn 11+) or against Dealer Riichi with 0-1 Dora; always check turn and opponent seat. Note: 2024 Sacrifice reports conditional benchmarks where genbutsu held (+10.42 pp wins vs +14.51 pp deal-ins in Houou); in 2026 holdout data, the 16+ ukeire extra win edge dropped to +0.95 pp [-1.66, +3.56].",
     "provenance": "Source: tools/BuildHtmlReport/replay-census.json (sacrifice) · 2024 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -871,6 +859,7 @@
       ]
     },
     "legacy_id": "WWYD-745",
-    "legacy_file": "q745_pf_no_def_1sh_dora_push.json"
+    "legacy_file": "q745_pf_no_def_1sh_dora_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022080911gm-00a9-0000-5e296701&tw=3&ts=0"
   }
 }

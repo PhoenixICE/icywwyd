@@ -8,12 +8,12 @@
     "date": "2026-11-05",
     "round_index": 4,
     "event_index": 36,
-    "log_url": "https://tenhou.net/0/?log=2026110520gm-00a9-0000-46db07c2"
+    "log_url": "https://tenhou.net/0/?log=2026110520gm-00a9-0000-46db07c2&tw=2&ts=4"
   },
   "meta": {
     "title": "Cut 3s Over 9p to Keep 123 Sanshoku Alive",
     "category": "UKEIRE SACRIFICE · SANSHOKU",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (Sanshoku)",
+    "finding_ref": "sideways_ukeire:by_group/sanshoku",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_ssk_123_pure",
     "difficulty": "medium",
@@ -326,14 +326,14 @@
   "question": {
     "brief": [
       "South 1, Turn 5 (51 live left). Holding 12367m, 1239p, 13366s (drawn 9p; Dora Chun).",
-      "At 1-shanten with 0 opponent Riichis, you are #4 (18,600 pts).",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #4 (18,600 pts).",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Compare raw 1-shanten ukeire against keeping a live 123 Sanshoku (+2 han) route.",
+    "guided_hint": "Count how many draws preserve Sanshoku (+2 han) versus raw ukeire at 1-shanten.",
     "options": [
       {
         "id": "A",
@@ -380,109 +380,115 @@
     "outcome_text": "In the real game, Player discarded 3s. Round ended in exhaustive draw (S0:+1000, S1:+1000, S2:+1000, S3:-3000).",
     "speaker_notes": "Option B (cut 9p) reaches 16 live ukeire, giving 4 more live draws, but leaves only 4 Sanshoku draws. Option A (cut 3s) stays 1-shanten with 12 live ukeire so 12 of 12 live draws keep 123 Sanshoku (+2 han) alive. Sanshoku is not guaranteed on every draw, yet the +2 han upside outweighs 4 weaker draws.",
     "stat_preview": {
-      "headline": "+1,161 vs +801 pts Houou",
-      "sub": "Sanshoku Upgrade avg round net EV (avg win 7,979 pts)"
+      "headline": "Houou +655 vs +348 pts",
+      "sub": "Sanshoku Upgrade net EV (Houou +655 [401, 909] vs +348; Throne +492; Jade +493 non-final EV)"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: Sanshoku Upgrade Net Round Value (Houou & Throne)",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "+1,161 vs +801 pts",
-        "delta": "+360 pts",
+        "headline": "+655 vs +348 pts",
+        "delta": "+307 pts",
         "delta_good": true,
-        "sub": "8d-10d: n = 152 | avg win 7,979 vs 6,194 pts"
+        "sub": "n=1,461 | win 27.72% vs 24.45% | avg 7,277"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "+1,107 vs +718 pts",
-        "delta": "+389 pts",
+        "headline": "+492 vs +368 pts",
+        "delta": "+124 pts",
         "delta_good": true,
-        "sub": "Throne: n = 113 | win rate 23.01% vs 26.80%"
+        "sub": "n=1,463 | win 25.29% vs 24.58%"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "26.75% win (12.10% DI)",
-        "delta": "-0.61 pp",
-        "delta_good": false,
-        "sub": "Jade: n = 157 (vs 27.36% win / 13.97% DI)"
+        "headline": "+493 vs +320 nf EV",
+        "delta": "+173 nf EV",
+        "delta_good": true,
+        "sub": "n=1,698 | win 26.21% vs 24.55% (non-final)"
       }
     ],
     "svg": {
-      "title": "Average Round Net EV: Sanshoku Upgrade vs Max-Ukeire Baseline (pts)",
-      "x_max": 1400,
-      "x_ticks": [
-        0,
-        467,
-        933,
-        1400
-      ],
+      "title": "Average Round Net EV: Sanshoku Upgrade vs Max-Ukeire Matched Control (pts)",
       "unit": "pts",
-      "legend": [
-        {
-          "label": "Sanshoku Upgrade",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "x_max": 900,
       "groups": [
         {
           "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 152 vs 50,639 | avg win 7,979 pts",
+          "subtitle": "n = 1,461 vs 138,869 | CI [362, 879]",
           "rows": [
             {
               "label": "Sanshoku Upgrade",
-              "value": 1161,
-              "display": "+1,161 pts",
+              "value": 655,
+              "display": "+655 pts",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+360 pts",
+              "tag": "+307 pts",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 801,
-              "display": "+801 pts",
+              "label": "Max-ukeire matched",
+              "value": 348,
+              "display": "+348 pts",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 113 vs 35,224 | win rate 23.01%",
+          "subtitle": "n = 1,463 vs 118,798 | CI [201, 677]",
           "rows": [
             {
               "label": "Sanshoku Upgrade",
-              "value": 1107,
-              "display": "+1,107 pts",
+              "value": 492,
+              "display": "+492 pts",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+389 pts",
+              "tag": "+124 pts",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 718,
-              "display": "+718 pts",
+              "label": "Max-ukeire matched",
+              "value": 368,
+              "display": "+368 pts",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade (nf EV)",
+          "subtitle": "n = 1,698 vs 115,063 | CI [251, 736]",
+          "rows": [
+            {
+              "label": "Sanshoku Upgrade",
+              "value": 493,
+              "display": "+493 nf EV",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "+173 nf",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Max-ukeire matched",
+              "value": 320,
+              "display": "+320 nf EV",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; sideways 1-shanten cuts losing >= 4 live outs vs max-ukeire baseline.",
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
     "table_rule": "Sacrifice 4 to 10 live outs at 1-shanten when keeping a live Sanshoku route lifts the hand by +2 han.",
-    "caveat": "Houou 8d-10d Sanshoku upgrade hands won at 25.00% with 7,979 avg win pts (17.11% deal-in); avoid the sacrifice when fewer than 8 live outs remain.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "caveat": "Houou 8d-10d Sanshoku upgrades win 27.72% [25.49, 30.07] with 7,277 avg win and lower deal-in (11.77% vs 12.81%); avoid sacrificing if fewer than 8 live outs remain. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only).",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
     "rule": "Sacrifice 4 live outs at 1-shanten when keeping 123 Sanshoku adds +2 han upside.",
@@ -657,6 +663,7 @@
         "D(S3:7p)",
         "T(S0:6s)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026110520gm-00a9-0000-46db07c2&tw=2&ts=4"
   }
 }

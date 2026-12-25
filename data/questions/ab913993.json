@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Half-Suji + One-Chance (6s) Over Plain Half-Suji",
     "category": "DEFENSE · COMBINED HALF-SUJI",
-    "finding_ref": "standard-theories.json (Half-Suji + Kabe & One-Chance) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:halfKabe|halfOne",
     "stat_family": "def_half_suji_combo_defense",
     "difficulty": "medium",
     "difficulty_score": 46,
@@ -18,7 +18,7 @@
     "date": "2022-01-06",
     "round_index": 5,
     "event_index": 80,
-    "log_url": "https://tenhou.net/0/?log=2022010613gm-00a9-0000-a62adb00"
+    "log_url": "https://tenhou.net/0/?log=2022010613gm-00a9-0000-a62adb00&tw=2&ts=5"
   },
   "board": {
     "header": {
@@ -518,8 +518,8 @@
   },
   "reveal": {
     "verdict_headline": "B: Discard 6s",
-    "verdict_sub": "Half-suji 6s adds one-chance on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji).",
-    "trap_label": "A (0p): higher-risk choice compared with B (6s).",
+    "verdict_sub": "Half-suji 6s (B) adds 3-out 7s/8s double one-chance on its open side (4.91% vs 8.46% plain half-suji Houou), beating Option A (0p, plain half-suji without kabe/one-chance while cutting aka dora) and Option C (2m, raw musuji with 3 live copies).",
+    "trap_label": "A (0p, plain half-suji + cuts aka 5p) & C (2m, raw musuji): lose to half-suji + double one-chance B (6s, 4.91%)",
     "spotlights": [
       {
         "pin": 1,
@@ -553,8 +553,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 6s. Shimocha won by Tsumo (Riichi / Tsumo / Iipeikou / Dora, 12,000 Mangan).",
     "stat_preview": {
-      "headline": "Houou Combined Half-Suji: 2.18% (+Kabe) / 4.91% (+1C) vs. 8.89%",
-      "sub": "−6.71 pp (half + kabe, n = 6,390) · −3.54 pp (half + one-chance, n = 43,449)"
+      "headline": "2.18% vs 8.89% (−6.71 pp (+Kabe))",
+      "sub": "n = 6,390 (+kabe) · +one-chance: 4.91% vs 8.46%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -900,6 +901,7 @@
       ]
     },
     "legacy_id": "WWYD-322",
-    "legacy_file": "q322_half_suji_combo_defense.json"
+    "legacy_file": "q322_half_suji_combo_defense.json",
+    "log_url": "https://tenhou.net/0/?log=2022010613gm-00a9-0000-a62adb00&tw=2&ts=5"
   }
 }

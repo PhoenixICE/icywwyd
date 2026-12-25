@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "South 3 1st (+600 Lead): 2,000 Pinfu Dama Protects 1st Into South 4",
     "category": "RIICHI VS DAMA · STICK DROPS 1ST TO 2ND",
-    "finding_ref": "Standard Theories (South 1-3 1st 600-900 Lead)",
+    "finding_ref": "standard-theories:stick1S13",
     "stat_family": "rd_stick_drops_1st_to_2nd",
     "difficulty": "medium",
     "difficulty_score": 44,
@@ -19,7 +19,8 @@
     "date": "2022-01-09",
     "round_index": 8,
     "event_index": 70,
-    "log_url": "https://tenhou.net/0/?log=2022010912gm-00a9-0000-5eabbcbe"
+    "log_url": "https://tenhou.net/0/?log=2022010912gm-00a9-0000-5eabbcbe&tw=3&ts=8",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -498,14 +499,14 @@
   },
   "reveal": {
     "verdict_headline": "A: Cut 6m & Stay Dama",
-    "verdict_sub": "With a +600 lead over 2nd Shimocha and 2,000 Pinfu Aka 5p silent on 3p/6p, Option B (Riichi) drops you to 31,700 (2nd) and loses fold exits vs two open hands and Dealer.",
+    "verdict_sub": "With a +600 lead over 2nd Shimocha and 2,000 Pinfu Aka 5p silent on 3p/6p, Option B (Riichi) drops Player to 31,700 (2nd) and loses fold exits vs two open hands and Dealer.",
     "trap_label": "B (Declare Riichi): drops 1st to 2nd immediately for a 1-han boost when 2,000 Dama keeps 1st cleanly",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "title": "Shimocha (32,100) Immediately Leads on a Stick",
-        "body": "Paying 1,000 drops 32,700 to 31,700, leaving 2nd-place Shimocha (32,100) ahead of you going into South 4 even on a draw or side-seat win."
+        "body": "Paying 1,000 drops 32,700 to 31,700, leaving 2nd-place Shimocha (32,100) ahead of Player going into South 4 even on a draw or side-seat win."
       },
       {
         "pin": 2,
@@ -528,130 +529,112 @@
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "48.7% vs 47.6%",
-        "delta": "South 4 1st Riichi rate drops to 4.4%",
+        "headline": "4.42% S4 vs 48.65% S1-3",
+        "delta": "+0.11 pp [-1.55, 1.77] (NS in S4; S4 95.6% Dama)",
         "delta_good": true,
-        "sub": "n=5,717 vs 5,466 (matched 5,612 vs 5,403)"
+        "sub": "2022-2025 stick1S4 n=1,157 vs 1,125 | S4 1st stays Dama"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "45.5% vs 44.7%",
-        "delta": "South 4 1st Riichi rate drops to 4.2%",
+        "headline": "4.20% S4 vs 45.48% S1-3",
+        "delta": "+1.03 pp [-0.42, 2.47] (NS in S4; S4 95.8% Dama)",
         "delta_good": true,
-        "sub": "n=6,076 vs 5,958 (matched 6,017 vs 5,919)"
+        "sub": "2022-2025 stick1S4 n=1,253 vs 1,310 | S4 1st stays Dama"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "45.4% vs 45.3%",
-        "delta": "South 4 1st Riichi rate drops to 6.5%",
+        "headline": "6.55% S4 vs 45.43% S1-3",
+        "delta": "-0.14 pp [-1.06, 0.78] (NS in S4; S4 93.5% Dama)",
         "delta_good": true,
-        "sub": "n=26,084 vs 25,391 (matched 26,035 vs 25,361)"
+        "sub": "2022-2025 stick1S4 n=5,561 vs 5,433 | S4 1st stays Dama"
       }
     ],
     "svg": {
-      "title": "Riichi Rate (%) From 1st Place in South: <=1,000 Lead vs South 4 Endgame",
-      "x_max": 60,
+      "title": "Closed Yaku-Tenpai Riichi Rate (%): South 4 vs South 1-3 (+600..900 Lead)",
+      "x_max": 55,
       "x_ticks": [
         0,
-        10,
-        20,
+        15,
         30,
-        40,
-        50,
-        60
+        45
       ],
-      "unit": "%",
+      "unit": "% Riichi rate",
       "legend": [
         {
-          "label": "South 1-3 (600-900 lead)",
-          "color": "#F87171"
+          "label": "South 4 (+600..900 lead)",
+          "color": "#14B8A6"
         },
         {
-          "label": "South 1-3 (1,100-1,400 lead)",
-          "color": "#14B8A6"
+          "label": "South 1-3 (+600..900 lead)",
+          "color": "#64748B"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n=5,717 vs 5,466)",
-          "subtitle": "Matched 5,612 vs 5,403 hands",
+          "title": "Tenhou / Houou",
           "rows": [
             {
-              "label": "600-900 Lead (Stick Drops to 2nd)",
+              "label": "South 4 (+600..900 lead)",
+              "value": 4.42,
+              "display": "4.42% (Dama 95.6%)",
+              "highlight": true,
+              "color": "#14B8A6"
+            },
+            {
+              "label": "South 1-3 (+600..900 lead)",
               "value": 48.65,
-              "display": "48.7%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "1,100-1,400 Lead (Keeps 1st)",
-              "value": 47.63,
-              "display": "47.6%",
-              "color": "#14B8A6",
-              "bold": true,
-              "highlight": true,
-              "tag": "-1.0 pp",
-              "tag_color": "#34D399"
+              "display": "48.65% (NS vs 1.1k)",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne (n=6,076 vs 5,958)",
-          "subtitle": "Matched 6,017 vs 5,919 hands",
+          "title": "MahjongSoul / Throne",
           "rows": [
             {
-              "label": "600-900 Lead (Stick Drops to 2nd)",
+              "label": "South 4 (+600..900 lead)",
+              "value": 4.2,
+              "display": "4.20% (Dama 95.8%)",
+              "highlight": true,
+              "color": "#818CF8"
+            },
+            {
+              "label": "South 1-3 (+600..900 lead)",
               "value": 45.48,
-              "display": "45.5%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
-            },
-            {
-              "label": "1,100-1,400 Lead (Keeps 1st)",
-              "value": 44.66,
-              "display": "44.7%",
-              "color": "#818CF8",
-              "bold": true,
-              "highlight": true,
-              "tag": "-0.8 pp",
-              "tag_color": "#34D399"
+              "display": "45.48% (NS vs 1.1k)",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade (n=26,084 vs 25,391)",
-          "subtitle": "Matched 26,035 vs 25,361 hands",
+          "title": "MahjongSoul / Jade",
           "rows": [
             {
-              "label": "600-900 Lead (Stick Drops to 2nd)",
-              "value": 45.43,
-              "display": "45.4%",
-              "color": "#F87171",
-              "bold": false,
-              "highlight": false
+              "label": "South 4 (+600..900 lead)",
+              "value": 6.55,
+              "display": "6.55% (Dama 93.5%)",
+              "highlight": true,
+              "color": "#F59E0B"
             },
             {
-              "label": "1,100-1,400 Lead (Keeps 1st)",
-              "value": 45.32,
-              "display": "45.3%",
-              "color": "#F59E0B",
-              "bold": true,
-              "highlight": true,
-              "tag": "-0.1 pp",
-              "tag_color": "#34D399"
+              "label": "South 1-3 (+600..900 lead)",
+              "value": 45.43,
+              "display": "45.43% (NS vs 1.1k)",
+              "highlight": false,
+              "color": "#94A3B8"
             }
           ]
         }
       ],
-      "footnote": "In South 4 when 1st leads 2nd by <=1,000, only 4.4% declare Riichi in Houou because a Dama win locks 1st while a stick drops you to 2nd."
+      "footnote": "In South 1-3, +600..900 leads still Riichi 48.7% (+1.02 pp NS vs 1,100-1,400), whereas South 4 drops to 4.42%; at Turn 9 here, +600 over 2nd Shimocha makes Dama safer."
     },
     "controls": "standard-theories.json (2022-2025): 1st place vs 2nd by 600-900 vs 1,100-1,400 in South 1-3 and South 4.",
-    "table_rule": "In South 3/4 when leading 1st by <= 1,000 pts with a yaku Dama, stay Dama: paying a 1,000-pt stick immediately drops you behind 2nd and risks a cheap overtake.",
-    "caveat": "If you have no yaku in Dama and 2nd is Dealer or pushing hard in South 4, Riichi may still be needed to end the round.",
+    "table_rule": "Never pay a Riichi stick when it drops a narrow 1st-place cushion behind 2nd in late South 3 or South 4 (South 4 Riichi rate drops to 4.42% Houou, though S1-3 early turns stay 48.65%).",
+    "caveat": "Standard Theories South 1-3 shows no consistent Riichi gap (+1.02 pp [-0.52, +2.57]) because trailing threats still matter early, whereas South 4 1st stays Dama 95.6%.",
     "provenance": "Source: standard-theories.json · 2022-2025 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -713,6 +696,7 @@
       ]
     },
     "legacy_id": "WWYD-824",
-    "legacy_file": "q824_rd_stick_drops_1st_s3_600lead.json"
+    "legacy_file": "q824_rd_stick_drops_1st_s3_600lead.json",
+    "log_url": "https://tenhou.net/0/?log=2022010912gm-00a9-0000-5eabbcbe&tw=3&ts=8"
   }
 }

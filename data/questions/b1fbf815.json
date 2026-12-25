@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Early Row-1 Matagi Is Safe, Not a Trap (7m Over 7p)",
     "category": "EARLY ROW-1 MATAGI",
-    "finding_ref": "standard-theories.json · Row-1 early matagi",
+    "finding_ref": "standard-theories:matagiEarly",
     "stat_family": "dr_matagi_tsumogiri_vs_early",
     "difficulty": "medium",
     "difficulty_score": 47,
@@ -18,7 +18,7 @@
     "date": "2022-01-08",
     "round_index": 0,
     "event_index": 60,
-    "log_url": "https://tenhou.net/0/?log=2022010820gm-00a9-0000-58565286"
+    "log_url": "https://tenhou.net/0/?log=2022010820gm-00a9-0000-58565286&tw=1&ts=0"
   },
   "board": {
     "header": {
@@ -414,7 +414,7 @@
       "target": "shimocha",
       "tag": "ROW-1 6m TEDASHI MATAGI"
     },
-    "guided_hint": "Matagi is a late-hand tell. Ask what cutting central 6m in Turns 1-5 says about holding 6m connectors.",
+    "guided_hint": "Matagi is a late-hand tell. Ask what cutting a central simple in Turns 1-5 says about sequence waits straddling that rank.",
     "options": [
       {
         "id": "A",
@@ -466,8 +466,9 @@
     ],
     "outcome_text": "In the real game, Player discarded 7m. Shimocha won by Ron off Player on 1m for 2,600 pts (Riichi, Dora).",
     "stat_preview": {
-      "headline": "Early Turns 1-5 Matagi 5.91% vs Baseline 9.97% (Houou)",
-      "sub": "-4.05 pp safer in Houou (n = 56,563 matched pairs)"
+      "headline": "5.91% vs 9.97% (-4.06 pp safer)",
+      "sub": "n = 56,563 matched pairs",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -595,7 +596,7 @@
     },
     "controls": "2022-2025 Houou, Throne, and Jade matched comparison.",
     "table_rule": "Do not fear matagi around a Turns 1-5 tedashi: it cuts deal-in risk from 10.0% to 5.9%.",
-    "caveat": "Even on the Riichi tile itself, a tsumogiri *4/*5 does not carry matagi risk (6.44% Houou / 5.04% vs 7.39% Jade).",
+    "caveat": "Even on the Riichi tile itself, a tsumogiri *4/*5 does not carry matagi risk (6.44% Houou / 5.04% vs 7.39% Jade). 2026 & CI caveat: Row-1 early matagi replicates in 2026 (-3.76 pp Houou), whereas total-ron matagi outside Row 1 flipped (-2.08 to -4.00 pp).",
     "provenance": "Source: standard-theories.json · 2022-2025 · Houou / Throne / Jade."
   },
   "cheatsheet": {
@@ -812,6 +813,7 @@
         "T(S3:9s)"
       ]
     },
-    "replaced_id": "ff71f0a6"
+    "replaced_id": "ff71f0a6",
+    "log_url": "https://tenhou.net/0/?log=2022010820gm-00a9-0000-58565286&tw=1&ts=0"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Defense & Threat Reading",
     "title": "Half-Suji + One-Chance (6m) Over Plain Half-Suji",
     "category": "DEFENSE · COMBINED HALF-SUJI",
-    "finding_ref": "standard-theories.json (Half-Suji + Kabe & One-Chance) · 2022–2025 · Rooms reported strictly separately.",
+    "finding_ref": "standard-theories:halfKabe|halfOne",
     "stat_family": "def_half_suji_combo_defense",
     "difficulty": "medium",
     "difficulty_score": 55,
@@ -18,7 +18,7 @@
     "date": "2022-01-07",
     "round_index": 4,
     "event_index": 88,
-    "log_url": "https://tenhou.net/0/?log=2022010700gm-00a9-0000-252cdd84"
+    "log_url": "https://tenhou.net/0/?log=2022010700gm-00a9-0000-252cdd84&tw=0&ts=4"
   },
   "board": {
     "header": {
@@ -552,15 +552,21 @@
   },
   "reveal": {
     "verdict_headline": "A: Discard 6m",
-    "verdict_sub": "Half-suji 6m adds one-chance on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji).",
-    "trap_label": "B (6p): higher-risk choice compared with A (6m).",
+    "verdict_sub": "Half-suji 6m (A, via 9m genbutsu + 3-out 7m/8m double one-chance) cuts risk toward 4.91% vs 8.46%-8.89% for Option B (6p, plain half-suji via 9p without connector protection) and Option C (1p, 3-live musuji).",
+    "trap_label": "B (6p, plain half-suji via 9p at 8.46%-8.89%) & C (1p, 3-live musuji): lose to half-suji + double 1C A (6m, 4.91%)",
     "spotlights": [
       {
         "pin": 1,
         "seat": "kamicha",
         "pond_index": 4,
-        "title": "Kamicha's Riichi Board & Pond Clues",
-        "body": "Half-suji 6m adds one-chance on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji)."
+        "title": "Kamicha's *3s Riichi & Half-Suji 6m (Via 9m)",
+        "body": "Half-suji 6m adds one-chance on the open side (2.18% with kabe, 4.91% with one-chance vs 8.46%–8.89% plain half-suji).",
+        "extra_targets": [
+          {
+            "seat": "kamicha",
+            "pond_index": 1
+          }
+        ]
       },
       {
         "pin": 2,
@@ -587,8 +593,9 @@
     ],
     "outcome_text": "In the actual replay, Player cut 6m. Kamicha won by Tsumo (Riichi / Tsumo / Dora / Aka dora / Ura-dora, 18,000 Haneman).",
     "stat_preview": {
-      "headline": "Houou Combined Half-Suji: 2.18% (+Kabe) / 4.91% (+1C) vs. 8.89%",
-      "sub": "−6.71 pp (half + kabe, n = 6,390) · −3.54 pp (half + one-chance, n = 43,449)"
+      "headline": "2.18% vs 8.89% (−6.71 pp (+Kabe))",
+      "sub": "n = 6,390 (+kabe) · +one-chance: 4.91% vs 8.46%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -939,6 +946,7 @@
       ]
     },
     "legacy_id": "WWYD-324",
-    "legacy_file": "q324_half_suji_combo_defense.json"
+    "legacy_file": "q324_half_suji_combo_defense.json",
+    "log_url": "https://tenhou.net/0/?log=2022010700gm-00a9-0000-252cdd84&tw=0&ts=4"
   }
 }

@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "8m Tenpai Push (1m-E, 4 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H1 · Closed 3+ Han Bad-Wait Tenpai",
+    "finding_ref": "new_discovery:PF_H1",
     "stat_family": "pf_closed_bad_wait_high_tenpai",
     "difficulty": "medium",
     "difficulty_score": 50,
@@ -18,7 +18,8 @@
     "date": "2022-01-03",
     "round_index": 0,
     "event_index": 86,
-    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-12e27826"
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-12e27826&tw=2&ts=0",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -504,7 +505,7 @@
       "target": "toimen",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (4 Dora, 4 live outs on 1m-E) and live outs against threat pressure and each candidate cut's safety.",
+    "guided_hint": "Compare tenpai value (4 Dora, 4 live outs on the shanpon wait) and live outs against threat pressure and each candidate cut's safety.",
     "options": [
       {
         "id": "A",
@@ -532,12 +533,21 @@
         "subtitle": "genbutsu vs Riichi · drops tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "8m",
+        "title": "Stay Dama cutting 8m (1m-E shanpon)",
+        "subtitle": "East Round Wind + 2 Dora + Aka = 4+ han (8,000 Dama, +938 vs +533 EV in PF_H7)",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 8m (1m-E)",
-    "verdict_sub": "Option A (8m) keeps 1m-E (4 live outs, 4 Dora), matching the positive EV push profile in the empirical data. Option B (9m) drops tenpai to 1-shanten via genbutsu vs Riichi; Option C (6s) drops tenpai to 1-shanten via genbutsu vs Riichi.",
+    "verdict_sub": "Option A (Riichi on 8m, actual replay play) pushes on 8m for a 4-Dora bad wait (+1,550 EV in PF_H1 vs -1,082 Fold), though PF_H7 shows Stay Dama cutting 8m (Option D, keeping 8,000 East+Dora 3 Mangan and fold exits) scores +938 EV vs +533 Chase Riichi. Options B (9m) and C (6s) fold away a Mangan tenpai.",
     "trap_label": "Option B (9m): genbutsu vs Riichi · gives up +EV tenpai",
     "spotlights": [
       {
@@ -562,6 +572,10 @@
           {
             "seat": "player",
             "player_tile": "6s"
+          },
+          {
+            "seat": "player",
+            "player_tile": "8m"
           }
         ],
         "title": "Why Option B (9m), Option C (6s) Lose EV",
@@ -715,7 +729,7 @@
     },
     "controls": "PF_H1 (2022-2026) High-value (3+ han / Mangan+) bad-wait tenpai in T9-12 vs 1 Riichi.",
     "table_rule": "Even on a kanchan, penchan, or shanpon wait, a 3+ han Mangan closed tenpai strongly outperforms folding across all turn bands.",
-    "caveat": "In PF_H1 High Bad Wait, even raw musuji push gains +1,890 EV (T1-8) and +686 EV (T13+) in Houou; check PF_H7 for Dama vs Chase Riichi.",
+    "caveat": "Note: Data stats show PF_H1 Safe-Cut Tenpai (+1,550 EV); for this 4+ han Dama-legal hand (East Round Wind), PF_H7 shows Stay Dama (+938 EV) outperforms Chase Riichi (+533 EV, 32.82% 4th rate).",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -921,6 +935,7 @@
       ]
     },
     "legacy_id": "WWYD-726",
-    "legacy_file": "q726_pf_closed_badwait_mangan_push.json"
+    "legacy_file": "q726_pf_closed_badwait_mangan_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022010300gm-00a9-0000-12e27826&tw=2&ts=0"
   }
 }

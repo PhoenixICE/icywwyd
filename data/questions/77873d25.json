@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "6m Tenpai Push (2m-5m, 6 Live Outs)",
     "category": "PUSH / FOLD · TENPAI PUSH",
-    "finding_ref": "PF_H5 · Dealer Renchan Push Edge",
+    "finding_ref": "new_discovery:PF_H5|DefDealer_AtkChild|0_GoodWait",
     "stat_family": "pf_dealer_vs_child_renchan_push",
     "difficulty": "medium",
     "difficulty_score": 56,
@@ -18,7 +18,8 @@
     "date": "2022-02-23",
     "round_index": 6,
     "event_index": 74,
-    "log_url": "https://tenhou.net/0/?log=2022022313gm-00a9-0000-ce15d2cc"
+    "log_url": "https://tenhou.net/0/?log=2022022313gm-00a9-0000-ce15d2cc&tw=2&ts=6",
+    "player_seat": 2
   },
   "board": {
     "header": {
@@ -465,7 +466,7 @@
       "target": "shimocha",
       "tag": "PUSH VS FOLD DECISION"
     },
-    "guided_hint": "Compare tenpai value (Pinfu + 1 Dora, 6 live outs on 2m-5m) and cut safety across 6m, 3p, and 6s against Toimen's Riichi.",
+    "guided_hint": "Check East Dealer score value (5 Honba + 3 Kyotaku) and 6-live ryanmen tenpai vs Shimocha Turn-4 Riichi before breaking shape.",
     "options": [
       {
         "id": "A",
@@ -493,20 +494,29 @@
         "subtitle": "genbutsu vs Riichi · breaks good-wait tenpai",
         "is_recommended": false,
         "is_trap": false
+      },
+      {
+        "id": "D",
+        "action": "Dahai",
+        "tile": "6m",
+        "title": "Cut 6m & Stay Dama (cutting 2m-5m, Pinfu+Dora)",
+        "subtitle": "Actual replay line · 2,000 + 2,400 Honba + 3,000 Kyotaku (7,400+) with fold freedom",
+        "is_recommended": false,
+        "is_trap": false
       }
     ]
   },
   "reveal": {
     "verdict_headline": "A: Chase Riichi cutting 6m (2m-5m)",
-    "verdict_sub": "Option A (6m) keeps a 6-live 2m-5m Pinfu ryanmen (1 Dora, 5 Honba, 3 Kyotaku) on half-suji/one-chance safety, matching the +2,389 EV Dealer good-wait push profile in PF_H5 Houou. Option B (3p) and Option C (6s) fold genbutsu vs Riichi and break good-wait tenpai to 1-shanten.",
+    "verdict_sub": "Option A (Riichi on 6m) pushes 6-live 2m-5m Dealer Riichi (+2,389 EV in PF_H5). Option D (cut 6m, played by the real player due to 5 Honba + 3 Kyotaku already giving 7,400+ in Dama) preserves fold freedom against Shimocha, whereas B (3p) and C (6s) fold away a 6-live Dealer ryanmen.",
     "trap_label": "Option B (3p): genbutsu vs Riichi · breaks good-wait tenpai",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "pond_index": 3,
-        "title": "Shimocha Declared Riichi on Turn 4",
-        "body": "Shimocha (Riichi T4) tests Player's 6-live 2m-5m Pinfu + 1 Dora Dealer tenpai (5 Honba, 3 Kyotaku)."
+        "title": "Shimocha Declared Turn-4 Riichi With 6s",
+        "body": "Shimocha discarded 6s to declare Riichi."
       },
       {
         "pin": 2,
@@ -899,6 +909,7 @@
       ]
     },
     "legacy_id": "WWYD-720",
-    "legacy_file": "q720_pf_dealer_2han_badwait_push.json"
+    "legacy_file": "q720_pf_dealer_2han_badwait_push.json",
+    "log_url": "https://tenhou.net/0/?log=2022022313gm-00a9-0000-ce15d2cc&tw=2&ts=6"
   }
 }

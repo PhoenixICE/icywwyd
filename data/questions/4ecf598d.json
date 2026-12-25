@@ -5,7 +5,7 @@
     "section": "Riichi vs Dama",
     "title": "0-Yaku Penchan vs. Dealer Riichi (T15): Fold Only Genbutsu 4s",
     "category": "RIICHI VS DAMA · CHASE BAD WAIT TRAP",
-    "finding_ref": "PF_H5 (Child vs Dealer | BadWait: -687 EV, 38.6% 4th Rate)",
+    "finding_ref": "new_discovery:PF_H5|DefChild_AtkDealer|0_BadWait",
     "stat_family": "rd_chase_vs_dealer_badwait_trap",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,8 @@
     "date": "2022-01-02",
     "round_index": 8,
     "event_index": 120,
-    "log_url": "https://tenhou.net/0/?log=2022010221gm-00a9-0000-caffea1a"
+    "log_url": "https://tenhou.net/0/?log=2022010221gm-00a9-0000-caffea1a&tw=3&ts=8",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -625,7 +626,7 @@
       "target": "player",
       "tag": "SOUTH 1 2ND T15 · vs DEALER RIICHI · FOLD GENBUTSU 4s"
     },
-    "guided_hint": "Compare pushing non-genbutsu 6s for a 3p penchan (0 Ron yaku) at Turn 15 against folding Dealer Shimocha's genbutsu.",
+    "guided_hint": "Compare pushing non-genbutsu tile for a penchan (0 Ron yaku) at Turn 15 against folding Dealer Shimocha's genbutsu.",
     "options": [
       {
         "id": "A",
@@ -666,7 +667,7 @@
         "seat": "shimocha",
         "pond_index": 13,
         "title": "4s Is Genbutsu to Dealer Shimocha (2nd Place Safe)",
-        "body": "Dealer Shimocha discarded 4s on Turn 14. Cutting 4s keeps your 29,100 2nd-place stack +21,100 ahead of 4th Shimocha with only 10 tiles left."
+        "body": "Dealer Shimocha discarded 4s on Turn 14. Cutting 4s keeps the 29,100 2nd-place stack +21,100 ahead of 4th Shimocha with only 10 tiles left."
       },
       {
         "pin": 2,
@@ -678,15 +679,15 @@
     "hidden_hands": [],
     "outcome_text": "Player folded 4s on Turn 15 and reached Exhaustive Draw safely (+3,000 noten vs Shimocha), staying safely ahead in 2nd place.",
     "stat_preview": {
-      "headline": "Houou Bad Wait vs Dealer Riichi: Chase Riichi -687 EV & 38.6% 4th-Place Rate",
-      "sub": "4th-place rate rises +19.1 pp vs Fold (19.5%) and +16.7 pp vs safe Dama (21.9%)"
+      "headline": "-687 EV (38.6% 4th)",
+      "note": "Houou 7d/8d PF_H5 Child vs Dealer Bad-Wait: Chase Riichi falls to -687 EV (38.6% 4th) vs Fold (19.5% 4th)."
     }
   },
   "chart": {
     "slide_title": "Child Cheap Bad Wait vs Dealer Riichi: Chase Riichi Drops to 38.6% 4th Rate",
     "kpis": [
       {
-        "room": "Tenhou / Houou",
+        "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "Riichi -687 vs Dama -285",
         "delta": "Fold -1,640 EV (4th: Riichi 38.6% vs Dama 21.9% vs Fold 19.5%)",
@@ -711,7 +712,7 @@
       }
     ],
     "svg": {
-      "title": "PF_H5 Child vs Dealer Riichi (Bad Wait): Win Rate (%) & Round EV",
+      "title": "PF_H5 Child vs Dealer Riichi (Bad-Wait): Win Rate (%) & Round EV",
       "x_max": 50,
       "x_ticks": [
         0,
@@ -734,7 +735,7 @@
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (Child vs Dealer · Bad-Wait Tenpai)",
+          "title": "Tenhou / Houou (7d-8d) (Child vs Dealer · Bad-Wait Tenpai)",
           "subtitle": "Win rate vs round EV · 4th-place rate: Riichi 38.6% vs Dama 21.9% vs Fold 19.5%",
           "rows": [
             {
@@ -803,7 +804,7 @@
         },
         {
           "title": "MahjongSoul / Jade (Child vs Dealer · Bad-Wait Tenpai)",
-          "subtitle": "Win rate vs round EV (non-final EV)",
+          "subtitle": "Win rate vs non-final EV (Jade reports non-final EV only)",
           "rows": [
             {
               "label": "Chase Riichi",
@@ -836,7 +837,7 @@
           ]
         }
       ],
-      "footnote": "Against Dealer Riichi on a bad wait, Chase Riichi drops to -687 EV and raises 4th-place rate to 38.6% (vs 19.5% Fold and 21.9% safe Dama)."
+      "footnote": "In PF_H5 Child vs Dealer Bad-Wait (Houou 7d/8d), Chase Riichi drops to -687 EV and raises 4th-place rate to 38.6% (vs 19.5% Fold and 21.9% safe Dama)."
     },
     "controls": "docs/new_discovery_2022_2026.json PF_H5 (Child vs Dealer Bad Wait, 2022-2026) & Tenhou avoid-4th thresholds.",
     "table_rule": "Never chase a Dealer Riichi with a 1-2 han bad wait when you hold genbutsu: Chase Riichi has -687 EV and a 38.6% 4th-place rate; fold genbutsu (or keep Dama only via safe tiles).",
@@ -878,6 +879,7 @@
       ]
     },
     "legacy_id": "WWYD-845",
-    "legacy_file": "q845_rd_chase_vs_dealer_badwait_4s.json"
+    "legacy_file": "q845_rd_chase_vs_dealer_badwait_4s.json",
+    "log_url": "https://tenhou.net/0/?log=2022010221gm-00a9-0000-caffea1a&tw=3&ts=8"
   }
 }

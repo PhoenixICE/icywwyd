@@ -1017,6 +1017,32 @@ function wrapChartLines(text, maxW, fontSize, estFn) {
   return [words.slice(0, bestIdx).join(' '), words.slice(bestIdx).join(' ')];
 }
 
+function buildAutoXTicks(xMin, xMax) {
+  const span = Math.max(1e-9, xMax - xMin);
+  const rawStep = span / 5;
+  const mag = Math.pow(10, Math.floor(Math.log10(rawStep)));
+  const mults = [1, 2, 2.5, 5, 10];
+  let step = mag * 10;
+  for (const m of mults) {
+    const cand = m * mag;
+    if (span / cand <= 6) {
+      step = cand;
+      break;
+    }
+  }
+  const startIdx = Math.ceil((xMin - 1e-9) / step);
+  const endIdx = Math.floor((xMax + 1e-9) / step);
+  const ticks = [];
+  for (let k = startIdx; k <= endIdx; k++) {
+    const raw = k * step;
+    const v = Math.abs(raw) < 1e-9 ? 0 : Math.round(raw * 1e6) / 1e6;
+    ticks.push(v);
+  }
+  if (xMin <= 0 && xMax >= 0 && !ticks.includes(0)) ticks.push(0);
+  ticks.sort((a, b) => a - b);
+  return ticks.length ? ticks : [0, xMax];
+}
+
 /**
  * Render a stream-readable grouped horizontal bar chart SVG (1200 x 686+)
  * from a declarative `chart.svg` spec:
@@ -1028,7 +1054,7 @@ function renderChartSvg(spec) {
   const {
     title = '',
     x_max: xMax = 10,
-    x_ticks: xTicks = [0, 2, 4, 6, 8, 10],
+    x_ticks: rawXTicks,
     unit = '%',
     legend = [],
     groups = [],
@@ -1096,12 +1122,16 @@ function renderChartSvg(spec) {
   const allRowValues = groups.flatMap((g) =>
     (g.rows || []).map((r) => Number(r.value)).filter((v) => Number.isFinite(v))
   );
-  const tickValues = (xTicks || []).map(Number).filter((v) => Number.isFinite(v));
+  const hasExplicitTicks = Array.isArray(rawXTicks) && rawXTicks.length > 0;
+  const explicitTickVals = hasExplicitTicks
+    ? rawXTicks.map(Number).filter((v) => Number.isFinite(v))
+    : [];
   const xMin = spec.x_min !== undefined
     ? Number(spec.x_min)
-    : Math.min(0, ...tickValues, ...allRowValues);
-  const xMaxEff = Math.max(xMax, ...tickValues, ...allRowValues, xMin + 1e-9);
+    : Math.min(0, ...explicitTickVals, ...allRowValues);
+  const xMaxEff = Math.max(xMax, ...explicitTickVals, ...allRowValues, xMin + 1e-9);
   const span = Math.max(1e-9, xMaxEff - xMin);
+  const xTicks = hasExplicitTicks ? explicitTickVals : buildAutoXTicks(xMin, xMaxEff);
 
   const totalRows = groups.reduce((acc, g) => acc + (g.rows ? g.rows.length : 0), 0);
   const groupGaps = Math.max(0, groups.length - 1);
@@ -1165,16 +1195,72 @@ function renderChartSvg(spec) {
     }
   }
 
-  // Vertical gridlines & axis ticks
-  let lastTickLabelX = -Infinity;
-  for (const tk of xTicks) {
+  // Vertical gridlines & axis ticks (select non-overlapping labels using rendered mono width >= 12px clearance)
+  const sortedTicks = [...new Set(xTicks.map(Number).filter((v) => Number.isFinite(v)))].sort((a, b) => a - b);
+  const tickItems = sortedTicks.map((tk) => {
     const x = scaleX(tk);
-    const isZero = Number(tk) === 0;
-    svg += `<line x1="${x}" y1="${padT - 8}" x2="${x}" y2="${H - padB + 4}" stroke="${isZero ? '#334155' : '#1E293B'}" stroke-width="${isZero ? '1.8' : '1.3'}" stroke-dasharray="${isZero ? '' : '4 4'}"/>`;
-    if (x - lastTickLabelX >= 42) {
-      svg += `<text x="${x}" y="${H - padB + 24}" fill="#CBD5E1" font-size="14" font-weight="700" text-anchor="middle" font-family="'Cascadia Mono', Consolas, monospace">${tk}${esc(unit)}</text>`;
-      lastTickLabelX = x;
+    const labelText = `${tk}${unit}`;
+    const w = estChartMonoW(labelText, 14);
+    return { tk, x, labelText, left: x - w / 2, right: x + w / 2 };
+  });
+  for (const it of tickItems) {
+    const isZero = it.tk === 0;
+    svg += `<line x1="${it.x}" y1="${padT - 8}" x2="${it.x}" y2="${H - padB + 4}" stroke="${isZero ? '#334155' : '#1E293B'}" stroke-width="${isZero ? '1.8' : '1.3'}" stroke-dasharray="${isZero ? '' : '4 4'}"/>`;
+  }
+  const TICK_CLEAR_PX = 12;
+  const keptTickIdx = new Set();
+  if (tickItems.length > 0) {
+    const zeroIdx = tickItems.findIndex((it) => it.tk === 0);
+    const fitsFrame = (it) => it.left >= 4 && it.right <= W - 4;
+    const clears = (a, b) => (a.right + TICK_CLEAR_PX <= b.left) || (b.right + TICK_CLEAR_PX <= a.left);
+
+    if (zeroIdx >= 0) {
+      keptTickIdx.add(zeroIdx);
+      const lastIdx = tickItems.length - 1;
+      const hasRightAnchor = lastIdx > zeroIdx && fitsFrame(tickItems[lastIdx]) && clears(tickItems[zeroIdx], tickItems[lastIdx]);
+      if (hasRightAnchor) keptTickIdx.add(lastIdx);
+      let prevRight = tickItems[zeroIdx].right;
+      for (let i = zeroIdx + 1; i < (hasRightAnchor ? lastIdx : tickItems.length); i++) {
+        const it = tickItems[i];
+        if (!fitsFrame(it)) continue;
+        if (it.left >= prevRight + TICK_CLEAR_PX && (!hasRightAnchor || it.right + TICK_CLEAR_PX <= tickItems[lastIdx].left)) {
+          keptTickIdx.add(i);
+          prevRight = it.right;
+        }
+      }
+
+      const hasLeftAnchor = zeroIdx > 0 && fitsFrame(tickItems[0]) && clears(tickItems[0], tickItems[zeroIdx]);
+      if (hasLeftAnchor) keptTickIdx.add(0);
+      let prevLeft = tickItems[zeroIdx].left;
+      for (let i = zeroIdx - 1; i > (hasLeftAnchor ? 0 : -1); i--) {
+        const it = tickItems[i];
+        if (!fitsFrame(it)) continue;
+        if (it.right + TICK_CLEAR_PX <= prevLeft && (!hasLeftAnchor || tickItems[0].right + TICK_CLEAR_PX <= it.left)) {
+          keptTickIdx.add(i);
+          prevLeft = it.left;
+        }
+      }
+    } else {
+      const lastIdx = tickItems.length - 1;
+      const firstFits = fitsFrame(tickItems[0]);
+      if (firstFits) keptTickIdx.add(0);
+      const hasRightAnchor = lastIdx > 0 && fitsFrame(tickItems[lastIdx]) && (!firstFits || clears(tickItems[0], tickItems[lastIdx]));
+      if (hasRightAnchor) keptTickIdx.add(lastIdx);
+      let prevRight = firstFits ? tickItems[0].right : -Infinity;
+      for (let i = firstFits ? 1 : 0; i < (hasRightAnchor ? lastIdx : tickItems.length); i++) {
+        const it = tickItems[i];
+        if (!fitsFrame(it)) continue;
+        if (it.left >= prevRight + TICK_CLEAR_PX && (!hasRightAnchor || it.right + TICK_CLEAR_PX <= tickItems[lastIdx].left)) {
+          keptTickIdx.add(i);
+          prevRight = it.right;
+        }
+      }
     }
+  }
+  for (let i = 0; i < tickItems.length; i++) {
+    if (!keptTickIdx.has(i)) continue;
+    const it = tickItems[i];
+    svg += `<text x="${it.x}" y="${H - padB + 24}" fill="#CBD5E1" font-size="14" font-weight="700" text-anchor="middle" font-family="'Cascadia Mono', Consolas, monospace">${esc(it.labelText)}</text>`;
   }
 
   // Groups and bars
@@ -1531,6 +1617,12 @@ function renderGuessWaitPicker(gw, deadGenbutsu, doraTiles, tileAssets) {
     </div>
   `;
 }
+function buildRevealNotes(q, qIdx) {
+  return `[${noteTag(q, qIdx)} Reveal] Recommended: ${q.reveal.verdict_headline}. Actual replay (${q.source.game_id}${q.source.log_url ? ` | ${q.source.log_url}` : ''}): ${q.reveal.outcome_text}`;
+}
+function buildChartNotes(q, qIdx) {
+  return `[${noteTag(q, qIdx)} 3-Room Data] ${q.chart.provenance}${q.source.log_url ? ` | Replay: ${q.source.log_url}` : ` | Replay: ${q.source.platform} ${q.source.room} ${q.source.game_id}`} | Table Rule: ${q.chart.table_rule}`;
+}
 function buildQuestionSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) {
   const num = String(qIdx + 1).padStart(2, '0');
   const totStr = String(qTotal).padStart(2, '0');
@@ -1577,7 +1669,17 @@ function buildQuestionSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) 
 
   const recOpt = q.question.options.find((o) => o.is_recommended);
   const refTab = classifyDefaultRefTab(q);
-  const autoNotes = `[${noteTag(q, qIdx)} Question] Source: ${q.source.platform} ${q.source.room} | ${q.source.game_id} (${q.source.date}) | ${q.source.log_url} | Recommended: ${recOpt ? `${recOpt.id} (${q.reveal.verdict_headline})` : q.reveal.verdict_headline}. Press H to cycle Guide: Off → Half → On.`;
+  const sourceProv = `Source: ${q.source.platform} ${q.source.room} | ${q.source.game_id} (${q.source.date})${q.source.log_url ? ` | ${q.source.log_url}` : ''}`;
+  const autoNotes = `[${noteTag(q, qIdx)} Question] ${sourceProv} | Recommended: ${recOpt ? `${recOpt.id} (${q.reveal.verdict_headline})` : q.reveal.verdict_headline}. Press H to cycle Guide: Off → Half → On.`;
+  let finalQuestionNotes = autoNotes;
+  if (q.reveal.speaker_notes) {
+    const sp = String(q.reveal.speaker_notes).trim();
+    if (q.source.log_url) {
+      finalQuestionNotes = sp.includes(q.source.log_url) ? sp : `${sp} | ${sourceProv}`;
+    } else {
+      finalQuestionNotes = sp.includes(q.source.game_id) ? sp : `${sp} | ${sourceProv}`;
+    }
+  }
 
   const hdr = q.board.header;
   const { byRole } = mapSeatsByRole(q.board);
@@ -1703,7 +1805,7 @@ function buildQuestionSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) 
     id: `slide-${slideNum}`,
     navTitle: `${String(slideNum).padStart(2, '0')} · WWYD #${num}: ${isGuessWait ? 'Guess the Wait' : 'Question'}`,
     group: `WWYD #${num}`,
-    notes: q.reveal.speaker_notes || autoNotes,
+    notes: finalQuestionNotes,
     slideClass,
     innerHtml,
     html: `<div class="${slideClass}">${innerHtml}</div>`,
@@ -1884,7 +1986,7 @@ function buildRevealSlide(q, qIdx, qTotal, tileAssets, slideNum, totalSlides) {
     id: `slide-${slideNum}`,
     navTitle: `${String(slideNum).padStart(2, '0')} · WWYD #${num}: Reveal`,
     group: `WWYD #${num}`,
-    notes: `[${noteTag(q, qIdx)} Reveal] Recommended: ${q.reveal.verdict_headline}. Actual replay (${q.source.game_id}): ${q.reveal.outcome_text}`,
+    notes: buildRevealNotes(q, qIdx),
     slideClass,
     innerHtml,
     html: `<div class="${slideClass}">${innerHtml}</div>`,
@@ -1958,7 +2060,7 @@ function buildChartSlide(q, qIdx, qTotal, slideNum, totalSlides) {
     id: `slide-${slideNum}`,
     navTitle: `${String(slideNum).padStart(2, '0')} · WWYD #${num}: 3-Room Data`,
     group: `WWYD #${num}`,
-    notes: `[${noteTag(q, qIdx)} 3-Room Data] ${ch.provenance} | Table Rule: ${ch.table_rule}`,
+    notes: buildChartNotes(q, qIdx),
     slideClass,
     innerHtml,
     html: `<div class="${slideClass}">${innerHtml}</div>`,
@@ -2500,12 +2602,6 @@ function buildRiskReferenceSlide(slideNum, totalSlides, refStats) {
       </div>
     `,
   };
-}
-function buildRevealNotes(q, qIdx) {
-  return `[${noteTag(q, qIdx)} Reveal] Recommended: ${q.reveal.verdict_headline}. Actual replay (${q.source.game_id}): ${q.reveal.outcome_text}`;
-}
-function buildChartNotes(q, qIdx) {
-  return `[${noteTag(q, qIdx)} 3-Room Data] ${q.chart.provenance} | Table Rule: ${q.chart.table_rule}`;
 }
 function buildUniqueCheatRules(questions) {
   const byFamily = new Map();

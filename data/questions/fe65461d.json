@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 4s Over Pushing 7m",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "PF_H6 · Open Pon Dora 3+ Threat",
+    "finding_ref": "new_discovery:PF_H6|2PlusDora|0_GoodWait",
     "stat_family": "pf_open_pon_dora3_defense",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -18,7 +18,8 @@
     "date": "2022-07-09",
     "round_index": 1,
     "event_index": 94,
-    "log_url": "https://tenhou.net/0/?log=2022070900gm-00a9-0000-032ff37b"
+    "log_url": "https://tenhou.net/0/?log=2022070900gm-00a9-0000-032ff37b&tw=3&ts=1",
+    "player_seat": 3
   },
   "board": {
     "header": {
@@ -569,7 +570,7 @@
   },
   "question": {
     "brief": [
-      "East 2, Turn 12 (27 live tiles left). Facing Shimocha (2 open melds) and Kamicha (3 open melds).",
+      "East 2, 0 Kyotaku, Turn 12 (23 live tiles left). Shimocha holds Pon East (East round wind = 3 visible Dora) + Pon 2s (2 open melds), and Kamicha holds 3 open melds.",
       "You sit 3rd at 25,000 at 1-shanten (0 Dora).",
       "Choose between A: Fold 4s, B: Push 7m, C: Push 6p."
     ],
@@ -610,15 +611,15 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 4s (2-shanten)",
-    "verdict_sub": "Option A (4s) is genbutsu vs Shimocha & Kamicha, protecting score EV instead of paying deal-in risk. Option B (7m) pushes musuji for 14-ukeire 1-shanten; Option C (6p) pushes musuji for 10-ukeire 1-shanten.",
+    "verdict_sub": "Option A (4s) is genbutsu against both 3-Dora Shimocha (Pon East + Pon 2s) and 3-meld Kamicha. Option B (7m) and Option C (6p) both deal in live musuji into Shimocha 7,700 Mangan danger.",
     "trap_label": "Option B (7m): musuji · risks deal-in for weak return",
     "spotlights": [
       {
         "pin": 1,
         "seat": "shimocha",
         "meld_index": 0,
-        "title": "Shimocha (2 Open Melds) & Kamicha (3 Open Melds)",
-        "body": "Shimocha (2 open melds) and Kamicha (3 open melds) create high deal-in risk against pushing."
+        "title": "Shimocha (Pon East = 3 Visible Dora, 2 Melds) & Kamicha (3 Melds)",
+        "body": "Shimocha shows Pon East (Round Wind + Dora East = 3 visible Dora) plus Pon 2s, while Kamicha holds 3 melds. 4s is low-kabe (behind four 2s) and genbutsu against both callers."
       },
       {
         "pin": 2,
@@ -643,10 +644,10 @@
     ],
     "hidden_hands": [
       {
-        "seat": 2,
-        "role_tag": "KAMICHA · S · OPEN 3 MELD",
-        "wait_label": "OPEN TENPAI",
-        "value_badge": "Wait: 6p-8p"
+        "seat": 0,
+        "role_tag": "SHIMOCHA · PON EAST DORA 3",
+        "wait_label": "3P-4P SHANPON / 4P RON",
+        "value_badge": "7,700 Mangan"
       }
     ],
     "outcome_text": "In the real game, Player discarded 4s. Shimocha won by Ron off Kamicha on 4p for 7,700 pts (4 han 30 fu (East, Dora)).",
@@ -1000,6 +1001,7 @@
       ]
     },
     "legacy_id": "WWYD-701",
-    "legacy_file": "q701_pf_pon_dora3_2meld_fold.json"
+    "legacy_file": "q701_pf_pon_dora3_2meld_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022070900gm-00a9-0000-032ff37b&tw=3&ts=1"
   }
 }

@@ -8,12 +8,12 @@
     "date": "2026-11-02",
     "round_index": 10,
     "event_index": 62,
-    "log_url": "https://tenhou.net/0/?log=2026110201gm-00a9-0000-00ea099e"
+    "log_url": "https://tenhou.net/0/?log=2026110201gm-00a9-0000-00ea099e&tw=3&ts=10"
   },
   "meta": {
     "title": "Cut 6p and Hold Safe South (3 on Table)",
     "category": "UKEIRE SACRIFICE · PLACEMENT SAFETY",
-    "finding_ref": "Sideways Ukeire Study 2022-2026 (South 3/4 Score Target)",
+    "finding_ref": "sideways_ukeire:by_group/sakigiri_anpai",
     "section": "Ukeire Sacrifices",
     "stat_family": "su_s34_lead_safe_speed",
     "difficulty": "hard",
@@ -434,14 +434,14 @@
   "question": {
     "brief": [
       "South 4, Turn 9 (40 live left). Holding 2340566m, 688p, 345s, South (drawn South; Dora 7m).",
-      "At 1-shanten with 0 opponent Riichis, you are #1 (32,700 pts). Toimen holds 1 open meld; Kamicha holds 1 open meld.",
-      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should you cut?"
+      "At 1-shanten with 0 opponent Riichis, Player are #1 (32,700 pts). Toimen holds 1 open meld; Kamicha holds 1 open meld.",
+      "Several discards stay at 1-shanten with different live ukeire and hand value. Which tile should Player cut?"
     ],
     "guided_focus": {
       "target": "player",
       "tag": "1-SHANTEN UKEIRE VS VALUE"
     },
-    "guided_hint": "Check table visibility on South and count whether cutting 6p loses any Pinfu draws.",
+    "guided_hint": "Check table visibility on the safe honor and whether cutting a suited tile loses any Pinfu draws.",
     "options": [
       {
         "id": "A",
@@ -475,7 +475,7 @@
   "reveal": {
     "recommended_option": "B",
     "verdict_headline": "B: Cut 6p (15 live ukeire) and hold safe South",
-    "verdict_sub": "Option C (cut South) reaches 19 live ukeire by discarding 3-gire South, adding only 4 triplet outs without Pinfu while leaving the hand exposed. Option B (cut 6p) keeps all 10 Pinfu draws intact (15 live ukeire) and holds 3-gire South as a safe fold tile while protecting 1st place (32,700 pts). Option A (cut 8p, 7 live ukeire) also stays 1-shanten but does not match Option B's safety and Pinfu edge.",
+    "verdict_sub": "Option C (cut South) reaches 19 live ukeire by discarding 3-gire South, adding only 4 triplet outs without Pinfu while leaving the hand exposed. Option B (cut 6p) keeps all 10 Pinfu draws intact (15 live ukeire) and holds 3-gire South as a safe fold tile while protecting 1st place (32,700 pts). Option A (cut 8p, 7 live ukeire) drops ukeire (7 vs 15), with fewer good waits (0 vs 10) and Pinfu draws (0 vs 10).",
     "trap_label": "Option C chases 19 raw ukeire instead of keeping 3-gire South with 10 Pinfu draws",
     "spotlights": [
       {
@@ -490,126 +490,132 @@
         "seat": "player",
         "player_tile": "S",
         "title": "Option C: discards safe South for 4 triplet outs",
-        "body": "Cutting South gives up your safe honor without adding a single Pinfu draw."
+        "body": "Cutting South gives up Player's safe honor without adding a single Pinfu draw."
       },
       {
         "pin": 3,
         "seat": "player",
         "player_tile": "8p",
-        "title": "Option A: alternative cut (7 live ukeire)",
-        "body": "Cutting 8p stays 1-shanten without matching Option B's primary upgrade."
+        "title": "Option A: cut 8p (7 ukeire)",
+        "body": "Cutting 8p drops ukeire (7 vs 15), with fewer good waits (0 vs 10) and Pinfu draws (0 vs 10)."
       }
     ],
     "hidden_hands": [],
     "outcome_text": "In the real game, Player discarded 6p. Player (East) won by Ron on 4m from Toimen (West) (2 han / 30 fu, 2,900 pts [Tanyao, Aka Dora]).",
     "speaker_notes": "Option C (cut South) reaches 19 live ukeire by discarding 3-gire South, adding only 4 triplet outs without Pinfu while leaving the hand exposed. Option B (cut 6p) keeps all 10 Pinfu draws intact (15 live ukeire) and holds 3-gire South as a safe fold tile while protecting 1st place (32,700 pts). Option A (cut 8p, 7 live ukeire) also stays 1-shanten but does not match Option B's safety and Pinfu edge.",
     "stat_preview": {
-      "headline": "+916 vs +801 pts Houou",
-      "sub": "South 3/4 Score Target avg round net EV (avg win 6,102 pts)"
+      "headline": "Houou 10.34% vs 12.81% DI",
+      "sub": "Deal-in rate & 4th avoidance (Houou 10.34% vs 12.81% DI; 20.58% vs 24.18% 4th)"
     }
   },
   "chart": {
     "slide_title": "Empirical Proof: South 3/4 Score Target Net Round Value (Houou & Throne)",
     "kpis": [
       {
-        "room": "Tenhou Houou",
+        "room": "Tenhou Houou (8d-10d)",
         "color": "#38BDF8",
-        "headline": "+916 vs +801 pts",
-        "delta": "+115 pts",
+        "headline": "10.34% vs 12.81% DI",
+        "delta": "-2.47 pp",
         "delta_good": true,
-        "sub": "8d-10d: n = 210 | avg win 6,102 vs 6,194 pts"
+        "sub": "n=1,006 | 4th 20.58% vs 24.18%"
       },
       {
         "room": "MahjongSoul Throne",
         "color": "#A78BFA",
-        "headline": "+579 vs +718 pts",
-        "delta": "-139 pts",
-        "delta_good": false,
-        "sub": "Throne: n = 178 | win rate 19.66% vs 26.80%"
+        "headline": "12.12% vs 13.14% DI",
+        "delta": "-1.02 pp",
+        "delta_good": true,
+        "sub": "n=998 | win 21.44% vs 24.58%"
       },
       {
         "room": "MahjongSoul Jade",
         "color": "#34D399",
-        "headline": "23.04% win (14.78% DI)",
-        "delta": "-4.32 pp",
-        "delta_good": false,
-        "sub": "Jade: n = 230 (vs 27.36% win / 13.97% DI)"
+        "headline": "12.33% vs 13.59% DI",
+        "delta": "-1.26 pp",
+        "delta_good": true,
+        "sub": "n=1,006 | +270 vs +320 non-final EV"
       }
     ],
     "svg": {
-      "title": "Average Round Net EV: South 3/4 Score Target vs Max-Ukeire Baseline (pts)",
-      "x_max": 1400,
-      "x_ticks": [
-        0,
-        467,
-        933,
-        1400
-      ],
-      "unit": "pts",
-      "legend": [
-        {
-          "label": "South 3/4 Score Target",
-          "color": "#34D399"
-        },
-        {
-          "label": "Max-ukeire baseline",
-          "color": "#F43F5E"
-        }
-      ],
+      "title": "Deal-In Rate (%): Holding Safe Honor vs Max-Ukeire Matched Control",
+      "unit": "%",
+      "x_max": 20,
       "groups": [
         {
           "title": "Tenhou Houou (8d-10d)",
-          "subtitle": "n = 210 vs 50,639 | avg win 6,102 pts",
+          "subtitle": "n = 1,006 vs 138,869 | CI [8.61, 12.37]",
           "rows": [
             {
-              "label": "South 3/4 Score Target",
-              "value": 916,
-              "display": "+916 pts",
+              "label": "Safe Honor Hold",
+              "value": 10.34,
+              "display": "10.34%",
               "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "+115 pts",
+              "tag": "-2.47 pp",
               "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 801,
-              "display": "+801 pts",
+              "label": "Max-ukeire matched",
+              "value": 12.81,
+              "display": "12.81%",
               "color": "#F43F5E"
             }
           ]
         },
         {
           "title": "MahjongSoul Throne",
-          "subtitle": "n = 178 vs 35,224 | win rate 19.66%",
+          "subtitle": "n = 998 vs 118,798 | CI [10.24, 14.3]",
           "rows": [
             {
-              "label": "South 3/4 Score Target",
-              "value": 579,
-              "display": "+579 pts",
-              "color": "#F59E0B",
+              "label": "Safe Honor Hold",
+              "value": 12.12,
+              "display": "12.12%",
+              "color": "#34D399",
               "highlight": true,
               "bold": true,
-              "tag": "-139 pts",
-              "tag_color": "#F59E0B"
+              "tag": "-1.02 pp",
+              "tag_color": "#34D399"
             },
             {
-              "label": "Max-ukeire cut",
-              "value": 718,
-              "display": "+718 pts",
+              "label": "Max-ukeire matched",
+              "value": 13.14,
+              "display": "13.14%",
+              "color": "#F43F5E"
+            }
+          ]
+        },
+        {
+          "title": "MahjongSoul Jade",
+          "subtitle": "n = 1,006 vs 115,063 | CI [10.44, 14.5]",
+          "rows": [
+            {
+              "label": "Safe Honor Hold",
+              "value": 12.33,
+              "display": "12.33%",
+              "color": "#34D399",
+              "highlight": true,
+              "bold": true,
+              "tag": "-1.26 pp",
+              "tag_color": "#34D399"
+            },
+            {
+              "label": "Max-ukeire matched",
+              "value": 13.59,
+              "display": "13.59%",
               "color": "#F43F5E"
             }
           ]
         }
       ]
     },
-    "controls": "2022-2026 games; 0 opponent Riichis; turns 4-13; sideways 1-shanten cuts losing >= 4 live outs vs max-ukeire baseline.",
-    "table_rule": "In South 3 or South 4 when trailing, give up raw ukeire at 1-shanten to hit the han or open speed needed to move up in rank.",
-    "caveat": "Houou 8d-10d South 3/4 score-target hands won at 26.67% with 6,102 avg win pts (13.81% deal-in); avoid the sacrifice when fewer than 8 live outs remain.",
-    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou, 1,058 Throne, 1,500 Jade games)."
+    "controls": "Closed/1-meld 1-shanten decisions with 0 opponent Riichis across 2022-2026; compares each sacrifice group against matched max-ukeire matched control (95% CI shown; Throne avg win/4th & Jade all-round EV omitted).",
+    "table_rule": "When leading in South 3 or South 4, hold a 2-gire+ (or 3-gire dead) safe honor at 1-shanten if zero Pinfu draws are lost, protecting 1st place against deal-ins.",
+    "caveat": "Safe-honor holds lower Houou deal-in (10.34% [8.61, 12.37] vs 12.81%) and 4th place (20.58% vs 24.18%), while trading speed (22.86% vs 24.45% win; Houou +319 EV, Throne -76 EV, Jade +270 non-final EV); keep 2-gire+ safe honors when losing no Pinfu draws. Note: Study covers 4,000 Houou, 1,500 Throne, and 1,500 Jade games (closed/1-meld 1-shanten, 0 opponent Riichis) against matched max-ukeire controls (selection bias applies when comparing specific pattern cuts vs matched baseline; ~50% of sacrifice turns fall in main pattern group; Throne avg win & 4th rate are omitted outside score target; Jade reports non-final EV only). Board is in South 3/4: check exact rank gaps and score targets before sacrificing speed.",
+    "provenance": "docs/sideways_ukeire_2022_2026.json (4,000 Houou 8d-10d, 1,500 Throne, 1,500 Jade games; matched max-ukeire control)."
   },
   "cheatsheet": {
-    "rule": "Hold a 2-gire safe honor at 1-shanten when leading or facing open pressure if zero Pinfu draws are lost.",
+    "rule": "Hold a 2-gire+ (or 3-gire dead) safe honor at 1-shanten when leading in South 3/4 if zero Pinfu draws are lost.",
     "metric": "0 Pinfu lost · hold 2-gire"
   },
   "author_notes": {
@@ -808,6 +814,7 @@
         "D(S0:9s)",
         "T(S1:3p)"
       ]
-    }
+    },
+    "log_url": "https://tenhou.net/0/?log=2026110201gm-00a9-0000-00ea099e&tw=3&ts=10"
   }
 }

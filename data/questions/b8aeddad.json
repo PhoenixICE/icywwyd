@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "Wide 25-Ukeire Open Hand vs. Risky Katagari Call",
     "category": "CALLING · PASS DISCIPLINE",
-    "finding_ref": "Offense Family 12",
+    "finding_ref": "replay-census:offers",
     "stat_family": "open_call_vs_pass_ukeire",
     "difficulty": "easy",
     "difficulty_score": 28,
@@ -18,7 +18,7 @@
     "date": "2023-01-22",
     "round_index": 0,
     "event_index": 75,
-    "log_url": "https://tenhou.net/0/?log=2023012208gm-00a9-0000-42c0ed65"
+    "log_url": "https://tenhou.net/0/?log=2023012208gm-00a9-0000-42c0ed65&tw=1&ts=0"
   },
   "board": {
     "header": {
@@ -536,8 +536,8 @@
         "pin": 3,
         "seat": "kamicha",
         "pond_index": 9,
-        "title": "Passing Keeps 25 Live Improving Tiles",
-        "body": "Already holding 3 complete melds (234s, 444m, 678s) + RdRd + 6s + 8p, passing retains 25 live improving copies (or clean folding). On 13+ ukeire hands, calling loses 5.6–10.7 pp of win advantage."
+        "title": "Pass Kamicha 9s to Keep 25 Live Tiles",
+        "body": "Holding 3 complete melds (234s, 444m, 678s) + Chun pair + 6s + 8p, pass 9s keeps 25 live outs (and safe fold exits)."
       }
     ],
     "hidden_hands": [
@@ -679,7 +679,7 @@
     },
     "controls": "Already-open 1-shanten facing 1 paid Riichi, matched on round, place, melds, turn, visible dora, danger, value, and wait; grouped by post-pass ukeire and full vs. katagari yaku.",
     "table_rule": "Do not auto-call into tenpai against Riichi when passing keeps a wide 13+ ukeire hand and calling forces a dangerous musuji cut into a weak or katagari wait.",
-    "caveat": "If the call lets you cut 100% genbutsu (zero immediate risk), calling stays strongly positive even with wide ukeire.",
+    "caveat": "If the call lets you cut 100% genbutsu (zero immediate risk), calling stays strongly positive even with wide ukeire. Note 2026 holdout results and selection sample limit on natural-ukeire call offers.",
     "provenance": "Source: replay-census.json (2023–2026 natural ukeire & risk call study) · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -731,9 +731,15 @@
         "D(S1:4m)",
         "T(S2:P)",
         "D(S2:P_)"
-      ]
+      ],
+      "player_actual_decision": {
+        "action": "Pass",
+        "tile": "9s",
+        "tsumogiri": null
+      }
     },
     "legacy_id": "WWYD-79",
-    "legacy_file": "q79_wide_ukeire_pass_katagari.json"
+    "legacy_file": "q79_wide_ukeire_pass_katagari.json",
+    "log_url": "https://tenhou.net/0/?log=2023012208gm-00a9-0000-42c0ed65&tw=1&ts=0"
   }
 }

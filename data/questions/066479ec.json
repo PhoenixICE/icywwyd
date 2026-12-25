@@ -5,7 +5,7 @@
     "section": "Push/Fold Judgement",
     "title": "Fold 2m Over Pushing South",
     "category": "PUSH / FOLD · 1-SHANTEN FOLD",
-    "finding_ref": "PF_H1 · Dealer Late-Turn Cutoff",
+    "finding_ref": "new_discovery:PF_H1",
     "stat_family": "pf_dealer_late_renchan_decay",
     "difficulty": "medium",
     "difficulty_score": 48,
@@ -18,7 +18,8 @@
     "date": "2022-07-08",
     "round_index": 6,
     "event_index": 94,
-    "log_url": "https://tenhou.net/0/?log=2022070822gm-00a9-0000-9814b995"
+    "log_url": "https://tenhou.net/0/?log=2022070822gm-00a9-0000-9814b995&tw=0&ts=6",
+    "player_seat": 0
   },
   "board": {
     "header": {
@@ -576,7 +577,7 @@
         "action": "Dahai",
         "tile": "S",
         "title": "Push South (18 ukeire)",
-        "subtitle": "1 out (3 live) · risks deal-in for weak return",
+        "subtitle": "Shonpai honor (3 live) · risks deal-in for weak return",
         "is_recommended": false,
         "is_trap": true
       },
@@ -602,7 +603,7 @@
   },
   "reveal": {
     "verdict_headline": "A: Fold 2m (2-shanten)",
-    "verdict_sub": "Option A (2m) is genbutsu vs Riichi · safe vs kamicha, protecting score EV instead of paying deal-in risk. Option B (South) pushes 1 out (3 live) for 18-ukeire 1-shanten; Option C (3m, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (8m) pushes musuji for 14-ukeire 1-shanten.",
+    "verdict_sub": "Option A (2m) is genbutsu vs both Toimen and open Kamicha. Option B (South) pushes a shonpai honor (0 on table, 3 live) for 1-shanten at Turn 13; Option D (8m) deals in musuji. Option C (3m, played in replay) is also genbutsu vs Toimen.",
     "trap_label": "Option B (South): 1 out (3 live) · risks deal-in for weak return",
     "spotlights": [
       {
@@ -634,7 +635,7 @@
           }
         ],
         "title": "Why Option B (South), Option C (3m), Option D (8m) Lose EV",
-        "body": "Option B (South) pushes 1 out (3 live) for 18-ukeire 1-shanten; Option C (3m, 2-shanten) is a weaker safe fold (genbutsu vs Riichi); Option D (8m) pushes musuji for 14-ukeire 1-shanten."
+        "body": "Option B (South) deals in a shonpai honor (3 live); Option C (3m, actual replay cut) is genbutsu vs Toimen; Option D (8m) pushes musuji."
       }
     ],
     "hidden_hands": [
@@ -654,7 +655,7 @@
     "outcome_text": "In the real game, Player discarded 3m. Kamicha won by Ron off Toimen on 4m for 1,900 pts (2,900 with table sticks) (1 han 30 fu (Chun)).",
     "stat_preview": {
       "headline": "PF_H1 Turn 13+ Cutoff: Low-Value 1-Shanten Wins Just 7.7% vs 13.2% Deal-In (Houou)",
-      "sub": "Houou Fold 4.3% vs Push 13.2% deal-in (n=12,247 vs 24,884) | Throne 4.3% vs 14.1% | Jade 4.5% vs 15.6%"
+      "sub": "Houou Fold 4.3% vs Push 13.2% deal-in (n=12,247 vs 24,884) | Throne 4.3% vs 14.1% | Jade 4.5% vs 15.6% | Houou 4th: 20.01% Fold vs 29.66% Push"
     }
   },
   "chart": {
@@ -664,9 +665,9 @@
         "room": "Tenhou / Houou (7d-8d)",
         "color": "#14B8A6",
         "headline": "4.3% vs 13.2% Deal-In",
-        "delta": "-465 pts EV (-1,629 vs -1,164)",
+        "delta": "-465 pts all-EV (-1629 vs -1164)",
         "delta_good": false,
-        "sub": "n=12,247 vs 24,884 | deal-in 4.3% vs 13.2% | win 0.4% vs 7.7%"
+        "sub": "n=12,247 vs 24,884 | DI 4.3% vs 13.2% | win 0.4% vs 7.7% | 4th rate: Fold 20.01% vs Push 29.66%"
       },
       {
         "room": "MahjongSoul / Throne",
@@ -792,7 +793,7 @@
     },
     "controls": "PF_H1 (2022-2026) Row-3 (Turn 13+) decisions on Low-Value 1-Shanten vs 1 Riichi.",
     "table_rule": "Dealer 1.5x + renchan advantage drops in Row 3 (Turn 12+) as tsumo risk falls: fold low-value Dealer 1-shanten and cheap bad waits with safe genbutsu.",
-    "caveat": "In T13+ low-value 1-shanten, Houou push wins just 8.7% while dealing in 14.3% (-1,232 EV vs -1,543 fold, before score/rank shifts).",
+    "caveat": "Descriptive PF_H1 Low Good 1-Shanten T13+ sets carry hand-value selection bias (only stronger or trailing hands push, making raw Fold EV look lower than Push EV); in Houou 7d/8d, folding cuts 4th-place finishes (20.01% vs 29.66%) and more than halves deal-ins.",
     "provenance": "Source: docs/new_discovery_2022_2026.json · 2022-2026 · Rooms strictly separate."
   },
   "cheatsheet": {
@@ -932,6 +933,7 @@
       ]
     },
     "legacy_id": "WWYD-722",
-    "legacy_file": "q722_pf_dealer_row3_1sh_fold.json"
+    "legacy_file": "q722_pf_dealer_row3_1sh_fold.json",
+    "log_url": "https://tenhou.net/0/?log=2022070822gm-00a9-0000-9814b995&tw=0&ts=6"
   }
 }

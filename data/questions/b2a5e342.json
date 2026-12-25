@@ -5,7 +5,7 @@
     "section": "Calling & Kan",
     "title": "South 4 (2nd, -3,900): Only-1st Direct Hit Flips 1st vs 3rd Only 1,000 Behind",
     "category": "CALLING · ALL-LAST PLACEMENT",
-    "finding_ref": "South 2nd Only-1st study (45.5% vs 58.4%)",
+    "finding_ref": "standard-theories:chiRankSecondAll|chiRankSecondDirect",
     "stat_family": "ck_chiiten_south4_payer",
     "difficulty": "hard",
     "difficulty_score": 88,
@@ -19,7 +19,7 @@
     "date": "2022-01-03",
     "round_index": 8,
     "event_index": 85,
-    "log_url": "https://tenhou.net/0/?log=2022010301gm-00a9-0000-5f9679ac"
+    "log_url": "https://tenhou.net/0/?log=2022010301gm-00a9-0000-5f9679ac&tw=2&ts=8"
   },
   "board": {
     "header": {
@@ -618,12 +618,6 @@
         "role_tag": "TOIMEN · SOUTH (3RD, 25,000) · 2 MELDS",
         "wait_label": "3p-6p RYANMEN",
         "value_badge": "Wins 1,000 off Kamicha's 3p on Turn 14"
-      },
-      {
-        "seat": 3,
-        "role_tag": "SHIMOCHA · EAST DEALER (1ST, 29,900) · 1 MELD",
-        "wait_label": "1-SHANTEN",
-        "value_badge": "Open Pon East Dealer"
       }
     ],
     "outcome_text": "Player called Chi 7p and cut Chun into 2s-5s tenpai; 2-meld Toimen won 1,000 off Kamicha's 3p on Turn 14, preserving Player's 2nd place.",
@@ -633,150 +627,149 @@
     }
   },
   "chart": {
-    "slide_title": "In All-Last, Call Rate Drops From 77% to 5.6% When a Cheap Open Win Fails to Change Rank",
+    "slide_title": "In All-Last 2nd Place, Closed Chi Drops From 84.4% to 45.5% When Only Direct Hit Off 1st Wins 1st",
     "kpis": [
       {
         "room": "Tenhou / Houou",
         "color": "#14B8A6",
-        "headline": "77.39% vs 5.64%",
-        "delta": "4th rank-change check",
+        "headline": "84.35% vs. 45.53%",
+        "delta": "Only-1st vs. 58.44% None",
         "delta_good": true,
-        "sub": "All-3 callers (n = 772) vs None (n = 4,567); 2nd Only-1st 45.53%"
+        "sub": "2nd All-3 (n=730) vs. Only-1st (n=741) vs. None (n=3,724)"
       },
       {
         "room": "MahjongSoul / Throne",
         "color": "#818CF8",
-        "headline": "64.43% vs 4.73%",
-        "delta": "Only-3rd drops to 13.4%",
+        "headline": "79.40% vs. 35.72%",
+        "delta": "Only-1st vs. 51.68% None",
         "delta_good": true,
-        "sub": "All-3 callers (n = 900); 2nd Only-1st 35.72% vs None 51.68%"
+        "sub": "2nd All-3 (n=792) vs. Only-1st (n=833) vs. None (n=3,894)"
       },
       {
         "room": "MahjongSoul / Jade",
         "color": "#F59E0B",
-        "headline": "62.90% vs 6.36%",
-        "delta": "Rank-target check",
+        "headline": "78.00% vs. 33.06%",
+        "delta": "Only-1st vs. 45.73% None",
         "delta_good": true,
-        "sub": "All-3 callers (n = 3,924); 2nd Only-1st 33.06% vs None 45.73%"
+        "sub": "2nd All-3 (n=3,654) vs. Only-1st (n=3,528) vs. None (n=16,572)"
       }
     ],
     "svg": {
-      "title": "South 4 Call Rate (%) by Whether Open Win Leaves 4th Place (2022-25)",
-      "x_max": 90,
+      "title": "South 4 2nd-Place Closed Chi Call Rate (%) by Rank-Target Split (2022-25)",
+      "x_max": 95,
       "x_ticks": [
         0,
-        20,
-        40,
-        60,
-        80
+        25,
+        50,
+        75
       ],
       "unit": "%",
       "legend": [
         {
-          "label": "All-3 Rivals Lift 4th (Call)",
+          "label": "All-3 Rivals Win 1st (Call Fast)",
           "color": "#14B8A6"
         },
         {
-          "label": "Only-3rd Direct Hit Lifts 4th",
+          "label": "Only Direct Ron Off 1st Wins 1st",
           "color": "#38BDF8"
         },
         {
-          "label": "No Rival Lifts 4th (Pass for Riichi/Mangan)",
+          "label": "None Clears 1st (Stay Closed for Riichi/Mangan)",
           "color": "#F87171"
         }
       ],
       "groups": [
         {
-          "title": "Tenhou / Houou (n = 772 / 909 / 4,567)",
-          "subtitle": "2nd place also drops from 58.44% to 45.53% when only direct Ron off 1st wins 1st",
+          "title": "Tenhou / Houou (n = 730 / 741 / 3,724)",
+          "subtitle": "Closed 2nd drops from 84.35% to 45.53% when only direct hit off 1st overtakes 1st",
           "rows": [
             {
-              "label": "All-3 rivals change rank",
-              "value": 77.39,
-              "display": "77.39%",
+              "label": "All-3 rivals win 1st",
+              "value": 84.35,
+              "display": "84.35%",
               "color": "#14B8A6",
               "bold": true,
-              "highlight": true,
               "tag": "CALL",
               "tag_color": "#34D399"
             },
             {
-              "label": "Only-3rd direct hit changes rank",
-              "value": 16.58,
-              "display": "16.58%",
-              "color": "#38BDF8"
+              "label": "Only-1st direct hit wins 1st",
+              "value": 45.53,
+              "display": "45.53%",
+              "color": "#38BDF8",
+              "bold": true,
+              "highlight": true,
+              "tag": "NOTE",
+              "tag_color": "#38BDF8"
             },
             {
-              "label": "None (value too low)",
-              "value": 5.64,
-              "display": "5.64%",
-              "color": "#F87171",
-              "bold": true,
-              "tag": "PASS",
-              "tag_color": "#F87171"
+              "label": "None clears 1st (closed Riichi)",
+              "value": 58.44,
+              "display": "58.44%",
+              "color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Throne",
-          "subtitle": "2nd place: 35.72% (Only-1st) vs 51.68% (None)",
+          "title": "MahjongSoul / Throne (n = 792 / 833 / 3,894)",
+          "subtitle": "Closed 2nd: 79.40% (All-3) vs. 35.72% (Only-1st) vs. 51.68% (None)",
           "rows": [
             {
-              "label": "All-3 rivals change rank",
-              "value": 64.43,
-              "display": "64.43%",
+              "label": "All-3 rivals win 1st",
+              "value": 79.4,
+              "display": "79.40%",
               "color": "#14B8A6",
+              "bold": true
+            },
+            {
+              "label": "Only-1st direct hit wins 1st",
+              "value": 35.72,
+              "display": "35.72%",
+              "color": "#38BDF8",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "Only-3rd direct hit changes rank",
-              "value": 13.37,
-              "display": "13.37%",
-              "color": "#38BDF8"
-            },
-            {
-              "label": "None (value too low)",
-              "value": 4.73,
-              "display": "4.73%",
-              "color": "#F87171",
-              "bold": true
+              "label": "None clears 1st (closed Riichi)",
+              "value": 51.68,
+              "display": "51.68%",
+              "color": "#F87171"
             }
           ]
         },
         {
-          "title": "MahjongSoul / Jade",
-          "subtitle": "2nd place: 33.06% (Only-1st) vs 45.73% (None)",
+          "title": "MahjongSoul / Jade (n = 3,654 / 3,528 / 16,572)",
+          "subtitle": "Closed 2nd: 78.00% (All-3) vs. 33.06% (Only-1st) vs. 45.73% (None)",
           "rows": [
             {
-              "label": "All-3 rivals change rank",
-              "value": 62.9,
-              "display": "62.90%",
+              "label": "All-3 rivals win 1st",
+              "value": 78,
+              "display": "78.00%",
               "color": "#14B8A6",
+              "bold": true
+            },
+            {
+              "label": "Only-1st direct hit wins 1st",
+              "value": 33.06,
+              "display": "33.06%",
+              "color": "#38BDF8",
               "bold": true,
               "highlight": true
             },
             {
-              "label": "Only-3rd direct hit changes rank",
-              "value": 14.35,
-              "display": "14.35%",
-              "color": "#38BDF8"
-            },
-            {
-              "label": "None (value too low)",
-              "value": 6.36,
-              "display": "6.36%",
-              "color": "#F87171",
-              "bold": true
+              "label": "None clears 1st (closed Riichi)",
+              "value": 45.73,
+              "display": "45.73%",
+              "color": "#F87171"
             }
           ]
         }
       ],
-      "footnote": "Check the exact All-Last point gap (including honba and Riichi sticks) before locking into a cheap open hand."
+      "footnote": "Source: Standard Theories (2022-25 South 4 2nd-place closed Chi rank targets). Note Player here is already open (Chi 678p)."
     },
-    "controls": "South 4 non-dealer Chi tenpai offers grouped by which ron targets clear the placement gap.",
-    "table_rule": "In All-Last, never call into a cheap open hand that leaves you stuck in 4th on all results (Pass for closed Riichi/Tsumo/Ura-dora); only call if direct hit or tsumo clears your target.",
-    "caveat": "If you are 2nd and 3rd is right behind you (or only a direct hit off 1st wins 1st), weigh 1st-place equity against protecting 2nd.",
+    "controls": "South 4 closed 2nd-place Chi tenpai offers grouped by which Ron targets overtake 1st (plus already-open distinction).",
+    "table_rule": "In All-Last 2nd place, weigh direct-hit 1st equity against defending 2nd; when already open (no closed Riichi route) and 3rd sits 1,000 behind with 2 melds, call fast into 7-out tenpai.",
+    "caveat": "Closed South 2nd Direct-1st (45.5% Houou) matches closed hands where passing preserves closed Riichi/Tsumo; here Player already called Chi 678p, so passing gives up tenpai with zero closed upside while 2-meld 3rd risks 2nd.",
     "provenance": "Source: standard-theories.json (2022-25 South 4 rank targets). Rooms strictly separate."
   },
   "cheatsheet": {
@@ -842,6 +835,7 @@
       ]
     },
     "legacy_id": "WWYD-525",
-    "legacy_file": "q525_south4_2nd_only_1st_direct_chi_7p.json"
+    "legacy_file": "q525_south4_2nd_only_1st_direct_chi_7p.json",
+    "log_url": "https://tenhou.net/0/?log=2022010301gm-00a9-0000-5f9679ac&tw=2&ts=8"
   }
 }

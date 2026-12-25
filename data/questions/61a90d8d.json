@@ -5,7 +5,7 @@
     "section": "Riichi Discard Reading",
     "title": "Simple → Terminal Return Does Not Remove Sotogawa",
     "category": "DEFENSE · SOTOGAWA MYTHS",
-    "finding_ref": "Defense Catalog #19 (Sotogawa Return-Tile Study)",
+    "finding_ref": "replay-census:sotoReturn",
     "stat_family": "sotogawa_row2_and_return_myths",
     "difficulty": "medium",
     "difficulty_score": 44,
@@ -18,7 +18,7 @@
     "date": "2024-09-15",
     "round_index": 3,
     "event_index": 78,
-    "log_url": "https://tenhou.net/0/?log=2024091513gm-00a9-0000-e1e4060f"
+    "log_url": "https://tenhou.net/0/?log=2024091513gm-00a9-0000-e1e4060f&tw=0&ts=3"
   },
   "board": {
     "header": {
@@ -477,7 +477,7 @@
       "target": "toimen",
       "tag": "T2 6p TEDASHI → T3 1m TEDASHI"
     },
-    "guided_hint": "Compare 7p (after early 6p followed by late 1m tedashi), 2p, and unprotected 7m: does a late terminal tedashi in another suit void an earlier Row-1 sotogawa clue?",
+    "guided_hint": "Compare an early-simple sotogawa tile followed by a cross-suit terminal cut against an unprotected exit in another suit.",
     "options": [
       {
         "id": "A",
@@ -543,10 +543,11 @@
         "value_badge": "Riichi · Pinfu · 0m (06m → 4m/7m)"
       }
     ],
-    "outcome_text": "Player ignored the 6p → 1m return order and discarded 7p tsumogiri (safe), avoiding Dealer's 4m/7m ryanmen and reaching Exhaustive Draw.",
+    "outcome_text": "In the actual replay, Player cut 7p. Player ignored the 6p → 1m return order and discarded 7p tsumogiri (safe), avoiding Dealer's 4m/7m ryanmen and reaching Exhaustive Draw.",
     "stat_preview": {
-      "headline": "Houou 6p → 1m Return: 7p Risk = 2.49% (vs. 2.76% Tsumogiri)",
-      "sub": "566p shape drops to 8.28% vs. 11.22% (n = 57,928 / 77,484)"
+      "headline": "2.49% vs 2.76% (−0.27 pp (safer, not a trap))",
+      "sub": "n = 57,928 / 77,484 · 445 shape: 8.28% vs 11.22%",
+      "label": "Tenhou / Houou"
     }
   },
   "chart": {
@@ -837,6 +838,7 @@
       ]
     },
     "legacy_id": "WWYD-45",
-    "legacy_file": "q45_simple_to_terminal_return_myth.json"
+    "legacy_file": "q45_simple_to_terminal_return_myth.json",
+    "log_url": "https://tenhou.net/0/?log=2024091513gm-00a9-0000-e1e4060f&tw=0&ts=3"
   }
 }
